@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface NetworkmanagerContextStoreAssociationConfig extends cdktn.Terra
   /**
   * The ID of the context store.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#context_store_id NetworkmanagerContextStoreAssociation#context_store_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#context_store_id NetworkmanagerContextStoreAssociation#context_store_id}
   */
   readonly contextStoreId: string;
   /**
   * The ARN of the Transit Gateway to associate.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#resource_arn NetworkmanagerContextStoreAssociation#resource_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#resource_arn NetworkmanagerContextStoreAssociation#resource_arn}
   */
   readonly resourceArn: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association awscc_networkmanager_context_store_association}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association awscc_networkmanager_context_store_association}
 */
 export class NetworkmanagerContextStoreAssociation extends cdktn.TerraformResource {
 
@@ -43,7 +43,7 @@ export class NetworkmanagerContextStoreAssociation extends cdktn.TerraformResour
   * Generates CDKTN code for importing a NetworkmanagerContextStoreAssociation resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the NetworkmanagerContextStoreAssociation to import
-  * @param importFromId The id of the existing NetworkmanagerContextStoreAssociation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing NetworkmanagerContextStoreAssociation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the NetworkmanagerContextStoreAssociation to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -55,7 +55,7 @@ export class NetworkmanagerContextStoreAssociation extends cdktn.TerraformResour
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association awscc_networkmanager_context_store_association} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association awscc_networkmanager_context_store_association} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -66,7 +66,7 @@ export class NetworkmanagerContextStoreAssociation extends cdktn.TerraformResour
       terraformResourceType: 'awscc_networkmanager_context_store_association',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

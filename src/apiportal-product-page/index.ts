@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface ApiportalProductPageConfig extends cdktn.TerraformMetaArguments
   /**
   * The displayed content of the product page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#display_content ApiportalProductPage#display_content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#display_content ApiportalProductPage#display_content}
   */
   readonly displayContent: ApiportalProductPageDisplayContent;
   /**
   * The identifier of the parent Product.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#product_id ApiportalProductPage#product_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#product_id ApiportalProductPage#product_id}
   */
   readonly productId: string;
   /**
   * The tags associated with the product page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#tags ApiportalProductPage#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#tags ApiportalProductPage#tags}
   */
   readonly tags?: ApiportalProductPageTags[] | cdktn.IResolvable;
 }
@@ -35,13 +35,13 @@ export interface ApiportalProductPageDisplayContent {
   /**
   * Markdown-formatted body of the product page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#body ApiportalProductPage#body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#body ApiportalProductPage#body}
   */
   readonly body: string;
   /**
   * The title of the product page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#title ApiportalProductPage#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#title ApiportalProductPage#title}
   */
   readonly title: string;
 }
@@ -158,11 +158,11 @@ export class ApiportalProductPageDisplayContentOutputReference extends cdktn.Com
 }
 export interface ApiportalProductPageTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#key ApiportalProductPage#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#key ApiportalProductPage#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#value ApiportalProductPage#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#value ApiportalProductPage#value}
   */
   readonly value?: string;
 }
@@ -307,7 +307,7 @@ export class ApiportalProductPageTagsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page awscc_apiportal_product_page}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page awscc_apiportal_product_page}
 */
 export class ApiportalProductPage extends cdktn.TerraformResource {
 
@@ -323,7 +323,7 @@ export class ApiportalProductPage extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ApiportalProductPage resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ApiportalProductPage to import
-  * @param importFromId The id of the existing ApiportalProductPage that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ApiportalProductPage that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ApiportalProductPage to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -335,7 +335,7 @@ export class ApiportalProductPage extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_page awscc_apiportal_product_page} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_page awscc_apiportal_product_page} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -346,7 +346,7 @@ export class ApiportalProductPage extends cdktn.TerraformResource {
       terraformResourceType: 'awscc_apiportal_product_page',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

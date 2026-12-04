@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/bedrockagentcore_runtime
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_runtime
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataAwsccBedrockagentcoreRuntimeConfig extends cdktn.TerraformM
   /**
   * Uniquely identifies the resource.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/bedrockagentcore_runtime#id DataAwsccBedrockagentcoreRuntime#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_runtime#id DataAwsccBedrockagentcoreRuntime#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1452,6 +1452,80 @@ export class DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPo
     return this.getStringAttribute('mount_path');
   }
 }
+export interface DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMount {
+}
+
+export function dataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMountToTerraform(struct?: DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMount): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMountToHclTerraform(struct?: DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMount): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMountOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMount | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMount | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // bucket - computed: true, optional: false, required: false
+  public get bucket() {
+    return this.getStringAttribute('bucket');
+  }
+
+  // mount_path - computed: true, optional: false, required: false
+  public get mountPath() {
+    return this.getStringAttribute('mount_path');
+  }
+
+  // prefix - computed: true, optional: false, required: false
+  public get prefix() {
+    return this.getStringAttribute('prefix');
+  }
+
+  // s3_bucket_owner - computed: true, optional: false, required: false
+  public get s3BucketOwner() {
+    return this.getStringAttribute('s3_bucket_owner');
+  }
+
+  // s3_bucket_region - computed: true, optional: false, required: false
+  public get s3BucketRegion() {
+    return this.getStringAttribute('s3_bucket_region');
+  }
+}
 export interface DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3FilesAccessPoint {
 }
 
@@ -1626,6 +1700,12 @@ export class DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsOutputRefer
   private _efsAccessPoint = new DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsEfsAccessPointOutputReference(this, "efs_access_point");
   public get efsAccessPoint() {
     return this._efsAccessPoint;
+  }
+
+  // s3_bucket_mount - computed: true, optional: false, required: false
+  private _s3BucketMount = new DataAwsccBedrockagentcoreRuntimeFilesystemConfigurationsS3BucketMountOutputReference(this, "s3_bucket_mount");
+  public get s3BucketMount() {
+    return this._s3BucketMount;
   }
 
   // s3_files_access_point - computed: true, optional: false, required: false
@@ -2301,7 +2381,7 @@ export class DataAwsccBedrockagentcoreRuntimeWorkloadIdentityDetailsOutputRefere
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/bedrockagentcore_runtime awscc_bedrockagentcore_runtime}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_runtime awscc_bedrockagentcore_runtime}
 */
 export class DataAwsccBedrockagentcoreRuntime extends cdktn.TerraformDataSource {
 
@@ -2317,7 +2397,7 @@ export class DataAwsccBedrockagentcoreRuntime extends cdktn.TerraformDataSource 
   * Generates CDKTN code for importing a DataAwsccBedrockagentcoreRuntime resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsccBedrockagentcoreRuntime to import
-  * @param importFromId The id of the existing DataAwsccBedrockagentcoreRuntime that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/bedrockagentcore_runtime#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsccBedrockagentcoreRuntime that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_runtime#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsccBedrockagentcoreRuntime to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2329,7 +2409,7 @@ export class DataAwsccBedrockagentcoreRuntime extends cdktn.TerraformDataSource 
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/bedrockagentcore_runtime awscc_bedrockagentcore_runtime} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/bedrockagentcore_runtime awscc_bedrockagentcore_runtime} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2340,7 +2420,7 @@ export class DataAwsccBedrockagentcoreRuntime extends cdktn.TerraformDataSource 
       terraformResourceType: 'awscc_bedrockagentcore_runtime',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
