@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,25 +15,25 @@ export interface ApiportalProductDisplayOrderConfig extends cdktn.TerraformMetaA
   /**
   * Sectioned arrangement of ProductApiPage ARNs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#contents ApiportalProductDisplayOrder#contents}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#contents ApiportalProductDisplayOrder#contents}
   */
   readonly contents?: ApiportalProductDisplayOrderContents[] | cdktn.IResolvable;
   /**
   * ARN of the ProductPage rendered as the overview/landing page.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#overview_page_arn ApiportalProductDisplayOrder#overview_page_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#overview_page_arn ApiportalProductDisplayOrder#overview_page_arn}
   */
   readonly overviewPageArn?: string;
   /**
   * The identifier of the parent Product. Singleton key for this CFN type.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#product_id ApiportalProductDisplayOrder#product_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_id ApiportalProductDisplayOrder#product_id}
   */
   readonly productId: string;
   /**
   * Top-level ProductPage ARNs in display order.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#product_page_arns ApiportalProductDisplayOrder#product_page_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_page_arns ApiportalProductDisplayOrder#product_page_arns}
   */
   readonly productPageArns?: string[];
 }
@@ -41,11 +41,11 @@ export interface ApiportalProductDisplayOrderContents {
   /**
   * Ordered ProductApiPage ARNs shown under this section. Required; use an empty list for a placeholder section.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#product_api_page_arns ApiportalProductDisplayOrder#product_api_page_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#product_api_page_arns ApiportalProductDisplayOrder#product_api_page_arns}
   */
   readonly productApiPageArns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#section_name ApiportalProductDisplayOrder#section_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#section_name ApiportalProductDisplayOrder#section_name}
   */
   readonly sectionName?: string;
 }
@@ -190,7 +190,7 @@ export class ApiportalProductDisplayOrderContentsList extends cdktn.ComplexList 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order awscc_apiportal_product_display_order}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order awscc_apiportal_product_display_order}
 */
 export class ApiportalProductDisplayOrder extends cdktn.TerraformResource {
 
@@ -206,7 +206,7 @@ export class ApiportalProductDisplayOrder extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ApiportalProductDisplayOrder resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ApiportalProductDisplayOrder to import
-  * @param importFromId The id of the existing ApiportalProductDisplayOrder that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ApiportalProductDisplayOrder that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ApiportalProductDisplayOrder to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -218,7 +218,7 @@ export class ApiportalProductDisplayOrder extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_display_order awscc_apiportal_product_display_order} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_display_order awscc_apiportal_product_display_order} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -229,7 +229,7 @@ export class ApiportalProductDisplayOrder extends cdktn.TerraformResource {
       terraformResourceType: 'awscc_apiportal_product_display_order',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
