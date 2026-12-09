@@ -4,7 +4,7 @@
 
 ### CloudwatchMetricDataQueryDefinition <a name="CloudwatchMetricDataQueryDefinition" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition awscc_cloudwatch_metric_data_query_definition}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition awscc_cloudwatch_metric_data_query_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.Initializer"></a>
 
@@ -112,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The metric query. It is stored as-is and is not validated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#expression CloudwatchMetricDataQueryDefinition#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#expression CloudwatchMetricDataQueryDefinition#expression}
 
 ---
 
@@ -124,7 +124,7 @@ The name of the metric data query definition.
 
 Use '/' to organize definitions into folders. Must be unique in the account and Region. Changing it renames the definition in place.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#path CloudwatchMetricDataQueryDefinition#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#path CloudwatchMetricDataQueryDefinition#path}
 
 ---
 
@@ -134,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The query language of Expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#type CloudwatchMetricDataQueryDefinition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#type CloudwatchMetricDataQueryDefinition#type}
 
 ---
 
@@ -144,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to the metric data query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#tags CloudwatchMetricDataQueryDefinition#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#tags CloudwatchMetricDataQueryDefinition#tags}
 
 ---
 
@@ -663,7 +663,7 @@ The construct id used in the generated config for the CloudwatchMetricDataQueryD
 
 The id of the existing CloudwatchMetricDataQueryDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1121,7 +1121,7 @@ expression: str
 
 The metric query. It is stored as-is and is not validated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#expression CloudwatchMetricDataQueryDefinition#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#expression CloudwatchMetricDataQueryDefinition#expression}
 
 ---
 
@@ -1137,7 +1137,7 @@ The name of the metric data query definition.
 
 Use '/' to organize definitions into folders. Must be unique in the account and Region. Changing it renames the definition in place.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#path CloudwatchMetricDataQueryDefinition#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#path CloudwatchMetricDataQueryDefinition#path}
 
 ---
 
@@ -1151,7 +1151,7 @@ type: str
 
 The query language of Expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#type CloudwatchMetricDataQueryDefinition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#type CloudwatchMetricDataQueryDefinition#type}
 
 ---
 
@@ -1165,7 +1165,7 @@ tags: IResolvable | typing.List[CloudwatchMetricDataQueryDefinitionTags]
 
 An array of key-value pairs to apply to the metric data query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#tags CloudwatchMetricDataQueryDefinition#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#tags CloudwatchMetricDataQueryDefinition#tags}
 
 ---
 
@@ -1201,7 +1201,7 @@ key: str
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#key CloudwatchMetricDataQueryDefinition#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#key CloudwatchMetricDataQueryDefinition#key}
 
 ---
 
@@ -1215,7 +1215,7 @@ value: str
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#value CloudwatchMetricDataQueryDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#value CloudwatchMetricDataQueryDefinition#value}
 
 ---
 

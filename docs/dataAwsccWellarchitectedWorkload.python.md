@@ -4,7 +4,7 @@
 
 ### DataAwsccWellarchitectedWorkload <a name="DataAwsccWellarchitectedWorkload" id="@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/wellarchitected_workload awscc_wellarchitected_workload}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_workload awscc_wellarchitected_workload}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.Initializer"></a>
 
@@ -106,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/wellarchitected_workload#id DataAwsccWellarchitectedWorkload#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_workload#id DataAwsccWellarchitectedWorkload#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -492,7 +492,7 @@ The construct id used in the generated config for the DataAwsccWellarchitectedWo
 
 The id of the existing DataAwsccWellarchitectedWorkload that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -532,6 +532,8 @@ Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.lenses">lenses</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.nonAwsRegions">non_aws_regions</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.notes">notes</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.pillarPriorities">pillar_priorities</a></code> | <code>typing.List[str]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.profileArns">profile_arns</a></code> | <code>typing.List[str]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.reviewOwner">review_owner</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.tags">tags</a></code> | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkloadTagsList">DataAwsccWellarchitectedWorkloadTagsList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.workloadArn">workload_arn</a></code> | <code>str</code> | *No description.* |
@@ -784,6 +786,26 @@ notes: str
 
 ---
 
+##### `pillar_priorities`<sup>Required</sup> <a name="pillar_priorities" id="@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.pillarPriorities"></a>
+
+```python
+pillar_priorities: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+---
+
+##### `profile_arns`<sup>Required</sup> <a name="profile_arns" id="@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.profileArns"></a>
+
+```python
+profile_arns: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+---
+
 ##### `review_owner`<sup>Required</sup> <a name="review_owner" id="@cdktn/provider-awscc.dataAwsccWellarchitectedWorkload.DataAwsccWellarchitectedWorkload.property.reviewOwner"></a>
 
 ```python
@@ -988,7 +1010,7 @@ id: str
 
 Uniquely identifies the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/wellarchitected_workload#id DataAwsccWellarchitectedWorkload#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/wellarchitected_workload#id DataAwsccWellarchitectedWorkload#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

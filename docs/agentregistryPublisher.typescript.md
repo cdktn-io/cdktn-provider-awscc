@@ -4,7 +4,7 @@
 
 ### AgentregistryPublisher <a name="AgentregistryPublisher" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisher"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher awscc_agentregistry_publisher}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher awscc_agentregistry_publisher}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.agentregistryPublisher.AgentregistryPublisher.Initializer"></a>
 
@@ -522,7 +522,7 @@ The construct id used in the generated config for the AgentregistryPublisher to 
 
 The id of the existing AgentregistryPublisher that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -922,7 +922,7 @@ public readonly value: AgentregistryPublisherValue;
 
 The identifier that this Publisher proves ownership of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher#value AgentregistryPublisher#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#value AgentregistryPublisher#value}
 
 ---
 
@@ -936,7 +936,7 @@ public readonly tags: IResolvable | AgentregistryPublisherTags[];
 
 Tags to assign to the Publisher.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher#tags AgentregistryPublisher#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#tags AgentregistryPublisher#tags}
 
 ---
 
@@ -969,7 +969,7 @@ public readonly key: string;
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher#key AgentregistryPublisher#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#key AgentregistryPublisher#key}
 
 ---
 
@@ -983,7 +983,7 @@ public readonly value: string;
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher#value AgentregistryPublisher#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#value AgentregistryPublisher#value}
 
 ---
 
@@ -1017,7 +1017,7 @@ The fully qualified domain name (RFC 1035/1123) with at least two labels, in low
 
 The service stores domain names in lowercase, so specify the value in lowercase to avoid drift.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/agentregistry_publisher#domain AgentregistryPublisher#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/agentregistry_publisher#domain AgentregistryPublisher#domain}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### LambdaRuntime <a name="LambdaRuntime" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime awscc_lambda_runtime}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime awscc_lambda_runtime}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.lambdaRuntime.LambdaRuntime.Initializer"></a>
 
@@ -543,7 +543,7 @@ The construct id used in the generated config for the LambdaRuntime to import.
 
 The id of the existing LambdaRuntime that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1025,7 +1025,7 @@ public string Name { get; set; }
 
 The name of the runtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#name LambdaRuntime#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#name LambdaRuntime#name}
 
 ---
 
@@ -1039,7 +1039,7 @@ public string Description { get; set; }
 
 A description of the runtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#description LambdaRuntime#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#description LambdaRuntime#description}
 
 ---
 
@@ -1053,7 +1053,7 @@ public string LicenseInfo { get; set; }
 
 Licensing information for the runtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#license_info LambdaRuntime#license_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#license_info LambdaRuntime#license_info}
 
 ---
 
@@ -1067,7 +1067,7 @@ public LambdaRuntimeReleaseLifecycle ReleaseLifecycle { get; set; }
 
 The publisher's lifecycle declaration for the runtime. Omitting it removes any stored declaration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#release_lifecycle LambdaRuntime#release_lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#release_lifecycle LambdaRuntime#release_lifecycle}
 
 ---
 
@@ -1081,7 +1081,7 @@ public IResolvable|LambdaRuntimeTags[] Tags { get; set; }
 
 A list of tags to apply to the runtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#tags LambdaRuntime#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#tags LambdaRuntime#tags}
 
 ---
 
@@ -1121,7 +1121,7 @@ public string DeprecationDate { get; set; }
 
 The date on which the runtime becomes deprecated. A UTC calendar date in yyyy-mm-dd format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#deprecation_date LambdaRuntime#deprecation_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#deprecation_date LambdaRuntime#deprecation_date}
 
 ---
 
@@ -1135,7 +1135,7 @@ public string FunctionCreateBlockDate { get; set; }
 
 The date on which creating new functions on this runtime is blocked. A UTC calendar date in yyyy-mm-dd format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#function_create_block_date LambdaRuntime#function_create_block_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#function_create_block_date LambdaRuntime#function_create_block_date}
 
 ---
 
@@ -1149,7 +1149,7 @@ public string FunctionUpdateBlockDate { get; set; }
 
 The date on which updating existing functions on this runtime is blocked. A UTC calendar date in yyyy-mm-dd format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#function_update_block_date LambdaRuntime#function_update_block_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#function_update_block_date LambdaRuntime#function_update_block_date}
 
 ---
 
@@ -1165,7 +1165,7 @@ The release state of the runtime.
 
 DEPRECATED requires a DeprecationDate on or before today (UTC); PREVIEW and GA require a later DeprecationDate, or none. Reads report DEPRECATED once DeprecationDate is reached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#release_state LambdaRuntime#release_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#release_state LambdaRuntime#release_state}
 
 ---
 
@@ -1203,7 +1203,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#key LambdaRuntime#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#key LambdaRuntime#key}
 
 ---
 
@@ -1217,7 +1217,7 @@ public string Value { get; set; }
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/lambda_runtime#value LambdaRuntime#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/lambda_runtime#value LambdaRuntime#value}
 
 ---
 

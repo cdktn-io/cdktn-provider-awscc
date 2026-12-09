@@ -4,7 +4,7 @@
 
 ### DataAwsccFsxClusterPeers <a name="DataAwsccFsxClusterPeers" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/fsx_cluster_peers awscc_fsx_cluster_peers}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_cluster_peers awscc_fsx_cluster_peers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxClusterPeers.DataAwsccFsxClusterPeers.Initializer"></a>
 
@@ -477,7 +477,7 @@ The construct id used in the generated config for the DataAwsccFsxClusterPeers t
 
 The id of the existing DataAwsccFsxClusterPeers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/fsx_cluster_peers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_cluster_peers#import import section} in the documentation of this resource for the id to use
 
 ---
 

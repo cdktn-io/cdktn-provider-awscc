@@ -4,7 +4,7 @@
 
 ### DataAwsccRoute53HealthCheckSources <a name="DataAwsccRoute53HealthCheckSources" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/route53_health_check_sources awscc_route53_health_check_sources}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_sources awscc_route53_health_check_sources}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53HealthCheckSources.DataAwsccRoute53HealthCheckSources.Initializer"></a>
 
@@ -477,7 +477,7 @@ The construct id used in the generated config for the DataAwsccRoute53HealthChec
 
 The id of the existing DataAwsccRoute53HealthCheckSources that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/route53_health_check_sources#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53_health_check_sources#import import section} in the documentation of this resource for the id to use
 
 ---
 

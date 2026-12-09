@@ -4,7 +4,7 @@
 
 ### DataAwsccApiportalProductDisplayOrders <a name="DataAwsccApiportalProductDisplayOrders" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/apiportal_product_display_orders awscc_apiportal_product_display_orders}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_display_orders awscc_apiportal_product_display_orders}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductDisplayOrders.DataAwsccApiportalProductDisplayOrders.Initializer"></a>
 
@@ -477,7 +477,7 @@ The construct id used in the generated config for the DataAwsccApiportalProductD
 
 The id of the existing DataAwsccApiportalProductDisplayOrders that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/apiportal_product_display_orders#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_display_orders#import import section} in the documentation of this resource for the id to use
 
 ---
 

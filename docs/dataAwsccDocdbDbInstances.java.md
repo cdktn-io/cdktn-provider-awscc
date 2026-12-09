@@ -4,7 +4,7 @@
 
 ### DataAwsccDocdbDbInstances <a name="DataAwsccDocdbDbInstances" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstances.DataAwsccDocdbDbInstances"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/docdb_db_instances awscc_docdb_db_instances}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/docdb_db_instances awscc_docdb_db_instances}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDocdbDbInstances.DataAwsccDocdbDbInstances.Initializer"></a>
 
@@ -437,7 +437,7 @@ The construct id used in the generated config for the DataAwsccDocdbDbInstances 
 
 The id of the existing DataAwsccDocdbDbInstances that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/docdb_db_instances#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/docdb_db_instances#import import section} in the documentation of this resource for the id to use
 
 ---
 

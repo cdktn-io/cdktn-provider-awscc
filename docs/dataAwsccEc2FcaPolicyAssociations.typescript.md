@@ -4,7 +4,7 @@
 
 ### DataAwsccEc2FcaPolicyAssociations <a name="DataAwsccEc2FcaPolicyAssociations" id="@cdktn/provider-awscc.dataAwsccEc2FcaPolicyAssociations.DataAwsccEc2FcaPolicyAssociations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/ec2_fca_policy_associations awscc_ec2_fca_policy_associations}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_fca_policy_associations awscc_ec2_fca_policy_associations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2FcaPolicyAssociations.DataAwsccEc2FcaPolicyAssociations.Initializer"></a>
 
@@ -387,7 +387,7 @@ The construct id used in the generated config for the DataAwsccEc2FcaPolicyAssoc
 
 The id of the existing DataAwsccEc2FcaPolicyAssociations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/ec2_fca_policy_associations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_fca_policy_associations#import import section} in the documentation of this resource for the id to use
 
 ---
 

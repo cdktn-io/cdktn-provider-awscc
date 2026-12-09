@@ -4,7 +4,7 @@
 
 ### OpensearchserviceReplicationPeer <a name="OpensearchserviceReplicationPeer" id="@cdktn/provider-awscc.opensearchserviceReplicationPeer.OpensearchserviceReplicationPeer"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer awscc_opensearchservice_replication_peer}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer awscc_opensearchservice_replication_peer}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.opensearchserviceReplicationPeer.OpensearchserviceReplicationPeer.Initializer"></a>
 
@@ -489,7 +489,7 @@ The construct id used in the generated config for the OpensearchserviceReplicati
 
 The id of the existing OpensearchserviceReplicationPeer that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -891,7 +891,7 @@ The name of the domain to replicate, which becomes the primary.
 
 The domain must be in the same account and Region as the stack. After a switchover or failover this domain may no longer be the primary.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer#domain_name OpensearchserviceReplicationPeer#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer#domain_name OpensearchserviceReplicationPeer#domain_name}
 
 ---
 
@@ -907,7 +907,7 @@ The ARN of the domain to replicate with, which becomes the secondary.
 
 The peer domain must be in the same account and can be in the same or another Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer#peer_domain_arn OpensearchserviceReplicationPeer#peer_domain_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer#peer_domain_arn OpensearchserviceReplicationPeer#peer_domain_arn}
 
 ---
 

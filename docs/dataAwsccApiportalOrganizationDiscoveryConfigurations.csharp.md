@@ -4,7 +4,7 @@
 
 ### DataAwsccApiportalOrganizationDiscoveryConfigurations <a name="DataAwsccApiportalOrganizationDiscoveryConfigurations" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfigurations.DataAwsccApiportalOrganizationDiscoveryConfigurations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/apiportal_organization_discovery_configurations awscc_apiportal_organization_discovery_configurations}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_organization_discovery_configurations awscc_apiportal_organization_discovery_configurations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalOrganizationDiscoveryConfigurations.DataAwsccApiportalOrganizationDiscoveryConfigurations.Initializer"></a>
 
@@ -387,7 +387,7 @@ The construct id used in the generated config for the DataAwsccApiportalOrganiza
 
 The id of the existing DataAwsccApiportalOrganizationDiscoveryConfigurations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/apiportal_organization_discovery_configurations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_organization_discovery_configurations#import import section} in the documentation of this resource for the id to use
 
 ---
 

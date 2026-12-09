@@ -4,7 +4,7 @@
 
 ### DataAwsccApiportalProductSharingPolicies <a name="DataAwsccApiportalProductSharingPolicies" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicies.DataAwsccApiportalProductSharingPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/apiportal_product_sharing_policies awscc_apiportal_product_sharing_policies}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policies awscc_apiportal_product_sharing_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccApiportalProductSharingPolicies.DataAwsccApiportalProductSharingPolicies.Initializer"></a>
 
@@ -477,7 +477,7 @@ The construct id used in the generated config for the DataAwsccApiportalProductS
 
 The id of the existing DataAwsccApiportalProductSharingPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/apiportal_product_sharing_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/apiportal_product_sharing_policies#import import section} in the documentation of this resource for the id to use
 
 ---
 
