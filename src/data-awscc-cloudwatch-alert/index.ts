@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudwatch_alert
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_alert
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataAwsccCloudwatchAlertConfig extends cdktn.TerraformMetaArgum
   /**
   * Uniquely identifies the resource.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudwatch_alert#id DataAwsccCloudwatchAlert#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_alert#id DataAwsccCloudwatchAlert#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -221,6 +221,385 @@ export class DataAwsccCloudwatchAlertNotificationRulesList extends cdktn.Complex
   */
   public get(index: number): DataAwsccCloudwatchAlertNotificationRulesOutputReference {
     return new DataAwsccCloudwatchAlertNotificationRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRate {
+}
+
+export function dataAwsccCloudwatchAlertRuleSloRuleConditionBurnRateToTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRate): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccCloudwatchAlertRuleSloRuleConditionBurnRateToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRate): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRateOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRate | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRate | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // critical_threshold - computed: true, optional: false, required: false
+  public get criticalThreshold() {
+    return this.getNumberAttribute('critical_threshold');
+  }
+
+  // short_window_minutes - computed: true, optional: false, required: false
+  public get shortWindowMinutes() {
+    return this.getNumberAttribute('short_window_minutes');
+  }
+
+  // warning_threshold - computed: true, optional: false, required: false
+  public get warningThreshold() {
+    return this.getNumberAttribute('warning_threshold');
+  }
+
+  // window_minutes - computed: true, optional: false, required: false
+  public get windowMinutes() {
+    return this.getNumberAttribute('window_minutes');
+  }
+}
+export interface DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudget {
+}
+
+export function dataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudgetToTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudget): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudgetToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudget): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudget | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudget | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // critical_threshold - computed: true, optional: false, required: false
+  public get criticalThreshold() {
+    return this.getNumberAttribute('critical_threshold');
+  }
+
+  // warning_threshold - computed: true, optional: false, required: false
+  public get warningThreshold() {
+    return this.getNumberAttribute('warning_threshold');
+  }
+}
+export interface DataAwsccCloudwatchAlertRuleSloRuleCondition {
+}
+
+export function dataAwsccCloudwatchAlertRuleSloRuleConditionToTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleCondition): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccCloudwatchAlertRuleSloRuleConditionToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleCondition): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccCloudwatchAlertRuleSloRuleConditionOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccCloudwatchAlertRuleSloRuleCondition | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccCloudwatchAlertRuleSloRuleCondition | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // burn_rate - computed: true, optional: false, required: false
+  private _burnRate = new DataAwsccCloudwatchAlertRuleSloRuleConditionBurnRateOutputReference(this, "burn_rate");
+  public get burnRate() {
+    return this._burnRate;
+  }
+
+  // error_budget - computed: true, optional: false, required: false
+  private _errorBudget = new DataAwsccCloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference(this, "error_budget");
+  public get errorBudget() {
+    return this._errorBudget;
+  }
+}
+export interface DataAwsccCloudwatchAlertRuleSloRuleEvaluation {
+}
+
+export function dataAwsccCloudwatchAlertRuleSloRuleEvaluationToTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleEvaluation): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccCloudwatchAlertRuleSloRuleEvaluationToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleEvaluation): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccCloudwatchAlertRuleSloRuleEvaluationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccCloudwatchAlertRuleSloRuleEvaluation | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccCloudwatchAlertRuleSloRuleEvaluation | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // interval_seconds - computed: true, optional: false, required: false
+  public get intervalSeconds() {
+    return this.getNumberAttribute('interval_seconds');
+  }
+
+  // pending_duration_seconds - computed: true, optional: false, required: false
+  public get pendingDurationSeconds() {
+    return this.getNumberAttribute('pending_duration_seconds');
+  }
+
+  // recovery_duration_seconds - computed: true, optional: false, required: false
+  public get recoveryDurationSeconds() {
+    return this.getNumberAttribute('recovery_duration_seconds');
+  }
+}
+export interface DataAwsccCloudwatchAlertRuleSloRuleNoData {
+}
+
+export function dataAwsccCloudwatchAlertRuleSloRuleNoDataToTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleNoData): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccCloudwatchAlertRuleSloRuleNoDataToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRuleNoData): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccCloudwatchAlertRuleSloRuleNoDataOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccCloudwatchAlertRuleSloRuleNoData | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccCloudwatchAlertRuleSloRuleNoData | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // treat_as - computed: true, optional: false, required: false
+  public get treatAs() {
+    return this.getStringAttribute('treat_as');
+  }
+}
+export interface DataAwsccCloudwatchAlertRuleSloRule {
+}
+
+export function dataAwsccCloudwatchAlertRuleSloRuleToTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRule): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccCloudwatchAlertRuleSloRuleToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleSloRule): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccCloudwatchAlertRuleSloRuleOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataAwsccCloudwatchAlertRuleSloRule | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccCloudwatchAlertRuleSloRule | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // condition - computed: true, optional: false, required: false
+  private _condition = new DataAwsccCloudwatchAlertRuleSloRuleConditionOutputReference(this, "condition");
+  public get condition() {
+    return this._condition;
+  }
+
+  // evaluation - computed: true, optional: false, required: false
+  private _evaluation = new DataAwsccCloudwatchAlertRuleSloRuleEvaluationOutputReference(this, "evaluation");
+  public get evaluation() {
+    return this._evaluation;
+  }
+
+  // no_data - computed: true, optional: false, required: false
+  private _noData = new DataAwsccCloudwatchAlertRuleSloRuleNoDataOutputReference(this, "no_data");
+  public get noData() {
+    return this._noData;
+  }
+
+  // slo_id - computed: true, optional: false, required: false
+  public get sloId() {
+    return this.getStringAttribute('slo_id');
   }
 }
 export interface DataAwsccCloudwatchAlertRuleTelemetryRuleCondition {
@@ -596,6 +975,12 @@ export class DataAwsccCloudwatchAlertRuleOutputReference extends cdktn.ComplexOb
     }
   }
 
+  // slo_rule - computed: true, optional: false, required: false
+  private _sloRule = new DataAwsccCloudwatchAlertRuleSloRuleOutputReference(this, "slo_rule");
+  public get sloRule() {
+    return this._sloRule;
+  }
+
   // telemetry_rule - computed: true, optional: false, required: false
   private _telemetryRule = new DataAwsccCloudwatchAlertRuleTelemetryRuleOutputReference(this, "telemetry_rule");
   public get telemetryRule() {
@@ -684,7 +1069,7 @@ export class DataAwsccCloudwatchAlertTagsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudwatch_alert awscc_cloudwatch_alert}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_alert awscc_cloudwatch_alert}
 */
 export class DataAwsccCloudwatchAlert extends cdktn.TerraformDataSource {
 
@@ -700,7 +1085,7 @@ export class DataAwsccCloudwatchAlert extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataAwsccCloudwatchAlert resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsccCloudwatchAlert to import
-  * @param importFromId The id of the existing DataAwsccCloudwatchAlert that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudwatch_alert#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsccCloudwatchAlert that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_alert#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsccCloudwatchAlert to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -712,7 +1097,7 @@ export class DataAwsccCloudwatchAlert extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudwatch_alert awscc_cloudwatch_alert} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudwatch_alert awscc_cloudwatch_alert} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -723,7 +1108,7 @@ export class DataAwsccCloudwatchAlert extends cdktn.TerraformDataSource {
       terraformResourceType: 'awscc_cloudwatch_alert',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

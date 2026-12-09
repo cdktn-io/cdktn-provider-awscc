@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkfirewall_firewall
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_firewall
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataAwsccNetworkfirewallFirewallConfig extends cdktn.TerraformM
   /**
   * Uniquely identifies the resource.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkfirewall_firewall#id DataAwsccNetworkfirewallFirewall#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_firewall#id DataAwsccNetworkfirewallFirewall#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -95,6 +95,91 @@ export class DataAwsccNetworkfirewallFirewallAvailabilityZoneMappingsList extend
   */
   public get(index: number): DataAwsccNetworkfirewallFirewallAvailabilityZoneMappingsOutputReference {
     return new DataAwsccNetworkfirewallFirewallAvailabilityZoneMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
+export interface DataAwsccNetworkfirewallFirewallNatGatewayCreateMappings {
+}
+
+export function dataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsToTerraform(struct?: DataAwsccNetworkfirewallFirewallNatGatewayCreateMappings): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsToHclTerraform(struct?: DataAwsccNetworkfirewallFirewallNatGatewayCreateMappings): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataAwsccNetworkfirewallFirewallNatGatewayCreateMappings | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccNetworkfirewallFirewallNatGatewayCreateMappings | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // allocation_ids - computed: true, optional: false, required: false
+  public get allocationIds() {
+    return cdktn.Fn.tolist(this.getListAttribute('allocation_ids'));
+  }
+
+  // private_ips - computed: true, optional: false, required: false
+  public get privateIps() {
+    return cdktn.Fn.tolist(this.getListAttribute('private_ips'));
+  }
+
+  // subnet_id - computed: true, optional: false, required: false
+  public get subnetId() {
+    return this.getStringAttribute('subnet_id');
+  }
+}
+
+export class DataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsOutputReference {
+    return new DataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
 export interface DataAwsccNetworkfirewallFirewallNatGatewayMappings {
@@ -609,7 +694,7 @@ export class DataAwsccNetworkfirewallFirewallVpcEndpointOutputReference extends 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkfirewall_firewall awscc_networkfirewall_firewall}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_firewall awscc_networkfirewall_firewall}
 */
 export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource {
 
@@ -625,7 +710,7 @@ export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource 
   * Generates CDKTN code for importing a DataAwsccNetworkfirewallFirewall resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsccNetworkfirewallFirewall to import
-  * @param importFromId The id of the existing DataAwsccNetworkfirewallFirewall that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkfirewall_firewall#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsccNetworkfirewallFirewall that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_firewall#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsccNetworkfirewallFirewall to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -637,7 +722,7 @@ export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource 
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkfirewall_firewall awscc_networkfirewall_firewall} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkfirewall_firewall awscc_networkfirewall_firewall} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -648,7 +733,7 @@ export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource 
       terraformResourceType: 'awscc_networkfirewall_firewall',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -675,6 +760,11 @@ export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource 
   private _availabilityZoneMappings = new DataAwsccNetworkfirewallFirewallAvailabilityZoneMappingsList(this, "availability_zone_mappings", true);
   public get availabilityZoneMappings() {
     return this._availabilityZoneMappings;
+  }
+
+  // delete_associated_nat_gateways - computed: true, optional: false, required: false
+  public get deleteAssociatedNatGateways() {
+    return this.getBooleanAttribute('delete_associated_nat_gateways');
   }
 
   // delete_protection - computed: true, optional: false, required: false
@@ -735,6 +825,12 @@ export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource 
     return this._id;
   }
 
+  // nat_gateway_create_mappings - computed: true, optional: false, required: false
+  private _natGatewayCreateMappings = new DataAwsccNetworkfirewallFirewallNatGatewayCreateMappingsList(this, "nat_gateway_create_mappings", true);
+  public get natGatewayCreateMappings() {
+    return this._natGatewayCreateMappings;
+  }
+
   // nat_gateway_mappings - computed: true, optional: false, required: false
   private _natGatewayMappings = new DataAwsccNetworkfirewallFirewallNatGatewayMappingsList(this, "nat_gateway_mappings", true);
   public get natGatewayMappings() {
@@ -782,6 +878,11 @@ export class DataAwsccNetworkfirewallFirewall extends cdktn.TerraformDataSource 
   // transit_gateway_id - computed: true, optional: false, required: false
   public get transitGatewayId() {
     return this.getStringAttribute('transit_gateway_id');
+  }
+
+  // transparent_filtering_nat_scope - computed: true, optional: false, required: false
+  public get transparentFilteringNatScope() {
+    return this.getStringAttribute('transparent_filtering_nat_scope');
   }
 
   // vpc_endpoint - computed: true, optional: false, required: false
