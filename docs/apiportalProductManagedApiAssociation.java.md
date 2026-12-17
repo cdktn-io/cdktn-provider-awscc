@@ -4,7 +4,7 @@
 
 ### ApiportalProductManagedApiAssociation <a name="ApiportalProductManagedApiAssociation" id="@cdktn/provider-awscc.apiportalProductManagedApiAssociation.ApiportalProductManagedApiAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association awscc_apiportal_product_managed_api_association}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association awscc_apiportal_product_managed_api_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apiportalProductManagedApiAssociation.ApiportalProductManagedApiAssociation.Initializer"></a>
 
@@ -106,7 +106,7 @@ Must be unique amongst siblings in the same scope
 
 The identifiers of the Managed APIs to associate with the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#managed_api_ids ApiportalProductManagedApiAssociation#managed_api_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#managed_api_ids ApiportalProductManagedApiAssociation#managed_api_ids}
 
 ---
 
@@ -116,7 +116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of the product. The product must use CUSTOM API selection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#product_id ApiportalProductManagedApiAssociation#product_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#product_id ApiportalProductManagedApiAssociation#product_id}
 
 ---
 
@@ -565,7 +565,7 @@ The construct id used in the generated config for the ApiportalProductManagedApi
 
 The id of the existing ApiportalProductManagedApiAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -931,7 +931,7 @@ public java.util.List<java.lang.String> getManagedApiIds();
 
 The identifiers of the Managed APIs to associate with the product.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#managed_api_ids ApiportalProductManagedApiAssociation#managed_api_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#managed_api_ids ApiportalProductManagedApiAssociation#managed_api_ids}
 
 ---
 
@@ -945,7 +945,7 @@ public java.lang.String getProductId();
 
 The identifier of the product. The product must use CUSTOM API selection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_product_managed_api_association#product_id ApiportalProductManagedApiAssociation#product_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_product_managed_api_association#product_id ApiportalProductManagedApiAssociation#product_id}
 
 ---
 

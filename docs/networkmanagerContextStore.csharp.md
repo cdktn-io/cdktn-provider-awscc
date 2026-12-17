@@ -4,7 +4,7 @@
 
 ### NetworkmanagerContextStore <a name="NetworkmanagerContextStore" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store awscc_networkmanager_context_store}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store awscc_networkmanager_context_store}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStore.Initializer"></a>
 
@@ -523,7 +523,7 @@ The construct id used in the generated config for the NetworkmanagerContextStore
 
 The id of the existing NetworkmanagerContextStore that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -873,7 +873,7 @@ new NetworkmanagerContextStoreConfig {
 | <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreConfig.property.description">Description</a></code> | <code>string</code> | The description of the context store. |
 | <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreConfig.property.globalNetworkId">GlobalNetworkId</a></code> | <code>string</code> | The ID of the global network. |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags">NetworkmanagerContextStoreTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#tags NetworkmanagerContextStore#tags}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags">NetworkmanagerContextStoreTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#tags NetworkmanagerContextStore#tags}. |
 
 ---
 
@@ -957,7 +957,7 @@ public string Description { get; set; }
 
 The description of the context store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#description NetworkmanagerContextStore#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#description NetworkmanagerContextStore#description}
 
 ---
 
@@ -971,7 +971,7 @@ public string GlobalNetworkId { get; set; }
 
 The ID of the global network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#global_network_id NetworkmanagerContextStore#global_network_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#global_network_id NetworkmanagerContextStore#global_network_id}
 
 ---
 
@@ -983,7 +983,7 @@ public IResolvable|NetworkmanagerContextStoreTags[] Tags { get; set; }
 
 - *Type:* Io.Cdktn.IResolvable|<a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags">NetworkmanagerContextStoreTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#tags NetworkmanagerContextStore#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#tags NetworkmanagerContextStore#tags}.
 
 ---
 
@@ -1004,8 +1004,8 @@ new NetworkmanagerContextStoreTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#key NetworkmanagerContextStore#key}. |
-| <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#value NetworkmanagerContextStore#value}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#key NetworkmanagerContextStore#key}. |
+| <code><a href="#@cdktn/provider-awscc.networkmanagerContextStore.NetworkmanagerContextStoreTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#value NetworkmanagerContextStore#value}. |
 
 ---
 
@@ -1017,7 +1017,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#key NetworkmanagerContextStore#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#key NetworkmanagerContextStore#key}.
 
 ---
 
@@ -1029,7 +1029,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store#value NetworkmanagerContextStore#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store#value NetworkmanagerContextStore#value}.
 
 ---
 

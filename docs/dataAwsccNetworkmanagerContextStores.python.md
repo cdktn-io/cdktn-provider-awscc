@@ -4,7 +4,7 @@
 
 ### DataAwsccNetworkmanagerContextStores <a name="DataAwsccNetworkmanagerContextStores" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerContextStores.DataAwsccNetworkmanagerContextStores"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkmanager_context_stores awscc_networkmanager_context_stores}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_context_stores awscc_networkmanager_context_stores}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccNetworkmanagerContextStores.DataAwsccNetworkmanagerContextStores.Initializer"></a>
 
@@ -477,7 +477,7 @@ The construct id used in the generated config for the DataAwsccNetworkmanagerCon
 
 The id of the existing DataAwsccNetworkmanagerContextStores that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkmanager_context_stores#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_context_stores#import import section} in the documentation of this resource for the id to use
 
 ---
 

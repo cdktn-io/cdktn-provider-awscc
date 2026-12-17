@@ -4,7 +4,7 @@
 
 ### CloudwatchAlert <a name="CloudwatchAlert" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert awscc_cloudwatch_alert}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert awscc_cloudwatch_alert}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert.Initializer"></a>
 
@@ -122,7 +122,7 @@ The display name of the alert.
 
 Names don't need to be unique within a space; the alert is identified by AlertId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#name CloudwatchAlert#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#name CloudwatchAlert#name}
 
 ---
 
@@ -132,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the access profile the alert uses to run its query and send notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#profile_id CloudwatchAlert#profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#profile_id CloudwatchAlert#profile_id}
 
 ---
 
@@ -142,7 +142,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The rule that defines how the alert is evaluated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#rule CloudwatchAlert#rule}
+Specify exactly one of TelemetryRule and SloRule. An alert cannot change from one to the other: an update that does so fails. To change the kind, give the alert a new logical ID, so that CloudFormation creates a new alert and deletes the old one.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#rule CloudwatchAlert#rule}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the space to create the alert in. Changing this value replaces the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#space_id CloudwatchAlert#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#space_id CloudwatchAlert#space_id}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A description of the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#description CloudwatchAlert#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#description CloudwatchAlert#description}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The notification rules that determine when and where notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#notification_rules CloudwatchAlert#notification_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notification_rules CloudwatchAlert#notification_rules}
 
 ---
 
@@ -184,7 +186,7 @@ Whether the alert sends notifications.
 
 When false, the alert is still evaluated and records its state, but sends nothing. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#notifications_enabled CloudwatchAlert#notifications_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notifications_enabled CloudwatchAlert#notifications_enabled}
 
 ---
 
@@ -194,7 +196,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#tags CloudwatchAlert#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#tags CloudwatchAlert#tags}
 
 ---
 
@@ -602,17 +604,28 @@ def put_notification_rules(
 
 ```python
 def put_rule(
-  telemetry_rule: CloudwatchAlertRuleTelemetryRule
+  slo_rule: CloudwatchAlertRuleSloRule = None,
+  telemetry_rule: CloudwatchAlertRuleTelemetryRule = None
 ) -> None
 ```
 
-###### `telemetry_rule`<sup>Required</sup> <a name="telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert.putRule.parameter.telemetryRule"></a>
+###### `slo_rule`<sup>Optional</sup> <a name="slo_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert.putRule.parameter.sloRule"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a>
+
+A rule on the burn rate or the error budget of a service level objective (SLO) in the same space as the alert.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_rule CloudwatchAlert#slo_rule}
+
+---
+
+###### `telemetry_rule`<sup>Optional</sup> <a name="telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlert.putRule.parameter.telemetryRule"></a>
 
 - *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule">CloudwatchAlertRuleTelemetryRule</a>
 
 A rule that queries telemetry, evaluates the result against a condition, and sets how missing data is handled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#telemetry_rule CloudwatchAlert#telemetry_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#telemetry_rule CloudwatchAlert#telemetry_rule}
 
 ---
 
@@ -768,7 +781,7 @@ The construct id used in the generated config for the CloudwatchAlert to import.
 
 The id of the existing CloudwatchAlert that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1335,7 +1348,7 @@ The display name of the alert.
 
 Names don't need to be unique within a space; the alert is identified by AlertId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#name CloudwatchAlert#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#name CloudwatchAlert#name}
 
 ---
 
@@ -1349,7 +1362,7 @@ profile_id: str
 
 The ID of the access profile the alert uses to run its query and send notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#profile_id CloudwatchAlert#profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#profile_id CloudwatchAlert#profile_id}
 
 ---
 
@@ -1363,7 +1376,9 @@ rule: CloudwatchAlertRule
 
 The rule that defines how the alert is evaluated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#rule CloudwatchAlert#rule}
+Specify exactly one of TelemetryRule and SloRule. An alert cannot change from one to the other: an update that does so fails. To change the kind, give the alert a new logical ID, so that CloudFormation creates a new alert and deletes the old one.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#rule CloudwatchAlert#rule}
 
 ---
 
@@ -1377,7 +1392,7 @@ space_id: str
 
 The ID of the space to create the alert in. Changing this value replaces the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#space_id CloudwatchAlert#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#space_id CloudwatchAlert#space_id}
 
 ---
 
@@ -1391,7 +1406,7 @@ description: str
 
 A description of the alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#description CloudwatchAlert#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#description CloudwatchAlert#description}
 
 ---
 
@@ -1405,7 +1420,7 @@ notification_rules: IResolvable | typing.List[CloudwatchAlertNotificationRules]
 
 The notification rules that determine when and where notifications are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#notification_rules CloudwatchAlert#notification_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notification_rules CloudwatchAlert#notification_rules}
 
 ---
 
@@ -1421,7 +1436,7 @@ Whether the alert sends notifications.
 
 When false, the alert is still evaluated and records its state, but sends nothing. Defaults to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#notifications_enabled CloudwatchAlert#notifications_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#notifications_enabled CloudwatchAlert#notifications_enabled}
 
 ---
 
@@ -1435,7 +1450,7 @@ tags: IResolvable | typing.List[CloudwatchAlertTags]
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#tags CloudwatchAlert#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#tags CloudwatchAlert#tags}
 
 ---
 
@@ -1471,7 +1486,7 @@ target: CloudwatchAlertNotificationRulesTarget
 
 Where the notification is sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#target CloudwatchAlert#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#target CloudwatchAlert#target}
 
 ---
 
@@ -1485,7 +1500,7 @@ trigger: CloudwatchAlertNotificationRulesTrigger
 
 The alert states that trigger the notification rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#trigger CloudwatchAlert#trigger}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#trigger CloudwatchAlert#trigger}
 
 ---
 
@@ -1509,7 +1524,7 @@ cloudwatchAlert.CloudwatchAlertNotificationRulesTarget(
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTarget.property.arn">arn</a></code> | <code>str</code> | The ARN of the target. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTarget.property.metadata">metadata</a></code> | <code>typing.Mapping[str]</code> | Settings specific to the target, as key-value pairs (up to 20). |
-| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTarget.property.type">type</a></code> | <code>str</code> | The target type. Valid values: sns, slack, pagerduty. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertNotificationRulesTarget.property.type">type</a></code> | <code>str</code> | The target type. Valid values: sns, slack, pagerduty, investigation. |
 
 ---
 
@@ -1523,9 +1538,9 @@ arn: str
 
 The ARN of the target.
 
-For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration.
+For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration. For investigation, the ARN of an external agent integration in the same account and Region; the rule's StateValues must list one or more of WARNING, CRITICAL and NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#arn CloudwatchAlert#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#arn CloudwatchAlert#arn}
 
 ---
 
@@ -1539,9 +1554,9 @@ metadata: typing.Mapping[str]
 
 Settings specific to the target, as key-value pairs (up to 20).
 
-The keys depend on the integration type. Not used for sns targets.
+The keys depend on the integration type. Not used for sns and investigation targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#metadata CloudwatchAlert#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#metadata CloudwatchAlert#metadata}
 
 ---
 
@@ -1553,9 +1568,9 @@ type: str
 
 - *Type:* str
 
-The target type. Valid values: sns, slack, pagerduty.
+The target type. Valid values: sns, slack, pagerduty, investigation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#type CloudwatchAlert#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#type CloudwatchAlert#type}
 
 ---
 
@@ -1591,7 +1606,7 @@ The alert states that trigger this rule.
 
 A notification is sent when the alert enters any listed state. If omitted or empty, every state triggers the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#state_values CloudwatchAlert#state_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#state_values CloudwatchAlert#state_values}
 
 ---
 
@@ -1603,7 +1618,8 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 from cdktn_provider_awscc import cloudwatch_alert
 
 cloudwatchAlert.CloudwatchAlertRule(
-  telemetry_rule: CloudwatchAlertRuleTelemetryRule
+  slo_rule: CloudwatchAlertRuleSloRule = None,
+  telemetry_rule: CloudwatchAlertRuleTelemetryRule = None
 )
 ```
 
@@ -1611,11 +1627,26 @@ cloudwatchAlert.CloudwatchAlertRule(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule.property.sloRule">slo_rule</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a></code> | A rule on the burn rate or the error budget of a service level objective (SLO) in the same space as the alert. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule.property.telemetryRule">telemetry_rule</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule">CloudwatchAlertRuleTelemetryRule</a></code> | A rule that queries telemetry, evaluates the result against a condition, and sets how missing data is handled. |
 
 ---
 
-##### `telemetry_rule`<sup>Required</sup> <a name="telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule.property.telemetryRule"></a>
+##### `slo_rule`<sup>Optional</sup> <a name="slo_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule.property.sloRule"></a>
+
+```python
+slo_rule: CloudwatchAlertRuleSloRule
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a>
+
+A rule on the burn rate or the error budget of a service level objective (SLO) in the same space as the alert.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_rule CloudwatchAlert#slo_rule}
+
+---
+
+##### `telemetry_rule`<sup>Optional</sup> <a name="telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule.property.telemetryRule"></a>
 
 ```python
 telemetry_rule: CloudwatchAlertRuleTelemetryRule
@@ -1625,7 +1656,387 @@ telemetry_rule: CloudwatchAlertRuleTelemetryRule
 
 A rule that queries telemetry, evaluates the result against a condition, and sets how missing data is handled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#telemetry_rule CloudwatchAlert#telemetry_rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#telemetry_rule CloudwatchAlert#telemetry_rule}
+
+---
+
+### CloudwatchAlertRuleSloRule <a name="CloudwatchAlertRuleSloRule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRule(
+  condition: CloudwatchAlertRuleSloRuleCondition = None,
+  evaluation: CloudwatchAlertRuleSloRuleEvaluation = None,
+  no_data: CloudwatchAlertRuleSloRuleNoData = None,
+  slo_id: str = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a></code> | What changes the alert's state. Specify exactly one of BurnRate and ErrorBudget. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.evaluation">evaluation</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a></code> | How often the alert is evaluated, and how long a change must last before the state changes. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.noData">no_data</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a></code> | How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.sloId">slo_id</a></code> | <code>str</code> | The ID of the SLO. It must be in the same space as the alert. |
+
+---
+
+##### `condition`<sup>Optional</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.condition"></a>
+
+```python
+condition: CloudwatchAlertRuleSloRuleCondition
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a>
+
+What changes the alert's state. Specify exactly one of BurnRate and ErrorBudget.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
+
+---
+
+##### `evaluation`<sup>Optional</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.evaluation"></a>
+
+```python
+evaluation: CloudwatchAlertRuleSloRuleEvaluation
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a>
+
+How often the alert is evaluated, and how long a change must last before the state changes.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
+
+---
+
+##### `no_data`<sup>Optional</sup> <a name="no_data" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.noData"></a>
+
+```python
+no_data: CloudwatchAlertRuleSloRuleNoData
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a>
+
+How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+
+---
+
+##### `slo_id`<sup>Optional</sup> <a name="slo_id" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule.property.sloId"></a>
+
+```python
+slo_id: str
+```
+
+- *Type:* str
+
+The ID of the SLO. It must be in the same space as the alert.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_id CloudwatchAlert#slo_id}
+
+---
+
+### CloudwatchAlertRuleSloRuleCondition <a name="CloudwatchAlertRuleSloRuleCondition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition(
+  burn_rate: CloudwatchAlertRuleSloRuleConditionBurnRate = None,
+  error_budget: CloudwatchAlertRuleSloRuleConditionErrorBudget = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition.property.burnRate">burn_rate</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a></code> | A burn-rate condition. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition.property.errorBudget">error_budget</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a></code> | An error-budget condition on the share of the error budget used over the SLO's window, from 0 to 1. |
+
+---
+
+##### `burn_rate`<sup>Optional</sup> <a name="burn_rate" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition.property.burnRate"></a>
+
+```python
+burn_rate: CloudwatchAlertRuleSloRuleConditionBurnRate
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a>
+
+A burn-rate condition.
+
+With one window, the burn rate over WindowMinutes is compared with the thresholds. With ShortWindowMinutes as well, the lower of the two burn rates is compared, so the alert changes state only when both windows breach. Specify at least one of WarningThreshold and CriticalThreshold. Each is breached at or above its value.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#burn_rate CloudwatchAlert#burn_rate}
+
+---
+
+##### `error_budget`<sup>Optional</sup> <a name="error_budget" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition.property.errorBudget"></a>
+
+```python
+error_budget: CloudwatchAlertRuleSloRuleConditionErrorBudget
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a>
+
+An error-budget condition on the share of the error budget used over the SLO's window, from 0 to 1.
+
+Specify at least one of WarningThreshold and CriticalThreshold. Each is breached at or above its value. A CriticalThreshold of 1 is breached when the SLO misses its target.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#error_budget CloudwatchAlert#error_budget}
+
+---
+
+### CloudwatchAlertRuleSloRuleConditionBurnRate <a name="CloudwatchAlertRuleSloRuleConditionBurnRate" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate(
+  critical_threshold: typing.Union[int, float] = None,
+  short_window_minutes: typing.Union[int, float] = None,
+  warning_threshold: typing.Union[int, float] = None,
+  window_minutes: typing.Union[int, float] = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.criticalThreshold">critical_threshold</a></code> | <code>typing.Union[int, float]</code> | The alert is CRITICAL when the burn rate reaches this multiple of the sustainable rate. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.shortWindowMinutes">short_window_minutes</a></code> | <code>typing.Union[int, float]</code> | The short window of a pair, in minutes. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.warningThreshold">warning_threshold</a></code> | <code>typing.Union[int, float]</code> | The alert is WARNING when the burn rate reaches this multiple of the sustainable rate. Greater than 0. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.windowMinutes">window_minutes</a></code> | <code>typing.Union[int, float]</code> | The burn-rate window, in minutes. |
+
+---
+
+##### `critical_threshold`<sup>Optional</sup> <a name="critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.criticalThreshold"></a>
+
+```python
+critical_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The alert is CRITICAL when the burn rate reaches this multiple of the sustainable rate.
+
+Greater than 0, and greater than WarningThreshold when both are set.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+
+---
+
+##### `short_window_minutes`<sup>Optional</sup> <a name="short_window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.shortWindowMinutes"></a>
+
+```python
+short_window_minutes: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The short window of a pair, in minutes.
+
+A multiple of 5, from 5 through 10080, and shorter than WindowMinutes. Omit for a single window. Recommended pairs: 60/5, 360/30, 1440/60 and 4320/360.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#short_window_minutes CloudwatchAlert#short_window_minutes}
+
+---
+
+##### `warning_threshold`<sup>Optional</sup> <a name="warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.warningThreshold"></a>
+
+```python
+warning_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The alert is WARNING when the burn rate reaches this multiple of the sustainable rate. Greater than 0.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+
+---
+
+##### `window_minutes`<sup>Optional</sup> <a name="window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate.property.windowMinutes"></a>
+
+```python
+window_minutes: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The burn-rate window, in minutes.
+
+A multiple of 5, from 5 through 10080 (7 days). WindowMinutes x 60 must be at least Evaluation IntervalSeconds.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#window_minutes CloudwatchAlert#window_minutes}
+
+---
+
+### CloudwatchAlertRuleSloRuleConditionErrorBudget <a name="CloudwatchAlertRuleSloRuleConditionErrorBudget" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget(
+  critical_threshold: typing.Union[int, float] = None,
+  warning_threshold: typing.Union[int, float] = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget.property.criticalThreshold">critical_threshold</a></code> | <code>typing.Union[int, float]</code> | The alert is CRITICAL when the used share reaches this value. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget.property.warningThreshold">warning_threshold</a></code> | <code>typing.Union[int, float]</code> | The alert is WARNING when the used share reaches this value. Greater than 0, at most 1. |
+
+---
+
+##### `critical_threshold`<sup>Optional</sup> <a name="critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget.property.criticalThreshold"></a>
+
+```python
+critical_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The alert is CRITICAL when the used share reaches this value.
+
+Greater than 0, at most 1, and greater than WarningThreshold when both are set.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+
+---
+
+##### `warning_threshold`<sup>Optional</sup> <a name="warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget.property.warningThreshold"></a>
+
+```python
+warning_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The alert is WARNING when the used share reaches this value. Greater than 0, at most 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+
+---
+
+### CloudwatchAlertRuleSloRuleEvaluation <a name="CloudwatchAlertRuleSloRuleEvaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation(
+  interval_seconds: typing.Union[int, float] = None,
+  pending_duration_seconds: typing.Union[int, float] = None,
+  recovery_duration_seconds: typing.Union[int, float] = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.property.intervalSeconds">interval_seconds</a></code> | <code>typing.Union[int, float]</code> | The time between evaluations, in seconds. Valid values: 60, 120, 300, 600, 900, 1800, 3600. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.property.pendingDurationSeconds">pending_duration_seconds</a></code> | <code>typing.Union[int, float]</code> | How long a threshold breach must last before the alert changes state, in seconds. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.property.recoveryDurationSeconds">recovery_duration_seconds</a></code> | <code>typing.Union[int, float]</code> | How long the result must stay within its thresholds before the alert returns to OK, in seconds. |
+
+---
+
+##### `interval_seconds`<sup>Optional</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.property.intervalSeconds"></a>
+
+```python
+interval_seconds: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+The time between evaluations, in seconds. Valid values: 60, 120, 300, 600, 900, 1800, 3600.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
+
+---
+
+##### `pending_duration_seconds`<sup>Optional</sup> <a name="pending_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.property.pendingDurationSeconds"></a>
+
+```python
+pending_duration_seconds: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+How long a threshold breach must last before the alert changes state, in seconds.
+
+Must be a multiple of IntervalSeconds. 0 changes state immediately.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
+
+---
+
+##### `recovery_duration_seconds`<sup>Optional</sup> <a name="recovery_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation.property.recoveryDurationSeconds"></a>
+
+```python
+recovery_duration_seconds: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+How long the result must stay within its thresholds before the alert returns to OK, in seconds.
+
+Must be a multiple of IntervalSeconds. 0 returns to OK immediately.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
+
+---
+
+### CloudwatchAlertRuleSloRuleNoData <a name="CloudwatchAlertRuleSloRuleNoData" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData"></a>
+
+#### Initializer <a name="Initializer" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData(
+  treat_as: str = None
+)
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData.property.treatAs">treat_as</a></code> | <code>str</code> | The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA. |
+
+---
+
+##### `treat_as`<sup>Optional</sup> <a name="treat_as" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData.property.treatAs"></a>
+
+```python
+treat_as: str
+```
+
+- *Type:* str
+
+The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
 
 ---
 
@@ -1637,10 +2048,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 from cdktn_provider_awscc import cloudwatch_alert
 
 cloudwatchAlert.CloudwatchAlertRuleTelemetryRule(
-  condition: CloudwatchAlertRuleTelemetryRuleCondition,
-  evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation,
-  query: CloudwatchAlertRuleTelemetryRuleQuery,
-  no_data: CloudwatchAlertRuleTelemetryRuleNoData = None
+  condition: CloudwatchAlertRuleTelemetryRuleCondition = None,
+  evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation = None,
+  no_data: CloudwatchAlertRuleTelemetryRuleNoData = None,
+  query: CloudwatchAlertRuleTelemetryRuleQuery = None
 )
 ```
 
@@ -1650,12 +2061,12 @@ cloudwatchAlert.CloudwatchAlertRuleTelemetryRule(
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleCondition">CloudwatchAlertRuleTelemetryRuleCondition</a></code> | The thresholds that set the alert's state. Specify at least one of WarningThreshold and CriticalThreshold. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.evaluation">evaluation</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluation">CloudwatchAlertRuleTelemetryRuleEvaluation</a></code> | How often the alert is evaluated, and how long a change must last before the state changes. |
-| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.query">query</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery">CloudwatchAlertRuleTelemetryRuleQuery</a></code> | The query the alert runs, and the language it is written in. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.noData">no_data</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleNoData">CloudwatchAlertRuleTelemetryRuleNoData</a></code> | How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.query">query</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery">CloudwatchAlertRuleTelemetryRuleQuery</a></code> | The query the alert runs, and the language it is written in. |
 
 ---
 
-##### `condition`<sup>Required</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.condition"></a>
+##### `condition`<sup>Optional</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.condition"></a>
 
 ```python
 condition: CloudwatchAlertRuleTelemetryRuleCondition
@@ -1665,11 +2076,11 @@ condition: CloudwatchAlertRuleTelemetryRuleCondition
 
 The thresholds that set the alert's state. Specify at least one of WarningThreshold and CriticalThreshold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
 
 ---
 
-##### `evaluation`<sup>Required</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.evaluation"></a>
+##### `evaluation`<sup>Optional</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.evaluation"></a>
 
 ```python
 evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation
@@ -1679,21 +2090,7 @@ evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation
 
 How often the alert is evaluated, and how long a change must last before the state changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
-
----
-
-##### `query`<sup>Required</sup> <a name="query" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.query"></a>
-
-```python
-query: CloudwatchAlertRuleTelemetryRuleQuery
-```
-
-- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery">CloudwatchAlertRuleTelemetryRuleQuery</a>
-
-The query the alert runs, and the language it is written in.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#query CloudwatchAlert#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
 
 ---
 
@@ -1707,7 +2104,21 @@ no_data: CloudwatchAlertRuleTelemetryRuleNoData
 
 How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+
+---
+
+##### `query`<sup>Optional</sup> <a name="query" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule.property.query"></a>
+
+```python
+query: CloudwatchAlertRuleTelemetryRuleQuery
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery">CloudwatchAlertRuleTelemetryRuleQuery</a>
+
+The query the alert runs, and the language it is written in.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#query CloudwatchAlert#query}
 
 ---
 
@@ -1751,7 +2162,7 @@ The comparison operator.
 
 Valid values: GT, GTE, LT, LTE (greater than, greater than or equal to, less than, less than or equal to).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#comparator CloudwatchAlert#comparator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#comparator CloudwatchAlert#comparator}
 
 ---
 
@@ -1765,7 +2176,7 @@ critical_threshold: typing.Union[int, float]
 
 The value at which the alert enters the CRITICAL state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
 
 ---
 
@@ -1779,7 +2190,7 @@ threshold_field: str
 
 The result field to compare against the threshold. Required when ThresholdMode is FIELD_VALUE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#threshold_field CloudwatchAlert#threshold_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_field CloudwatchAlert#threshold_field}
 
 ---
 
@@ -1795,7 +2206,7 @@ How the threshold is applied.
 
 COUNT_OF_RESULTS compares the number of rows the query returns. FIELD_VALUE compares the value of ThresholdField in each result row; each row is tracked separately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#threshold_mode CloudwatchAlert#threshold_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_mode CloudwatchAlert#threshold_mode}
 
 ---
 
@@ -1809,7 +2220,7 @@ warning_threshold: typing.Union[int, float]
 
 The value at which the alert enters the WARNING state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
 
 ---
 
@@ -1821,7 +2232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 from cdktn_provider_awscc import cloudwatch_alert
 
 cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluation(
-  interval_seconds: typing.Union[int, float],
+  interval_seconds: typing.Union[int, float] = None,
   pending_duration_seconds: typing.Union[int, float] = None,
   recovery_duration_seconds: typing.Union[int, float] = None
 )
@@ -1837,7 +2248,7 @@ cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluation(
 
 ---
 
-##### `interval_seconds`<sup>Required</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluation.property.intervalSeconds"></a>
+##### `interval_seconds`<sup>Optional</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluation.property.intervalSeconds"></a>
 
 ```python
 interval_seconds: typing.Union[int, float]
@@ -1847,7 +2258,7 @@ interval_seconds: typing.Union[int, float]
 
 The time between evaluations, in seconds. Valid values: 30, 60, 120, 300, 600, 900, 1800, 3600.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
 
 ---
 
@@ -1863,7 +2274,7 @@ How long a threshold breach must last before the alert changes state, in seconds
 
 Must be a multiple of IntervalSeconds. 0 changes state immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
 
 ---
 
@@ -1879,7 +2290,7 @@ How long the result must stay within its thresholds before the alert returns to 
 
 Must be a multiple of IntervalSeconds. 0 returns to OK immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
 
 ---
 
@@ -1913,7 +2324,7 @@ treat_as: str
 
 The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
 
 ---
 
@@ -1925,8 +2336,8 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 from cdktn_provider_awscc import cloudwatch_alert
 
 cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery(
-  expression: str,
-  language: str
+  expression: str = None,
+  language: str = None
 )
 ```
 
@@ -1939,7 +2350,7 @@ cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery(
 
 ---
 
-##### `expression`<sup>Required</sup> <a name="expression" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery.property.expression"></a>
+##### `expression`<sup>Optional</sup> <a name="expression" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery.property.expression"></a>
 
 ```python
 expression: str
@@ -1949,11 +2360,11 @@ expression: str
 
 The query expression. For PromQL, the series value is returned in a field named value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#expression CloudwatchAlert#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#expression CloudwatchAlert#expression}
 
 ---
 
-##### `language`<sup>Required</sup> <a name="language" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery.property.language"></a>
+##### `language`<sup>Optional</sup> <a name="language" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery.property.language"></a>
 
 ```python
 language: str
@@ -1963,7 +2374,7 @@ language: str
 
 The query language. Valid values: SQL, PROMQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#language CloudwatchAlert#language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#language CloudwatchAlert#language}
 
 ---
 
@@ -1999,7 +2410,7 @@ key: str
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#key CloudwatchAlert#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#key CloudwatchAlert#key}
 
 ---
 
@@ -2013,7 +2424,7 @@ value: str
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#value CloudwatchAlert#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#value CloudwatchAlert#value}
 
 ---
 
@@ -2457,9 +2868,9 @@ def put_target(
 
 The ARN of the target.
 
-For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration.
+For sns, the ARN of the Amazon SNS topic. For slack and pagerduty, the ARN of a CloudWatch Omni integration. For investigation, the ARN of an external agent integration in the same account and Region; the rule's StateValues must list one or more of WARNING, CRITICAL and NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#arn CloudwatchAlert#arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#arn CloudwatchAlert#arn}
 
 ---
 
@@ -2469,9 +2880,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Settings specific to the target, as key-value pairs (up to 20).
 
-The keys depend on the integration type. Not used for sns targets.
+The keys depend on the integration type. Not used for sns and investigation targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#metadata CloudwatchAlert#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#metadata CloudwatchAlert#metadata}
 
 ---
 
@@ -2479,9 +2890,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-The target type. Valid values: sns, slack, pagerduty.
+The target type. Valid values: sns, slack, pagerduty, investigation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#type CloudwatchAlert#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#type CloudwatchAlert#type}
 
 ---
 
@@ -2501,7 +2912,7 @@ The alert states that trigger this rule.
 
 A notification is sent when the alert enters any listed state. If omitted or empty, every state triggers the rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#state_values CloudwatchAlert#state_values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#state_values CloudwatchAlert#state_values}
 
 ---
 
@@ -3324,7 +3735,10 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putSloRule">put_slo_rule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule">put_telemetry_rule</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.resetSloRule">reset_slo_rule</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.resetTelemetryRule">reset_telemetry_rule</a></code> | *No description.* |
 
 ---
 
@@ -3500,44 +3914,85 @@ Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
 
+##### `put_slo_rule` <a name="put_slo_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putSloRule"></a>
+
+```python
+def put_slo_rule(
+  condition: CloudwatchAlertRuleSloRuleCondition = None,
+  evaluation: CloudwatchAlertRuleSloRuleEvaluation = None,
+  no_data: CloudwatchAlertRuleSloRuleNoData = None,
+  slo_id: str = None
+) -> None
+```
+
+###### `condition`<sup>Optional</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putSloRule.parameter.condition"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a>
+
+What changes the alert's state. Specify exactly one of BurnRate and ErrorBudget.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
+
+---
+
+###### `evaluation`<sup>Optional</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putSloRule.parameter.evaluation"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a>
+
+How often the alert is evaluated, and how long a change must last before the state changes.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
+
+---
+
+###### `no_data`<sup>Optional</sup> <a name="no_data" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putSloRule.parameter.noData"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a>
+
+How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+
+---
+
+###### `slo_id`<sup>Optional</sup> <a name="slo_id" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putSloRule.parameter.sloId"></a>
+
+- *Type:* str
+
+The ID of the SLO. It must be in the same space as the alert.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#slo_id CloudwatchAlert#slo_id}
+
+---
+
 ##### `put_telemetry_rule` <a name="put_telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule"></a>
 
 ```python
 def put_telemetry_rule(
-  condition: CloudwatchAlertRuleTelemetryRuleCondition,
-  evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation,
-  query: CloudwatchAlertRuleTelemetryRuleQuery,
-  no_data: CloudwatchAlertRuleTelemetryRuleNoData = None
+  condition: CloudwatchAlertRuleTelemetryRuleCondition = None,
+  evaluation: CloudwatchAlertRuleTelemetryRuleEvaluation = None,
+  no_data: CloudwatchAlertRuleTelemetryRuleNoData = None,
+  query: CloudwatchAlertRuleTelemetryRuleQuery = None
 ) -> None
 ```
 
-###### `condition`<sup>Required</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule.parameter.condition"></a>
+###### `condition`<sup>Optional</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule.parameter.condition"></a>
 
 - *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleCondition">CloudwatchAlertRuleTelemetryRuleCondition</a>
 
 The thresholds that set the alert's state. Specify at least one of WarningThreshold and CriticalThreshold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#condition CloudwatchAlert#condition}
 
 ---
 
-###### `evaluation`<sup>Required</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule.parameter.evaluation"></a>
+###### `evaluation`<sup>Optional</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule.parameter.evaluation"></a>
 
 - *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluation">CloudwatchAlertRuleTelemetryRuleEvaluation</a>
 
 How often the alert is evaluated, and how long a change must last before the state changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
-
----
-
-###### `query`<sup>Required</sup> <a name="query" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule.parameter.query"></a>
-
-- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery">CloudwatchAlertRuleTelemetryRuleQuery</a>
-
-The query the alert runs, and the language it is written in.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#query CloudwatchAlert#query}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#evaluation CloudwatchAlert#evaluation}
 
 ---
 
@@ -3547,9 +4002,31 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 How the alert behaves when an evaluation returns no data. If omitted, the alert reports NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#no_data CloudwatchAlert#no_data}
 
 ---
+
+###### `query`<sup>Optional</sup> <a name="query" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.putTelemetryRule.parameter.query"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQuery">CloudwatchAlertRuleTelemetryRuleQuery</a>
+
+The query the alert runs, and the language it is written in.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#query CloudwatchAlert#query}
+
+---
+
+##### `reset_slo_rule` <a name="reset_slo_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.resetSloRule"></a>
+
+```python
+def reset_slo_rule() -> None
+```
+
+##### `reset_telemetry_rule` <a name="reset_telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.resetTelemetryRule"></a>
+
+```python
+def reset_telemetry_rule() -> None
+```
 
 
 #### Properties <a name="Properties" id="Properties"></a>
@@ -3558,7 +4035,9 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.sloRule">slo_rule</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference">CloudwatchAlertRuleSloRuleOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.telemetryRule">telemetry_rule</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference">CloudwatchAlertRuleTelemetryRuleOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.sloRuleInput">slo_rule_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.telemetryRuleInput">telemetry_rule_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRule">CloudwatchAlertRuleTelemetryRule</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule">CloudwatchAlertRule</a></code> | *No description.* |
 
@@ -3588,6 +4067,16 @@ fqn: str
 
 ---
 
+##### `slo_rule`<sup>Required</sup> <a name="slo_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.sloRule"></a>
+
+```python
+slo_rule: CloudwatchAlertRuleSloRuleOutputReference
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference">CloudwatchAlertRuleSloRuleOutputReference</a>
+
+---
+
 ##### `telemetry_rule`<sup>Required</sup> <a name="telemetry_rule" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.telemetryRule"></a>
 
 ```python
@@ -3595,6 +4084,16 @@ telemetry_rule: CloudwatchAlertRuleTelemetryRuleOutputReference
 ```
 
 - *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference">CloudwatchAlertRuleTelemetryRuleOutputReference</a>
+
+---
+
+##### `slo_rule_input`<sup>Optional</sup> <a name="slo_rule_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleOutputReference.property.sloRuleInput"></a>
+
+```python
+slo_rule_input: IResolvable | CloudwatchAlertRuleSloRule
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a>
 
 ---
 
@@ -3615,6 +4114,2302 @@ internal_value: IResolvable | CloudwatchAlertRule
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRule">CloudwatchAlertRule</a>
+
+---
+
+
+### CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference <a name="CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetCriticalThreshold">reset_critical_threshold</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetShortWindowMinutes">reset_short_window_minutes</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetWarningThreshold">reset_warning_threshold</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetWindowMinutes">reset_window_minutes</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `reset_critical_threshold` <a name="reset_critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetCriticalThreshold"></a>
+
+```python
+def reset_critical_threshold() -> None
+```
+
+##### `reset_short_window_minutes` <a name="reset_short_window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetShortWindowMinutes"></a>
+
+```python
+def reset_short_window_minutes() -> None
+```
+
+##### `reset_warning_threshold` <a name="reset_warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetWarningThreshold"></a>
+
+```python
+def reset_warning_threshold() -> None
+```
+
+##### `reset_window_minutes` <a name="reset_window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.resetWindowMinutes"></a>
+
+```python
+def reset_window_minutes() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.criticalThresholdInput">critical_threshold_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.shortWindowMinutesInput">short_window_minutes_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.warningThresholdInput">warning_threshold_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.windowMinutesInput">window_minutes_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.criticalThreshold">critical_threshold</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.shortWindowMinutes">short_window_minutes</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.warningThreshold">warning_threshold</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.windowMinutes">window_minutes</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `critical_threshold_input`<sup>Optional</sup> <a name="critical_threshold_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.criticalThresholdInput"></a>
+
+```python
+critical_threshold_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `short_window_minutes_input`<sup>Optional</sup> <a name="short_window_minutes_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.shortWindowMinutesInput"></a>
+
+```python
+short_window_minutes_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `warning_threshold_input`<sup>Optional</sup> <a name="warning_threshold_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.warningThresholdInput"></a>
+
+```python
+warning_threshold_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `window_minutes_input`<sup>Optional</sup> <a name="window_minutes_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.windowMinutesInput"></a>
+
+```python
+window_minutes_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `critical_threshold`<sup>Required</sup> <a name="critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.criticalThreshold"></a>
+
+```python
+critical_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `short_window_minutes`<sup>Required</sup> <a name="short_window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.shortWindowMinutes"></a>
+
+```python
+short_window_minutes: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `warning_threshold`<sup>Required</sup> <a name="warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.warningThreshold"></a>
+
+```python
+warning_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `window_minutes`<sup>Required</sup> <a name="window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.windowMinutes"></a>
+
+```python
+window_minutes: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | CloudwatchAlertRuleSloRuleConditionBurnRate
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a>
+
+---
+
+
+### CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference <a name="CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resetCriticalThreshold">reset_critical_threshold</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resetWarningThreshold">reset_warning_threshold</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `reset_critical_threshold` <a name="reset_critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resetCriticalThreshold"></a>
+
+```python
+def reset_critical_threshold() -> None
+```
+
+##### `reset_warning_threshold` <a name="reset_warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.resetWarningThreshold"></a>
+
+```python
+def reset_warning_threshold() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.criticalThresholdInput">critical_threshold_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.warningThresholdInput">warning_threshold_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.criticalThreshold">critical_threshold</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.warningThreshold">warning_threshold</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `critical_threshold_input`<sup>Optional</sup> <a name="critical_threshold_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.criticalThresholdInput"></a>
+
+```python
+critical_threshold_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `warning_threshold_input`<sup>Optional</sup> <a name="warning_threshold_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.warningThresholdInput"></a>
+
+```python
+warning_threshold_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `critical_threshold`<sup>Required</sup> <a name="critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.criticalThreshold"></a>
+
+```python
+critical_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `warning_threshold`<sup>Required</sup> <a name="warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.warningThreshold"></a>
+
+```python
+warning_threshold: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | CloudwatchAlertRuleSloRuleConditionErrorBudget
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a>
+
+---
+
+
+### CloudwatchAlertRuleSloRuleConditionOutputReference <a name="CloudwatchAlertRuleSloRuleConditionOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putBurnRate">put_burn_rate</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putErrorBudget">put_error_budget</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resetBurnRate">reset_burn_rate</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resetErrorBudget">reset_error_budget</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `put_burn_rate` <a name="put_burn_rate" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putBurnRate"></a>
+
+```python
+def put_burn_rate(
+  critical_threshold: typing.Union[int, float] = None,
+  short_window_minutes: typing.Union[int, float] = None,
+  warning_threshold: typing.Union[int, float] = None,
+  window_minutes: typing.Union[int, float] = None
+) -> None
+```
+
+###### `critical_threshold`<sup>Optional</sup> <a name="critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putBurnRate.parameter.criticalThreshold"></a>
+
+- *Type:* typing.Union[int, float]
+
+The alert is CRITICAL when the burn rate reaches this multiple of the sustainable rate.
+
+Greater than 0, and greater than WarningThreshold when both are set.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+
+---
+
+###### `short_window_minutes`<sup>Optional</sup> <a name="short_window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putBurnRate.parameter.shortWindowMinutes"></a>
+
+- *Type:* typing.Union[int, float]
+
+The short window of a pair, in minutes.
+
+A multiple of 5, from 5 through 10080, and shorter than WindowMinutes. Omit for a single window. Recommended pairs: 60/5, 360/30, 1440/60 and 4320/360.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#short_window_minutes CloudwatchAlert#short_window_minutes}
+
+---
+
+###### `warning_threshold`<sup>Optional</sup> <a name="warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putBurnRate.parameter.warningThreshold"></a>
+
+- *Type:* typing.Union[int, float]
+
+The alert is WARNING when the burn rate reaches this multiple of the sustainable rate. Greater than 0.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+
+---
+
+###### `window_minutes`<sup>Optional</sup> <a name="window_minutes" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putBurnRate.parameter.windowMinutes"></a>
+
+- *Type:* typing.Union[int, float]
+
+The burn-rate window, in minutes.
+
+A multiple of 5, from 5 through 10080 (7 days). WindowMinutes x 60 must be at least Evaluation IntervalSeconds.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#window_minutes CloudwatchAlert#window_minutes}
+
+---
+
+##### `put_error_budget` <a name="put_error_budget" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putErrorBudget"></a>
+
+```python
+def put_error_budget(
+  critical_threshold: typing.Union[int, float] = None,
+  warning_threshold: typing.Union[int, float] = None
+) -> None
+```
+
+###### `critical_threshold`<sup>Optional</sup> <a name="critical_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putErrorBudget.parameter.criticalThreshold"></a>
+
+- *Type:* typing.Union[int, float]
+
+The alert is CRITICAL when the used share reaches this value.
+
+Greater than 0, at most 1, and greater than WarningThreshold when both are set.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+
+---
+
+###### `warning_threshold`<sup>Optional</sup> <a name="warning_threshold" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.putErrorBudget.parameter.warningThreshold"></a>
+
+- *Type:* typing.Union[int, float]
+
+The alert is WARNING when the used share reaches this value. Greater than 0, at most 1.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+
+---
+
+##### `reset_burn_rate` <a name="reset_burn_rate" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resetBurnRate"></a>
+
+```python
+def reset_burn_rate() -> None
+```
+
+##### `reset_error_budget` <a name="reset_error_budget" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.resetErrorBudget"></a>
+
+```python
+def reset_error_budget() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.burnRate">burn_rate</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference">CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.errorBudget">error_budget</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference">CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.burnRateInput">burn_rate_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.errorBudgetInput">error_budget_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `burn_rate`<sup>Required</sup> <a name="burn_rate" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.burnRate"></a>
+
+```python
+burn_rate: CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference">CloudwatchAlertRuleSloRuleConditionBurnRateOutputReference</a>
+
+---
+
+##### `error_budget`<sup>Required</sup> <a name="error_budget" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.errorBudget"></a>
+
+```python
+error_budget: CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference">CloudwatchAlertRuleSloRuleConditionErrorBudgetOutputReference</a>
+
+---
+
+##### `burn_rate_input`<sup>Optional</sup> <a name="burn_rate_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.burnRateInput"></a>
+
+```python
+burn_rate_input: IResolvable | CloudwatchAlertRuleSloRuleConditionBurnRate
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a>
+
+---
+
+##### `error_budget_input`<sup>Optional</sup> <a name="error_budget_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.errorBudgetInput"></a>
+
+```python
+error_budget_input: IResolvable | CloudwatchAlertRuleSloRuleConditionErrorBudget
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a>
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | CloudwatchAlertRuleSloRuleCondition
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a>
+
+---
+
+
+### CloudwatchAlertRuleSloRuleEvaluationOutputReference <a name="CloudwatchAlertRuleSloRuleEvaluationOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resetIntervalSeconds">reset_interval_seconds</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resetPendingDurationSeconds">reset_pending_duration_seconds</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resetRecoveryDurationSeconds">reset_recovery_duration_seconds</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `reset_interval_seconds` <a name="reset_interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resetIntervalSeconds"></a>
+
+```python
+def reset_interval_seconds() -> None
+```
+
+##### `reset_pending_duration_seconds` <a name="reset_pending_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resetPendingDurationSeconds"></a>
+
+```python
+def reset_pending_duration_seconds() -> None
+```
+
+##### `reset_recovery_duration_seconds` <a name="reset_recovery_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.resetRecoveryDurationSeconds"></a>
+
+```python
+def reset_recovery_duration_seconds() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.intervalSecondsInput">interval_seconds_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.pendingDurationSecondsInput">pending_duration_seconds_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.recoveryDurationSecondsInput">recovery_duration_seconds_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.intervalSeconds">interval_seconds</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.pendingDurationSeconds">pending_duration_seconds</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.recoveryDurationSeconds">recovery_duration_seconds</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `interval_seconds_input`<sup>Optional</sup> <a name="interval_seconds_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.intervalSecondsInput"></a>
+
+```python
+interval_seconds_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `pending_duration_seconds_input`<sup>Optional</sup> <a name="pending_duration_seconds_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.pendingDurationSecondsInput"></a>
+
+```python
+pending_duration_seconds_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `recovery_duration_seconds_input`<sup>Optional</sup> <a name="recovery_duration_seconds_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.recoveryDurationSecondsInput"></a>
+
+```python
+recovery_duration_seconds_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `interval_seconds`<sup>Required</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.intervalSeconds"></a>
+
+```python
+interval_seconds: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `pending_duration_seconds`<sup>Required</sup> <a name="pending_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.pendingDurationSeconds"></a>
+
+```python
+pending_duration_seconds: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `recovery_duration_seconds`<sup>Required</sup> <a name="recovery_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.recoveryDurationSeconds"></a>
+
+```python
+recovery_duration_seconds: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | CloudwatchAlertRuleSloRuleEvaluation
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a>
+
+---
+
+
+### CloudwatchAlertRuleSloRuleNoDataOutputReference <a name="CloudwatchAlertRuleSloRuleNoDataOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.resetTreatAs">reset_treat_as</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `reset_treat_as` <a name="reset_treat_as" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.resetTreatAs"></a>
+
+```python
+def reset_treat_as() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.treatAsInput">treat_as_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.treatAs">treat_as</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `treat_as_input`<sup>Optional</sup> <a name="treat_as_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.treatAsInput"></a>
+
+```python
+treat_as_input: str
+```
+
+- *Type:* str
+
+---
+
+##### `treat_as`<sup>Required</sup> <a name="treat_as" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.treatAs"></a>
+
+```python
+treat_as: str
+```
+
+- *Type:* str
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | CloudwatchAlertRuleSloRuleNoData
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a>
+
+---
+
+
+### CloudwatchAlertRuleSloRuleOutputReference <a name="CloudwatchAlertRuleSloRuleOutputReference" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference"></a>
+
+#### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.Initializer"></a>
+
+```python
+from cdktn_provider_awscc import cloudwatch_alert
+
+cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference(
+  terraform_resource: IInterpolatingParent,
+  terraform_attribute: str
+)
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.Initializer.parameter.terraformResource">terraform_resource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.Initializer.parameter.terraformAttribute">terraform_attribute</a></code> | <code>str</code> | The attribute on the parent resource this class is referencing. |
+
+---
+
+##### `terraform_resource`<sup>Required</sup> <a name="terraform_resource" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.Initializer.parameter.terraformResource"></a>
+
+- *Type:* cdktn.IInterpolatingParent
+
+The parent resource.
+
+---
+
+##### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.Initializer.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+The attribute on the parent resource this class is referencing.
+
+---
+
+#### Methods <a name="Methods" id="Methods"></a>
+
+| **Name** | **Description** |
+| --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.computeFqn">compute_fqn</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getListAttribute">get_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberAttribute">get_number_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberListAttribute">get_number_list_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getStringAttribute">get_string_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putCondition">put_condition</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putEvaluation">put_evaluation</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putNoData">put_no_data</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetCondition">reset_condition</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetEvaluation">reset_evaluation</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetNoData">reset_no_data</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetSloId">reset_slo_id</a></code> | *No description.* |
+
+---
+
+##### `compute_fqn` <a name="compute_fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.computeFqn"></a>
+
+```python
+def compute_fqn() -> str
+```
+
+##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getAnyMapAttribute"></a>
+
+```python
+def get_any_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Any]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_attribute` <a name="get_boolean_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getBooleanAttribute"></a>
+
+```python
+def get_boolean_attribute(
+  terraform_attribute: str
+) -> IResolvable
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_boolean_map_attribute` <a name="get_boolean_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getBooleanMapAttribute"></a>
+
+```python
+def get_boolean_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[bool]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_list_attribute` <a name="get_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getListAttribute"></a>
+
+```python
+def get_list_attribute(
+  terraform_attribute: str
+) -> typing.List[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_attribute` <a name="get_number_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberAttribute"></a>
+
+```python
+def get_number_attribute(
+  terraform_attribute: str
+) -> typing.Union[int, float]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_list_attribute` <a name="get_number_list_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberListAttribute"></a>
+
+```python
+def get_number_list_attribute(
+  terraform_attribute: str
+) -> typing.List[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_number_map_attribute` <a name="get_number_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberMapAttribute"></a>
+
+```python
+def get_number_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[typing.Union[int, float]]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_attribute` <a name="get_string_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getStringAttribute"></a>
+
+```python
+def get_string_attribute(
+  terraform_attribute: str
+) -> str
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `get_string_map_attribute` <a name="get_string_map_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getStringMapAttribute"></a>
+
+```python
+def get_string_map_attribute(
+  terraform_attribute: str
+) -> typing.Mapping[str]
+```
+
+###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
+
+- *Type:* str
+
+---
+
+##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.interpolationForAttribute"></a>
+
+```python
+def interpolation_for_attribute(
+  property: str
+) -> IResolvable
+```
+
+###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.interpolationForAttribute.parameter.property"></a>
+
+- *Type:* str
+
+---
+
+##### `resolve` <a name="resolve" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resolve"></a>
+
+```python
+def resolve(
+  _context: IResolveContext
+) -> typing.Any
+```
+
+Produce the Token's value at resolution time.
+
+###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resolve.parameter._context"></a>
+
+- *Type:* cdktn.IResolveContext
+
+---
+
+##### `to_string` <a name="to_string" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.toString"></a>
+
+```python
+def to_string() -> str
+```
+
+Return a string representation of this resolvable object.
+
+Returns a reversible string representation.
+
+##### `put_condition` <a name="put_condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putCondition"></a>
+
+```python
+def put_condition(
+  burn_rate: CloudwatchAlertRuleSloRuleConditionBurnRate = None,
+  error_budget: CloudwatchAlertRuleSloRuleConditionErrorBudget = None
+) -> None
+```
+
+###### `burn_rate`<sup>Optional</sup> <a name="burn_rate" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putCondition.parameter.burnRate"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionBurnRate">CloudwatchAlertRuleSloRuleConditionBurnRate</a>
+
+A burn-rate condition.
+
+With one window, the burn rate over WindowMinutes is compared with the thresholds. With ShortWindowMinutes as well, the lower of the two burn rates is compared, so the alert changes state only when both windows breach. Specify at least one of WarningThreshold and CriticalThreshold. Each is breached at or above its value.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#burn_rate CloudwatchAlert#burn_rate}
+
+---
+
+###### `error_budget`<sup>Optional</sup> <a name="error_budget" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putCondition.parameter.errorBudget"></a>
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionErrorBudget">CloudwatchAlertRuleSloRuleConditionErrorBudget</a>
+
+An error-budget condition on the share of the error budget used over the SLO's window, from 0 to 1.
+
+Specify at least one of WarningThreshold and CriticalThreshold. Each is breached at or above its value. A CriticalThreshold of 1 is breached when the SLO misses its target.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#error_budget CloudwatchAlert#error_budget}
+
+---
+
+##### `put_evaluation` <a name="put_evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putEvaluation"></a>
+
+```python
+def put_evaluation(
+  interval_seconds: typing.Union[int, float] = None,
+  pending_duration_seconds: typing.Union[int, float] = None,
+  recovery_duration_seconds: typing.Union[int, float] = None
+) -> None
+```
+
+###### `interval_seconds`<sup>Optional</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putEvaluation.parameter.intervalSeconds"></a>
+
+- *Type:* typing.Union[int, float]
+
+The time between evaluations, in seconds. Valid values: 60, 120, 300, 600, 900, 1800, 3600.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
+
+---
+
+###### `pending_duration_seconds`<sup>Optional</sup> <a name="pending_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putEvaluation.parameter.pendingDurationSeconds"></a>
+
+- *Type:* typing.Union[int, float]
+
+How long a threshold breach must last before the alert changes state, in seconds.
+
+Must be a multiple of IntervalSeconds. 0 changes state immediately.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
+
+---
+
+###### `recovery_duration_seconds`<sup>Optional</sup> <a name="recovery_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putEvaluation.parameter.recoveryDurationSeconds"></a>
+
+- *Type:* typing.Union[int, float]
+
+How long the result must stay within its thresholds before the alert returns to OK, in seconds.
+
+Must be a multiple of IntervalSeconds. 0 returns to OK immediately.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
+
+---
+
+##### `put_no_data` <a name="put_no_data" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putNoData"></a>
+
+```python
+def put_no_data(
+  treat_as: str = None
+) -> None
+```
+
+###### `treat_as`<sup>Optional</sup> <a name="treat_as" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.putNoData.parameter.treatAs"></a>
+
+- *Type:* str
+
+The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
+
+---
+
+##### `reset_condition` <a name="reset_condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetCondition"></a>
+
+```python
+def reset_condition() -> None
+```
+
+##### `reset_evaluation` <a name="reset_evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetEvaluation"></a>
+
+```python
+def reset_evaluation() -> None
+```
+
+##### `reset_no_data` <a name="reset_no_data" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetNoData"></a>
+
+```python
+def reset_no_data() -> None
+```
+
+##### `reset_slo_id` <a name="reset_slo_id" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.resetSloId"></a>
+
+```python
+def reset_slo_id() -> None
+```
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.creationStack">creation_stack</a></code> | <code>typing.List[str]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.fqn">fqn</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference">CloudwatchAlertRuleSloRuleConditionOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.evaluation">evaluation</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference">CloudwatchAlertRuleSloRuleEvaluationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.noData">no_data</a></code> | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference">CloudwatchAlertRuleSloRuleNoDataOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.conditionInput">condition_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.evaluationInput">evaluation_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.noDataInput">no_data_input</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.sloIdInput">slo_id_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.sloId">slo_id</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.internalValue">internal_value</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a></code> | *No description.* |
+
+---
+
+##### `creation_stack`<sup>Required</sup> <a name="creation_stack" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.creationStack"></a>
+
+```python
+creation_stack: typing.List[str]
+```
+
+- *Type:* typing.List[str]
+
+The creation stack of this resolvable which will be appended to errors thrown during resolution.
+
+If this returns an empty array the stack will not be attached.
+
+---
+
+##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.fqn"></a>
+
+```python
+fqn: str
+```
+
+- *Type:* str
+
+---
+
+##### `condition`<sup>Required</sup> <a name="condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.condition"></a>
+
+```python
+condition: CloudwatchAlertRuleSloRuleConditionOutputReference
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleConditionOutputReference">CloudwatchAlertRuleSloRuleConditionOutputReference</a>
+
+---
+
+##### `evaluation`<sup>Required</sup> <a name="evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.evaluation"></a>
+
+```python
+evaluation: CloudwatchAlertRuleSloRuleEvaluationOutputReference
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluationOutputReference">CloudwatchAlertRuleSloRuleEvaluationOutputReference</a>
+
+---
+
+##### `no_data`<sup>Required</sup> <a name="no_data" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.noData"></a>
+
+```python
+no_data: CloudwatchAlertRuleSloRuleNoDataOutputReference
+```
+
+- *Type:* <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoDataOutputReference">CloudwatchAlertRuleSloRuleNoDataOutputReference</a>
+
+---
+
+##### `condition_input`<sup>Optional</sup> <a name="condition_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.conditionInput"></a>
+
+```python
+condition_input: IResolvable | CloudwatchAlertRuleSloRuleCondition
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleCondition">CloudwatchAlertRuleSloRuleCondition</a>
+
+---
+
+##### `evaluation_input`<sup>Optional</sup> <a name="evaluation_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.evaluationInput"></a>
+
+```python
+evaluation_input: IResolvable | CloudwatchAlertRuleSloRuleEvaluation
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleEvaluation">CloudwatchAlertRuleSloRuleEvaluation</a>
+
+---
+
+##### `no_data_input`<sup>Optional</sup> <a name="no_data_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.noDataInput"></a>
+
+```python
+no_data_input: IResolvable | CloudwatchAlertRuleSloRuleNoData
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleNoData">CloudwatchAlertRuleSloRuleNoData</a>
+
+---
+
+##### `slo_id_input`<sup>Optional</sup> <a name="slo_id_input" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.sloIdInput"></a>
+
+```python
+slo_id_input: str
+```
+
+- *Type:* str
+
+---
+
+##### `slo_id`<sup>Required</sup> <a name="slo_id" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.sloId"></a>
+
+```python
+slo_id: str
+```
+
+- *Type:* str
+
+---
+
+##### `internal_value`<sup>Optional</sup> <a name="internal_value" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRuleOutputReference.property.internalValue"></a>
+
+```python
+internal_value: IResolvable | CloudwatchAlertRuleSloRule
+```
+
+- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleSloRule">CloudwatchAlertRuleSloRule</a>
 
 ---
 
@@ -4091,6 +6886,7 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.resetIntervalSeconds">reset_interval_seconds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.resetPendingDurationSeconds">reset_pending_duration_seconds</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.resetRecoveryDurationSeconds">reset_recovery_duration_seconds</a></code> | *No description.* |
 
@@ -4267,6 +7063,12 @@ def to_string() -> str
 Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
+
+##### `reset_interval_seconds` <a name="reset_interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.resetIntervalSeconds"></a>
+
+```python
+def reset_interval_seconds() -> None
+```
 
 ##### `reset_pending_duration_seconds` <a name="reset_pending_duration_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleEvaluationOutputReference.resetPendingDurationSeconds"></a>
 
@@ -4752,7 +7554,10 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putEvaluation">put_evaluation</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putNoData">put_no_data</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putQuery">put_query</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetCondition">reset_condition</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetEvaluation">reset_evaluation</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetNoData">reset_no_data</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetQuery">reset_query</a></code> | *No description.* |
 
 ---
 
@@ -4948,7 +7753,7 @@ The comparison operator.
 
 Valid values: GT, GTE, LT, LTE (greater than, greater than or equal to, less than, less than or equal to).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#comparator CloudwatchAlert#comparator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#comparator CloudwatchAlert#comparator}
 
 ---
 
@@ -4958,7 +7763,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value at which the alert enters the CRITICAL state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#critical_threshold CloudwatchAlert#critical_threshold}
 
 ---
 
@@ -4968,7 +7773,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The result field to compare against the threshold. Required when ThresholdMode is FIELD_VALUE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#threshold_field CloudwatchAlert#threshold_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_field CloudwatchAlert#threshold_field}
 
 ---
 
@@ -4980,7 +7785,7 @@ How the threshold is applied.
 
 COUNT_OF_RESULTS compares the number of rows the query returns. FIELD_VALUE compares the value of ThresholdField in each result row; each row is tracked separately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#threshold_mode CloudwatchAlert#threshold_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#threshold_mode CloudwatchAlert#threshold_mode}
 
 ---
 
@@ -4990,7 +7795,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value at which the alert enters the WARNING state.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#warning_threshold CloudwatchAlert#warning_threshold}
 
 ---
 
@@ -4998,19 +7803,19 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 ```python
 def put_evaluation(
-  interval_seconds: typing.Union[int, float],
+  interval_seconds: typing.Union[int, float] = None,
   pending_duration_seconds: typing.Union[int, float] = None,
   recovery_duration_seconds: typing.Union[int, float] = None
 ) -> None
 ```
 
-###### `interval_seconds`<sup>Required</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putEvaluation.parameter.intervalSeconds"></a>
+###### `interval_seconds`<sup>Optional</sup> <a name="interval_seconds" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putEvaluation.parameter.intervalSeconds"></a>
 
 - *Type:* typing.Union[int, float]
 
 The time between evaluations, in seconds. Valid values: 30, 60, 120, 300, 600, 900, 1800, 3600.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#interval_seconds CloudwatchAlert#interval_seconds}
 
 ---
 
@@ -5022,7 +7827,7 @@ How long a threshold breach must last before the alert changes state, in seconds
 
 Must be a multiple of IntervalSeconds. 0 changes state immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#pending_duration_seconds CloudwatchAlert#pending_duration_seconds}
 
 ---
 
@@ -5034,7 +7839,7 @@ How long the result must stay within its thresholds before the alert returns to 
 
 Must be a multiple of IntervalSeconds. 0 returns to OK immediately.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#recovery_duration_seconds CloudwatchAlert#recovery_duration_seconds}
 
 ---
 
@@ -5052,7 +7857,7 @@ def put_no_data(
 
 The state to report when an evaluation returns no data. Valid values: OK, WARNING, CRITICAL, NODATA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#treat_as CloudwatchAlert#treat_as}
 
 ---
 
@@ -5060,35 +7865,53 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 ```python
 def put_query(
-  expression: str,
-  language: str
+  expression: str = None,
+  language: str = None
 ) -> None
 ```
 
-###### `expression`<sup>Required</sup> <a name="expression" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putQuery.parameter.expression"></a>
+###### `expression`<sup>Optional</sup> <a name="expression" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putQuery.parameter.expression"></a>
 
 - *Type:* str
 
 The query expression. For PromQL, the series value is returned in a field named value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#expression CloudwatchAlert#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#expression CloudwatchAlert#expression}
 
 ---
 
-###### `language`<sup>Required</sup> <a name="language" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putQuery.parameter.language"></a>
+###### `language`<sup>Optional</sup> <a name="language" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.putQuery.parameter.language"></a>
 
 - *Type:* str
 
 The query language. Valid values: SQL, PROMQL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_alert#language CloudwatchAlert#language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_alert#language CloudwatchAlert#language}
 
 ---
+
+##### `reset_condition` <a name="reset_condition" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetCondition"></a>
+
+```python
+def reset_condition() -> None
+```
+
+##### `reset_evaluation` <a name="reset_evaluation" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetEvaluation"></a>
+
+```python
+def reset_evaluation() -> None
+```
 
 ##### `reset_no_data` <a name="reset_no_data" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetNoData"></a>
 
 ```python
 def reset_no_data() -> None
+```
+
+##### `reset_query` <a name="reset_query" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleOutputReference.resetQuery"></a>
+
+```python
+def reset_query() -> None
 ```
 
 
@@ -5278,6 +8101,8 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.toString">to_string</a></code> | Return a string representation of this resolvable object. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.resetExpression">reset_expression</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.resetLanguage">reset_language</a></code> | *No description.* |
 
 ---
 
@@ -5452,6 +8277,18 @@ def to_string() -> str
 Return a string representation of this resolvable object.
 
 Returns a reversible string representation.
+
+##### `reset_expression` <a name="reset_expression" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.resetExpression"></a>
+
+```python
+def reset_expression() -> None
+```
+
+##### `reset_language` <a name="reset_language" id="@cdktn/provider-awscc.cloudwatchAlert.CloudwatchAlertRuleTelemetryRuleQueryOutputReference.resetLanguage"></a>
+
+```python
+def reset_language() -> None
+```
 
 
 #### Properties <a name="Properties" id="Properties"></a>

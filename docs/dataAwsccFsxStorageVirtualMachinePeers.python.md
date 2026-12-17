@@ -4,7 +4,7 @@
 
 ### DataAwsccFsxStorageVirtualMachinePeers <a name="DataAwsccFsxStorageVirtualMachinePeers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachinePeers.DataAwsccFsxStorageVirtualMachinePeers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/fsx_storage_virtual_machine_peers awscc_fsx_storage_virtual_machine_peers}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_storage_virtual_machine_peers awscc_fsx_storage_virtual_machine_peers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxStorageVirtualMachinePeers.DataAwsccFsxStorageVirtualMachinePeers.Initializer"></a>
 
@@ -477,7 +477,7 @@ The construct id used in the generated config for the DataAwsccFsxStorageVirtual
 
 The id of the existing DataAwsccFsxStorageVirtualMachinePeers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/fsx_storage_virtual_machine_peers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_storage_virtual_machine_peers#import import section} in the documentation of this resource for the id to use
 
 ---
 

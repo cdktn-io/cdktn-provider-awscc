@@ -4,7 +4,7 @@
 
 ### DataAwsccFsxSnapmirrorPolicies <a name="DataAwsccFsxSnapmirrorPolicies" id="@cdktn/provider-awscc.dataAwsccFsxSnapmirrorPolicies.DataAwsccFsxSnapmirrorPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/fsx_snapmirror_policies awscc_fsx_snapmirror_policies}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_snapmirror_policies awscc_fsx_snapmirror_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccFsxSnapmirrorPolicies.DataAwsccFsxSnapmirrorPolicies.Initializer"></a>
 
@@ -437,7 +437,7 @@ The construct id used in the generated config for the DataAwsccFsxSnapmirrorPoli
 
 The id of the existing DataAwsccFsxSnapmirrorPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/fsx_snapmirror_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/fsx_snapmirror_policies#import import section} in the documentation of this resource for the id to use
 
 ---
 

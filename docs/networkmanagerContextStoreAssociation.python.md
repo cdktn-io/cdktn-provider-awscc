@@ -4,7 +4,7 @@
 
 ### NetworkmanagerContextStoreAssociation <a name="NetworkmanagerContextStoreAssociation" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association awscc_networkmanager_context_store_association}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association awscc_networkmanager_context_store_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.networkmanagerContextStoreAssociation.NetworkmanagerContextStoreAssociation.Initializer"></a>
 
@@ -108,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The ID of the context store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#context_store_id NetworkmanagerContextStoreAssociation#context_store_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#context_store_id NetworkmanagerContextStoreAssociation#context_store_id}
 
 ---
 
@@ -118,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the Transit Gateway to associate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#resource_arn NetworkmanagerContextStoreAssociation#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#resource_arn NetworkmanagerContextStoreAssociation#resource_arn}
 
 ---
 
@@ -615,7 +615,7 @@ The construct id used in the generated config for the NetworkmanagerContextStore
 
 The id of the existing NetworkmanagerContextStoreAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1003,7 +1003,7 @@ context_store_id: str
 
 The ID of the context store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#context_store_id NetworkmanagerContextStoreAssociation#context_store_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#context_store_id NetworkmanagerContextStoreAssociation#context_store_id}
 
 ---
 
@@ -1017,7 +1017,7 @@ resource_arn: str
 
 The ARN of the Transit Gateway to associate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/networkmanager_context_store_association#resource_arn NetworkmanagerContextStoreAssociation#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/networkmanager_context_store_association#resource_arn NetworkmanagerContextStoreAssociation#resource_arn}
 
 ---
 

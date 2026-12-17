@@ -4,7 +4,7 @@
 
 ### DataAwsccLambdaRuntimes <a name="DataAwsccLambdaRuntimes" id="@cdktn/provider-awscc.dataAwsccLambdaRuntimes.DataAwsccLambdaRuntimes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/lambda_runtimes awscc_lambda_runtimes}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_runtimes awscc_lambda_runtimes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccLambdaRuntimes.DataAwsccLambdaRuntimes.Initializer"></a>
 
@@ -387,7 +387,7 @@ The construct id used in the generated config for the DataAwsccLambdaRuntimes to
 
 The id of the existing DataAwsccLambdaRuntimes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/lambda_runtimes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/lambda_runtimes#import import section} in the documentation of this resource for the id to use
 
 ---
 

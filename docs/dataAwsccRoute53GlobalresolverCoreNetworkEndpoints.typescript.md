@@ -4,7 +4,7 @@
 
 ### DataAwsccRoute53GlobalresolverCoreNetworkEndpoints <a name="DataAwsccRoute53GlobalresolverCoreNetworkEndpoints" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/route53globalresolver_core_network_endpoints awscc_route53globalresolver_core_network_endpoints}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoints awscc_route53globalresolver_core_network_endpoints}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccRoute53GlobalresolverCoreNetworkEndpoints.DataAwsccRoute53GlobalresolverCoreNetworkEndpoints.Initializer"></a>
 
@@ -387,7 +387,7 @@ The construct id used in the generated config for the DataAwsccRoute53Globalreso
 
 The id of the existing DataAwsccRoute53GlobalresolverCoreNetworkEndpoints that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/route53globalresolver_core_network_endpoints#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/route53globalresolver_core_network_endpoints#import import section} in the documentation of this resource for the id to use
 
 ---
 
