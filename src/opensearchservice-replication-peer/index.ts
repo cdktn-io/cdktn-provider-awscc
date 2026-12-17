@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,19 @@ export interface OpensearchserviceReplicationPeerConfig extends cdktn.TerraformM
   /**
   * The name of the domain to replicate, which becomes the primary. The domain must be in the same account and Region as the stack. After a switchover or failover this domain may no longer be the primary.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer#domain_name OpensearchserviceReplicationPeer#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer#domain_name OpensearchserviceReplicationPeer#domain_name}
   */
   readonly domainName: string;
   /**
   * The ARN of the domain to replicate with, which becomes the secondary. The peer domain must be in the same account and can be in the same or another Region.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer#peer_domain_arn OpensearchserviceReplicationPeer#peer_domain_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer#peer_domain_arn OpensearchserviceReplicationPeer#peer_domain_arn}
   */
   readonly peerDomainArn: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer awscc_opensearchservice_replication_peer}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer awscc_opensearchservice_replication_peer}
 */
 export class OpensearchserviceReplicationPeer extends cdktn.TerraformResource {
 
@@ -43,7 +43,7 @@ export class OpensearchserviceReplicationPeer extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OpensearchserviceReplicationPeer resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OpensearchserviceReplicationPeer to import
-  * @param importFromId The id of the existing OpensearchserviceReplicationPeer that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OpensearchserviceReplicationPeer that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OpensearchserviceReplicationPeer to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -55,7 +55,7 @@ export class OpensearchserviceReplicationPeer extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/opensearchservice_replication_peer awscc_opensearchservice_replication_peer} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/opensearchservice_replication_peer awscc_opensearchservice_replication_peer} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -66,7 +66,7 @@ export class OpensearchserviceReplicationPeer extends cdktn.TerraformResource {
       terraformResourceType: 'awscc_opensearchservice_replication_peer',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

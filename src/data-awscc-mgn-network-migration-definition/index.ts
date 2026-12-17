@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/mgn_network_migration_definition
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mgn_network_migration_definition
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,12 +15,92 @@ export interface DataAwsccMgnNetworkMigrationDefinitionConfig extends cdktn.Terr
   /**
   * Uniquely identifies the resource.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/mgn_network_migration_definition#id DataAwsccMgnNetworkMigrationDefinition#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mgn_network_migration_definition#id DataAwsccMgnNetworkMigrationDefinition#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
+}
+export interface DataAwsccMgnNetworkMigrationDefinitionCidrMappings {
+}
+
+export function dataAwsccMgnNetworkMigrationDefinitionCidrMappingsToTerraform(struct?: DataAwsccMgnNetworkMigrationDefinitionCidrMappings): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataAwsccMgnNetworkMigrationDefinitionCidrMappingsToHclTerraform(struct?: DataAwsccMgnNetworkMigrationDefinitionCidrMappings): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataAwsccMgnNetworkMigrationDefinitionCidrMappingsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): DataAwsccMgnNetworkMigrationDefinitionCidrMappings | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataAwsccMgnNetworkMigrationDefinitionCidrMappings | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // original_cidr - computed: true, optional: false, required: false
+  public get originalCidr() {
+    return this.getStringAttribute('original_cidr');
+  }
+
+  // updated_cidr - computed: true, optional: false, required: false
+  public get updatedCidr() {
+    return this.getStringAttribute('updated_cidr');
+  }
+}
+
+export class DataAwsccMgnNetworkMigrationDefinitionCidrMappingsList extends cdktn.ComplexList {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): DataAwsccMgnNetworkMigrationDefinitionCidrMappingsOutputReference {
+    return new DataAwsccMgnNetworkMigrationDefinitionCidrMappingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
 }
 export interface DataAwsccMgnNetworkMigrationDefinitionSourceConfigurationsSourceS3Configuration {
 }
@@ -377,7 +457,7 @@ export class DataAwsccMgnNetworkMigrationDefinitionTargetS3ConfigurationOutputRe
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/mgn_network_migration_definition awscc_mgn_network_migration_definition}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mgn_network_migration_definition awscc_mgn_network_migration_definition}
 */
 export class DataAwsccMgnNetworkMigrationDefinition extends cdktn.TerraformDataSource {
 
@@ -393,7 +473,7 @@ export class DataAwsccMgnNetworkMigrationDefinition extends cdktn.TerraformDataS
   * Generates CDKTN code for importing a DataAwsccMgnNetworkMigrationDefinition resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsccMgnNetworkMigrationDefinition to import
-  * @param importFromId The id of the existing DataAwsccMgnNetworkMigrationDefinition that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/mgn_network_migration_definition#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsccMgnNetworkMigrationDefinition that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mgn_network_migration_definition#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsccMgnNetworkMigrationDefinition to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -405,7 +485,7 @@ export class DataAwsccMgnNetworkMigrationDefinition extends cdktn.TerraformDataS
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/mgn_network_migration_definition awscc_mgn_network_migration_definition} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/mgn_network_migration_definition awscc_mgn_network_migration_definition} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -416,7 +496,7 @@ export class DataAwsccMgnNetworkMigrationDefinition extends cdktn.TerraformDataS
       terraformResourceType: 'awscc_mgn_network_migration_definition',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -437,6 +517,12 @@ export class DataAwsccMgnNetworkMigrationDefinition extends cdktn.TerraformDataS
   // arn - computed: true, optional: false, required: false
   public get arn() {
     return this.getStringAttribute('arn');
+  }
+
+  // cidr_mappings - computed: true, optional: false, required: false
+  private _cidrMappings = new DataAwsccMgnNetworkMigrationDefinitionCidrMappingsList(this, "cidr_mappings", false);
+  public get cidrMappings() {
+    return this._cidrMappings;
   }
 
   // created_at - computed: true, optional: false, required: false
@@ -510,6 +596,11 @@ export class DataAwsccMgnNetworkMigrationDefinition extends cdktn.TerraformDataS
   // updated_at - computed: true, optional: false, required: false
   public get updatedAt() {
     return this.getStringAttribute('updated_at');
+  }
+
+  // vpc_provisioning_strategy - computed: true, optional: false, required: false
+  public get vpcProvisioningStrategy() {
+    return this.getStringAttribute('vpc_provisioning_strategy');
   }
 
   // =========
