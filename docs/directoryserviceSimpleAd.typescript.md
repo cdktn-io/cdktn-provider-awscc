@@ -4,7 +4,7 @@
 
 ### DirectoryserviceSimpleAd <a name="DirectoryserviceSimpleAd" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad awscc_directoryservice_simple_ad}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad awscc_directoryservice_simple_ad}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -175,6 +177,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.addMoveTarget"></a>
 
@@ -321,6 +337,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAd.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -557,7 +592,7 @@ The construct id used in the generated config for the DirectoryserviceSimpleAd t
 
 The id of the existing DirectoryserviceSimpleAd that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1023,7 +1058,7 @@ const directoryserviceSimpleAdConfig: directoryserviceSimpleAd.DirectoryserviceS
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.enableSso">enableSso</a></code> | <code>boolean \| cdktn.IResolvable</code> | Whether to enable single sign-on for a Simple Active Directory in AWS. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.password">password</a></code> | <code>string</code> | The password for the default administrative user named Admin. |
 | <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.shortName">shortName</a></code> | <code>string</code> | The NetBIOS name for your domain. |
-| <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags">DirectoryserviceSimpleAdTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#tags DirectoryserviceSimpleAd#tags}. |
+| <code><a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdConfig.property.tags">tags</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags">DirectoryserviceSimpleAdTags</a>[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#tags DirectoryserviceSimpleAd#tags}. |
 
 ---
 
@@ -1107,7 +1142,7 @@ public readonly name: string;
 
 The fully qualified domain name for the AWS Managed Simple AD directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#name DirectoryserviceSimpleAd#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#name DirectoryserviceSimpleAd#name}
 
 ---
 
@@ -1121,7 +1156,7 @@ public readonly size: string;
 
 The size of the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#size DirectoryserviceSimpleAd#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#size DirectoryserviceSimpleAd#size}
 
 ---
 
@@ -1135,7 +1170,7 @@ public readonly vpcSettings: DirectoryserviceSimpleAdVpcSettings;
 
 VPC settings of the Simple AD directory server in AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#vpc_settings DirectoryserviceSimpleAd#vpc_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#vpc_settings DirectoryserviceSimpleAd#vpc_settings}
 
 ---
 
@@ -1149,7 +1184,7 @@ public readonly createAlias: boolean | IResolvable;
 
 The name of the configuration set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#create_alias DirectoryserviceSimpleAd#create_alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#create_alias DirectoryserviceSimpleAd#create_alias}
 
 ---
 
@@ -1163,7 +1198,7 @@ public readonly description: string;
 
 Description for the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#description DirectoryserviceSimpleAd#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#description DirectoryserviceSimpleAd#description}
 
 ---
 
@@ -1177,7 +1212,7 @@ public readonly enableSso: boolean | IResolvable;
 
 Whether to enable single sign-on for a Simple Active Directory in AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#enable_sso DirectoryserviceSimpleAd#enable_sso}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#enable_sso DirectoryserviceSimpleAd#enable_sso}
 
 ---
 
@@ -1191,7 +1226,7 @@ public readonly password: string;
 
 The password for the default administrative user named Admin.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#password DirectoryserviceSimpleAd#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#password DirectoryserviceSimpleAd#password}
 
 ---
 
@@ -1205,7 +1240,7 @@ public readonly shortName: string;
 
 The NetBIOS name for your domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#short_name DirectoryserviceSimpleAd#short_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#short_name DirectoryserviceSimpleAd#short_name}
 
 ---
 
@@ -1217,7 +1252,7 @@ public readonly tags: IResolvable | DirectoryserviceSimpleAdTags[];
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-awscc.directoryserviceSimpleAd.DirectoryserviceSimpleAdTags">DirectoryserviceSimpleAdTags</a>[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#tags DirectoryserviceSimpleAd#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#tags DirectoryserviceSimpleAd#tags}.
 
 ---
 
@@ -1250,7 +1285,7 @@ public readonly key: string;
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#key DirectoryserviceSimpleAd#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#key DirectoryserviceSimpleAd#key}
 
 ---
 
@@ -1264,7 +1299,7 @@ public readonly value: string;
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#value DirectoryserviceSimpleAd#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#value DirectoryserviceSimpleAd#value}
 
 ---
 
@@ -1299,7 +1334,7 @@ The identifiers of the subnets for the directory servers.
 
 The two subnets must be in different Availability Zones. AWS Directory Service specifies a directory server and a DNS server in each of these subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#subnet_ids DirectoryserviceSimpleAd#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#subnet_ids DirectoryserviceSimpleAd#subnet_ids}
 
 ---
 
@@ -1313,7 +1348,7 @@ public readonly vpcId: string;
 
 The identifier of the VPC in which to create the directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/directoryservice_simple_ad#vpc_id DirectoryserviceSimpleAd#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/directoryservice_simple_ad#vpc_id DirectoryserviceSimpleAd#vpc_id}
 
 ---
 

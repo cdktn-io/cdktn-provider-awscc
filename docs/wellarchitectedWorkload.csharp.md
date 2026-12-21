@@ -4,7 +4,7 @@
 
 ### WellarchitectedWorkload <a name="WellarchitectedWorkload" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -84,6 +86,8 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetIndustryType">ResetIndustryType</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetNonAwsRegions">ResetNonAwsRegions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetNotes">ResetNotes</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetPillarPriorities">ResetPillarPriorities</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetProfileArns">ResetProfileArns</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetReviewOwner">ResetReviewOwner</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetTags">ResetTags</a></code> | *No description.* |
 
@@ -179,6 +183,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.addMoveTarget"></a>
 
@@ -328,6 +346,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.interpolationForAttribute"></a>
 
 ```csharp
@@ -470,6 +507,18 @@ private void ResetNonAwsRegions()
 private void ResetNotes()
 ```
 
+##### `ResetPillarPriorities` <a name="ResetPillarPriorities" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetPillarPriorities"></a>
+
+```csharp
+private void ResetPillarPriorities()
+```
+
+##### `ResetProfileArns` <a name="ResetProfileArns" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetProfileArns"></a>
+
+```csharp
+private void ResetProfileArns()
+```
+
 ##### `ResetReviewOwner` <a name="ResetReviewOwner" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.resetReviewOwner"></a>
 
 ```csharp
@@ -585,7 +634,7 @@ The construct id used in the generated config for the WellarchitectedWorkload to
 
 The id of the existing WellarchitectedWorkload that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -632,6 +681,8 @@ Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.lensesInput">LensesInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.nonAwsRegionsInput">NonAwsRegionsInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.notesInput">NotesInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.pillarPrioritiesInput">PillarPrioritiesInput</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.profileArnsInput">ProfileArnsInput</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.reviewOwnerInput">ReviewOwnerInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.tagsInput">TagsInput</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags">WellarchitectedWorkloadTags</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.workloadNameInput">WorkloadNameInput</a></code> | <code>string</code> | *No description.* |
@@ -645,6 +696,8 @@ Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.11
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.lenses">Lenses</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.nonAwsRegions">NonAwsRegions</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.notes">Notes</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.pillarPriorities">PillarPriorities</a></code> | <code>string[]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.profileArns">ProfileArns</a></code> | <code>string[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.reviewOwner">ReviewOwner</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.workloadName">WorkloadName</a></code> | <code>string</code> | *No description.* |
 
@@ -962,6 +1015,26 @@ public string NotesInput { get; }
 
 ---
 
+##### `PillarPrioritiesInput`<sup>Optional</sup> <a name="PillarPrioritiesInput" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.pillarPrioritiesInput"></a>
+
+```csharp
+public string[] PillarPrioritiesInput { get; }
+```
+
+- *Type:* string[]
+
+---
+
+##### `ProfileArnsInput`<sup>Optional</sup> <a name="ProfileArnsInput" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.profileArnsInput"></a>
+
+```csharp
+public string[] ProfileArnsInput { get; }
+```
+
+- *Type:* string[]
+
+---
+
 ##### `ReviewOwnerInput`<sup>Optional</sup> <a name="ReviewOwnerInput" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.reviewOwnerInput"></a>
 
 ```csharp
@@ -1092,6 +1165,26 @@ public string Notes { get; }
 
 ---
 
+##### `PillarPriorities`<sup>Required</sup> <a name="PillarPriorities" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.pillarPriorities"></a>
+
+```csharp
+public string[] PillarPriorities { get; }
+```
+
+- *Type:* string[]
+
+---
+
+##### `ProfileArns`<sup>Required</sup> <a name="ProfileArns" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.profileArns"></a>
+
+```csharp
+public string[] ProfileArns { get; }
+```
+
+- *Type:* string[]
+
+---
+
 ##### `ReviewOwner`<sup>Required</sup> <a name="ReviewOwner" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkload.property.reviewOwner"></a>
 
 ```csharp
@@ -1159,6 +1252,8 @@ new WellarchitectedWorkloadConfig {
     string IndustryType = null,
     string[] NonAwsRegions = null,
     string Notes = null,
+    string[] PillarPriorities = null,
+    string[] ProfileArns = null,
     string ReviewOwner = null,
     IResolvable|WellarchitectedWorkloadTags[] Tags = null
 };
@@ -1187,6 +1282,8 @@ new WellarchitectedWorkloadConfig {
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.industryType">IndustryType</a></code> | <code>string</code> | The industry type for the workload. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.nonAwsRegions">NonAwsRegions</a></code> | <code>string[]</code> | The list of non-Amazon Web Services Regions associated with the workload. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.notes">Notes</a></code> | <code>string</code> | The notes associated with the workload. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.pillarPriorities">PillarPriorities</a></code> | <code>string[]</code> | The priorities of the pillars, which are used to order items in the improvement plan. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.profileArns">ProfileArns</a></code> | <code>string[]</code> | The list of profile ARNs associated with the workload. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.reviewOwner">ReviewOwner</a></code> | <code>string</code> | The review owner of the workload. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags">WellarchitectedWorkloadTags</a>[]</code> | The tags associated with the workload. |
 
@@ -1272,7 +1369,7 @@ public string Description { get; set; }
 
 The description for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#description WellarchitectedWorkload#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#description WellarchitectedWorkload#description}
 
 ---
 
@@ -1286,7 +1383,7 @@ public string Environment { get; set; }
 
 The environment for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#environment WellarchitectedWorkload#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#environment WellarchitectedWorkload#environment}
 
 ---
 
@@ -1300,7 +1397,7 @@ public string[] Lenses { get; set; }
 
 The list of lenses associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#lenses WellarchitectedWorkload#lenses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#lenses WellarchitectedWorkload#lenses}
 
 ---
 
@@ -1314,7 +1411,7 @@ public string WorkloadName { get; set; }
 
 The name of the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#workload_name WellarchitectedWorkload#workload_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_name WellarchitectedWorkload#workload_name}
 
 ---
 
@@ -1328,7 +1425,7 @@ public string[] AccountIds { get; set; }
 
 The list of Amazon Web Services account IDs associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#account_ids WellarchitectedWorkload#account_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#account_ids WellarchitectedWorkload#account_ids}
 
 ---
 
@@ -1342,7 +1439,7 @@ public string ArchitecturalDesign { get; set; }
 
 The URL of the architectural design for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#architectural_design WellarchitectedWorkload#architectural_design}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#architectural_design WellarchitectedWorkload#architectural_design}
 
 ---
 
@@ -1356,7 +1453,7 @@ public string[] AwsRegions { get; set; }
 
 The list of Amazon Web Services Regions associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#aws_regions WellarchitectedWorkload#aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#aws_regions WellarchitectedWorkload#aws_regions}
 
 ---
 
@@ -1370,7 +1467,7 @@ public WellarchitectedWorkloadDiscoveryConfig DiscoveryConfig { get; set; }
 
 Discovery configuration associated to the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#discovery_config WellarchitectedWorkload#discovery_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#discovery_config WellarchitectedWorkload#discovery_config}
 
 ---
 
@@ -1384,7 +1481,7 @@ public string Industry { get; set; }
 
 The industry for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#industry WellarchitectedWorkload#industry}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry WellarchitectedWorkload#industry}
 
 ---
 
@@ -1398,7 +1495,7 @@ public string IndustryType { get; set; }
 
 The industry type for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#industry_type WellarchitectedWorkload#industry_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry_type WellarchitectedWorkload#industry_type}
 
 ---
 
@@ -1412,7 +1509,7 @@ public string[] NonAwsRegions { get; set; }
 
 The list of non-Amazon Web Services Regions associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#non_aws_regions WellarchitectedWorkload#non_aws_regions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#non_aws_regions WellarchitectedWorkload#non_aws_regions}
 
 ---
 
@@ -1426,7 +1523,37 @@ public string Notes { get; set; }
 
 The notes associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#notes WellarchitectedWorkload#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#notes WellarchitectedWorkload#notes}
+
+---
+
+##### `PillarPriorities`<sup>Optional</sup> <a name="PillarPriorities" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.pillarPriorities"></a>
+
+```csharp
+public string[] PillarPriorities { get; set; }
+```
+
+- *Type:* string[]
+
+The priorities of the pillars, which are used to order items in the improvement plan.
+
+Each pillar is represented by its pillar ID.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#pillar_priorities WellarchitectedWorkload#pillar_priorities}
+
+---
+
+##### `ProfileArns`<sup>Optional</sup> <a name="ProfileArns" id="@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadConfig.property.profileArns"></a>
+
+```csharp
+public string[] ProfileArns { get; set; }
+```
+
+- *Type:* string[]
+
+The list of profile ARNs associated with the workload.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#profile_arns WellarchitectedWorkload#profile_arns}
 
 ---
 
@@ -1440,7 +1567,7 @@ public string ReviewOwner { get; set; }
 
 The review owner of the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#review_owner WellarchitectedWorkload#review_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#review_owner WellarchitectedWorkload#review_owner}
 
 ---
 
@@ -1454,7 +1581,7 @@ public IResolvable|WellarchitectedWorkloadTags[] Tags { get; set; }
 
 The tags associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#tags WellarchitectedWorkload#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#tags WellarchitectedWorkload#tags}
 
 ---
 
@@ -1490,7 +1617,7 @@ public string TrustedAdvisorIntegrationStatus { get; set; }
 
 Discovery integration status in respect to Trusted Advisor for the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#trusted_advisor_integration_status WellarchitectedWorkload#trusted_advisor_integration_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#trusted_advisor_integration_status WellarchitectedWorkload#trusted_advisor_integration_status}
 
 ---
 
@@ -1504,7 +1631,7 @@ public string[] WorkloadResourceDefinition { get; set; }
 
 The mode to use for identifying resources associated with the workload.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#workload_resource_definition WellarchitectedWorkload#workload_resource_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_resource_definition WellarchitectedWorkload#workload_resource_definition}
 
 ---
 
@@ -1525,8 +1652,8 @@ new WellarchitectedWorkloadTags {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}. |
-| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.key">Key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedWorkload.WellarchitectedWorkloadTags.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}. |
 
 ---
 
@@ -1538,7 +1665,7 @@ public string Key { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}.
 
 ---
 
@@ -1550,7 +1677,7 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### CloudwatchMetricDataQueryDefinition <a name="CloudwatchMetricDataQueryDefinition" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition awscc_cloudwatch_metric_data_query_definition}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition awscc_cloudwatch_metric_data_query_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -169,6 +171,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.addMoveTarget"></a>
 
@@ -315,6 +331,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.cloudwatchMetricDataQueryDefinition.CloudwatchMetricDataQueryDefinition.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -509,7 +544,7 @@ The construct id used in the generated config for the CloudwatchMetricDataQueryD
 
 The id of the existing CloudwatchMetricDataQueryDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -955,7 +990,7 @@ public readonly expression: string;
 
 The metric query. It is stored as-is and is not validated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#expression CloudwatchMetricDataQueryDefinition#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#expression CloudwatchMetricDataQueryDefinition#expression}
 
 ---
 
@@ -971,7 +1006,7 @@ The name of the metric data query definition.
 
 Use '/' to organize definitions into folders. Must be unique in the account and Region. Changing it renames the definition in place.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#path CloudwatchMetricDataQueryDefinition#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#path CloudwatchMetricDataQueryDefinition#path}
 
 ---
 
@@ -985,7 +1020,7 @@ public readonly type: string;
 
 The query language of Expression.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#type CloudwatchMetricDataQueryDefinition#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#type CloudwatchMetricDataQueryDefinition#type}
 
 ---
 
@@ -999,7 +1034,7 @@ public readonly tags: IResolvable | CloudwatchMetricDataQueryDefinitionTags[];
 
 An array of key-value pairs to apply to the metric data query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#tags CloudwatchMetricDataQueryDefinition#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#tags CloudwatchMetricDataQueryDefinition#tags}
 
 ---
 
@@ -1032,7 +1067,7 @@ public readonly key: string;
 
 The key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#key CloudwatchMetricDataQueryDefinition#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#key CloudwatchMetricDataQueryDefinition#key}
 
 ---
 
@@ -1046,7 +1081,7 @@ public readonly value: string;
 
 The value of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cloudwatch_metric_data_query_definition#value CloudwatchMetricDataQueryDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cloudwatch_metric_data_query_definition#value CloudwatchMetricDataQueryDefinition#value}
 
 ---
 

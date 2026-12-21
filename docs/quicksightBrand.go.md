@@ -4,7 +4,7 @@
 
 ### QuicksightBrand <a name="QuicksightBrand" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand awscc_quicksight_brand}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand awscc_quicksight_brand}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -171,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.addMoveTarget"></a>
 
@@ -317,6 +333,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.quicksightBrand.QuicksightBrand.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -529,7 +564,7 @@ The construct id used in the generated config for the QuicksightBrand to import.
 
 The id of the existing QuicksightBrand that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +947,7 @@ ApplicationTheme QuicksightBrandBrandDefinitionApplicationTheme
 
 The application theme.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#application_theme QuicksightBrand#application_theme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#application_theme QuicksightBrand#application_theme}
 
 ---
 
@@ -926,7 +961,7 @@ BrandName *string
 
 The name of the brand.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#brand_name QuicksightBrand#brand_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#brand_name QuicksightBrand#brand_name}
 
 ---
 
@@ -940,7 +975,7 @@ Description *string
 
 The description of the brand.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#description QuicksightBrand#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#description QuicksightBrand#description}
 
 ---
 
@@ -976,7 +1011,7 @@ BrandColorPalette QuicksightBrandBrandDefinitionApplicationThemeBrandColorPalett
 
 The color palette.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#brand_color_palette QuicksightBrand#brand_color_palette}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#brand_color_palette QuicksightBrand#brand_color_palette}
 
 ---
 
@@ -990,7 +1025,7 @@ BrandElementStyle QuicksightBrandBrandDefinitionApplicationThemeBrandElementStyl
 
 The element style.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#brand_element_style QuicksightBrand#brand_element_style}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#brand_element_style QuicksightBrand#brand_element_style}
 
 ---
 
@@ -1040,7 +1075,7 @@ Accent QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteAccent
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#accent QuicksightBrand#accent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#accent QuicksightBrand#accent}
 
 ---
 
@@ -1054,7 +1089,7 @@ Danger QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDanger
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#danger QuicksightBrand#danger}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#danger QuicksightBrand#danger}
 
 ---
 
@@ -1068,7 +1103,7 @@ Dimension QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteDimensi
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#dimension QuicksightBrand#dimension}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#dimension QuicksightBrand#dimension}
 
 ---
 
@@ -1082,7 +1117,7 @@ Info QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteInfo
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#info QuicksightBrand#info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#info QuicksightBrand#info}
 
 ---
 
@@ -1096,7 +1131,7 @@ Measure QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteMeasure
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#measure QuicksightBrand#measure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#measure QuicksightBrand#measure}
 
 ---
 
@@ -1110,7 +1145,7 @@ Primary QuicksightBrandBrandDefinitionApplicationThemeBrandColorPalettePrimary
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#primary QuicksightBrand#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#primary QuicksightBrand#primary}
 
 ---
 
@@ -1124,7 +1159,7 @@ Secondary QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSeconda
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#secondary QuicksightBrand#secondary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#secondary QuicksightBrand#secondary}
 
 ---
 
@@ -1138,7 +1173,7 @@ Success QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteSuccess
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#success QuicksightBrand#success}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#success QuicksightBrand#success}
 
 ---
 
@@ -1152,7 +1187,7 @@ Warning QuicksightBrandBrandDefinitionApplicationThemeBrandColorPaletteWarning
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#warning QuicksightBrand#warning}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#warning QuicksightBrand#warning}
 
 ---
 
@@ -1188,7 +1223,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1202,7 +1237,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1238,7 +1273,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1252,7 +1287,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1288,7 +1323,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1302,7 +1337,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1338,7 +1373,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1352,7 +1387,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1388,7 +1423,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1402,7 +1437,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1438,7 +1473,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1452,7 +1487,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1488,7 +1523,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1502,7 +1537,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1538,7 +1573,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1552,7 +1587,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1588,7 +1623,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1602,7 +1637,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1636,7 +1671,7 @@ NavbarStyle QuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavba
 
 The navigation bar style.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#navbar_style QuicksightBrand#navbar_style}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#navbar_style QuicksightBrand#navbar_style}
 
 ---
 
@@ -1672,7 +1707,7 @@ ContextualNavbar QuicksightBrandBrandDefinitionApplicationThemeBrandElementStyle
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#contextual_navbar QuicksightBrand#contextual_navbar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#contextual_navbar QuicksightBrand#contextual_navbar}
 
 ---
 
@@ -1686,7 +1721,7 @@ GlobalNavbar QuicksightBrandBrandDefinitionApplicationThemeBrandElementStyleNavb
 
 The palette colors.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#global_navbar QuicksightBrand#global_navbar}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#global_navbar QuicksightBrand#global_navbar}
 
 ---
 
@@ -1722,7 +1757,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1736,7 +1771,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1772,7 +1807,7 @@ Background *string
 
 The background color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#background QuicksightBrand#background}
 
 ---
 
@@ -1786,7 +1821,7 @@ Foreground *string
 
 The foreground color.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#foreground QuicksightBrand#foreground}
 
 ---
 
@@ -1823,7 +1858,7 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/quicksightbrand"
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandConfig.property.brandId">BrandId</a></code> | <code>*string</code> | The ID of the QuickSight brand. |
-| <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandConfig.property.brandDefinition">BrandDefinition</a></code> | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandBrandDefinition">QuicksightBrandBrandDefinition</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#brand_definition QuicksightBrand#brand_definition}. |
+| <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandConfig.property.brandDefinition">BrandDefinition</a></code> | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandBrandDefinition">QuicksightBrandBrandDefinition</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#brand_definition QuicksightBrand#brand_definition}. |
 | <code><a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandConfig.property.tags">Tags</a></code> | <code>interface{}</code> | The tags for the brand. |
 
 ---
@@ -1908,7 +1943,7 @@ BrandId *string
 
 The ID of the QuickSight brand.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#brand_id QuicksightBrand#brand_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#brand_id QuicksightBrand#brand_id}
 
 ---
 
@@ -1920,7 +1955,7 @@ BrandDefinition QuicksightBrandBrandDefinition
 
 - *Type:* <a href="#@cdktn/provider-awscc.quicksightBrand.QuicksightBrandBrandDefinition">QuicksightBrandBrandDefinition</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#brand_definition QuicksightBrand#brand_definition}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#brand_definition QuicksightBrand#brand_definition}.
 
 ---
 
@@ -1934,7 +1969,7 @@ Tags interface{}
 
 The tags for the brand.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#tags QuicksightBrand#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#tags QuicksightBrand#tags}
 
 ---
 
@@ -1970,7 +2005,7 @@ Key *string
 
 Tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#key QuicksightBrand#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#key QuicksightBrand#key}
 
 ---
 
@@ -1984,7 +2019,7 @@ Value *string
 
 Tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_brand#value QuicksightBrand#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_brand#value QuicksightBrand#value}
 
 ---
 

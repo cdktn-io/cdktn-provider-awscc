@@ -4,7 +4,7 @@
 
 ### RtbfabricRequesterGateway <a name="RtbfabricRequesterGateway" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway awscc_rtbfabric_requester_gateway}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway awscc_rtbfabric_requester_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -170,6 +172,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.addMoveTarget"></a>
 
@@ -316,6 +332,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGateway.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -516,7 +551,7 @@ The construct id used in the generated config for the RtbfabricRequesterGateway 
 
 The id of the existing RtbfabricRequesterGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -956,8 +991,8 @@ new RtbfabricRequesterGatewayConfig {
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.securityGroupIds">SecurityGroupIds</a></code> | <code>string[]</code> | The ID of one or more security groups in order to create a requester gateway. |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.subnetIds">SubnetIds</a></code> | <code>string[]</code> | The ID of one or more subnets in order to create a requester gateway. |
-| <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.vpcId">VpcId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#vpc_id RtbfabricRequesterGateway#vpc_id}. |
-| <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#description RtbfabricRequesterGateway#description}. |
+| <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.vpcId">VpcId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#vpc_id RtbfabricRequesterGateway#vpc_id}. |
+| <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#description RtbfabricRequesterGateway#description}. |
 | <code><a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.rtbfabricRequesterGateway.RtbfabricRequesterGatewayTags">RtbfabricRequesterGatewayTags</a>[]</code> | Tags to assign to the Requester Gateway. |
 
 ---
@@ -1042,7 +1077,7 @@ public string[] SecurityGroupIds { get; set; }
 
 The ID of one or more security groups in order to create a requester gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#security_group_ids RtbfabricRequesterGateway#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#security_group_ids RtbfabricRequesterGateway#security_group_ids}
 
 ---
 
@@ -1056,7 +1091,7 @@ public string[] SubnetIds { get; set; }
 
 The ID of one or more subnets in order to create a requester gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#subnet_ids RtbfabricRequesterGateway#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#subnet_ids RtbfabricRequesterGateway#subnet_ids}
 
 ---
 
@@ -1068,7 +1103,7 @@ public string VpcId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#vpc_id RtbfabricRequesterGateway#vpc_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#vpc_id RtbfabricRequesterGateway#vpc_id}.
 
 ---
 
@@ -1080,7 +1115,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#description RtbfabricRequesterGateway#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#description RtbfabricRequesterGateway#description}.
 
 ---
 
@@ -1094,7 +1129,7 @@ public IResolvable|RtbfabricRequesterGatewayTags[] Tags { get; set; }
 
 Tags to assign to the Requester Gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#tags RtbfabricRequesterGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#tags RtbfabricRequesterGateway#tags}
 
 ---
 
@@ -1132,7 +1167,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#key RtbfabricRequesterGateway#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#key RtbfabricRequesterGateway#key}
 
 ---
 
@@ -1148,7 +1183,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/rtbfabric_requester_gateway#value RtbfabricRequesterGateway#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/rtbfabric_requester_gateway#value RtbfabricRequesterGateway#value}
 
 ---
 

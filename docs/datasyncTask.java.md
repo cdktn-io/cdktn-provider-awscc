@@ -4,7 +4,7 @@
 
 ### DatasyncTask <a name="DatasyncTask" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task awscc_datasync_task}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task awscc_datasync_task}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer"></a>
 
@@ -48,8 +48,8 @@ DatasyncTask.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.destinationLocationArn">destinationLocationArn</a></code> | <code>java.lang.String</code> | The ARN of an AWS storage resource's location. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.sourceLocationArn">sourceLocationArn</a></code> | <code>java.lang.String</code> | The ARN of the source location for the task. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.cloudwatchLogGroupArn">cloudwatchLogGroupArn</a></code> | <code>java.lang.String</code> | The ARN of the Amazon CloudWatch log group that is used to monitor and log events in the task. |
-| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.excludes">excludes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskExcludes">DatasyncTaskExcludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}. |
-| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.includes">includes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskIncludes">DatasyncTaskIncludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#includes DatasyncTask#includes}. |
+| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.excludes">excludes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskExcludes">DatasyncTaskExcludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}. |
+| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.includes">includes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskIncludes">DatasyncTaskIncludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#includes DatasyncTask#includes}. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.manifestConfig">manifestConfig</a></code> | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskManifestConfig">DatasyncTaskManifestConfig</a></code> | Configures a manifest, which is a list of files or objects that you want DataSync to transfer. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | The name of a task. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.Initializer.parameter.options">options</a></code> | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskOptions">DatasyncTaskOptions</a></code> | Represents the options that are available to control the behavior of a StartTaskExecution operation. |
@@ -126,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The ARN of an AWS storage resource's location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#destination_location_arn DatasyncTask#destination_location_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#destination_location_arn DatasyncTask#destination_location_arn}
 
 ---
 
@@ -136,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the source location for the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#source_location_arn DatasyncTask#source_location_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#source_location_arn DatasyncTask#source_location_arn}
 
 ---
 
@@ -146,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the Amazon CloudWatch log group that is used to monitor and log events in the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#cloudwatch_log_group_arn DatasyncTask#cloudwatch_log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#cloudwatch_log_group_arn DatasyncTask#cloudwatch_log_group_arn}
 
 ---
 
@@ -154,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskExcludes">DatasyncTaskExcludes</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}.
 
 ---
 
@@ -162,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskIncludes">DatasyncTaskIncludes</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#includes DatasyncTask#includes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#includes DatasyncTask#includes}.
 
 ---
 
@@ -172,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configures a manifest, which is a list of files or objects that you want DataSync to transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#manifest_config DatasyncTask#manifest_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#manifest_config DatasyncTask#manifest_config}
 
 ---
 
@@ -184,7 +184,7 @@ The name of a task.
 
 This value is a text reference that is used to identify the task in the console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#name DatasyncTask#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#name DatasyncTask#name}
 
 ---
 
@@ -194,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Represents the options that are available to control the behavior of a StartTaskExecution operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#options DatasyncTask#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#options DatasyncTask#options}
 
 ---
 
@@ -204,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the schedule you want your task to use for repeated executions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#schedule DatasyncTask#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#schedule DatasyncTask#schedule}
 
 ---
 
@@ -214,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#tags DatasyncTask#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#tags DatasyncTask#tags}
 
 ---
 
@@ -224,7 +224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies the task mode for the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#task_mode DatasyncTask#task_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#task_mode DatasyncTask#task_mode}
 
 ---
 
@@ -234,7 +234,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies how you want to configure a task report, which provides detailed information about for your Datasync transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#task_report_config DatasyncTask#task_report_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#task_report_config DatasyncTask#task_report_config}
 
 ---
 
@@ -250,6 +250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -262,6 +263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTask.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -376,6 +378,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.addMoveTarget"></a>
 
@@ -523,6 +539,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.datasyncTask.DatasyncTask.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -844,7 +879,7 @@ The construct id used in the generated config for the DatasyncTask to import.
 
 The id of the existing DatasyncTask that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1402,8 +1437,8 @@ DatasyncTaskConfig.builder()
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.destinationLocationArn">destinationLocationArn</a></code> | <code>java.lang.String</code> | The ARN of an AWS storage resource's location. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.sourceLocationArn">sourceLocationArn</a></code> | <code>java.lang.String</code> | The ARN of the source location for the task. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.cloudwatchLogGroupArn">cloudwatchLogGroupArn</a></code> | <code>java.lang.String</code> | The ARN of the Amazon CloudWatch log group that is used to monitor and log events in the task. |
-| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.excludes">excludes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskExcludes">DatasyncTaskExcludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}. |
-| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.includes">includes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskIncludes">DatasyncTaskIncludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#includes DatasyncTask#includes}. |
+| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.excludes">excludes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskExcludes">DatasyncTaskExcludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}. |
+| <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.includes">includes</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskIncludes">DatasyncTaskIncludes</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#includes DatasyncTask#includes}. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.manifestConfig">manifestConfig</a></code> | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskManifestConfig">DatasyncTaskManifestConfig</a></code> | Configures a manifest, which is a list of files or objects that you want DataSync to transfer. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.name">name</a></code> | <code>java.lang.String</code> | The name of a task. |
 | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskConfig.property.options">options</a></code> | <code><a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskOptions">DatasyncTaskOptions</a></code> | Represents the options that are available to control the behavior of a StartTaskExecution operation. |
@@ -1494,7 +1529,7 @@ public java.lang.String getDestinationLocationArn();
 
 The ARN of an AWS storage resource's location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#destination_location_arn DatasyncTask#destination_location_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#destination_location_arn DatasyncTask#destination_location_arn}
 
 ---
 
@@ -1508,7 +1543,7 @@ public java.lang.String getSourceLocationArn();
 
 The ARN of the source location for the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#source_location_arn DatasyncTask#source_location_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#source_location_arn DatasyncTask#source_location_arn}
 
 ---
 
@@ -1522,7 +1557,7 @@ public java.lang.String getCloudwatchLogGroupArn();
 
 The ARN of the Amazon CloudWatch log group that is used to monitor and log events in the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#cloudwatch_log_group_arn DatasyncTask#cloudwatch_log_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#cloudwatch_log_group_arn DatasyncTask#cloudwatch_log_group_arn}
 
 ---
 
@@ -1534,7 +1569,7 @@ public IResolvable|java.util.List<DatasyncTaskExcludes> getExcludes();
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskExcludes">DatasyncTaskExcludes</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#excludes DatasyncTask#excludes}.
 
 ---
 
@@ -1546,7 +1581,7 @@ public IResolvable|java.util.List<DatasyncTaskIncludes> getIncludes();
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-awscc.datasyncTask.DatasyncTaskIncludes">DatasyncTaskIncludes</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#includes DatasyncTask#includes}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#includes DatasyncTask#includes}.
 
 ---
 
@@ -1560,7 +1595,7 @@ public DatasyncTaskManifestConfig getManifestConfig();
 
 Configures a manifest, which is a list of files or objects that you want DataSync to transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#manifest_config DatasyncTask#manifest_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#manifest_config DatasyncTask#manifest_config}
 
 ---
 
@@ -1576,7 +1611,7 @@ The name of a task.
 
 This value is a text reference that is used to identify the task in the console.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#name DatasyncTask#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#name DatasyncTask#name}
 
 ---
 
@@ -1590,7 +1625,7 @@ public DatasyncTaskOptions getOptions();
 
 Represents the options that are available to control the behavior of a StartTaskExecution operation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#options DatasyncTask#options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#options DatasyncTask#options}
 
 ---
 
@@ -1604,7 +1639,7 @@ public DatasyncTaskSchedule getSchedule();
 
 Specifies the schedule you want your task to use for repeated executions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#schedule DatasyncTask#schedule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#schedule DatasyncTask#schedule}
 
 ---
 
@@ -1618,7 +1653,7 @@ public IResolvable|java.util.List<DatasyncTaskTags> getTags();
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#tags DatasyncTask#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#tags DatasyncTask#tags}
 
 ---
 
@@ -1632,7 +1667,7 @@ public java.lang.String getTaskMode();
 
 Specifies the task mode for the task.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#task_mode DatasyncTask#task_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#task_mode DatasyncTask#task_mode}
 
 ---
 
@@ -1646,7 +1681,7 @@ public DatasyncTaskTaskReportConfig getTaskReportConfig();
 
 Specifies how you want to configure a task report, which provides detailed information about for your Datasync transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#task_report_config DatasyncTask#task_report_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#task_report_config DatasyncTask#task_report_config}
 
 ---
 
@@ -1682,7 +1717,7 @@ public java.lang.String getFilterType();
 
 The type of filter rule to apply. AWS DataSync only supports the SIMPLE_PATTERN rule type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#filter_type DatasyncTask#filter_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#filter_type DatasyncTask#filter_type}
 
 ---
 
@@ -1696,7 +1731,7 @@ public java.lang.String getValue();
 
 A single filter string that consists of the patterns to include or exclude. The patterns are delimited by "|".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#value DatasyncTask#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#value DatasyncTask#value}
 
 ---
 
@@ -1732,7 +1767,7 @@ public java.lang.String getFilterType();
 
 The type of filter rule to apply. AWS DataSync only supports the SIMPLE_PATTERN rule type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#filter_type DatasyncTask#filter_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#filter_type DatasyncTask#filter_type}
 
 ---
 
@@ -1746,7 +1781,7 @@ public java.lang.String getValue();
 
 A single filter string that consists of the patterns to include or exclude. The patterns are delimited by "|".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#value DatasyncTask#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#value DatasyncTask#value}
 
 ---
 
@@ -1784,7 +1819,7 @@ public java.lang.String getAction();
 
 Specifies what DataSync uses the manifest for.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#action DatasyncTask#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#action DatasyncTask#action}
 
 ---
 
@@ -1798,7 +1833,7 @@ public java.lang.String getFormat();
 
 Specifies the file format of your manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#format DatasyncTask#format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#format DatasyncTask#format}
 
 ---
 
@@ -1812,7 +1847,7 @@ public DatasyncTaskManifestConfigSource getSource();
 
 Specifies the manifest that you want DataSync to use and where it's hosted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#source DatasyncTask#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#source DatasyncTask#source}
 
 ---
 
@@ -1846,7 +1881,7 @@ public DatasyncTaskManifestConfigSourceS3 getS3();
 
 Specifies the S3 bucket where you're hosting the manifest that you want AWS DataSync to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#s3 DatasyncTask#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#s3 DatasyncTask#s3}
 
 ---
 
@@ -1886,7 +1921,7 @@ public java.lang.String getBucketAccessRoleArn();
 
 Specifies the AWS Identity and Access Management (IAM) role that allows DataSync to access your manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#bucket_access_role_arn DatasyncTask#bucket_access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#bucket_access_role_arn DatasyncTask#bucket_access_role_arn}
 
 ---
 
@@ -1900,7 +1935,7 @@ public java.lang.String getManifestObjectPath();
 
 Specifies the Amazon S3 object key of your manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#manifest_object_path DatasyncTask#manifest_object_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#manifest_object_path DatasyncTask#manifest_object_path}
 
 ---
 
@@ -1914,7 +1949,7 @@ public java.lang.String getManifestObjectVersionId();
 
 Specifies the object version ID of the manifest that you want DataSync to use.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#manifest_object_version_id DatasyncTask#manifest_object_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#manifest_object_version_id DatasyncTask#manifest_object_version_id}
 
 ---
 
@@ -1928,7 +1963,7 @@ public java.lang.String getS3BucketArn();
 
 Specifies the Amazon Resource Name (ARN) of the S3 bucket where you're hosting your manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#s3_bucket_arn DatasyncTask#s3_bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#s3_bucket_arn DatasyncTask#s3_bucket_arn}
 
 ---
 
@@ -1992,7 +2027,7 @@ public java.lang.String getAtime();
 
 A file metadata value that shows the last time a file was accessed (that is, when the file was read or written to).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#atime DatasyncTask#atime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#atime DatasyncTask#atime}
 
 ---
 
@@ -2006,7 +2041,7 @@ public java.lang.Number getBytesPerSecond();
 
 A value that limits the bandwidth used by AWS DataSync.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#bytes_per_second DatasyncTask#bytes_per_second}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#bytes_per_second DatasyncTask#bytes_per_second}
 
 ---
 
@@ -2020,7 +2055,7 @@ public java.lang.String getGid();
 
 The group ID (GID) of the file's owners.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#gid DatasyncTask#gid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#gid DatasyncTask#gid}
 
 ---
 
@@ -2034,7 +2069,7 @@ public java.lang.String getLogLevel();
 
 A value that determines the types of logs that DataSync publishes to a log stream in the Amazon CloudWatch log group that you provide.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#log_level DatasyncTask#log_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#log_level DatasyncTask#log_level}
 
 ---
 
@@ -2048,7 +2083,7 @@ public java.lang.String getMtime();
 
 A value that indicates the last time that a file was modified (that is, a file was written to) before the PREPARING phase.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#mtime DatasyncTask#mtime}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#mtime DatasyncTask#mtime}
 
 ---
 
@@ -2064,7 +2099,7 @@ A value that determines whether source object metadata should be copied to the d
 
 PRESERVE copies metadata; NONE copies only file-mtime.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#object_metadata DatasyncTask#object_metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#object_metadata DatasyncTask#object_metadata}
 
 ---
 
@@ -2078,7 +2113,7 @@ public java.lang.String getObjectTags();
 
 A value that determines whether object tags should be read from the source object store and written to the destination object store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#object_tags DatasyncTask#object_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#object_tags DatasyncTask#object_tags}
 
 ---
 
@@ -2092,7 +2127,7 @@ public java.lang.String getOverwriteMode();
 
 A value that determines whether files at the destination should be overwritten or preserved when copying files.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#overwrite_mode DatasyncTask#overwrite_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#overwrite_mode DatasyncTask#overwrite_mode}
 
 ---
 
@@ -2106,7 +2141,7 @@ public java.lang.String getPosixPermissions();
 
 A value that determines which users or groups can access a file for a specific purpose such as reading, writing, or execution of the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#posix_permissions DatasyncTask#posix_permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#posix_permissions DatasyncTask#posix_permissions}
 
 ---
 
@@ -2120,7 +2155,7 @@ public java.lang.String getPreserveDeletedFiles();
 
 A value that specifies whether files in the destination that don't exist in the source file system should be preserved.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#preserve_deleted_files DatasyncTask#preserve_deleted_files}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#preserve_deleted_files DatasyncTask#preserve_deleted_files}
 
 ---
 
@@ -2134,7 +2169,7 @@ public java.lang.String getPreserveDevices();
 
 A value that determines whether AWS DataSync should preserve the metadata of block and character devices in the source file system, and recreate the files with that device name and metadata on the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#preserve_devices DatasyncTask#preserve_devices}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#preserve_devices DatasyncTask#preserve_devices}
 
 ---
 
@@ -2148,7 +2183,7 @@ public java.lang.String getSecurityDescriptorCopyFlags();
 
 A value that determines which components of the SMB security descriptor are copied during transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#security_descriptor_copy_flags DatasyncTask#security_descriptor_copy_flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#security_descriptor_copy_flags DatasyncTask#security_descriptor_copy_flags}
 
 ---
 
@@ -2162,7 +2197,7 @@ public java.lang.String getTaskQueueing();
 
 A value that determines whether tasks should be queued before executing the tasks.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#task_queueing DatasyncTask#task_queueing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#task_queueing DatasyncTask#task_queueing}
 
 ---
 
@@ -2176,7 +2211,7 @@ public java.lang.String getTransferMode();
 
 A value that determines whether DataSync transfers only the data and metadata that differ between the source and the destination location, or whether DataSync transfers all the content from the source, without comparing to the destination location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#transfer_mode DatasyncTask#transfer_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#transfer_mode DatasyncTask#transfer_mode}
 
 ---
 
@@ -2190,7 +2225,7 @@ public java.lang.String getUid();
 
 The user ID (UID) of the file's owner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#uid DatasyncTask#uid}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#uid DatasyncTask#uid}
 
 ---
 
@@ -2204,7 +2239,7 @@ public java.lang.String getVerifyMode();
 
 A value that determines whether a data integrity verification should be performed at the end of a task execution after all data and metadata have been transferred.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#verify_mode DatasyncTask#verify_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#verify_mode DatasyncTask#verify_mode}
 
 ---
 
@@ -2240,7 +2275,7 @@ public java.lang.String getScheduleExpression();
 
 A cron expression that specifies when AWS DataSync initiates a scheduled transfer from a source to a destination location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#schedule_expression DatasyncTask#schedule_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#schedule_expression DatasyncTask#schedule_expression}
 
 ---
 
@@ -2254,7 +2289,7 @@ public java.lang.String getStatus();
 
 Specifies status of a schedule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#status DatasyncTask#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#status DatasyncTask#status}
 
 ---
 
@@ -2290,7 +2325,7 @@ public java.lang.String getKey();
 
 The key for an AWS resource tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#key DatasyncTask#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#key DatasyncTask#key}
 
 ---
 
@@ -2304,7 +2339,7 @@ public java.lang.String getValue();
 
 The value for an AWS resource tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#value DatasyncTask#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#value DatasyncTask#value}
 
 ---
 
@@ -2346,7 +2381,7 @@ public DatasyncTaskTaskReportConfigDestination getDestination();
 
 Specifies where DataSync uploads your task report.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#destination DatasyncTask#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#destination DatasyncTask#destination}
 
 ---
 
@@ -2360,7 +2395,7 @@ public java.lang.String getObjectVersionIds();
 
 Specifies whether your task report includes the new version of each object transferred into an S3 bucket, this only applies if you enable versioning on your bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#object_version_ids DatasyncTask#object_version_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#object_version_ids DatasyncTask#object_version_ids}
 
 ---
 
@@ -2374,7 +2409,7 @@ public java.lang.String getOutputType();
 
 Specifies the type of task report that you want.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#output_type DatasyncTask#output_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#output_type DatasyncTask#output_type}
 
 ---
 
@@ -2390,7 +2425,7 @@ Customizes the reporting level for aspects of your task report.
 
 For example, your report might generally only include errors, but you could specify that you want a list of successes and errors just for the files that Datasync attempted to delete in your destination location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#overrides DatasyncTask#overrides}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#overrides DatasyncTask#overrides}
 
 ---
 
@@ -2404,7 +2439,7 @@ public java.lang.String getReportLevel();
 
 Specifies whether you want your task report to include only what went wrong with your transfer or a list of what succeeded and didn't.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
 
 ---
 
@@ -2438,7 +2473,7 @@ public DatasyncTaskTaskReportConfigDestinationS3 getS3();
 
 Specifies the Amazon S3 bucket where DataSync uploads your task report.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#s3 DatasyncTask#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#s3 DatasyncTask#s3}
 
 ---
 
@@ -2476,7 +2511,7 @@ public java.lang.String getBucketAccessRoleArn();
 
 Specifies the Amazon Resource Name (ARN) of the IAM policy that allows Datasync to upload a task report to your S3 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#bucket_access_role_arn DatasyncTask#bucket_access_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#bucket_access_role_arn DatasyncTask#bucket_access_role_arn}
 
 ---
 
@@ -2490,7 +2525,7 @@ public java.lang.String getS3BucketArn();
 
 Specifies the ARN of the S3 bucket where Datasync uploads your report.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#s3_bucket_arn DatasyncTask#s3_bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#s3_bucket_arn DatasyncTask#s3_bucket_arn}
 
 ---
 
@@ -2504,7 +2539,7 @@ public java.lang.String getSubdirectory();
 
 Specifies a bucket prefix for your report.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#subdirectory DatasyncTask#subdirectory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#subdirectory DatasyncTask#subdirectory}
 
 ---
 
@@ -2546,7 +2581,7 @@ Specifies the level of reporting for the files, objects, and directories that Da
 
 This only applies if you configure your task to delete data in the destination that isn't in the source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#deleted DatasyncTask#deleted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#deleted DatasyncTask#deleted}
 
 ---
 
@@ -2560,7 +2595,7 @@ public DatasyncTaskTaskReportConfigOverridesSkipped getSkipped();
 
 Specifies the level of reporting for the files, objects, and directories that Datasync attempted to skip during your transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#skipped DatasyncTask#skipped}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#skipped DatasyncTask#skipped}
 
 ---
 
@@ -2574,7 +2609,7 @@ public DatasyncTaskTaskReportConfigOverridesTransferred getTransferred();
 
 Specifies the level of reporting for the files, objects, and directories that Datasync attempted to transfer.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#transferred DatasyncTask#transferred}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#transferred DatasyncTask#transferred}
 
 ---
 
@@ -2590,7 +2625,7 @@ Specifies the level of reporting for the files, objects, and directories that Da
 
 This only applies if you configure your task to verify data during and after the transfer (which Datasync does by default)
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#verified DatasyncTask#verified}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#verified DatasyncTask#verified}
 
 ---
 
@@ -2624,7 +2659,7 @@ public java.lang.String getReportLevel();
 
 Specifies whether you want your task report to include only what went wrong with your transfer or a list of what succeeded and didn't.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
 
 ---
 
@@ -2658,7 +2693,7 @@ public java.lang.String getReportLevel();
 
 Specifies whether you want your task report to include only what went wrong with your transfer or a list of what succeeded and didn't.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
 
 ---
 
@@ -2692,7 +2727,7 @@ public java.lang.String getReportLevel();
 
 Specifies whether you want your task report to include only what went wrong with your transfer or a list of what succeeded and didn't.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
 
 ---
 
@@ -2726,7 +2761,7 @@ public java.lang.String getReportLevel();
 
 Specifies whether you want your task report to include only what went wrong with your transfer or a list of what succeeded and didn't.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/datasync_task#report_level DatasyncTask#report_level}
 
 ---
 

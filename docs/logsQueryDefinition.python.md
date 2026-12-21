@@ -4,7 +4,7 @@
 
 ### LogsQueryDefinition <a name="LogsQueryDefinition" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition awscc_logs_query_definition}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition awscc_logs_query_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.Initializer"></a>
 
@@ -114,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 A name for the saved query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#name LogsQueryDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#name LogsQueryDefinition#name}
 
 ---
 
@@ -124,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The query string to use for this definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#query_string LogsQueryDefinition#query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#query_string LogsQueryDefinition#query_string}
 
 ---
 
@@ -134,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Optionally define specific log groups as part of your query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#log_group_names LogsQueryDefinition#log_group_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#log_group_names LogsQueryDefinition#log_group_names}
 
 ---
 
@@ -146,7 +146,7 @@ Use this parameter to include specific query parameters as part of your query de
 
 Query parameters are supported only for Logs Insights QL queries. Query parameters allow you to use placeholder variables in your query string that are substituted with values at execution time. Use the {{parameterName}} syntax in your query string to reference a parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#parameters LogsQueryDefinition#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#parameters LogsQueryDefinition#parameters}
 
 ---
 
@@ -156,7 +156,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Query language of the query string. Possible values are CWLI, SQL, PPL, with CWLI being the default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#query_language LogsQueryDefinition#query_language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#query_language LogsQueryDefinition#query_language}
 
 ---
 
@@ -172,6 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -184,6 +185,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -292,6 +294,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.addMoveTarget"></a>
 
@@ -461,6 +479,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.logsQueryDefinition.LogsQueryDefinition.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -689,7 +728,7 @@ The construct id used in the generated config for the LogsQueryDefinition to imp
 
 The id of the existing LogsQueryDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1138,7 +1177,7 @@ name: str
 
 A name for the saved query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#name LogsQueryDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#name LogsQueryDefinition#name}
 
 ---
 
@@ -1152,7 +1191,7 @@ query_string: str
 
 The query string to use for this definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#query_string LogsQueryDefinition#query_string}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#query_string LogsQueryDefinition#query_string}
 
 ---
 
@@ -1166,7 +1205,7 @@ log_group_names: typing.List[str]
 
 Optionally define specific log groups as part of your query definition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#log_group_names LogsQueryDefinition#log_group_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#log_group_names LogsQueryDefinition#log_group_names}
 
 ---
 
@@ -1182,7 +1221,7 @@ Use this parameter to include specific query parameters as part of your query de
 
 Query parameters are supported only for Logs Insights QL queries. Query parameters allow you to use placeholder variables in your query string that are substituted with values at execution time. Use the {{parameterName}} syntax in your query string to reference a parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#parameters LogsQueryDefinition#parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#parameters LogsQueryDefinition#parameters}
 
 ---
 
@@ -1196,7 +1235,7 @@ query_language: str
 
 Query language of the query string. Possible values are CWLI, SQL, PPL, with CWLI being the default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#query_language LogsQueryDefinition#query_language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#query_language LogsQueryDefinition#query_language}
 
 ---
 
@@ -1234,7 +1273,7 @@ default_value: str
 
 The default value to use for this query parameter if no value is supplied at execution time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#default_value LogsQueryDefinition#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#default_value LogsQueryDefinition#default_value}
 
 ---
 
@@ -1248,7 +1287,7 @@ description: str
 
 A description of the query parameter that explains its purpose or expected values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#description LogsQueryDefinition#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#description LogsQueryDefinition#description}
 
 ---
 
@@ -1264,7 +1303,7 @@ The name of the query parameter.
 
 A query parameter name must start with a letter or underscore, and contain only letters, digits, and underscores.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_query_definition#name LogsQueryDefinition#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_query_definition#name LogsQueryDefinition#name}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### TransferAgreement <a name="TransferAgreement" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement awscc_transfer_agreement}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement awscc_transfer_agreement}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.transferAgreement.TransferAgreement.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -176,6 +178,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.addMoveTarget"></a>
 
@@ -322,6 +338,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.transferAgreement.TransferAgreement.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -564,7 +599,7 @@ The construct id used in the generated config for the TransferAgreement to impor
 
 The id of the existing TransferAgreement that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1149,7 +1184,7 @@ public readonly accessRole: string;
 
 Specifies the access role for the agreement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#access_role TransferAgreement#access_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#access_role TransferAgreement#access_role}
 
 ---
 
@@ -1163,7 +1198,7 @@ public readonly localProfileId: string;
 
 A unique identifier for the local profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#local_profile_id TransferAgreement#local_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#local_profile_id TransferAgreement#local_profile_id}
 
 ---
 
@@ -1177,7 +1212,7 @@ public readonly partnerProfileId: string;
 
 A unique identifier for the partner profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#partner_profile_id TransferAgreement#partner_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#partner_profile_id TransferAgreement#partner_profile_id}
 
 ---
 
@@ -1191,7 +1226,7 @@ public readonly serverId: string;
 
 A unique identifier for the server.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#server_id TransferAgreement#server_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#server_id TransferAgreement#server_id}
 
 ---
 
@@ -1205,7 +1240,7 @@ public readonly baseDirectory: string;
 
 Specifies the base directory for the agreement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#base_directory TransferAgreement#base_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#base_directory TransferAgreement#base_directory}
 
 ---
 
@@ -1219,7 +1254,7 @@ public readonly customDirectories: TransferAgreementCustomDirectories;
 
 Specifies a separate directory for each type of file to store for an AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#custom_directories TransferAgreement#custom_directories}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#custom_directories TransferAgreement#custom_directories}
 
 ---
 
@@ -1233,7 +1268,7 @@ public readonly description: string;
 
 A textual description for the agreement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#description TransferAgreement#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#description TransferAgreement#description}
 
 ---
 
@@ -1247,7 +1282,7 @@ public readonly enforceMessageSigning: string;
 
 Specifies whether to enforce an AS2 message is signed for this agreement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#enforce_message_signing TransferAgreement#enforce_message_signing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#enforce_message_signing TransferAgreement#enforce_message_signing}
 
 ---
 
@@ -1261,7 +1296,7 @@ public readonly preserveFilename: string;
 
 Specifies whether to preserve the filename received for this agreement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#preserve_filename TransferAgreement#preserve_filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#preserve_filename TransferAgreement#preserve_filename}
 
 ---
 
@@ -1275,7 +1310,7 @@ public readonly status: string;
 
 Specifies the status of the agreement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#status TransferAgreement#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#status TransferAgreement#status}
 
 ---
 
@@ -1291,7 +1326,7 @@ Key-value pairs that can be used to group and search for agreements.
 
 Tags are metadata attached to agreements for any purpose.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#tags TransferAgreement#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#tags TransferAgreement#tags}
 
 ---
 
@@ -1327,7 +1362,7 @@ public readonly failedFilesDirectory: string;
 
 Specifies a location to store the failed files for an AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#failed_files_directory TransferAgreement#failed_files_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#failed_files_directory TransferAgreement#failed_files_directory}
 
 ---
 
@@ -1341,7 +1376,7 @@ public readonly mdnFilesDirectory: string;
 
 Specifies a location to store the MDN file for an AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#mdn_files_directory TransferAgreement#mdn_files_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#mdn_files_directory TransferAgreement#mdn_files_directory}
 
 ---
 
@@ -1355,7 +1390,7 @@ public readonly payloadFilesDirectory: string;
 
 Specifies a location to store the payload file for an AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#payload_files_directory TransferAgreement#payload_files_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#payload_files_directory TransferAgreement#payload_files_directory}
 
 ---
 
@@ -1369,7 +1404,7 @@ public readonly statusFilesDirectory: string;
 
 Specifies a location to store the status file for an AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#status_files_directory TransferAgreement#status_files_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#status_files_directory TransferAgreement#status_files_directory}
 
 ---
 
@@ -1383,7 +1418,7 @@ public readonly temporaryFilesDirectory: string;
 
 Specifies a location to store the temporary processing file for an AS2 message.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#temporary_files_directory TransferAgreement#temporary_files_directory}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#temporary_files_directory TransferAgreement#temporary_files_directory}
 
 ---
 
@@ -1416,7 +1451,7 @@ public readonly key: string;
 
 The name assigned to the tag that you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#key TransferAgreement#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#key TransferAgreement#key}
 
 ---
 
@@ -1430,7 +1465,7 @@ public readonly value: string;
 
 Contains one or more values that you assigned to the key name you create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/transfer_agreement#value TransferAgreement#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/transfer_agreement#value TransferAgreement#value}
 
 ---
 

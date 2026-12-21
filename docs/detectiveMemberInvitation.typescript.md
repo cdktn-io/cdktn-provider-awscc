@@ -4,7 +4,7 @@
 
 ### DetectiveMemberInvitation <a name="DetectiveMemberInvitation" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation awscc_detective_member_invitation}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation awscc_detective_member_invitation}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -169,6 +171,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.addMoveTarget"></a>
 
@@ -315,6 +331,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.detectiveMemberInvitation.DetectiveMemberInvitation.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -503,7 +538,7 @@ The construct id used in the generated config for the DetectiveMemberInvitation 
 
 The id of the existing DetectiveMemberInvitation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +963,7 @@ public readonly graphArn: string;
 
 The ARN of the graph to which the member account will be invited.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation#graph_arn DetectiveMemberInvitation#graph_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation#graph_arn DetectiveMemberInvitation#graph_arn}
 
 ---
 
@@ -942,7 +977,7 @@ public readonly memberEmailAddress: string;
 
 The root email address for the account to be invited, for validation. Updating this field has no effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation#member_email_address DetectiveMemberInvitation#member_email_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation#member_email_address DetectiveMemberInvitation#member_email_address}
 
 ---
 
@@ -956,7 +991,7 @@ public readonly memberId: string;
 
 The AWS account ID to be invited to join the graph as a member.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation#member_id DetectiveMemberInvitation#member_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation#member_id DetectiveMemberInvitation#member_id}
 
 ---
 
@@ -972,7 +1007,7 @@ When set to true, invitation emails are not sent to the member accounts.
 
 Member accounts must still accept the invitation before they are added to the behavior graph. Updating this field has no effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation#disable_email_notification DetectiveMemberInvitation#disable_email_notification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation#disable_email_notification DetectiveMemberInvitation#disable_email_notification}
 
 ---
 
@@ -988,7 +1023,7 @@ A message to be included in the email invitation sent to the invited account.
 
 Updating this field has no effect.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/detective_member_invitation#message DetectiveMemberInvitation#message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/detective_member_invitation#message DetectiveMemberInvitation#message}
 
 ---
 

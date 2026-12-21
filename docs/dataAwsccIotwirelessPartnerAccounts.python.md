@@ -4,7 +4,7 @@
 
 ### DataAwsccIotwirelessPartnerAccounts <a name="DataAwsccIotwirelessPartnerAccounts" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/iotwireless_partner_accounts awscc_iotwireless_partner_accounts}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotwireless_partner_accounts awscc_iotwireless_partner_accounts}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.Initializer"></a>
 
@@ -110,6 +110,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.toHclTerraform">to_hcl_terraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getBooleanMapAttribute">get_boolean_map_attribute</a></code> | *No description.* |
@@ -119,6 +120,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getNumberMapAttribute">get_number_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getStringAttribute">get_string_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.instanceFqn">instance_fqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 
 ---
@@ -222,6 +224,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `get_any_map_attribute` <a name="get_any_map_attribute" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getAnyMapAttribute"></a>
 
@@ -346,6 +364,27 @@ def get_string_map_attribute(
 ###### `terraform_attribute`<sup>Required</sup> <a name="terraform_attribute" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.getStringMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* str
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.dataAwsccIotwirelessPartnerAccounts.DataAwsccIotwirelessPartnerAccounts.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
 
 ---
 
@@ -477,7 +516,7 @@ The construct id used in the generated config for the DataAwsccIotwirelessPartne
 
 The id of the existing DataAwsccIotwirelessPartnerAccounts that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/iotwireless_partner_accounts#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/iotwireless_partner_accounts#import import section} in the documentation of this resource for the id to use
 
 ---
 

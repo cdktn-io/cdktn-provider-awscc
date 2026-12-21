@@ -4,7 +4,7 @@
 
 ### DataAwsccEc2SqlHaStandbyDetectedInstances <a name="DataAwsccEc2SqlHaStandbyDetectedInstances" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/ec2_sql_ha_standby_detected_instances awscc_ec2_sql_ha_standby_detected_instances}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_sql_ha_standby_detected_instances awscc_ec2_sql_ha_standby_detected_instances}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 
 ---
@@ -163,6 +165,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getAnyMapAttribute"></a>
 
@@ -269,6 +285,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 ###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.getStringMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.dataAwsccEc2SqlHaStandbyDetectedInstances.DataAwsccEc2SqlHaStandbyDetectedInstances.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
 
 ---
 
@@ -387,7 +422,7 @@ The construct id used in the generated config for the DataAwsccEc2SqlHaStandbyDe
 
 The id of the existing DataAwsccEc2SqlHaStandbyDetectedInstances that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/ec2_sql_ha_standby_detected_instances#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/ec2_sql_ha_standby_detected_instances#import import section} in the documentation of this resource for the id to use
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### CodecommitRepository <a name="CodecommitRepository" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository awscc_codecommit_repository}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository awscc_codecommit_repository}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.Initializer"></a>
 
@@ -116,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the new repository to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#repository_name CodecommitRepository#repository_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#repository_name CodecommitRepository#repository_name}
 
 ---
 
@@ -128,7 +128,7 @@ Information about code to be committed to a repository after it is created in an
 
 Information about code is only used in resource creation. Updates to a stack will not reflect changes made to code properties after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#code CodecommitRepository#code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#code CodecommitRepository#code}
 
 ---
 
@@ -138,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the AWS Key Management Service encryption key used to encrypt and decrypt the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#kms_key_id CodecommitRepository#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#kms_key_id CodecommitRepository#kms_key_id}
 
 ---
 
@@ -148,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A comment or description about the new repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#repository_description CodecommitRepository#repository_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#repository_description CodecommitRepository#repository_description}
 
 ---
 
@@ -158,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 One or more tag key-value pairs to use when tagging this repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#tags CodecommitRepository#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#tags CodecommitRepository#tags}
 
 ---
 
@@ -168,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Information about a trigger for a repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#triggers CodecommitRepository#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#triggers CodecommitRepository#triggers}
 
 ---
 
@@ -184,6 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -196,6 +197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -308,6 +310,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.addMoveTarget"></a>
 
@@ -480,6 +498,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.codecommitRepository.CodecommitRepository.interpolationForAttribute"></a>
 
 ```python
@@ -576,7 +615,7 @@ Optional.
 
 Specifies a branch name to be used as the default branch when importing code into a repository on initial creation. If this property is not set, the name main will be used for the default branch for the repository. Changes to this property are ignored after initial resource creation. We recommend using this parameter to set the name to main to align with the default behavior of CodeCommit unless another name is needed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#branch_name CodecommitRepository#branch_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#branch_name CodecommitRepository#branch_name}
 
 ---
 
@@ -588,7 +627,7 @@ Information about the Amazon S3 bucket that contains a ZIP file of code to be co
 
 Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#s3 CodecommitRepository#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#s3 CodecommitRepository#s3}
 
 ---
 
@@ -764,7 +803,7 @@ The construct id used in the generated config for the CodecommitRepository to im
 
 The id of the existing CodecommitRepository that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1191,7 +1230,7 @@ Optional.
 
 Specifies a branch name to be used as the default branch when importing code into a repository on initial creation. If this property is not set, the name main will be used for the default branch for the repository. Changes to this property are ignored after initial resource creation. We recommend using this parameter to set the name to main to align with the default behavior of CodeCommit unless another name is needed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#branch_name CodecommitRepository#branch_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#branch_name CodecommitRepository#branch_name}
 
 ---
 
@@ -1207,7 +1246,7 @@ Information about the Amazon S3 bucket that contains a ZIP file of code to be co
 
 Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#s3 CodecommitRepository#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#s3 CodecommitRepository#s3}
 
 ---
 
@@ -1247,7 +1286,7 @@ The name of the Amazon S3 bucket that contains the ZIP file with the content tha
 
 This can be specified using the name of the bucket in the AWS account. Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#bucket CodecommitRepository#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#bucket CodecommitRepository#bucket}
 
 ---
 
@@ -1263,7 +1302,7 @@ The key to use for accessing the Amazon S3 bucket.
 
 Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#key CodecommitRepository#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#key CodecommitRepository#key}
 
 ---
 
@@ -1279,7 +1318,7 @@ The object version of the ZIP file, if versioning is enabled for the Amazon S3 b
 
 Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#object_version CodecommitRepository#object_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#object_version CodecommitRepository#object_version}
 
 ---
 
@@ -1407,7 +1446,7 @@ repository_name: str
 
 The name of the new repository to be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#repository_name CodecommitRepository#repository_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#repository_name CodecommitRepository#repository_name}
 
 ---
 
@@ -1423,7 +1462,7 @@ Information about code to be committed to a repository after it is created in an
 
 Information about code is only used in resource creation. Updates to a stack will not reflect changes made to code properties after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#code CodecommitRepository#code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#code CodecommitRepository#code}
 
 ---
 
@@ -1437,7 +1476,7 @@ kms_key_id: str
 
 The ID of the AWS Key Management Service encryption key used to encrypt and decrypt the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#kms_key_id CodecommitRepository#kms_key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#kms_key_id CodecommitRepository#kms_key_id}
 
 ---
 
@@ -1451,7 +1490,7 @@ repository_description: str
 
 A comment or description about the new repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#repository_description CodecommitRepository#repository_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#repository_description CodecommitRepository#repository_description}
 
 ---
 
@@ -1465,7 +1504,7 @@ tags: IResolvable | typing.List[CodecommitRepositoryTags]
 
 One or more tag key-value pairs to use when tagging this repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#tags CodecommitRepository#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#tags CodecommitRepository#tags}
 
 ---
 
@@ -1479,7 +1518,7 @@ triggers: IResolvable | typing.List[CodecommitRepositoryTriggers]
 
 Information about a trigger for a repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#triggers CodecommitRepository#triggers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#triggers CodecommitRepository#triggers}
 
 ---
 
@@ -1515,7 +1554,7 @@ key: str
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#key CodecommitRepository#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#key CodecommitRepository#key}
 
 ---
 
@@ -1529,7 +1568,7 @@ value: str
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#value CodecommitRepository#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#value CodecommitRepository#value}
 
 ---
 
@@ -1573,7 +1612,7 @@ The branches to be included in the trigger configuration.
 
 If you specify an empty array, the trigger applies to all branches.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#branches CodecommitRepository#branches}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#branches CodecommitRepository#branches}
 
 ---
 
@@ -1587,7 +1626,7 @@ custom_data: str
 
 Any custom data associated with the trigger to be included in the information sent to the target of the trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#custom_data CodecommitRepository#custom_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#custom_data CodecommitRepository#custom_data}
 
 ---
 
@@ -1601,7 +1640,7 @@ destination_arn: str
 
 The ARN of the resource that is the target for a trigger (for example, the ARN of a topic in Amazon SNS).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#destination_arn CodecommitRepository#destination_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#destination_arn CodecommitRepository#destination_arn}
 
 ---
 
@@ -1615,7 +1654,7 @@ events: typing.List[str]
 
 The repository events that cause the trigger to run actions in another service, such as sending a notification through Amazon SNS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#events CodecommitRepository#events}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#events CodecommitRepository#events}
 
 ---
 
@@ -1629,7 +1668,7 @@ name: str
 
 The name of the trigger.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#name CodecommitRepository#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#name CodecommitRepository#name}
 
 ---
 
@@ -1884,7 +1923,7 @@ The name of the Amazon S3 bucket that contains the ZIP file with the content tha
 
 This can be specified using the name of the bucket in the AWS account. Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#bucket CodecommitRepository#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#bucket CodecommitRepository#bucket}
 
 ---
 
@@ -1896,7 +1935,7 @@ The key to use for accessing the Amazon S3 bucket.
 
 Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#key CodecommitRepository#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#key CodecommitRepository#key}
 
 ---
 
@@ -1908,7 +1947,7 @@ The object version of the ZIP file, if versioning is enabled for the Amazon S3 b
 
 Changes to this property are ignored after initial resource creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/codecommit_repository#object_version CodecommitRepository#object_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/codecommit_repository#object_version CodecommitRepository#object_version}
 
 ---
 
