@@ -4,7 +4,7 @@
 
 ### LogsDestination <a name="LogsDestination" id="@cdktn/provider-awscc.logsDestination.LogsDestination"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination awscc_logs_destination}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination awscc_logs_destination}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDestination.LogsDestination.Initializer"></a>
 
@@ -114,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the destination resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#destination_name LogsDestination#destination_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#destination_name LogsDestination#destination_name}
 
 ---
 
@@ -124,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of an IAM role that permits CloudWatch Logs to send data to the specified AWS resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#role_arn LogsDestination#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#role_arn LogsDestination#role_arn}
 
 ---
 
@@ -134,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the physical target where the log events are delivered (for example, a Kinesis stream).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#target_arn LogsDestination#target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#target_arn LogsDestination#target_arn}
 
 ---
 
@@ -144,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An IAM policy document that governs which AWS accounts can create subscription filters against this destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#destination_policy LogsDestination#destination_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#destination_policy LogsDestination#destination_policy}
 
 ---
 
@@ -154,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#tags LogsDestination#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#tags LogsDestination#tags}
 
 ---
 
@@ -170,6 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -182,6 +183,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.logsDestination.LogsDestination.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -289,6 +291,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.logsDestination.LogsDestination.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.logsDestination.LogsDestination.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.logsDestination.LogsDestination.addMoveTarget"></a>
 
@@ -458,6 +476,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.logsDestination.LogsDestination.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.logsDestination.LogsDestination.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.logsDestination.LogsDestination.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -680,7 +719,7 @@ The construct id used in the generated config for the LogsDestination to import.
 
 The id of the existing LogsDestination that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1129,7 +1168,7 @@ destination_name: str
 
 The name of the destination resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#destination_name LogsDestination#destination_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#destination_name LogsDestination#destination_name}
 
 ---
 
@@ -1143,7 +1182,7 @@ role_arn: str
 
 The ARN of an IAM role that permits CloudWatch Logs to send data to the specified AWS resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#role_arn LogsDestination#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#role_arn LogsDestination#role_arn}
 
 ---
 
@@ -1157,7 +1196,7 @@ target_arn: str
 
 The ARN of the physical target where the log events are delivered (for example, a Kinesis stream).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#target_arn LogsDestination#target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#target_arn LogsDestination#target_arn}
 
 ---
 
@@ -1171,7 +1210,7 @@ destination_policy: str
 
 An IAM policy document that governs which AWS accounts can create subscription filters against this destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#destination_policy LogsDestination#destination_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#destination_policy LogsDestination#destination_policy}
 
 ---
 
@@ -1185,7 +1224,7 @@ tags: IResolvable | typing.List[LogsDestinationTags]
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_destination#tags LogsDestination#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_destination#tags LogsDestination#tags}
 
 ---
 

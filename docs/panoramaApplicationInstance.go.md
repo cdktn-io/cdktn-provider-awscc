@@ -4,7 +4,7 @@
 
 ### PanoramaApplicationInstance <a name="PanoramaApplicationInstance" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance awscc_panorama_application_instance}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance awscc_panorama_application_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -176,6 +178,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.addMoveTarget"></a>
 
@@ -322,6 +338,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstance.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -570,7 +605,7 @@ The construct id used in the generated config for the PanoramaApplicationInstanc
 
 The id of the existing PanoramaApplicationInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1168,7 +1203,7 @@ DefaultRuntimeContextDevice *string
 
 The device's ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#default_runtime_context_device PanoramaApplicationInstance#default_runtime_context_device}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#default_runtime_context_device PanoramaApplicationInstance#default_runtime_context_device}
 
 ---
 
@@ -1182,7 +1217,7 @@ ManifestPayload PanoramaApplicationInstanceManifestPayload
 
 The application's manifest document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#manifest_payload PanoramaApplicationInstance#manifest_payload}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#manifest_payload PanoramaApplicationInstance#manifest_payload}
 
 ---
 
@@ -1196,7 +1231,7 @@ ApplicationInstanceIdToReplace *string
 
 The ID of an application instance to replace with the new instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#application_instance_id_to_replace PanoramaApplicationInstance#application_instance_id_to_replace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#application_instance_id_to_replace PanoramaApplicationInstance#application_instance_id_to_replace}
 
 ---
 
@@ -1210,7 +1245,7 @@ Description *string
 
 A description for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#description PanoramaApplicationInstance#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#description PanoramaApplicationInstance#description}
 
 ---
 
@@ -1224,7 +1259,7 @@ ManifestOverridesPayload PanoramaApplicationInstanceManifestOverridesPayload
 
 Setting overrides for the application manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#manifest_overrides_payload PanoramaApplicationInstance#manifest_overrides_payload}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#manifest_overrides_payload PanoramaApplicationInstance#manifest_overrides_payload}
 
 ---
 
@@ -1238,7 +1273,7 @@ Name *string
 
 A name for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#name PanoramaApplicationInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#name PanoramaApplicationInstance#name}
 
 ---
 
@@ -1252,7 +1287,7 @@ RuntimeRoleArn *string
 
 The ARN of a runtime role for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#runtime_role_arn PanoramaApplicationInstance#runtime_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#runtime_role_arn PanoramaApplicationInstance#runtime_role_arn}
 
 ---
 
@@ -1266,7 +1301,7 @@ Tags interface{}
 
 Tags for the application instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#tags PanoramaApplicationInstance#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#tags PanoramaApplicationInstance#tags}
 
 ---
 
@@ -1300,7 +1335,7 @@ PayloadData *string
 
 The overrides document.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#payload_data PanoramaApplicationInstance#payload_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#payload_data PanoramaApplicationInstance#payload_data}
 
 ---
 
@@ -1334,7 +1369,7 @@ PayloadData *string
 
 The application manifest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#payload_data PanoramaApplicationInstance#payload_data}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#payload_data PanoramaApplicationInstance#payload_data}
 
 ---
 
@@ -1355,8 +1390,8 @@ import "github.com/cdktn-io/cdktn-provider-awscc-go/awscc/v2/panoramaapplication
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#key PanoramaApplicationInstance#key}. |
-| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#value PanoramaApplicationInstance#value}. |
+| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#key PanoramaApplicationInstance#key}. |
+| <code><a href="#@cdktn/provider-awscc.panoramaApplicationInstance.PanoramaApplicationInstanceTags.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#value PanoramaApplicationInstance#value}. |
 
 ---
 
@@ -1368,7 +1403,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#key PanoramaApplicationInstance#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#key PanoramaApplicationInstance#key}.
 
 ---
 
@@ -1380,7 +1415,7 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/panorama_application_instance#value PanoramaApplicationInstance#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/panorama_application_instance#value PanoramaApplicationInstance#value}.
 
 ---
 

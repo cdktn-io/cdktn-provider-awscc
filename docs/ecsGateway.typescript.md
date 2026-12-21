@@ -4,7 +4,7 @@
 
 ### EcsGateway <a name="EcsGateway" id="@cdktn/provider-awscc.ecsGateway.EcsGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway awscc_ecs_gateway}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway awscc_ecs_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGateway.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -172,6 +174,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.addMoveTarget"></a>
 
@@ -318,6 +334,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.ecsGateway.EcsGateway.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -536,7 +571,7 @@ The construct id used in the generated config for the EcsGateway to import.
 
 The id of the existing EcsGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1039,7 +1074,7 @@ public readonly configuration: EcsGatewayConfiguration;
 
 The configuration for the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#configuration EcsGateway#configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#configuration EcsGateway#configuration}
 
 ---
 
@@ -1053,7 +1088,7 @@ public readonly gatewayName: string;
 
 The name of the gateway. Up to 255 letters (uppercase and lowercase), numbers, and hyphens are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#gateway_name EcsGateway#gateway_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#gateway_name EcsGateway#gateway_name}
 
 ---
 
@@ -1067,7 +1102,7 @@ public readonly infrastructureRoleArn: string;
 
 The ARN of the IAM role that ECS uses to manage infrastructure for the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#infrastructure_role_arn EcsGateway#infrastructure_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#infrastructure_role_arn EcsGateway#infrastructure_role_arn}
 
 ---
 
@@ -1081,7 +1116,7 @@ public readonly deletionProtection: boolean | IResolvable;
 
 Whether deletion protection is enabled for the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#deletion_protection EcsGateway#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#deletion_protection EcsGateway#deletion_protection}
 
 ---
 
@@ -1095,7 +1130,7 @@ public readonly propagateTags: string;
 
 Specifies whether to propagate the tags from the gateway to other resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#propagate_tags EcsGateway#propagate_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#propagate_tags EcsGateway#propagate_tags}
 
 ---
 
@@ -1109,7 +1144,7 @@ public readonly tags: IResolvable | EcsGatewayTags[];
 
 The metadata that you apply to the gateway to help you categorize and organize them.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#tags EcsGateway#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#tags EcsGateway#tags}
 
 ---
 
@@ -1141,7 +1176,7 @@ public readonly hostSharedAlb: EcsGatewayConfigurationHostSharedAlb;
 
 The host shared ALB configuration for the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#host_shared_alb EcsGateway#host_shared_alb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#host_shared_alb EcsGateway#host_shared_alb}
 
 ---
 
@@ -1181,7 +1216,7 @@ public readonly accessLogs: EcsGatewayConfigurationHostSharedAlbAccessLogs;
 
 The access log configuration for the gateway ALB. Access logging is enabled by the presence of a destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#access_logs EcsGateway#access_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#access_logs EcsGateway#access_logs}
 
 ---
 
@@ -1195,7 +1230,7 @@ public readonly httpDesync: string;
 
 The HTTP desync mitigation mode for the ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#http_desync EcsGateway#http_desync}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#http_desync EcsGateway#http_desync}
 
 ---
 
@@ -1209,7 +1244,7 @@ public readonly maxAlbCount: number;
 
 The maximum number of ALBs to provision for the gateway.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#max_alb_count EcsGateway#max_alb_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#max_alb_count EcsGateway#max_alb_count}
 
 ---
 
@@ -1223,7 +1258,7 @@ public readonly networkConfiguration: EcsGatewayConfigurationHostSharedAlbNetwor
 
 The network configuration for the gateway ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#network_configuration EcsGateway#network_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#network_configuration EcsGateway#network_configuration}
 
 ---
 
@@ -1237,7 +1272,7 @@ public readonly port: number;
 
 The port on which the ALB listens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#port EcsGateway#port}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#port EcsGateway#port}
 
 ---
 
@@ -1251,7 +1286,7 @@ public readonly protocol: string;
 
 The protocol for the ALB listener.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#protocol EcsGateway#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#protocol EcsGateway#protocol}
 
 ---
 
@@ -1265,7 +1300,7 @@ public readonly scheme: string;
 
 The scheme for the ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#scheme EcsGateway#scheme}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#scheme EcsGateway#scheme}
 
 ---
 
@@ -1279,7 +1314,7 @@ public readonly testTrafficRules: EcsGatewayConfigurationHostSharedAlbTestTraffi
 
 The test traffic rules for the gateway ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#test_traffic_rules EcsGateway#test_traffic_rules}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#test_traffic_rules EcsGateway#test_traffic_rules}
 
 ---
 
@@ -1293,7 +1328,7 @@ public readonly webAclArn: string;
 
 The ARN of the WAFv2 web ACL to associate with the ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#web_acl_arn EcsGateway#web_acl_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#web_acl_arn EcsGateway#web_acl_arn}
 
 ---
 
@@ -1325,7 +1360,7 @@ public readonly destination: EcsGatewayConfigurationHostSharedAlbAccessLogsDesti
 
 The destination for gateway ALB access logs. Exactly one destination type must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#destination EcsGateway#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#destination EcsGateway#destination}
 
 ---
 
@@ -1357,7 +1392,7 @@ public readonly s3: EcsGatewayConfigurationHostSharedAlbAccessLogsDestinationS3;
 
 The S3 destination for gateway ALB access logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#s3 EcsGateway#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#s3 EcsGateway#s3}
 
 ---
 
@@ -1390,7 +1425,7 @@ public readonly bucket: string;
 
 The S3 bucket for access logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#bucket EcsGateway#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#bucket EcsGateway#bucket}
 
 ---
 
@@ -1404,7 +1439,7 @@ public readonly prefix: string;
 
 The S3 prefix for access logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#prefix EcsGateway#prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#prefix EcsGateway#prefix}
 
 ---
 
@@ -1438,7 +1473,7 @@ public readonly inboundSecurityGroup: string;
 
 The inbound security group for the ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#inbound_security_group EcsGateway#inbound_security_group}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#inbound_security_group EcsGateway#inbound_security_group}
 
 ---
 
@@ -1452,7 +1487,7 @@ public readonly ipAddressType: string;
 
 The IP address type for the ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#ip_address_type EcsGateway#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#ip_address_type EcsGateway#ip_address_type}
 
 ---
 
@@ -1466,7 +1501,7 @@ public readonly subnets: string[];
 
 The subnets for the ALB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#subnets EcsGateway#subnets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#subnets EcsGateway#subnets}
 
 ---
 
@@ -1498,7 +1533,7 @@ public readonly header: EcsGatewayConfigurationHostSharedAlbTestTrafficRulesHead
 
 The header configuration for test traffic routing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#header EcsGateway#header}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#header EcsGateway#header}
 
 ---
 
@@ -1531,7 +1566,7 @@ public readonly name: string;
 
 The name of the header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#name EcsGateway#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#name EcsGateway#name}
 
 ---
 
@@ -1545,7 +1580,7 @@ public readonly values: string[];
 
 The values for the header.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#values EcsGateway#values}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#values EcsGateway#values}
 
 ---
 
@@ -1563,8 +1598,8 @@ const ecsGatewayTags: ecsGateway.EcsGatewayTags = { ... }
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGatewayTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#key EcsGateway#key}. |
-| <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGatewayTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#value EcsGateway#value}. |
+| <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGatewayTags.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#key EcsGateway#key}. |
+| <code><a href="#@cdktn/provider-awscc.ecsGateway.EcsGatewayTags.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#value EcsGateway#value}. |
 
 ---
 
@@ -1576,7 +1611,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#key EcsGateway#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#key EcsGateway#key}.
 
 ---
 
@@ -1588,7 +1623,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ecs_gateway#value EcsGateway#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ecs_gateway#value EcsGateway#value}.
 
 ---
 

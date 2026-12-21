@@ -4,7 +4,7 @@
 
 ### Apigatewayv2Api <a name="Apigatewayv2Api" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api awscc_apigatewayv2_api}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api awscc_apigatewayv2_api}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -187,6 +189,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.addMoveTarget"></a>
 
@@ -333,6 +349,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.apigatewayv2Api.Apigatewayv2Api.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -641,7 +676,7 @@ The construct id used in the generated config for the Apigatewayv2Api to import.
 
 The id of the existing Apigatewayv2Api that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1307,7 +1342,7 @@ public readonly bucket: string;
 
 The S3 bucket that contains the OpenAPI definition to import. Required if you specify a ``BodyS3Location`` for an API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#bucket Apigatewayv2Api#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#bucket Apigatewayv2Api#bucket}
 
 ---
 
@@ -1321,7 +1356,7 @@ public readonly etag: string;
 
 The Etag of the S3 object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#etag Apigatewayv2Api#etag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#etag Apigatewayv2Api#etag}
 
 ---
 
@@ -1335,7 +1370,7 @@ public readonly key: string;
 
 The key of the S3 object. Required if you specify a ``BodyS3Location`` for an API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#key Apigatewayv2Api#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#key Apigatewayv2Api#key}
 
 ---
 
@@ -1349,7 +1384,7 @@ public readonly version: string;
 
 The version of the S3 object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#version Apigatewayv2Api#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#version Apigatewayv2Api#version}
 
 ---
 
@@ -1475,7 +1510,7 @@ public readonly apiKeySelectionExpression: string;
 
 An API key selection expression. Supported only for WebSocket APIs. See [API Key Selection Expressions](https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-websocket-api-selection-expressions.html#apigateway-websocket-api-apikey-selection-expressions).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#api_key_selection_expression Apigatewayv2Api#api_key_selection_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#api_key_selection_expression Apigatewayv2Api#api_key_selection_expression}
 
 ---
 
@@ -1491,7 +1526,7 @@ Specifies how to interpret the base path of the API during import.
 
 Valid values are ``ignore``, ``prepend``, and ``split``. The default value is ``ignore``. To learn more, see [Set the OpenAPI basePath Property](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-import-api-basePath.html). Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#base_path Apigatewayv2Api#base_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#base_path Apigatewayv2Api#base_path}
 
 ---
 
@@ -1507,7 +1542,7 @@ The OpenAPI definition.
 
 Supported only for HTTP APIs. To import an HTTP API, you must specify a ``Body`` or ``BodyS3Location``. If you specify a ``Body`` or ``BodyS3Location``, don't specify CloudFormation resources such as ``AWS::ApiGatewayV2::Authorizer`` or ``AWS::ApiGatewayV2::Route``. API Gateway doesn't support the combination of OpenAPI and CloudFormation resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#body Apigatewayv2Api#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#body Apigatewayv2Api#body}
 
 ---
 
@@ -1523,7 +1558,7 @@ The S3 location of an OpenAPI definition.
 
 Supported only for HTTP APIs. To import an HTTP API, you must specify a ``Body`` or ``BodyS3Location``. If you specify a ``Body`` or ``BodyS3Location``, don't specify CloudFormation resources such as ``AWS::ApiGatewayV2::Authorizer`` or ``AWS::ApiGatewayV2::Route``. API Gateway doesn't support the combination of OpenAPI and CloudFormation resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#body_s3_location Apigatewayv2Api#body_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#body_s3_location Apigatewayv2Api#body_s3_location}
 
 ---
 
@@ -1537,7 +1572,7 @@ public readonly corsConfiguration: Apigatewayv2ApiCorsConfiguration;
 
 A CORS configuration. Supported only for HTTP APIs. See [Configuring CORS](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html) for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#cors_configuration Apigatewayv2Api#cors_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#cors_configuration Apigatewayv2Api#cors_configuration}
 
 ---
 
@@ -1553,7 +1588,7 @@ This property is part of quick create.
 
 It specifies the credentials required for the integration, if any. For a Lambda integration, three options are available. To specify an IAM Role for API Gateway to assume, use the role's Amazon Resource Name (ARN). To require that the caller's identity be passed through from the request, specify ``arn:aws:iam::*:user/*``. To use resource-based permissions on supported AWS services, specify ``null``. Currently, this property is not used for HTTP integrations. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#credentials_arn Apigatewayv2Api#credentials_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#credentials_arn Apigatewayv2Api#credentials_arn}
 
 ---
 
@@ -1567,7 +1602,7 @@ public readonly description: string;
 
 The description of the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#description Apigatewayv2Api#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#description Apigatewayv2Api#description}
 
 ---
 
@@ -1583,7 +1618,7 @@ Specifies whether clients can invoke your API by using the default ``execute-api
 
 By default, clients can invoke your API with the default https://{api_id}.execute-api.{region}.amazonaws.com endpoint. To require that clients use a custom domain name to invoke your API, disable the default endpoint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#disable_execute_api_endpoint Apigatewayv2Api#disable_execute_api_endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#disable_execute_api_endpoint Apigatewayv2Api#disable_execute_api_endpoint}
 
 ---
 
@@ -1597,7 +1632,7 @@ public readonly disableSchemaValidation: boolean | IResolvable;
 
 Avoid validating models when creating a deployment. Supported only for WebSocket APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#disable_schema_validation Apigatewayv2Api#disable_schema_validation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#disable_schema_validation Apigatewayv2Api#disable_schema_validation}
 
 ---
 
@@ -1613,7 +1648,7 @@ Specifies whether to rollback the API creation when a warning is encountered.
 
 By default, API creation continues if a warning is encountered.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#fail_on_warnings Apigatewayv2Api#fail_on_warnings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#fail_on_warnings Apigatewayv2Api#fail_on_warnings}
 
 ---
 
@@ -1630,7 +1665,7 @@ The IP address types that can invoke the API.
 Use ``ipv4`` to allow only IPv4 addresses to invoke your API, or use ``dualstack`` to allow both IPv4 and IPv6 addresses to invoke your API.
  Don?t use IP address type for an HTTP API based on an OpenAPI specification. Instead, specify the IP address type in the OpenAPI specification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#ip_address_type Apigatewayv2Api#ip_address_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#ip_address_type Apigatewayv2Api#ip_address_type}
 
 ---
 
@@ -1644,7 +1679,7 @@ public readonly name: string;
 
 The name of the API. Required unless you specify an OpenAPI definition for ``Body`` or ``S3BodyLocation``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#name Apigatewayv2Api#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#name Apigatewayv2Api#name}
 
 ---
 
@@ -1660,7 +1695,7 @@ The API protocol.
 
 Valid values are ``WEBSOCKET`` or ``HTTP``. Required unless you specify an OpenAPI definition for ``Body`` or ``S3BodyLocation``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#protocol_type Apigatewayv2Api#protocol_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#protocol_type Apigatewayv2Api#protocol_type}
 
 ---
 
@@ -1676,7 +1711,7 @@ This property is part of quick create.
 
 If you don't specify a ``routeKey``, a default route of ``$default`` is created. The ``$default`` route acts as a catch-all for any request made to your API, for a particular stage. The ``$default`` route key can't be modified. You can add routes after creating the API, and you can update the route keys of additional routes. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#route_key Apigatewayv2Api#route_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#route_key Apigatewayv2Api#route_key}
 
 ---
 
@@ -1692,7 +1727,7 @@ The route selection expression for the API.
 
 For HTTP APIs, the ``routeSelectionExpression`` must be ``${request.method} ${request.path}``. If not provided, this will be the default for HTTP APIs. This property is required for WebSocket APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#route_selection_expression Apigatewayv2Api#route_selection_expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#route_selection_expression Apigatewayv2Api#route_selection_expression}
 
 ---
 
@@ -1706,7 +1741,7 @@ public readonly tags: {[ key: string ]: string};
 
 The collection of tags. Each tag element is associated with a given resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#tags Apigatewayv2Api#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#tags Apigatewayv2Api#tags}
 
 ---
 
@@ -1722,7 +1757,7 @@ This property is part of quick create.
 
 Quick create produces an API with an integration, a default catch-all route, and a default stage which is configured to automatically deploy changes. For HTTP integrations, specify a fully qualified URL. For Lambda integrations, specify a function ARN. The type of the integration will be HTTP_PROXY or AWS_PROXY, respectively. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#target Apigatewayv2Api#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#target Apigatewayv2Api#target}
 
 ---
 
@@ -1736,7 +1771,7 @@ public readonly version: string;
 
 A version identifier for the API.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#version Apigatewayv2Api#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#version Apigatewayv2Api#version}
 
 ---
 
@@ -1773,7 +1808,7 @@ public readonly allowCredentials: boolean | IResolvable;
 
 Specifies whether credentials are included in the CORS request. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#allow_credentials Apigatewayv2Api#allow_credentials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#allow_credentials Apigatewayv2Api#allow_credentials}
 
 ---
 
@@ -1787,7 +1822,7 @@ public readonly allowHeaders: string[];
 
 Represents a collection of allowed headers. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#allow_headers Apigatewayv2Api#allow_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#allow_headers Apigatewayv2Api#allow_headers}
 
 ---
 
@@ -1801,7 +1836,7 @@ public readonly allowMethods: string[];
 
 Represents a collection of allowed HTTP methods. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#allow_methods Apigatewayv2Api#allow_methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#allow_methods Apigatewayv2Api#allow_methods}
 
 ---
 
@@ -1815,7 +1850,7 @@ public readonly allowOrigins: string[];
 
 Represents a collection of allowed origins. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#allow_origins Apigatewayv2Api#allow_origins}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#allow_origins Apigatewayv2Api#allow_origins}
 
 ---
 
@@ -1829,7 +1864,7 @@ public readonly exposeHeaders: string[];
 
 Represents a collection of exposed headers. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#expose_headers Apigatewayv2Api#expose_headers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#expose_headers Apigatewayv2Api#expose_headers}
 
 ---
 
@@ -1843,7 +1878,7 @@ public readonly maxAge: number;
 
 The number of seconds that the browser should cache preflight request results. Supported only for HTTP APIs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apigatewayv2_api#max_age Apigatewayv2Api#max_age}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apigatewayv2_api#max_age Apigatewayv2Api#max_age}
 
 ---
 

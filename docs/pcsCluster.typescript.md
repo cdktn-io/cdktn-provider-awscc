@@ -4,7 +4,7 @@
 
 ### PcsCluster <a name="PcsCluster" id="@cdktn/provider-awscc.pcsCluster.PcsCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster awscc_pcs_cluster}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster awscc_pcs_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.pcsCluster.PcsCluster.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -173,6 +175,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.addMoveTarget"></a>
 
@@ -319,6 +335,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.pcsCluster.PcsCluster.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -549,7 +584,7 @@ The construct id used in the generated config for the PcsCluster to import.
 
 The id of the existing PcsCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1052,7 +1087,7 @@ public readonly networking: PcsClusterNetworking;
 
 The networking configuration for the cluster's control plane.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#networking PcsCluster#networking}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#networking PcsCluster#networking}
 
 ---
 
@@ -1066,7 +1101,7 @@ public readonly scheduler: PcsClusterScheduler;
 
 The cluster management and job scheduling software associated with the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#scheduler PcsCluster#scheduler}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#scheduler PcsCluster#scheduler}
 
 ---
 
@@ -1080,7 +1115,7 @@ public readonly size: string;
 
 The size of the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#size PcsCluster#size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#size PcsCluster#size}
 
 ---
 
@@ -1094,7 +1129,7 @@ public readonly name: string;
 
 The name that identifies the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#name PcsCluster#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#name PcsCluster#name}
 
 ---
 
@@ -1108,7 +1143,7 @@ public readonly slurmConfiguration: PcsClusterSlurmConfiguration;
 
 Additional options related to the Slurm scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#slurm_configuration PcsCluster#slurm_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_configuration PcsCluster#slurm_configuration}
 
 ---
 
@@ -1124,7 +1159,7 @@ public readonly tags: {[ key: string ]: string};
 
 Each tag consists of a tag key and tag value. The tag value is optional and can be an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#tags PcsCluster#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#tags PcsCluster#tags}
 
 ---
 
@@ -1180,7 +1215,7 @@ public readonly networkType: string;
 
 The IP of the cluster (IPV4 or IPV6).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#network_type PcsCluster#network_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#network_type PcsCluster#network_type}
 
 ---
 
@@ -1194,7 +1229,7 @@ public readonly securityGroupIds: string[];
 
 The list of security group IDs associated with the Elastic Network Interface (ENI) created in subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#security_group_ids PcsCluster#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#security_group_ids PcsCluster#security_group_ids}
 
 ---
 
@@ -1210,7 +1245,7 @@ The list of subnet IDs where AWS PCS creates an Elastic Network Interface (ENI) 
 
 The subnet must have an available IP address, cannot reside in AWS Outposts, AWS Wavelength, or an AWS Local Zone. AWS PCS currently supports only 1 subnet in this list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#subnet_ids PcsCluster#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#subnet_ids PcsCluster#subnet_ids}
 
 ---
 
@@ -1243,7 +1278,7 @@ public readonly type: string;
 
 The software AWS PCS uses to manage cluster scaling and job scheduling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#type PcsCluster#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#type PcsCluster#type}
 
 ---
 
@@ -1257,7 +1292,7 @@ public readonly version: string;
 
 The version of the specified scheduling software that AWS PCS uses to manage cluster scaling and job scheduling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#version PcsCluster#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#version PcsCluster#version}
 
 ---
 
@@ -1296,7 +1331,7 @@ public readonly accounting: PcsClusterSlurmConfigurationAccounting;
 
 The accounting configuration includes configurable settings for Slurm accounting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#accounting PcsCluster#accounting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#accounting PcsCluster#accounting}
 
 ---
 
@@ -1310,7 +1345,7 @@ public readonly authKey: PcsClusterSlurmConfigurationAuthKey;
 
 The shared Slurm key for authentication, also known as the cluster secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#auth_key PcsCluster#auth_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#auth_key PcsCluster#auth_key}
 
 ---
 
@@ -1324,7 +1359,7 @@ public readonly cgroupCustomSettings: IResolvable | PcsClusterSlurmConfiguration
 
 Additional cgroup-specific configuration that directly maps to cgroup.conf settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#cgroup_custom_settings PcsCluster#cgroup_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#cgroup_custom_settings PcsCluster#cgroup_custom_settings}
 
 ---
 
@@ -1338,7 +1373,7 @@ public readonly jwtAuth: PcsClusterSlurmConfigurationJwtAuth;
 
 JWT authentication configuration for Slurm.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#jwt_auth PcsCluster#jwt_auth}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#jwt_auth PcsCluster#jwt_auth}
 
 ---
 
@@ -1352,7 +1387,7 @@ public readonly scaleDownIdleTimeInSeconds: number;
 
 The time before an idle node is scaled down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#scale_down_idle_time_in_seconds PcsCluster#scale_down_idle_time_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#scale_down_idle_time_in_seconds PcsCluster#scale_down_idle_time_in_seconds}
 
 ---
 
@@ -1366,7 +1401,7 @@ public readonly slurmCustomSettings: IResolvable | PcsClusterSlurmConfigurationS
 
 Additional Slurm-specific configuration that directly maps to Slurm settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#slurm_custom_settings PcsCluster#slurm_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_custom_settings PcsCluster#slurm_custom_settings}
 
 ---
 
@@ -1380,7 +1415,7 @@ public readonly slurmdbdCustomSettings: IResolvable | PcsClusterSlurmConfigurati
 
 Additional slurmdbd-specific configuration that directly maps to slurmdbd.conf settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#slurmdbd_custom_settings PcsCluster#slurmdbd_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurmdbd_custom_settings PcsCluster#slurmdbd_custom_settings}
 
 ---
 
@@ -1394,7 +1429,7 @@ public readonly slurmRest: PcsClusterSlurmConfigurationSlurmRest;
 
 The SlurmRest configuration includes configurable settings for Slurm Rest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#slurm_rest PcsCluster#slurm_rest}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#slurm_rest PcsCluster#slurm_rest}
 
 ---
 
@@ -1427,7 +1462,7 @@ public readonly defaultPurgeTimeInDays: number;
 
 The default value for all purge settings for `slurmdbd.conf`. For more information, see the [slurmdbd.conf documentation at SchedMD](https://slurm.schedmd.com/slurmdbd.conf.html). The default value is `-1`. A value of `-1` means there is no purge time and records persist as long as the cluster exists.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#default_purge_time_in_days PcsCluster#default_purge_time_in_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#default_purge_time_in_days PcsCluster#default_purge_time_in_days}
 
 ---
 
@@ -1441,7 +1476,7 @@ public readonly mode: string;
 
 The default value is `NONE`. A value of `STANDARD` means that Slurm accounting is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#mode PcsCluster#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#mode PcsCluster#mode}
 
 ---
 
@@ -1474,7 +1509,7 @@ public readonly secretArn: string;
 
 The Amazon Resource Name (ARN) of the the shared Slurm key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#secret_arn PcsCluster#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_arn PcsCluster#secret_arn}
 
 ---
 
@@ -1488,7 +1523,7 @@ public readonly secretVersion: string;
 
 The version of the shared Slurm key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#secret_version PcsCluster#secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_version PcsCluster#secret_version}
 
 ---
 
@@ -1521,7 +1556,7 @@ public readonly parameterName: string;
 
 The cgroup.conf parameter name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
 
 ---
 
@@ -1535,7 +1570,7 @@ public readonly parameterValue: string;
 
 The value for the cgroup.conf parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
 
 ---
 
@@ -1567,7 +1602,7 @@ public readonly jwtKey: PcsClusterSlurmConfigurationJwtAuthJwtKey;
 
 JWT key configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#jwt_key PcsCluster#jwt_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#jwt_key PcsCluster#jwt_key}
 
 ---
 
@@ -1600,7 +1635,7 @@ public readonly secretArn: string;
 
 The Amazon Resource Name (ARN) of the JWT key secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#secret_arn PcsCluster#secret_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_arn PcsCluster#secret_arn}
 
 ---
 
@@ -1614,7 +1649,7 @@ public readonly secretVersion: string;
 
 The version of the JWT key secret.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#secret_version PcsCluster#secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#secret_version PcsCluster#secret_version}
 
 ---
 
@@ -1647,7 +1682,7 @@ public readonly parameterName: string;
 
 AWS PCS supports configuration of the following Slurm parameters for clusters: Prolog, Epilog, and SelectTypeParameters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
 
 ---
 
@@ -1661,7 +1696,7 @@ public readonly parameterValue: string;
 
 The value for the configured Slurm setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
 
 ---
 
@@ -1694,7 +1729,7 @@ public readonly parameterName: string;
 
 The slurmdbd.conf parameter name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_name PcsCluster#parameter_name}
 
 ---
 
@@ -1708,7 +1743,7 @@ public readonly parameterValue: string;
 
 The value for the slurmdbd.conf parameter.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#parameter_value PcsCluster#parameter_value}
 
 ---
 
@@ -1740,7 +1775,7 @@ public readonly mode: string;
 
 The default value is `NONE`. A value of `STANDARD` means that Slurm Rest is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_cluster#mode PcsCluster#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_cluster#mode PcsCluster#mode}
 
 ---
 

@@ -4,7 +4,7 @@
 
 ### IdentitystoreUser <a name="IdentitystoreUser" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user awscc_identitystore_user}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user awscc_identitystore_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -190,6 +192,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.addMoveTarget"></a>
 
@@ -336,6 +352,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.identitystoreUser.IdentitystoreUser.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -686,7 +721,7 @@ The construct id used in the generated config for the IdentitystoreUser to impor
 
 The id of the existing IdentitystoreUser that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1400,7 +1435,7 @@ public readonly country: string;
 
 The country of the address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#country IdentitystoreUser#country}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#country IdentitystoreUser#country}
 
 ---
 
@@ -1414,7 +1449,7 @@ public readonly formatted: string;
 
 A formatted version of the address for display.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#formatted IdentitystoreUser#formatted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#formatted IdentitystoreUser#formatted}
 
 ---
 
@@ -1428,7 +1463,7 @@ public readonly locality: string;
 
 A string of the address locality.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#locality IdentitystoreUser#locality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#locality IdentitystoreUser#locality}
 
 ---
 
@@ -1442,7 +1477,7 @@ public readonly postalCode: string;
 
 The postal code of the address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#postal_code IdentitystoreUser#postal_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#postal_code IdentitystoreUser#postal_code}
 
 ---
 
@@ -1456,7 +1491,7 @@ public readonly primary: boolean | IResolvable;
 
 Whether this is the primary address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
 
 ---
 
@@ -1470,7 +1505,7 @@ public readonly region: string;
 
 The region of the address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#region IdentitystoreUser#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#region IdentitystoreUser#region}
 
 ---
 
@@ -1484,7 +1519,7 @@ public readonly streetAddress: string;
 
 The street of the address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#street_address IdentitystoreUser#street_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#street_address IdentitystoreUser#street_address}
 
 ---
 
@@ -1498,7 +1533,7 @@ public readonly type: string;
 
 The type of address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
 
 ---
 
@@ -1624,7 +1659,7 @@ public readonly identityStoreId: string;
 
 The globally unique identifier for the identity store.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#identity_store_id IdentitystoreUser#identity_store_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#identity_store_id IdentitystoreUser#identity_store_id}
 
 ---
 
@@ -1638,7 +1673,7 @@ public readonly addresses: IResolvable | IdentitystoreUserAddresses[];
 
 A list of addresses associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#addresses IdentitystoreUser#addresses}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#addresses IdentitystoreUser#addresses}
 
 ---
 
@@ -1652,7 +1687,7 @@ public readonly birthdate: string;
 
 The user's birthdate in YYYY-MM-DD format.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#birthdate IdentitystoreUser#birthdate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#birthdate IdentitystoreUser#birthdate}
 
 ---
 
@@ -1666,7 +1701,7 @@ public readonly displayName: string;
 
 A string containing the name of the user for display.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#display_name IdentitystoreUser#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#display_name IdentitystoreUser#display_name}
 
 ---
 
@@ -1680,7 +1715,7 @@ public readonly emails: IResolvable | IdentitystoreUserEmails[];
 
 A list of email addresses associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#emails IdentitystoreUser#emails}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#emails IdentitystoreUser#emails}
 
 ---
 
@@ -1694,7 +1729,7 @@ public readonly locale: string;
 
 The geographical region or location of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#locale IdentitystoreUser#locale}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#locale IdentitystoreUser#locale}
 
 ---
 
@@ -1708,7 +1743,7 @@ public readonly name: IdentitystoreUserName;
 
 The name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#name IdentitystoreUser#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#name IdentitystoreUser#name}
 
 ---
 
@@ -1722,7 +1757,7 @@ public readonly nickName: string;
 
 An alternate name for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#nick_name IdentitystoreUser#nick_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#nick_name IdentitystoreUser#nick_name}
 
 ---
 
@@ -1736,7 +1771,7 @@ public readonly phoneNumbers: IResolvable | IdentitystoreUserPhoneNumbers[];
 
 A list of phone numbers associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#phone_numbers IdentitystoreUser#phone_numbers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#phone_numbers IdentitystoreUser#phone_numbers}
 
 ---
 
@@ -1750,7 +1785,7 @@ public readonly photos: IResolvable | IdentitystoreUserPhotos[];
 
 A list of photos associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#photos IdentitystoreUser#photos}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#photos IdentitystoreUser#photos}
 
 ---
 
@@ -1764,7 +1799,7 @@ public readonly preferredLanguage: string;
 
 The preferred language of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#preferred_language IdentitystoreUser#preferred_language}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#preferred_language IdentitystoreUser#preferred_language}
 
 ---
 
@@ -1778,7 +1813,7 @@ public readonly profileUrl: string;
 
 A URL associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#profile_url IdentitystoreUser#profile_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#profile_url IdentitystoreUser#profile_url}
 
 ---
 
@@ -1792,7 +1827,7 @@ public readonly roles: IResolvable | IdentitystoreUserRoles[];
 
 A list of roles associated with the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#roles IdentitystoreUser#roles}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#roles IdentitystoreUser#roles}
 
 ---
 
@@ -1806,7 +1841,7 @@ public readonly timezone: string;
 
 The time zone for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#timezone IdentitystoreUser#timezone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#timezone IdentitystoreUser#timezone}
 
 ---
 
@@ -1820,7 +1855,7 @@ public readonly title: string;
 
 The title of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#title IdentitystoreUser#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#title IdentitystoreUser#title}
 
 ---
 
@@ -1834,7 +1869,7 @@ public readonly userName: string;
 
 A unique string used to identify the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#user_name IdentitystoreUser#user_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#user_name IdentitystoreUser#user_name}
 
 ---
 
@@ -1848,7 +1883,7 @@ public readonly userType: string;
 
 A string indicating the type of user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#user_type IdentitystoreUser#user_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#user_type IdentitystoreUser#user_type}
 
 ---
 
@@ -1862,7 +1897,7 @@ public readonly website: string;
 
 The user's personal website or blog URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#website IdentitystoreUser#website}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#website IdentitystoreUser#website}
 
 ---
 
@@ -1896,7 +1931,7 @@ public readonly primary: boolean | IResolvable;
 
 Whether this is the primary email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
 
 ---
 
@@ -1910,7 +1945,7 @@ public readonly type: string;
 
 The type of email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
 
 ---
 
@@ -1924,7 +1959,7 @@ public readonly value: string;
 
 The email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
 
 ---
 
@@ -1961,7 +1996,7 @@ public readonly familyName: string;
 
 The family name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#family_name IdentitystoreUser#family_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#family_name IdentitystoreUser#family_name}
 
 ---
 
@@ -1975,7 +2010,7 @@ public readonly formatted: string;
 
 A string containing a formatted version of the name for display.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#formatted IdentitystoreUser#formatted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#formatted IdentitystoreUser#formatted}
 
 ---
 
@@ -1989,7 +2024,7 @@ public readonly givenName: string;
 
 The given name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#given_name IdentitystoreUser#given_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#given_name IdentitystoreUser#given_name}
 
 ---
 
@@ -2003,7 +2038,7 @@ public readonly honorificPrefix: string;
 
 The honorific prefix of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#honorific_prefix IdentitystoreUser#honorific_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#honorific_prefix IdentitystoreUser#honorific_prefix}
 
 ---
 
@@ -2017,7 +2052,7 @@ public readonly honorificSuffix: string;
 
 The honorific suffix of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#honorific_suffix IdentitystoreUser#honorific_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#honorific_suffix IdentitystoreUser#honorific_suffix}
 
 ---
 
@@ -2031,7 +2066,7 @@ public readonly middleName: string;
 
 The middle name of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#middle_name IdentitystoreUser#middle_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#middle_name IdentitystoreUser#middle_name}
 
 ---
 
@@ -2065,7 +2100,7 @@ public readonly primary: boolean | IResolvable;
 
 Whether this is the primary phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
 
 ---
 
@@ -2079,7 +2114,7 @@ public readonly type: string;
 
 The type of phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
 
 ---
 
@@ -2093,7 +2128,7 @@ public readonly value: string;
 
 The phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
 
 ---
 
@@ -2128,7 +2163,7 @@ public readonly display: string;
 
 A display name for the photo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#display IdentitystoreUser#display}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#display IdentitystoreUser#display}
 
 ---
 
@@ -2142,7 +2177,7 @@ public readonly primary: boolean | IResolvable;
 
 Whether this is the primary photo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
 
 ---
 
@@ -2156,7 +2191,7 @@ public readonly type: string;
 
 The type of photo.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
 
 ---
 
@@ -2170,7 +2205,7 @@ public readonly value: string;
 
 The photo data or URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
 
 ---
 
@@ -2204,7 +2239,7 @@ public readonly primary: boolean | IResolvable;
 
 Whether this is the primary role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#primary IdentitystoreUser#primary}
 
 ---
 
@@ -2218,7 +2253,7 @@ public readonly type: string;
 
 The type of role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#type IdentitystoreUser#type}
 
 ---
 
@@ -2232,7 +2267,7 @@ public readonly value: string;
 
 The role name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/identitystore_user#value IdentitystoreUser#value}
 
 ---
 

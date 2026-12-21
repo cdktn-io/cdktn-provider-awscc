@@ -4,7 +4,7 @@
 
 ### KinesisChannel <a name="KinesisChannel" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel awscc_kinesis_channel}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel awscc_kinesis_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.Initializer"></a>
 
@@ -120,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the channel. The name's uniqueness is scoped per AWS account and region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#channel_name KinesisChannel#channel_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#channel_name KinesisChannel#channel_name}
 
 ---
 
@@ -130,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the IAM role that the channel assumes to read from the source stream, deliver records to the destination, and (when enabled) write CloudWatch Logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#service_execution_role_arn KinesisChannel#service_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#service_execution_role_arn KinesisChannel#service_execution_role_arn}
 
 ---
 
@@ -142,7 +142,7 @@ List of stream configurations associated with the channel.
 
 v1 supports a single element; the list shape allows future extensibility to fan in from multiple streams.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#stream_configuration_list KinesisChannel#stream_configuration_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#stream_configuration_list KinesisChannel#stream_configuration_list}
 
 ---
 
@@ -152,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Server-side encryption configuration for data at rest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#encryption_configuration KinesisChannel#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#encryption_configuration KinesisChannel#encryption_configuration}
 
 ---
 
@@ -162,7 +162,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration for delivering channel operational logs. Defaults to CloudWatch Logs disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#logging_configuration KinesisChannel#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#logging_configuration KinesisChannel#logging_configuration}
 
 ---
 
@@ -172,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration for delivery to a vanilla S3 bucket destination. Exactly one of S3DestinationConfiguration and S3TablesDestinationConfiguration must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#s3_destination_configuration KinesisChannel#s3_destination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#s3_destination_configuration KinesisChannel#s3_destination_configuration}
 
 ---
 
@@ -182,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Configuration for delivery to S3 Tables destinations. Exactly one of S3DestinationConfiguration and S3TablesDestinationConfiguration must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#s3_tables_destination_configuration KinesisChannel#s3_tables_destination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#s3_tables_destination_configuration KinesisChannel#s3_tables_destination_configuration}
 
 ---
 
@@ -192,7 +192,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An arbitrary set of tags (key-value pairs) to associate with the Kinesis channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#tags KinesisChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#tags KinesisChannel#tags}
 
 ---
 
@@ -208,6 +208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -220,6 +221,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.kinesisChannel.KinesisChannel.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -335,6 +337,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.addMoveTarget"></a>
 
@@ -507,6 +525,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.kinesisChannel.KinesisChannel.interpolationForAttribute"></a>
 
 ```python
@@ -601,7 +640,7 @@ def put_encryption_configuration(
 
 The encryption type. KMS is the only supported value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#encryption_type KinesisChannel#encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#encryption_type KinesisChannel#encryption_type}
 
 ---
 
@@ -613,7 +652,7 @@ The customer-managed AWS KMS key.
 
 Accepts a key GUID, key ARN, alias ARN, or alias name prefixed by 'alias/'. The Kinesis Data Streams managed alias 'aws/kinesis' is not accepted - the key must be customer-owned so it can also be used by readers of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#key_id KinesisChannel#key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#key_id KinesisChannel#key_id}
 
 ---
 
@@ -631,7 +670,7 @@ def put_logging_configuration(
 
 CloudWatch Logs configuration block. When provided, controls whether and where the channel writes operational logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#cloudwatch_logs KinesisChannel#cloudwatch_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#cloudwatch_logs KinesisChannel#cloudwatch_logs}
 
 ---
 
@@ -651,7 +690,7 @@ def put_s3_destination_configuration(
 
 The maximum time in seconds the channel buffers records before delivery if the minimum target file size is not reached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
 
 ---
 
@@ -663,7 +702,7 @@ Optional dead-letter queue (DLQ) configuration for records that cannot be delive
 
 When omitted, the service auto-fills using the storage BucketARN with an error prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
 
 ---
 
@@ -673,7 +712,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 S3 storage configuration including the destination bucket, output key template, storage class, and compression type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#storage_configuration KinesisChannel#storage_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#storage_configuration KinesisChannel#storage_configuration}
 
 ---
 
@@ -693,7 +732,7 @@ def put_s3_tables_destination_configuration(
 
 The maximum time in seconds the channel buffers records before delivery if the minimum target file size is not reached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
 
 ---
 
@@ -705,7 +744,7 @@ The dead-letter queue (DLQ) configuration for records that cannot be delivered t
 
 Required for S3 Tables: there is no safe fallback because S3 Tables metadata writes are critical-path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
 
 ---
 
@@ -717,7 +756,7 @@ The list of S3 Tables destinations.
 
 v1 supports a single element; the list shape allows future extensibility to fan out to multiple tables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#s3_tables_configuration_list KinesisChannel#s3_tables_configuration_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#s3_tables_configuration_list KinesisChannel#s3_tables_configuration_list}
 
 ---
 
@@ -893,7 +932,7 @@ The construct id used in the generated config for the KinesisChannel to import.
 
 The id of the existing KinesisChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1447,7 +1486,7 @@ channel_name: str
 
 The name of the channel. The name's uniqueness is scoped per AWS account and region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#channel_name KinesisChannel#channel_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#channel_name KinesisChannel#channel_name}
 
 ---
 
@@ -1461,7 +1500,7 @@ service_execution_role_arn: str
 
 The ARN of the IAM role that the channel assumes to read from the source stream, deliver records to the destination, and (when enabled) write CloudWatch Logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#service_execution_role_arn KinesisChannel#service_execution_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#service_execution_role_arn KinesisChannel#service_execution_role_arn}
 
 ---
 
@@ -1477,7 +1516,7 @@ List of stream configurations associated with the channel.
 
 v1 supports a single element; the list shape allows future extensibility to fan in from multiple streams.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#stream_configuration_list KinesisChannel#stream_configuration_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#stream_configuration_list KinesisChannel#stream_configuration_list}
 
 ---
 
@@ -1491,7 +1530,7 @@ encryption_configuration: KinesisChannelEncryptionConfiguration
 
 Server-side encryption configuration for data at rest.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#encryption_configuration KinesisChannel#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#encryption_configuration KinesisChannel#encryption_configuration}
 
 ---
 
@@ -1505,7 +1544,7 @@ logging_configuration: KinesisChannelLoggingConfiguration
 
 Configuration for delivering channel operational logs. Defaults to CloudWatch Logs disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#logging_configuration KinesisChannel#logging_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#logging_configuration KinesisChannel#logging_configuration}
 
 ---
 
@@ -1519,7 +1558,7 @@ s3_destination_configuration: KinesisChannelS3DestinationConfiguration
 
 Configuration for delivery to a vanilla S3 bucket destination. Exactly one of S3DestinationConfiguration and S3TablesDestinationConfiguration must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#s3_destination_configuration KinesisChannel#s3_destination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#s3_destination_configuration KinesisChannel#s3_destination_configuration}
 
 ---
 
@@ -1533,7 +1572,7 @@ s3_tables_destination_configuration: KinesisChannelS3TablesDestinationConfigurat
 
 Configuration for delivery to S3 Tables destinations. Exactly one of S3DestinationConfiguration and S3TablesDestinationConfiguration must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#s3_tables_destination_configuration KinesisChannel#s3_tables_destination_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#s3_tables_destination_configuration KinesisChannel#s3_tables_destination_configuration}
 
 ---
 
@@ -1547,7 +1586,7 @@ tags: IResolvable | typing.List[KinesisChannelTags]
 
 An arbitrary set of tags (key-value pairs) to associate with the Kinesis channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#tags KinesisChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#tags KinesisChannel#tags}
 
 ---
 
@@ -1583,7 +1622,7 @@ encryption_type: str
 
 The encryption type. KMS is the only supported value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#encryption_type KinesisChannel#encryption_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#encryption_type KinesisChannel#encryption_type}
 
 ---
 
@@ -1599,7 +1638,7 @@ The customer-managed AWS KMS key.
 
 Accepts a key GUID, key ARN, alias ARN, or alias name prefixed by 'alias/'. The Kinesis Data Streams managed alias 'aws/kinesis' is not accepted - the key must be customer-owned so it can also be used by readers of the destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#key_id KinesisChannel#key_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#key_id KinesisChannel#key_id}
 
 ---
 
@@ -1633,7 +1672,7 @@ cloudwatch_logs: KinesisChannelLoggingConfigurationCloudwatchLogs
 
 CloudWatch Logs configuration block. When provided, controls whether and where the channel writes operational logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#cloudwatch_logs KinesisChannel#cloudwatch_logs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#cloudwatch_logs KinesisChannel#cloudwatch_logs}
 
 ---
 
@@ -1671,7 +1710,7 @@ enabled: bool | IResolvable
 
 Whether CloudWatch Logs delivery is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#enabled KinesisChannel#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#enabled KinesisChannel#enabled}
 
 ---
 
@@ -1685,7 +1724,7 @@ log_group_name: str
 
 The CloudWatch log group name. When Enabled is true and LogGroupName is omitted, the service uses the default '/aws/kinesis/<channelName>/<channelId>'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#log_group_name KinesisChannel#log_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#log_group_name KinesisChannel#log_group_name}
 
 ---
 
@@ -1699,7 +1738,7 @@ log_stream_name: str
 
 The CloudWatch log stream name. Defaults to the literal string 'DestinationDelivery' when omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#log_stream_name KinesisChannel#log_stream_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#log_stream_name KinesisChannel#log_stream_name}
 
 ---
 
@@ -1737,7 +1776,7 @@ data_freshness_in_seconds: typing.Union[int, float]
 
 The maximum time in seconds the channel buffers records before delivery if the minimum target file size is not reached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
 
 ---
 
@@ -1753,7 +1792,7 @@ Optional dead-letter queue (DLQ) configuration for records that cannot be delive
 
 When omitted, the service auto-fills using the storage BucketARN with an error prefix.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
 
 ---
 
@@ -1767,7 +1806,7 @@ storage_configuration: KinesisChannelS3DestinationConfigurationStorageConfigurat
 
 S3 storage configuration including the destination bucket, output key template, storage class, and compression type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#storage_configuration KinesisChannel#storage_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#storage_configuration KinesisChannel#storage_configuration}
 
 ---
 
@@ -1805,7 +1844,7 @@ bucket_arn: str
 
 The ARN of the S3 bucket for storing failed records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
 
 ---
 
@@ -1819,7 +1858,7 @@ error_output_prefix: str
 
 Optional S3 key prefix under which error records are organized. When omitted, the service uses the default 'kinesis-channel/errors/<channelName>/<channelId>/'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
 
 ---
 
@@ -1835,7 +1874,7 @@ The AWS account ID of the expected owner of the dead-letter queue S3 bucket.
 
 Used to verify bucket ownership before delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
 
 ---
 
@@ -1879,7 +1918,7 @@ The ARN of the S3 bucket for record delivery.
 
 Different channels can deliver to the same bucket. Buckets can be cross-account but must be in the same region as the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
 
 ---
 
@@ -1893,7 +1932,7 @@ compression_type: str
 
 The compression algorithm applied to delivered objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#compression_type KinesisChannel#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#compression_type KinesisChannel#compression_type}
 
 ---
 
@@ -1909,7 +1948,7 @@ The AWS account ID of the expected owner of the destination S3 bucket.
 
 Used to verify bucket ownership before delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
 
 ---
 
@@ -1925,7 +1964,7 @@ Optional template for the S3 object key path.
 
 Supports placeholders in the form !{name}: !{channel-name}, !{channel-id}, !{stream-name}, !{yyyy}, !{yy}, !{MM}, !{dd}, !{HH}, !{mm}, and !{extension} (a literal file extension can be supplied as !{extension:.json.gz}). When omitted, the service uses the default 'kinesis-channel/!{channel-name}/!{channel-id}/!{yyyy}/!{MM}/!{dd}/!{HH}/!{channel-name}-!{channel-id}-!{yyyy}-!{MM}-!{dd}-!{HH}-!{mm}!{extension}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#output_key_template KinesisChannel#output_key_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#output_key_template KinesisChannel#output_key_template}
 
 ---
 
@@ -1939,7 +1978,7 @@ storage_class: str
 
 The S3 storage class for delivered objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#storage_class KinesisChannel#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#storage_class KinesisChannel#storage_class}
 
 ---
 
@@ -1977,7 +2016,7 @@ data_freshness_in_seconds: typing.Union[int, float]
 
 The maximum time in seconds the channel buffers records before delivery if the minimum target file size is not reached.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#data_freshness_in_seconds KinesisChannel#data_freshness_in_seconds}
 
 ---
 
@@ -1993,7 +2032,7 @@ The dead-letter queue (DLQ) configuration for records that cannot be delivered t
 
 Required for S3 Tables: there is no safe fallback because S3 Tables metadata writes are critical-path.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#dead_letter_queue_s3_configuration KinesisChannel#dead_letter_queue_s3_configuration}
 
 ---
 
@@ -2009,7 +2048,7 @@ The list of S3 Tables destinations.
 
 v1 supports a single element; the list shape allows future extensibility to fan out to multiple tables.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#s3_tables_configuration_list KinesisChannel#s3_tables_configuration_list}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#s3_tables_configuration_list KinesisChannel#s3_tables_configuration_list}
 
 ---
 
@@ -2047,7 +2086,7 @@ bucket_arn: str
 
 The ARN of the S3 bucket for storing failed records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
 
 ---
 
@@ -2061,7 +2100,7 @@ error_output_prefix: str
 
 Optional S3 key prefix under which error records are organized. When omitted, the service uses the default 'kinesis-channel/errors/<channelName>/<channelId>/'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
 
 ---
 
@@ -2077,7 +2116,7 @@ The AWS account ID of the expected owner of the dead-letter queue S3 bucket.
 
 Used to verify bucket ownership before delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
 
 ---
 
@@ -2111,7 +2150,7 @@ partition_fields: IResolvable | typing.List[KinesisChannelS3TablesDestinationCon
 
 List of partition fields that define how records are partitioned when written to the destination table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#partition_fields KinesisChannel#partition_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#partition_fields KinesisChannel#partition_fields}
 
 ---
 
@@ -2147,7 +2186,7 @@ source_name: str
 
 The name of the source column on which the transform is applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#source_name KinesisChannel#source_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#source_name KinesisChannel#source_name}
 
 ---
 
@@ -2161,7 +2200,7 @@ transform: str
 
 The partitioning transform applied to the SourceName column.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#transform KinesisChannel#transform}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#transform KinesisChannel#transform}
 
 ---
 
@@ -2203,7 +2242,7 @@ compression_type: str
 
 The compression algorithm applied to objects delivered to the S3 Tables destination.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#compression_type KinesisChannel#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#compression_type KinesisChannel#compression_type}
 
 ---
 
@@ -2217,7 +2256,7 @@ namespace: str
 
 The name of the S3 Tables namespace that contains the destination table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#namespace KinesisChannel#namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#namespace KinesisChannel#namespace}
 
 ---
 
@@ -2231,7 +2270,7 @@ partition_spec: KinesisChannelS3TablesDestinationConfigurationS3TablesConfigurat
 
 The partition specification used by the destination Iceberg table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#partition_spec KinesisChannel#partition_spec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#partition_spec KinesisChannel#partition_spec}
 
 ---
 
@@ -2247,7 +2286,7 @@ The ARN of the S3 Tables table bucket for record delivery.
 
 Buckets can be cross-account but must be in the same region as the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#table_bucket_arn KinesisChannel#table_bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#table_bucket_arn KinesisChannel#table_bucket_arn}
 
 ---
 
@@ -2263,7 +2302,7 @@ The name of the destination S3 Tables table.
 
 The table is created for the customer if it does not yet exist.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#table_name KinesisChannel#table_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#table_name KinesisChannel#table_name}
 
 ---
 
@@ -2299,7 +2338,7 @@ record_format_type: str
 
 The format used to interpret records read from the source stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#record_format_type KinesisChannel#record_format_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#record_format_type KinesisChannel#record_format_type}
 
 ---
 
@@ -2315,7 +2354,7 @@ The ARN of the AWS Glue Schema Registry (GSR) schema.
 
 Required for the S3 Tables destination, where it is used to create the S3 Table and to validate that the record format matches the table schema. Also used when RecordFormatType is GSR_JSON to interpret records read from the source stream. Vanilla S3 delivery writes records as S3 objects and does not need a schema. The schema must be in the same account and region as the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#gsr_schema_arn KinesisChannel#gsr_schema_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#gsr_schema_arn KinesisChannel#gsr_schema_arn}
 
 ---
 
@@ -2351,7 +2390,7 @@ record_configuration: KinesisChannelStreamConfigurationListRecordConfiguration
 
 The configuration that describes how records on the source stream are encoded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#record_configuration KinesisChannel#record_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#record_configuration KinesisChannel#record_configuration}
 
 ---
 
@@ -2365,7 +2404,7 @@ stream_arn: str
 
 The Amazon resource name (ARN) of the Kinesis data stream that the channel reads from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#stream_arn KinesisChannel#stream_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#stream_arn KinesisChannel#stream_arn}
 
 ---
 
@@ -2403,7 +2442,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#key KinesisChannel#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#key KinesisChannel#key}
 
 ---
 
@@ -2419,7 +2458,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 255 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#value KinesisChannel#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#value KinesisChannel#value}
 
 ---
 
@@ -3364,7 +3403,7 @@ def put_cloudwatch_logs(
 
 Whether CloudWatch Logs delivery is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#enabled KinesisChannel#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#enabled KinesisChannel#enabled}
 
 ---
 
@@ -3374,7 +3413,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The CloudWatch log group name. When Enabled is true and LogGroupName is omitted, the service uses the default '/aws/kinesis/<channelName>/<channelId>'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#log_group_name KinesisChannel#log_group_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#log_group_name KinesisChannel#log_group_name}
 
 ---
 
@@ -3384,7 +3423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The CloudWatch log stream name. Defaults to the literal string 'DestinationDelivery' when omitted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#log_stream_name KinesisChannel#log_stream_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#log_stream_name KinesisChannel#log_stream_name}
 
 ---
 
@@ -4072,7 +4111,7 @@ def put_dead_letter_queue_s3_configuration(
 
 The ARN of the S3 bucket for storing failed records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
 
 ---
 
@@ -4082,7 +4121,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Optional S3 key prefix under which error records are organized. When omitted, the service uses the default 'kinesis-channel/errors/<channelName>/<channelId>/'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
 
 ---
 
@@ -4094,7 +4133,7 @@ The AWS account ID of the expected owner of the dead-letter queue S3 bucket.
 
 Used to verify bucket ownership before delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
 
 ---
 
@@ -4118,7 +4157,7 @@ The ARN of the S3 bucket for record delivery.
 
 Different channels can deliver to the same bucket. Buckets can be cross-account but must be in the same region as the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
 
 ---
 
@@ -4128,7 +4167,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The compression algorithm applied to delivered objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#compression_type KinesisChannel#compression_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#compression_type KinesisChannel#compression_type}
 
 ---
 
@@ -4140,7 +4179,7 @@ The AWS account ID of the expected owner of the destination S3 bucket.
 
 Used to verify bucket ownership before delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
 
 ---
 
@@ -4152,7 +4191,7 @@ Optional template for the S3 object key path.
 
 Supports placeholders in the form !{name}: !{channel-name}, !{channel-id}, !{stream-name}, !{yyyy}, !{yy}, !{MM}, !{dd}, !{HH}, !{mm}, and !{extension} (a literal file extension can be supplied as !{extension:.json.gz}). When omitted, the service uses the default 'kinesis-channel/!{channel-name}/!{channel-id}/!{yyyy}/!{MM}/!{dd}/!{HH}/!{channel-name}-!{channel-id}-!{yyyy}-!{MM}-!{dd}-!{HH}-!{mm}!{extension}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#output_key_template KinesisChannel#output_key_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#output_key_template KinesisChannel#output_key_template}
 
 ---
 
@@ -4162,7 +4201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The S3 storage class for delivered objects.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#storage_class KinesisChannel#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#storage_class KinesisChannel#storage_class}
 
 ---
 
@@ -5325,7 +5364,7 @@ def put_dead_letter_queue_s3_configuration(
 
 The ARN of the S3 bucket for storing failed records.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#bucket_arn KinesisChannel#bucket_arn}
 
 ---
 
@@ -5335,7 +5374,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Optional S3 key prefix under which error records are organized. When omitted, the service uses the default 'kinesis-channel/errors/<channelName>/<channelId>/'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#error_output_prefix KinesisChannel#error_output_prefix}
 
 ---
 
@@ -5347,7 +5386,7 @@ The AWS account ID of the expected owner of the dead-letter queue S3 bucket.
 
 Used to verify bucket ownership before delivery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#expected_bucket_owner KinesisChannel#expected_bucket_owner}
 
 ---
 
@@ -6773,7 +6812,7 @@ def put_partition_spec(
 
 List of partition fields that define how records are partitioned when written to the destination table.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#partition_fields KinesisChannel#partition_fields}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#partition_fields KinesisChannel#partition_fields}
 
 ---
 
@@ -7722,7 +7761,7 @@ def put_record_configuration(
 
 The format used to interpret records read from the source stream.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#record_format_type KinesisChannel#record_format_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#record_format_type KinesisChannel#record_format_type}
 
 ---
 
@@ -7734,7 +7773,7 @@ The ARN of the AWS Glue Schema Registry (GSR) schema.
 
 Required for the S3 Tables destination, where it is used to create the S3 Table and to validate that the record format matches the table schema. Also used when RecordFormatType is GSR_JSON to interpret records read from the source stream. Vanilla S3 delivery writes records as S3 objects and does not need a schema. The schema must be in the same account and region as the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/kinesis_channel#gsr_schema_arn KinesisChannel#gsr_schema_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/kinesis_channel#gsr_schema_arn KinesisChannel#gsr_schema_arn}
 
 ---
 

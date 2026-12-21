@@ -4,7 +4,7 @@
 
 ### LogsDeliverySource <a name="LogsDeliverySource" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source awscc_logs_delivery_source}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source awscc_logs_delivery_source}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.Initializer"></a>
 
@@ -114,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The unique name of the Log source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#name LogsDeliverySource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#name LogsDeliverySource#name}
 
 ---
 
@@ -126,7 +126,7 @@ A map of key-value pairs to configure the delivery source.
 
 Both keys and values must be between 1 and 255 characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#delivery_source_configuration LogsDeliverySource#delivery_source_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#delivery_source_configuration LogsDeliverySource#delivery_source_configuration}
 
 ---
 
@@ -138,7 +138,7 @@ The type of logs being delivered.
 
 Only mandatory when the resourceArn could match more than one. In such a case, the error message will contain all the possible options.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#log_type LogsDeliverySource#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#log_type LogsDeliverySource#log_type}
 
 ---
 
@@ -148,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the resource that will be sending the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#resource_arn LogsDeliverySource#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#resource_arn LogsDeliverySource#resource_arn}
 
 ---
 
@@ -158,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags that have been assigned to this delivery source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#tags LogsDeliverySource#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#tags LogsDeliverySource#tags}
 
 ---
 
@@ -174,6 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -186,6 +187,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -295,6 +297,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.addMoveTarget"></a>
 
@@ -464,6 +482,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.logsDeliverySource.LogsDeliverySource.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -698,7 +737,7 @@ The construct id used in the generated config for the LogsDeliverySource to impo
 
 The id of the existing LogsDeliverySource that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1191,7 +1230,7 @@ name: str
 
 The unique name of the Log source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#name LogsDeliverySource#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#name LogsDeliverySource#name}
 
 ---
 
@@ -1207,7 +1246,7 @@ A map of key-value pairs to configure the delivery source.
 
 Both keys and values must be between 1 and 255 characters in length.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#delivery_source_configuration LogsDeliverySource#delivery_source_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#delivery_source_configuration LogsDeliverySource#delivery_source_configuration}
 
 ---
 
@@ -1223,7 +1262,7 @@ The type of logs being delivered.
 
 Only mandatory when the resourceArn could match more than one. In such a case, the error message will contain all the possible options.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#log_type LogsDeliverySource#log_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#log_type LogsDeliverySource#log_type}
 
 ---
 
@@ -1237,7 +1276,7 @@ resource_arn: str
 
 The ARN of the resource that will be sending the logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#resource_arn LogsDeliverySource#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#resource_arn LogsDeliverySource#resource_arn}
 
 ---
 
@@ -1251,7 +1290,7 @@ tags: IResolvable | typing.List[LogsDeliverySourceTags]
 
 The tags that have been assigned to this delivery source.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#tags LogsDeliverySource#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#tags LogsDeliverySource#tags}
 
 ---
 
@@ -1287,7 +1326,7 @@ key: str
 
 The key name of the tag. You can specify a value that is 1 to 128 Unicode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#key LogsDeliverySource#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#key LogsDeliverySource#key}
 
 ---
 
@@ -1301,7 +1340,7 @@ value: str
 
 The value for the tag. You can specify a value that is 0 to 256 Unicode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/logs_delivery_source#value LogsDeliverySource#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/logs_delivery_source#value LogsDeliverySource#value}
 
 ---
 

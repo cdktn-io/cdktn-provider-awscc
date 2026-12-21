@@ -4,7 +4,7 @@
 
 ### GlueSchemaVersion <a name="GlueSchemaVersion" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version awscc_glue_schema_version}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version awscc_glue_schema_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.Initializer"></a>
 
@@ -108,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Identifier for the schema where the schema version will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema GlueSchemaVersion#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema GlueSchemaVersion#schema}
 
 ---
 
@@ -118,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Complete definition of the schema in plain-text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema_definition GlueSchemaVersion#schema_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema_definition GlueSchemaVersion#schema_definition}
 
 ---
 
@@ -134,6 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -146,6 +147,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -251,6 +253,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.addMoveTarget"></a>
 
@@ -423,6 +441,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.glueSchemaVersion.GlueSchemaVersion.interpolationForAttribute"></a>
 
 ```python
@@ -518,7 +557,7 @@ def put_schema(
 
 Name of the registry to identify where the Schema is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#registry_name GlueSchemaVersion#registry_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#registry_name GlueSchemaVersion#registry_name}
 
 ---
 
@@ -528,7 +567,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Amazon Resource Name for the Schema. This attribute can be used to uniquely represent the Schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema_arn GlueSchemaVersion#schema_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema_arn GlueSchemaVersion#schema_arn}
 
 ---
 
@@ -538,7 +577,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Name of the schema. This parameter requires RegistryName to be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema_name GlueSchemaVersion#schema_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema_name GlueSchemaVersion#schema_name}
 
 ---
 
@@ -656,7 +695,7 @@ The construct id used in the generated config for the GlueSchemaVersion to impor
 
 The id of the existing GlueSchemaVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1033,7 +1072,7 @@ schema: GlueSchemaVersionSchema
 
 Identifier for the schema where the schema version will be created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema GlueSchemaVersion#schema}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema GlueSchemaVersion#schema}
 
 ---
 
@@ -1047,7 +1086,7 @@ schema_definition: str
 
 Complete definition of the schema in plain-text.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema_definition GlueSchemaVersion#schema_definition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema_definition GlueSchemaVersion#schema_definition}
 
 ---
 
@@ -1085,7 +1124,7 @@ registry_name: str
 
 Name of the registry to identify where the Schema is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#registry_name GlueSchemaVersion#registry_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#registry_name GlueSchemaVersion#registry_name}
 
 ---
 
@@ -1099,7 +1138,7 @@ schema_arn: str
 
 Amazon Resource Name for the Schema. This attribute can be used to uniquely represent the Schema.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema_arn GlueSchemaVersion#schema_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema_arn GlueSchemaVersion#schema_arn}
 
 ---
 
@@ -1113,7 +1152,7 @@ schema_name: str
 
 Name of the schema. This parameter requires RegistryName to be provided.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/glue_schema_version#schema_name GlueSchemaVersion#schema_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/glue_schema_version#schema_name GlueSchemaVersion#schema_name}
 
 ---
 

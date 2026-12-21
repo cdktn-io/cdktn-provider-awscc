@@ -4,7 +4,7 @@
 
 ### SmsvoiceRegistrationAttachment <a name="SmsvoiceRegistrationAttachment" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment awscc_smsvoice_registration_attachment}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment awscc_smsvoice_registration_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.Initializer"></a>
 
@@ -110,7 +110,7 @@ The registration file to upload.
 
 The maximum file size is 1500KB and valid file extensions are PDF, JPEG and PNG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#attachment_body SmsvoiceRegistrationAttachment#attachment_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_body SmsvoiceRegistrationAttachment#attachment_body}
 
 ---
 
@@ -120,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A URL to the required registration file. For example, the URL to an MMS/shortcode form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#attachment_url SmsvoiceRegistrationAttachment#attachment_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_url SmsvoiceRegistrationAttachment#attachment_url}
 
 ---
 
@@ -130,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An array of tags (key and value pairs) to associate with the registration attachment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#tags SmsvoiceRegistrationAttachment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#tags SmsvoiceRegistrationAttachment#tags}
 
 ---
 
@@ -146,6 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -158,6 +159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -259,6 +261,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.addMoveTarget"></a>
 
@@ -406,6 +422,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.smsvoiceRegistrationAttachment.SmsvoiceRegistrationAttachment.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -613,7 +648,7 @@ The construct id used in the generated config for the SmsvoiceRegistrationAttach
 
 The id of the existing SmsvoiceRegistrationAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1060,7 +1095,7 @@ The registration file to upload.
 
 The maximum file size is 1500KB and valid file extensions are PDF, JPEG and PNG.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#attachment_body SmsvoiceRegistrationAttachment#attachment_body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_body SmsvoiceRegistrationAttachment#attachment_body}
 
 ---
 
@@ -1074,7 +1109,7 @@ public java.lang.String getAttachmentUrl();
 
 A URL to the required registration file. For example, the URL to an MMS/shortcode form.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#attachment_url SmsvoiceRegistrationAttachment#attachment_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#attachment_url SmsvoiceRegistrationAttachment#attachment_url}
 
 ---
 
@@ -1088,7 +1123,7 @@ public IResolvable|java.util.List<SmsvoiceRegistrationAttachmentTags> getTags();
 
 An array of tags (key and value pairs) to associate with the registration attachment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#tags SmsvoiceRegistrationAttachment#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#tags SmsvoiceRegistrationAttachment#tags}
 
 ---
 
@@ -1124,7 +1159,7 @@ public java.lang.String getKey();
 
 The key identifier, or name, of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#key SmsvoiceRegistrationAttachment#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#key SmsvoiceRegistrationAttachment#key}
 
 ---
 
@@ -1138,7 +1173,7 @@ public java.lang.String getValue();
 
 The string value associated with the key of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/smsvoice_registration_attachment#value SmsvoiceRegistrationAttachment#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/smsvoice_registration_attachment#value SmsvoiceRegistrationAttachment#value}
 
 ---
 

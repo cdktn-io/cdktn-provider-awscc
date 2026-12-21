@@ -4,7 +4,7 @@
 
 ### StoragegatewayTape <a name="StoragegatewayTape" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape awscc_storagegateway_tape}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape awscc_storagegateway_tape}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.Initializer"></a>
 
@@ -120,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 The Amazon Resource Name (ARN) of the Tape Gateway that hosts the virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#gateway_arn StoragegatewayTape#gateway_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#gateway_arn StoragegatewayTape#gateway_arn}
 
 ---
 
@@ -130,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The size, in bytes, of the virtual tape that you want to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#tape_size_in_bytes StoragegatewayTape#tape_size_in_bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_size_in_bytes StoragegatewayTape#tape_size_in_bytes}
 
 ---
 
@@ -142,7 +142,7 @@ Set to true to use Amazon S3 server-side encryption with your own KMS key, or fa
 
 Optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#kms_encrypted StoragegatewayTape#kms_encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_encrypted StoragegatewayTape#kms_encrypted}
 
 ---
 
@@ -154,7 +154,7 @@ The Amazon Resource Name (ARN) of a symmetric customer master key (CMK) used for
 
 This value must be set if KMSEncrypted is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#kms_key StoragegatewayTape#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_key StoragegatewayTape#kms_key}
 
 ---
 
@@ -166,7 +166,7 @@ The ID of the pool that you want to add your tape to for archiving.
 
 Tapes in this pool are archived in the S3 storage class that is associated with the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#pool_id StoragegatewayTape#pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#pool_id StoragegatewayTape#pool_id}
 
 ---
 
@@ -176,7 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A list of up to 50 tags to assign to the virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#tags StoragegatewayTape#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tags StoragegatewayTape#tags}
 
 ---
 
@@ -188,7 +188,7 @@ The barcode that you want to assign to the virtual tape.
 
 Barcodes cannot be reused, even after a tape is deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#tape_barcode StoragegatewayTape#tape_barcode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_barcode StoragegatewayTape#tape_barcode}
 
 ---
 
@@ -198,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Set to true to create a write-once-read-many (WORM) virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#worm StoragegatewayTape#worm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#worm StoragegatewayTape#worm}
 
 ---
 
@@ -214,6 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -226,6 +227,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -337,6 +339,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.addMoveTarget"></a>
 
@@ -506,6 +524,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.storagegatewayTape.StoragegatewayTape.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -752,7 +791,7 @@ The construct id used in the generated config for the StoragegatewayTape to impo
 
 The id of the existing StoragegatewayTape that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1306,7 +1345,7 @@ gateway_arn: str
 
 The Amazon Resource Name (ARN) of the Tape Gateway that hosts the virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#gateway_arn StoragegatewayTape#gateway_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#gateway_arn StoragegatewayTape#gateway_arn}
 
 ---
 
@@ -1320,7 +1359,7 @@ tape_size_in_bytes: typing.Union[int, float]
 
 The size, in bytes, of the virtual tape that you want to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#tape_size_in_bytes StoragegatewayTape#tape_size_in_bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_size_in_bytes StoragegatewayTape#tape_size_in_bytes}
 
 ---
 
@@ -1336,7 +1375,7 @@ Set to true to use Amazon S3 server-side encryption with your own KMS key, or fa
 
 Optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#kms_encrypted StoragegatewayTape#kms_encrypted}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_encrypted StoragegatewayTape#kms_encrypted}
 
 ---
 
@@ -1352,7 +1391,7 @@ The Amazon Resource Name (ARN) of a symmetric customer master key (CMK) used for
 
 This value must be set if KMSEncrypted is true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#kms_key StoragegatewayTape#kms_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#kms_key StoragegatewayTape#kms_key}
 
 ---
 
@@ -1368,7 +1407,7 @@ The ID of the pool that you want to add your tape to for archiving.
 
 Tapes in this pool are archived in the S3 storage class that is associated with the pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#pool_id StoragegatewayTape#pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#pool_id StoragegatewayTape#pool_id}
 
 ---
 
@@ -1382,7 +1421,7 @@ tags: IResolvable | typing.List[StoragegatewayTapeTags]
 
 A list of up to 50 tags to assign to the virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#tags StoragegatewayTape#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tags StoragegatewayTape#tags}
 
 ---
 
@@ -1398,7 +1437,7 @@ The barcode that you want to assign to the virtual tape.
 
 Barcodes cannot be reused, even after a tape is deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#tape_barcode StoragegatewayTape#tape_barcode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#tape_barcode StoragegatewayTape#tape_barcode}
 
 ---
 
@@ -1412,7 +1451,7 @@ worm: bool | IResolvable
 
 Set to true to create a write-once-read-many (WORM) virtual tape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#worm StoragegatewayTape#worm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#worm StoragegatewayTape#worm}
 
 ---
 
@@ -1448,7 +1487,7 @@ key: str
 
 The tag key. Cannot be prefixed with aws:.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#key StoragegatewayTape#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#key StoragegatewayTape#key}
 
 ---
 
@@ -1462,7 +1501,7 @@ value: str
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/storagegateway_tape#value StoragegatewayTape#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/storagegateway_tape#value StoragegatewayTape#value}
 
 ---
 

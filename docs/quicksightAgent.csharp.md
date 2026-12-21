@@ -4,7 +4,7 @@
 
 ### QuicksightAgent <a name="QuicksightAgent" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent awscc_quicksight_agent}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent awscc_quicksight_agent}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -178,6 +180,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.addMoveTarget"></a>
 
@@ -324,6 +340,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.quicksightAgent.QuicksightAgent.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -578,7 +613,7 @@ The construct id used in the generated config for the QuicksightAgent to import.
 
 The id of the existing QuicksightAgent that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1261,7 +1296,7 @@ public string AgentId { get; set; }
 
 The unique identifier for the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#agent_id QuicksightAgent#agent_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#agent_id QuicksightAgent#agent_id}
 
 ---
 
@@ -1275,7 +1310,7 @@ public string AwsAccountId { get; set; }
 
 The ID of the Amazon Web Services account where the agent is being created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#aws_account_id QuicksightAgent#aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#aws_account_id QuicksightAgent#aws_account_id}
 
 ---
 
@@ -1289,7 +1324,7 @@ public string Name { get; set; }
 
 The display name of the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#name QuicksightAgent#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#name QuicksightAgent#name}
 
 ---
 
@@ -1303,7 +1338,7 @@ public string[] ActionConnectors { get; set; }
 
 A list of ActionConnector ARNs (max 10) attached to the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#action_connectors QuicksightAgent#action_connectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#action_connectors QuicksightAgent#action_connectors}
 
 ---
 
@@ -1317,7 +1352,7 @@ public string AgentLifecycle { get; set; }
 
 The lifecycle stage of the agent. PREVIEW or PUBLISHED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#agent_lifecycle QuicksightAgent#agent_lifecycle}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#agent_lifecycle QuicksightAgent#agent_lifecycle}
 
 ---
 
@@ -1331,7 +1366,7 @@ public QuicksightAgentCustomPromptInput CustomPromptInput { get; set; }
 
 Custom prompt configuration. Specify either ExistingPrompt or NewPrompt.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#custom_prompt_input QuicksightAgent#custom_prompt_input}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#custom_prompt_input QuicksightAgent#custom_prompt_input}
 
 ---
 
@@ -1345,7 +1380,7 @@ public string Description { get; set; }
 
 A description of the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#description QuicksightAgent#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#description QuicksightAgent#description}
 
 ---
 
@@ -1359,7 +1394,7 @@ public string IconId { get; set; }
 
 The icon identifier for the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#icon_id QuicksightAgent#icon_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#icon_id QuicksightAgent#icon_id}
 
 ---
 
@@ -1373,7 +1408,7 @@ public string[] Spaces { get; set; }
 
 A list of Space ARNs (max 10) attached to the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#spaces QuicksightAgent#spaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#spaces QuicksightAgent#spaces}
 
 ---
 
@@ -1387,7 +1422,7 @@ public string[] StarterPrompts { get; set; }
 
 A list of up to 3 starter prompts displayed to users.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#starter_prompts QuicksightAgent#starter_prompts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#starter_prompts QuicksightAgent#starter_prompts}
 
 ---
 
@@ -1401,7 +1436,7 @@ public IResolvable|QuicksightAgentTags[] Tags { get; set; }
 
 A list of key-value pairs to associate with the agent resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#tags QuicksightAgent#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#tags QuicksightAgent#tags}
 
 ---
 
@@ -1415,7 +1450,7 @@ public string WelcomeMessage { get; set; }
 
 The welcome message displayed when a user opens the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#welcome_message QuicksightAgent#welcome_message}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#welcome_message QuicksightAgent#welcome_message}
 
 ---
 
@@ -1451,7 +1486,7 @@ public QuicksightAgentCustomPromptInputExistingPrompt ExistingPrompt { get; set;
 
 Reference to an existing custom prompt profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#existing_prompt QuicksightAgent#existing_prompt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#existing_prompt QuicksightAgent#existing_prompt}
 
 ---
 
@@ -1465,7 +1500,7 @@ public QuicksightAgentCustomPromptInputNewPrompt NewPrompt { get; set; }
 
 Parameters for creating a new custom prompt configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#new_prompt QuicksightAgent#new_prompt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#new_prompt QuicksightAgent#new_prompt}
 
 ---
 
@@ -1503,7 +1538,7 @@ public string ModelProfileId { get; set; }
 
 The identifier of the model profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#model_profile_id QuicksightAgent#model_profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#model_profile_id QuicksightAgent#model_profile_id}
 
 ---
 
@@ -1517,7 +1552,7 @@ public string QbsAwsAccountId { get; set; }
 
 The QBS AWS account identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#qbs_aws_account_id QuicksightAgent#qbs_aws_account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#qbs_aws_account_id QuicksightAgent#qbs_aws_account_id}
 
 ---
 
@@ -1531,7 +1566,7 @@ public string SubscriptionId { get; set; }
 
 The subscription identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#subscription_id QuicksightAgent#subscription_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#subscription_id QuicksightAgent#subscription_id}
 
 ---
 
@@ -1573,7 +1608,7 @@ public string CustomInstructions { get; set; }
 
 Custom instructions for the agent behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#custom_instructions QuicksightAgent#custom_instructions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#custom_instructions QuicksightAgent#custom_instructions}
 
 ---
 
@@ -1587,7 +1622,7 @@ public string Identity { get; set; }
 
 The identity or persona of the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#identity QuicksightAgent#identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#identity QuicksightAgent#identity}
 
 ---
 
@@ -1601,7 +1636,7 @@ public string OutputStyle { get; set; }
 
 The output style for the agent responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#output_style QuicksightAgent#output_style}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#output_style QuicksightAgent#output_style}
 
 ---
 
@@ -1615,7 +1650,7 @@ public string ResponseLength { get; set; }
 
 The desired response length for the agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#response_length QuicksightAgent#response_length}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#response_length QuicksightAgent#response_length}
 
 ---
 
@@ -1629,7 +1664,7 @@ public string Tone { get; set; }
 
 The tone used in agent responses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#tone QuicksightAgent#tone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#tone QuicksightAgent#tone}
 
 ---
 
@@ -1678,7 +1713,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#key QuicksightAgent#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#key QuicksightAgent#key}
 
 ---
 
@@ -1692,7 +1727,7 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/quicksight_agent#value QuicksightAgent#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/quicksight_agent#value QuicksightAgent#value}
 
 ---
 

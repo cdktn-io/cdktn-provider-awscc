@@ -4,7 +4,7 @@
 
 ### PcsComputeNodeGroup <a name="PcsComputeNodeGroup" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group awscc_pcs_compute_node_group}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group awscc_pcs_compute_node_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -184,6 +186,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.addMoveTarget"></a>
 
@@ -330,6 +346,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.pcsComputeNodeGroup.PcsComputeNodeGroup.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -644,7 +679,7 @@ The construct id used in the generated config for the PcsComputeNodeGroup to imp
 
 The id of the existing PcsComputeNodeGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1390,7 +1425,7 @@ public string ClusterId { get; set; }
 
 The ID of the cluster of the compute node group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#cluster_id PcsComputeNodeGroup#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#cluster_id PcsComputeNodeGroup#cluster_id}
 
 ---
 
@@ -1406,7 +1441,7 @@ The Amazon Resource Name (ARN) of the IAM instance profile used to pass an IAM r
 
 The role contained in your instance profile must have pcs:RegisterComputeNodeGroupInstance permissions attached to provision instances correctly.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#iam_instance_profile_arn PcsComputeNodeGroup#iam_instance_profile_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#iam_instance_profile_arn PcsComputeNodeGroup#iam_instance_profile_arn}
 
 ---
 
@@ -1420,7 +1455,7 @@ public IResolvable|PcsComputeNodeGroupInstanceConfigs[] InstanceConfigs { get; s
 
 A list of EC2 instance configurations that AWS PCS can provision in the compute node group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#instance_configs PcsComputeNodeGroup#instance_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#instance_configs PcsComputeNodeGroup#instance_configs}
 
 ---
 
@@ -1434,7 +1469,7 @@ public PcsComputeNodeGroupScalingConfiguration ScalingConfiguration { get; set; 
 
 Specifies the boundaries of the compute node group auto scaling.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#scaling_configuration PcsComputeNodeGroup#scaling_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#scaling_configuration PcsComputeNodeGroup#scaling_configuration}
 
 ---
 
@@ -1450,7 +1485,7 @@ The list of subnet IDs where instances are provisioned by the compute node group
 
 The subnets must be in the same VPC as the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#subnet_ids PcsComputeNodeGroup#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#subnet_ids PcsComputeNodeGroup#subnet_ids}
 
 ---
 
@@ -1466,7 +1501,7 @@ The ID of the Amazon Machine Image (AMI) that AWS PCS uses to launch instances.
 
 If not provided, AWS PCS uses the AMI ID specified in the custom launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#ami_id PcsComputeNodeGroup#ami_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#ami_id PcsComputeNodeGroup#ami_id}
 
 ---
 
@@ -1480,7 +1515,7 @@ public PcsComputeNodeGroupCustomLaunchTemplate CustomLaunchTemplate { get; set; 
 
 An Amazon EC2 launch template AWS PCS uses to launch compute nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#custom_launch_template PcsComputeNodeGroup#custom_launch_template}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#custom_launch_template PcsComputeNodeGroup#custom_launch_template}
 
 ---
 
@@ -1496,7 +1531,7 @@ How AWS PCS gets the launch template for the compute node group.
 
 CUSTOM uses CustomLaunchTemplate. MANAGED has AWS PCS generate and manage the launch template from the instance settings; omit CustomLaunchTemplate. Defaults to CUSTOM on create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#launch_template_mode PcsComputeNodeGroup#launch_template_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#launch_template_mode PcsComputeNodeGroup#launch_template_mode}
 
 ---
 
@@ -1510,7 +1545,7 @@ public string Name { get; set; }
 
 The name that identifies the compute node group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#name PcsComputeNodeGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#name PcsComputeNodeGroup#name}
 
 ---
 
@@ -1524,7 +1559,7 @@ public PcsComputeNodeGroupNodeLifecycleActions NodeLifecycleActions { get; set; 
 
 Custom scripts that run at defined points in a compute node's lifecycle.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#node_lifecycle_actions PcsComputeNodeGroup#node_lifecycle_actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#node_lifecycle_actions PcsComputeNodeGroup#node_lifecycle_actions}
 
 ---
 
@@ -1540,7 +1575,7 @@ Specifies how EC2 instances are purchased on your behalf.
 
 AWS PCS supports On-Demand, Spot, Capacity Block, and Interruptible Capacity Reservation instances. For more information, see Instance purchasing options in the Amazon Elastic Compute Cloud User Guide. If you don't provide this option, it defaults to On-Demand.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#purchase_option PcsComputeNodeGroup#purchase_option}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#purchase_option PcsComputeNodeGroup#purchase_option}
 
 ---
 
@@ -1556,7 +1591,7 @@ The IDs of the EC2 security groups configured directly on the compute node group
 
 These replace the security groups from the custom launch template. A request cannot specify this property with a launch template that defines NetworkInterfaces. When not provided and a custom launch template is present, AWS PCS uses the security groups from the launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#security_group_ids PcsComputeNodeGroup#security_group_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#security_group_ids PcsComputeNodeGroup#security_group_ids}
 
 ---
 
@@ -1570,7 +1605,7 @@ public PcsComputeNodeGroupSlurmConfiguration SlurmConfiguration { get; set; }
 
 Additional options related to the Slurm scheduler.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#slurm_configuration PcsComputeNodeGroup#slurm_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#slurm_configuration PcsComputeNodeGroup#slurm_configuration}
 
 ---
 
@@ -1584,7 +1619,7 @@ public PcsComputeNodeGroupSpotOptions SpotOptions { get; set; }
 
 Additional configuration when you specify SPOT as the purchase option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#spot_options PcsComputeNodeGroup#spot_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#spot_options PcsComputeNodeGroup#spot_options}
 
 ---
 
@@ -1600,7 +1635,7 @@ The name of the EC2 key pair configured directly on the compute node group.
 
 The key pair must exist in the caller's account and Region and overrides the key pair from the custom launch template. When not provided and a custom launch template is present, AWS PCS uses the key pair from the launch template.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#ssh_key_name PcsComputeNodeGroup#ssh_key_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#ssh_key_name PcsComputeNodeGroup#ssh_key_name}
 
 ---
 
@@ -1616,7 +1651,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 Each tag consists of a tag key and tag value. The tag value is optional and can be an empty string.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#tags PcsComputeNodeGroup#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#tags PcsComputeNodeGroup#tags}
 
 ---
 
@@ -1652,7 +1687,7 @@ public string TemplateId { get; set; }
 
 The ID of the EC2 launch template to use to provision instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#template_id PcsComputeNodeGroup#template_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#template_id PcsComputeNodeGroup#template_id}
 
 ---
 
@@ -1666,7 +1701,7 @@ public string Version { get; set; }
 
 The version of the EC2 launch template to use to provision instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#version PcsComputeNodeGroup#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#version PcsComputeNodeGroup#version}
 
 ---
 
@@ -1713,7 +1748,7 @@ public string InstanceType { get; set; }
 
 The EC2 instance type that AWS PCS can provision in the compute node group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#instance_type PcsComputeNodeGroup#instance_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#instance_type PcsComputeNodeGroup#instance_type}
 
 ---
 
@@ -1751,7 +1786,7 @@ Controls whether lifecycle scripts are downloaded once at first boot (CACHE_ONCE
 
 Defaults to CACHE_ONCE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#script_caching_policy PcsComputeNodeGroup#script_caching_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#script_caching_policy PcsComputeNodeGroup#script_caching_policy}
 
 ---
 
@@ -1765,7 +1800,7 @@ public PcsComputeNodeGroupNodeLifecycleActionsStages Stages { get; set; }
 
 The ordered scripts to run at each compute node lifecycle stage.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#stages PcsComputeNodeGroup#stages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#stages PcsComputeNodeGroup#stages}
 
 ---
 
@@ -1801,7 +1836,7 @@ public IResolvable|PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped
 
 Scripts to run after the node is bootstrapped, once the PCS configuration phase completes and before slurmd starts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#node_bootstrapped PcsComputeNodeGroup#node_bootstrapped}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#node_bootstrapped PcsComputeNodeGroup#node_bootstrapped}
 
 ---
 
@@ -1815,7 +1850,7 @@ public IResolvable|PcsComputeNodeGroupNodeLifecycleActionsStagesNodeReady[] Node
 
 Scripts to execute when the node becomes ready (every boot).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#node_ready PcsComputeNodeGroup#node_ready}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#node_ready PcsComputeNodeGroup#node_ready}
 
 ---
 
@@ -1857,7 +1892,7 @@ public string[] Arguments { get; set; }
 
 An ordered list of arguments passed to the script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#arguments PcsComputeNodeGroup#arguments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#arguments PcsComputeNodeGroup#arguments}
 
 ---
 
@@ -1873,7 +1908,7 @@ Whether the script runs only on the node's first boot (FIRST_BOOT_ONLY) or on ev
 
 Defaults to FIRST_BOOT_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#execution_policy PcsComputeNodeGroup#execution_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#execution_policy PcsComputeNodeGroup#execution_policy}
 
 ---
 
@@ -1887,7 +1922,7 @@ public string Name { get; set; }
 
 A human-readable name that identifies the script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#name PcsComputeNodeGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#name PcsComputeNodeGroup#name}
 
 ---
 
@@ -1901,7 +1936,7 @@ public string OnError { get; set; }
 
 The behavior when the script exits with an error. Defaults to TERMINATE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#on_error PcsComputeNodeGroup#on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#on_error PcsComputeNodeGroup#on_error}
 
 ---
 
@@ -1915,7 +1950,7 @@ public PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource
 
 The external location of a lifecycle script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#script_source PcsComputeNodeGroup#script_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#script_source PcsComputeNodeGroup#script_source}
 
 ---
 
@@ -1953,7 +1988,7 @@ public string Checksum { get; set; }
 
 A 64-character hexadecimal SHA-256 digest used to verify script integrity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#checksum PcsComputeNodeGroup#checksum}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#checksum PcsComputeNodeGroup#checksum}
 
 ---
 
@@ -1967,7 +2002,7 @@ public string S3VersionId { get; set; }
 
 The S3 object version ID of the script, when stored in a versioned bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#s3_version_id PcsComputeNodeGroup#s3_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#s3_version_id PcsComputeNodeGroup#s3_version_id}
 
 ---
 
@@ -1981,7 +2016,7 @@ public string ScriptLocation { get; set; }
 
 The S3 URI or HTTPS URL where the script is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#script_location PcsComputeNodeGroup#script_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#script_location PcsComputeNodeGroup#script_location}
 
 ---
 
@@ -2023,7 +2058,7 @@ public string[] Arguments { get; set; }
 
 An ordered list of arguments passed to the script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#arguments PcsComputeNodeGroup#arguments}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#arguments PcsComputeNodeGroup#arguments}
 
 ---
 
@@ -2039,7 +2074,7 @@ Whether the script runs only on the node's first boot (FIRST_BOOT_ONLY) or on ev
 
 Defaults to FIRST_BOOT_ONLY.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#execution_policy PcsComputeNodeGroup#execution_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#execution_policy PcsComputeNodeGroup#execution_policy}
 
 ---
 
@@ -2053,7 +2088,7 @@ public string Name { get; set; }
 
 A human-readable name that identifies the script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#name PcsComputeNodeGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#name PcsComputeNodeGroup#name}
 
 ---
 
@@ -2067,7 +2102,7 @@ public string OnError { get; set; }
 
 The behavior when the script exits with an error. Defaults to TERMINATE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#on_error PcsComputeNodeGroup#on_error}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#on_error PcsComputeNodeGroup#on_error}
 
 ---
 
@@ -2081,7 +2116,7 @@ public PcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSource Script
 
 The external location of a lifecycle script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#script_source PcsComputeNodeGroup#script_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#script_source PcsComputeNodeGroup#script_source}
 
 ---
 
@@ -2119,7 +2154,7 @@ public string Checksum { get; set; }
 
 A 64-character hexadecimal SHA-256 digest used to verify script integrity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#checksum PcsComputeNodeGroup#checksum}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#checksum PcsComputeNodeGroup#checksum}
 
 ---
 
@@ -2133,7 +2168,7 @@ public string S3VersionId { get; set; }
 
 The S3 object version ID of the script, when stored in a versioned bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#s3_version_id PcsComputeNodeGroup#s3_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#s3_version_id PcsComputeNodeGroup#s3_version_id}
 
 ---
 
@@ -2147,7 +2182,7 @@ public string ScriptLocation { get; set; }
 
 The S3 URI or HTTPS URL where the script is stored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#script_location PcsComputeNodeGroup#script_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#script_location PcsComputeNodeGroup#script_location}
 
 ---
 
@@ -2183,7 +2218,7 @@ public double MaxInstanceCount { get; set; }
 
 The upper bound of the number of instances allowed in the compute fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#max_instance_count PcsComputeNodeGroup#max_instance_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#max_instance_count PcsComputeNodeGroup#max_instance_count}
 
 ---
 
@@ -2197,7 +2232,7 @@ public double MinInstanceCount { get; set; }
 
 The lower bound of the number of instances allowed in the compute fleet.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#min_instance_count PcsComputeNodeGroup#min_instance_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#min_instance_count PcsComputeNodeGroup#min_instance_count}
 
 ---
 
@@ -2235,7 +2270,7 @@ public IResolvable|System.Collections.Generic.IDictionary<string, string>[] Gres
 
 Additional Slurm gres.conf records for the compute node group. Each item is a map of gres.conf attribute names to values describing one gres.conf record (for example a GPU topology, MIG, MPS, or custom GRES entry). AWS PCS adds the NodeName= prefix and merges these records with the GPU record it derives from the instance type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#gres_custom_settings PcsComputeNodeGroup#gres_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#gres_custom_settings PcsComputeNodeGroup#gres_custom_settings}
 
 ---
 
@@ -2249,7 +2284,7 @@ public double ScaleDownIdleTimeInSeconds { get; set; }
 
 The time before an idle node is scaled down.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#scale_down_idle_time_in_seconds PcsComputeNodeGroup#scale_down_idle_time_in_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#scale_down_idle_time_in_seconds PcsComputeNodeGroup#scale_down_idle_time_in_seconds}
 
 ---
 
@@ -2263,7 +2298,7 @@ public IResolvable|PcsComputeNodeGroupSlurmConfigurationSlurmCustomSettings[] Sl
 
 Additional Slurm-specific configuration that directly maps to Slurm settings.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#slurm_custom_settings PcsComputeNodeGroup#slurm_custom_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#slurm_custom_settings PcsComputeNodeGroup#slurm_custom_settings}
 
 ---
 
@@ -2299,7 +2334,7 @@ public string ParameterName { get; set; }
 
 AWS PCS supports configuration of the following Slurm parameters for compute node groups: Weight and RealMemory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#parameter_name PcsComputeNodeGroup#parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#parameter_name PcsComputeNodeGroup#parameter_name}
 
 ---
 
@@ -2313,7 +2348,7 @@ public string ParameterValue { get; set; }
 
 The value for the configured Slurm setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#parameter_value PcsComputeNodeGroup#parameter_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#parameter_value PcsComputeNodeGroup#parameter_value}
 
 ---
 
@@ -2349,7 +2384,7 @@ The Amazon EC2 allocation strategy AWS PCS uses to provision EC2 instances.
 
 AWS PCS supports lowest price, capacity optimized, and price capacity optimized. If you don't provide this option, it defaults to price capacity optimized.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/pcs_compute_node_group#allocation_strategy PcsComputeNodeGroup#allocation_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/pcs_compute_node_group#allocation_strategy PcsComputeNodeGroup#allocation_strategy}
 
 ---
 

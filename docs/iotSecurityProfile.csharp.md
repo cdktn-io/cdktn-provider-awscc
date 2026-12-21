@@ -4,7 +4,7 @@
 
 ### IotSecurityProfile <a name="IotSecurityProfile" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile awscc_iot_security_profile}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile awscc_iot_security_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -180,6 +182,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.addMoveTarget"></a>
 
@@ -326,6 +342,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.iotSecurityProfile.IotSecurityProfile.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -610,7 +645,7 @@ The construct id used in the generated config for the IotSecurityProfile to impo
 
 The id of the existing IotSecurityProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1037,7 +1072,7 @@ public bool|IResolvable ExportMetric { get; set; }
 
 Flag to enable/disable metrics export for metric to be retained.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#export_metric IotSecurityProfile#export_metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#export_metric IotSecurityProfile#export_metric}
 
 ---
 
@@ -1051,7 +1086,7 @@ public string Metric { get; set; }
 
 What is measured by the behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#metric IotSecurityProfile#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#metric IotSecurityProfile#metric}
 
 ---
 
@@ -1065,7 +1100,7 @@ public IotSecurityProfileAdditionalMetricsToRetainV2MetricDimension MetricDimens
 
 The dimension of a metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#metric_dimension IotSecurityProfile#metric_dimension}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#metric_dimension IotSecurityProfile#metric_dimension}
 
 ---
 
@@ -1101,7 +1136,7 @@ public string DimensionName { get; set; }
 
 A unique identifier for the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#dimension_name IotSecurityProfile#dimension_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#dimension_name IotSecurityProfile#dimension_name}
 
 ---
 
@@ -1115,7 +1150,7 @@ public string Operator { get; set; }
 
 Defines how the dimensionValues of a dimension are interpreted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#operator IotSecurityProfile#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#operator IotSecurityProfile#operator}
 
 ---
 
@@ -1151,7 +1186,7 @@ public string AlertTargetArn { get; set; }
 
 The ARN of the notification target to which alerts are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#alert_target_arn IotSecurityProfile#alert_target_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#alert_target_arn IotSecurityProfile#alert_target_arn}
 
 ---
 
@@ -1165,7 +1200,7 @@ public string RoleArn { get; set; }
 
 The ARN of the role that grants permission to send alerts to the notification target.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#role_arn IotSecurityProfile#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#role_arn IotSecurityProfile#role_arn}
 
 ---
 
@@ -1209,7 +1244,7 @@ public IotSecurityProfileBehaviorsCriteria Criteria { get; set; }
 
 The criteria by which the behavior is determined to be normal.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#criteria IotSecurityProfile#criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#criteria IotSecurityProfile#criteria}
 
 ---
 
@@ -1223,7 +1258,7 @@ public bool|IResolvable ExportMetric { get; set; }
 
 Flag to enable/disable metrics export for metric to be retained.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#export_metric IotSecurityProfile#export_metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#export_metric IotSecurityProfile#export_metric}
 
 ---
 
@@ -1237,7 +1272,7 @@ public string Metric { get; set; }
 
 What is measured by the behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#metric IotSecurityProfile#metric}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#metric IotSecurityProfile#metric}
 
 ---
 
@@ -1251,7 +1286,7 @@ public IotSecurityProfileBehaviorsMetricDimension MetricDimension { get; set; }
 
 The dimension of a metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#metric_dimension IotSecurityProfile#metric_dimension}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#metric_dimension IotSecurityProfile#metric_dimension}
 
 ---
 
@@ -1265,7 +1300,7 @@ public string Name { get; set; }
 
 The name for the behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#name IotSecurityProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#name IotSecurityProfile#name}
 
 ---
 
@@ -1281,7 +1316,7 @@ Manage Detect alarm SNS notifications by setting behavior notification to on or 
 
 Detect will continue to performing device behavior evaluations. However, suppressed alarms wouldn't be forwarded for SNS notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#suppress_alerts IotSecurityProfile#suppress_alerts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#suppress_alerts IotSecurityProfile#suppress_alerts}
 
 ---
 
@@ -1327,7 +1362,7 @@ public string ComparisonOperator { get; set; }
 
 The operator that relates the thing measured (metric) to the criteria (containing a value or statisticalThreshold).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#comparison_operator IotSecurityProfile#comparison_operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#comparison_operator IotSecurityProfile#comparison_operator}
 
 ---
 
@@ -1343,7 +1378,7 @@ If a device is in violation of the behavior for the specified number of consecut
 
 If not specified, the default is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#consecutive_datapoints_to_alarm IotSecurityProfile#consecutive_datapoints_to_alarm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#consecutive_datapoints_to_alarm IotSecurityProfile#consecutive_datapoints_to_alarm}
 
 ---
 
@@ -1359,7 +1394,7 @@ If an alarm has occurred and the offending device is no longer in violation of t
 
 If not specified, the default is 1.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#consecutive_datapoints_to_clear IotSecurityProfile#consecutive_datapoints_to_clear}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#consecutive_datapoints_to_clear IotSecurityProfile#consecutive_datapoints_to_clear}
 
 ---
 
@@ -1373,7 +1408,7 @@ public double DurationSeconds { get; set; }
 
 Use this to specify the time duration over which the behavior is evaluated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#duration_seconds IotSecurityProfile#duration_seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#duration_seconds IotSecurityProfile#duration_seconds}
 
 ---
 
@@ -1387,7 +1422,7 @@ public IotSecurityProfileBehaviorsCriteriaMlDetectionConfig MlDetectionConfig { 
 
 The configuration of an ML Detect Security Profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#ml_detection_config IotSecurityProfile#ml_detection_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#ml_detection_config IotSecurityProfile#ml_detection_config}
 
 ---
 
@@ -1401,7 +1436,7 @@ public IotSecurityProfileBehaviorsCriteriaStatisticalThreshold StatisticalThresh
 
 A statistical ranking (percentile) which indicates a threshold value by which a behavior is determined to be in compliance or in violation of the behavior.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#statistical_threshold IotSecurityProfile#statistical_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#statistical_threshold IotSecurityProfile#statistical_threshold}
 
 ---
 
@@ -1415,7 +1450,7 @@ public IotSecurityProfileBehaviorsCriteriaValue Value { get; set; }
 
 The value to be compared with the metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#value IotSecurityProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#value IotSecurityProfile#value}
 
 ---
 
@@ -1449,7 +1484,7 @@ public string ConfidenceLevel { get; set; }
 
 The sensitivity of anomalous behavior evaluation. Can be Low, Medium, or High.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#confidence_level IotSecurityProfile#confidence_level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#confidence_level IotSecurityProfile#confidence_level}
 
 ---
 
@@ -1483,7 +1518,7 @@ public string Statistic { get; set; }
 
 The percentile which resolves to a threshold value by which compliance with a behavior is determined.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#statistic IotSecurityProfile#statistic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#statistic IotSecurityProfile#statistic}
 
 ---
 
@@ -1527,7 +1562,7 @@ public string[] Cidrs { get; set; }
 
 If the ComparisonOperator calls for a set of CIDRs, use this to specify that set to be compared with the metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#cidrs IotSecurityProfile#cidrs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#cidrs IotSecurityProfile#cidrs}
 
 ---
 
@@ -1541,7 +1576,7 @@ public string Count { get; set; }
 
 If the ComparisonOperator calls for a numeric value, use this to specify that (integer) numeric value to be compared with the metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#count IotSecurityProfile#count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#count IotSecurityProfile#count}
 
 ---
 
@@ -1555,7 +1590,7 @@ public double Number { get; set; }
 
 The numeral value of a metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#number IotSecurityProfile#number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#number IotSecurityProfile#number}
 
 ---
 
@@ -1569,7 +1604,7 @@ public double[] Numbers { get; set; }
 
 The numeral values of a metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#numbers IotSecurityProfile#numbers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#numbers IotSecurityProfile#numbers}
 
 ---
 
@@ -1583,7 +1618,7 @@ public double[] Ports { get; set; }
 
 If the ComparisonOperator calls for a set of ports, use this to specify that set to be compared with the metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#ports IotSecurityProfile#ports}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#ports IotSecurityProfile#ports}
 
 ---
 
@@ -1597,7 +1632,7 @@ public string[] Strings { get; set; }
 
 The string values of a metric.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#strings IotSecurityProfile#strings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#strings IotSecurityProfile#strings}
 
 ---
 
@@ -1633,7 +1668,7 @@ public string DimensionName { get; set; }
 
 A unique identifier for the dimension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#dimension_name IotSecurityProfile#dimension_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#dimension_name IotSecurityProfile#dimension_name}
 
 ---
 
@@ -1647,7 +1682,7 @@ public string Operator { get; set; }
 
 Defines how the dimensionValues of a dimension are interpreted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#operator IotSecurityProfile#operator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#operator IotSecurityProfile#operator}
 
 ---
 
@@ -1781,7 +1816,7 @@ A list of metrics whose data is retained (stored).
 
 By default, data is retained for any metric used in the profile's behaviors, but it is also retained for any metric specified here.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#additional_metrics_to_retain_v2 IotSecurityProfile#additional_metrics_to_retain_v2}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#additional_metrics_to_retain_v2 IotSecurityProfile#additional_metrics_to_retain_v2}
 
 ---
 
@@ -1795,7 +1830,7 @@ public IResolvable|System.Collections.Generic.IDictionary<string, IotSecurityPro
 
 Specifies the destinations to which alerts are sent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#alert_targets IotSecurityProfile#alert_targets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#alert_targets IotSecurityProfile#alert_targets}
 
 ---
 
@@ -1809,7 +1844,7 @@ public IResolvable|IotSecurityProfileBehaviors[] Behaviors { get; set; }
 
 Specifies the behaviors that, when violated by a device (thing), cause an alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#behaviors IotSecurityProfile#behaviors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#behaviors IotSecurityProfile#behaviors}
 
 ---
 
@@ -1823,7 +1858,7 @@ public IotSecurityProfileMetricsExportConfig MetricsExportConfig { get; set; }
 
 A structure containing the mqtt topic for metrics export.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#metrics_export_config IotSecurityProfile#metrics_export_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#metrics_export_config IotSecurityProfile#metrics_export_config}
 
 ---
 
@@ -1837,7 +1872,7 @@ public string SecurityProfileDescription { get; set; }
 
 A description of the security profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#security_profile_description IotSecurityProfile#security_profile_description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#security_profile_description IotSecurityProfile#security_profile_description}
 
 ---
 
@@ -1851,7 +1886,7 @@ public string SecurityProfileName { get; set; }
 
 A unique identifier for the security profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#security_profile_name IotSecurityProfile#security_profile_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#security_profile_name IotSecurityProfile#security_profile_name}
 
 ---
 
@@ -1865,7 +1900,7 @@ public IResolvable|IotSecurityProfileTags[] Tags { get; set; }
 
 Metadata that can be used to manage the security profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#tags IotSecurityProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#tags IotSecurityProfile#tags}
 
 ---
 
@@ -1879,7 +1914,7 @@ public string[] TargetArns { get; set; }
 
 A set of target ARNs that the security profile is attached to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#target_arns IotSecurityProfile#target_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#target_arns IotSecurityProfile#target_arns}
 
 ---
 
@@ -1915,7 +1950,7 @@ public string MqttTopic { get; set; }
 
 The topic for metrics export.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#mqtt_topic IotSecurityProfile#mqtt_topic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#mqtt_topic IotSecurityProfile#mqtt_topic}
 
 ---
 
@@ -1929,7 +1964,7 @@ public string RoleArn { get; set; }
 
 The ARN of the role that grants permission to publish to mqtt topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#role_arn IotSecurityProfile#role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#role_arn IotSecurityProfile#role_arn}
 
 ---
 
@@ -1965,7 +2000,7 @@ public string Key { get; set; }
 
 The tag's key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#key IotSecurityProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#key IotSecurityProfile#key}
 
 ---
 
@@ -1979,7 +2014,7 @@ public string Value { get; set; }
 
 The tag's value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/iot_security_profile#value IotSecurityProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/iot_security_profile#value IotSecurityProfile#value}
 
 ---
 

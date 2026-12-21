@@ -4,7 +4,7 @@
 
 ### CasesCaseRule <a name="CasesCaseRule" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule awscc_cases_case_rule}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule awscc_cases_case_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.Initializer"></a>
 
@@ -116,7 +116,7 @@ A descriptive name for the case rule.
 
 Must be unique within the domain and should clearly indicate the rule's purpose (e.g., 'Priority Field Required for Urgent Cases').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#name CasesCaseRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#name CasesCaseRule#name}
 
 ---
 
@@ -128,7 +128,7 @@ Defines the rule behavior and conditions.
 
 Specifies the rule type and the conditions under which it applies. In the Amazon Connect admin website, this corresponds to case field conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#rule CasesCaseRule#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#rule CasesCaseRule#rule}
 
 ---
 
@@ -140,7 +140,7 @@ A description explaining the purpose and behavior of this case rule.
 
 Helps administrators understand when and why this rule applies to case fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#description CasesCaseRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#description CasesCaseRule#description}
 
 ---
 
@@ -150,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The unique identifier of the Cases domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#domain_id CasesCaseRule#domain_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#domain_id CasesCaseRule#domain_id}
 
 ---
 
@@ -160,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The tags that you attach to this case rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#tags CasesCaseRule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#tags CasesCaseRule#tags}
 
 ---
 
@@ -176,6 +176,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -188,6 +189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -297,6 +299,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.addMoveTarget"></a>
 
@@ -469,6 +487,27 @@ def import_from(
 
 ---
 
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `interpolation_for_attribute` <a name="interpolation_for_attribute" id="@cdktn/provider-awscc.casesCaseRule.CasesCaseRule.interpolationForAttribute"></a>
 
 ```python
@@ -563,7 +602,7 @@ def put_rule(
 
 Hidden rule type, used to indicate whether a field is hidden.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#hidden CasesCaseRule#hidden}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#hidden CasesCaseRule#hidden}
 
 ---
 
@@ -573,7 +612,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A required rule type, used to indicate whether a field is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#required CasesCaseRule#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#required CasesCaseRule#required}
 
 ---
 
@@ -723,7 +762,7 @@ The construct id used in the generated config for the CasesCaseRule to import.
 
 The id of the existing CasesCaseRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1207,7 +1246,7 @@ A descriptive name for the case rule.
 
 Must be unique within the domain and should clearly indicate the rule's purpose (e.g., 'Priority Field Required for Urgent Cases').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#name CasesCaseRule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#name CasesCaseRule#name}
 
 ---
 
@@ -1223,7 +1262,7 @@ Defines the rule behavior and conditions.
 
 Specifies the rule type and the conditions under which it applies. In the Amazon Connect admin website, this corresponds to case field conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#rule CasesCaseRule#rule}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#rule CasesCaseRule#rule}
 
 ---
 
@@ -1239,7 +1278,7 @@ A description explaining the purpose and behavior of this case rule.
 
 Helps administrators understand when and why this rule applies to case fields.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#description CasesCaseRule#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#description CasesCaseRule#description}
 
 ---
 
@@ -1253,7 +1292,7 @@ domain_id: str
 
 The unique identifier of the Cases domain.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#domain_id CasesCaseRule#domain_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#domain_id CasesCaseRule#domain_id}
 
 ---
 
@@ -1267,7 +1306,7 @@ tags: IResolvable | typing.List[CasesCaseRuleTags]
 
 The tags that you attach to this case rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#tags CasesCaseRule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#tags CasesCaseRule#tags}
 
 ---
 
@@ -1303,7 +1342,7 @@ hidden: CasesCaseRuleRuleHidden
 
 Hidden rule type, used to indicate whether a field is hidden.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#hidden CasesCaseRule#hidden}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#hidden CasesCaseRule#hidden}
 
 ---
 
@@ -1317,7 +1356,7 @@ required: CasesCaseRuleRuleRequired
 
 A required rule type, used to indicate whether a field is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#required CasesCaseRule#required}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#required CasesCaseRule#required}
 
 ---
 
@@ -1355,7 +1394,7 @@ List of conditions for the hidden rule;
 
 the first condition to evaluate to true dictates the value of the rule
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
 
 ---
 
@@ -1369,7 +1408,7 @@ default_value: bool | IResolvable
 
 The value of the rule (i.e. whether the field is hidden) should none of the conditions evaluate to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
 
 ---
 
@@ -1405,7 +1444,7 @@ equal_to: CasesCaseRuleRuleHiddenConditionsEqualTo
 
 Boolean operands for a condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#equal_to CasesCaseRule#equal_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#equal_to CasesCaseRule#equal_to}
 
 ---
 
@@ -1419,7 +1458,7 @@ not_equal_to: CasesCaseRuleRuleHiddenConditionsNotEqualTo
 
 Boolean operands for a condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#not_equal_to CasesCaseRule#not_equal_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#not_equal_to CasesCaseRule#not_equal_to}
 
 ---
 
@@ -1457,7 +1496,7 @@ operand_one: CasesCaseRuleRuleHiddenConditionsEqualToOperandOne
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -1471,7 +1510,7 @@ operand_two: CasesCaseRuleRuleHiddenConditionsEqualToOperandTwo
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -1485,7 +1524,7 @@ result: bool | IResolvable
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -1519,7 +1558,7 @@ field_id: str
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -1559,7 +1598,7 @@ boolean_value: bool | IResolvable
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -1573,7 +1612,7 @@ double_value: typing.Union[int, float]
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -1587,7 +1626,7 @@ empty_value: str
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -1601,7 +1640,7 @@ string_value: str
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -1639,7 +1678,7 @@ operand_one: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandOne
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -1653,7 +1692,7 @@ operand_two: CasesCaseRuleRuleHiddenConditionsNotEqualToOperandTwo
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -1667,7 +1706,7 @@ result: bool | IResolvable
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -1701,7 +1740,7 @@ field_id: str
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -1741,7 +1780,7 @@ boolean_value: bool | IResolvable
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -1755,7 +1794,7 @@ double_value: typing.Union[int, float]
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -1769,7 +1808,7 @@ empty_value: str
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -1783,7 +1822,7 @@ string_value: str
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -1821,7 +1860,7 @@ An ordered list of boolean conditions that determine when the field should be re
 
 Conditions are evaluated in order, and the first condition that evaluates to true determines whether the field is required, overriding the default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
 
 ---
 
@@ -1837,7 +1876,7 @@ The default required state for the field when none of the specified conditions a
 
 If true, the field is required by default; if false, the field is optional by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
 
 ---
 
@@ -1873,7 +1912,7 @@ equal_to: CasesCaseRuleRuleRequiredConditionsEqualTo
 
 Boolean operands for a condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#equal_to CasesCaseRule#equal_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#equal_to CasesCaseRule#equal_to}
 
 ---
 
@@ -1887,7 +1926,7 @@ not_equal_to: CasesCaseRuleRuleRequiredConditionsNotEqualTo
 
 Boolean operands for a condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#not_equal_to CasesCaseRule#not_equal_to}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#not_equal_to CasesCaseRule#not_equal_to}
 
 ---
 
@@ -1925,7 +1964,7 @@ operand_one: CasesCaseRuleRuleRequiredConditionsEqualToOperandOne
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -1939,7 +1978,7 @@ operand_two: CasesCaseRuleRuleRequiredConditionsEqualToOperandTwo
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -1953,7 +1992,7 @@ result: bool | IResolvable
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -1987,7 +2026,7 @@ field_id: str
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -2027,7 +2066,7 @@ boolean_value: bool | IResolvable
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -2041,7 +2080,7 @@ double_value: typing.Union[int, float]
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -2055,7 +2094,7 @@ empty_value: str
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -2069,7 +2108,7 @@ string_value: str
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -2107,7 +2146,7 @@ operand_one: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandOne
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -2121,7 +2160,7 @@ operand_two: CasesCaseRuleRuleRequiredConditionsNotEqualToOperandTwo
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -2135,7 +2174,7 @@ result: bool | IResolvable
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -2169,7 +2208,7 @@ field_id: str
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -2209,7 +2248,7 @@ boolean_value: bool | IResolvable
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -2223,7 +2262,7 @@ double_value: typing.Union[int, float]
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -2237,7 +2276,7 @@ empty_value: str
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -2251,7 +2290,7 @@ string_value: str
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -2289,7 +2328,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#key CasesCaseRule#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#key CasesCaseRule#key}
 
 ---
 
@@ -2305,7 +2344,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#value CasesCaseRule#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#value CasesCaseRule#value}
 
 ---
 
@@ -3251,7 +3290,7 @@ def put_operand_one(
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -3272,7 +3311,7 @@ def put_operand_two(
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -3282,7 +3321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -3292,7 +3331,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -3302,7 +3341,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -4546,7 +4585,7 @@ def put_operand_one(
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -4567,7 +4606,7 @@ def put_operand_two(
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -4577,7 +4616,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -4587,7 +4626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -4597,7 +4636,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -4999,7 +5038,7 @@ def put_equal_to(
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -5009,7 +5048,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -5019,7 +5058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -5039,7 +5078,7 @@ def put_not_equal_to(
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -5049,7 +5088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -5059,7 +5098,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -5761,7 +5800,7 @@ List of conditions for the hidden rule;
 
 the first condition to evaluate to true dictates the value of the rule
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
 
 ---
 
@@ -5771,7 +5810,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value of the rule (i.e. whether the field is hidden) should none of the conditions evaluate to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
 
 ---
 
@@ -5792,7 +5831,7 @@ An ordered list of boolean conditions that determine when the field should be re
 
 Conditions are evaluated in order, and the first condition that evaluates to true determines whether the field is required, overriding the default value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#conditions CasesCaseRule#conditions}
 
 ---
 
@@ -5804,7 +5843,7 @@ The default required state for the field when none of the specified conditions a
 
 If true, the field is required by default; if false, the field is optional by default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#default_value CasesCaseRule#default_value}
 
 ---
 
@@ -6850,7 +6889,7 @@ def put_operand_one(
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -6871,7 +6910,7 @@ def put_operand_two(
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -6881,7 +6920,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -6891,7 +6930,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -6901,7 +6940,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -8145,7 +8184,7 @@ def put_operand_one(
 
 The field ID this operand should take the value of.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#field_id CasesCaseRule#field_id}
 
 ---
 
@@ -8166,7 +8205,7 @@ def put_operand_two(
 
 A boolean value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#boolean_value CasesCaseRule#boolean_value}
 
 ---
 
@@ -8176,7 +8215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A numeric value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#double_value CasesCaseRule#double_value}
 
 ---
 
@@ -8186,7 +8225,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An empty operand value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#empty_value CasesCaseRule#empty_value}
 
 ---
 
@@ -8196,7 +8235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A string value to compare against the field value in the condition evaluation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#string_value CasesCaseRule#string_value}
 
 ---
 
@@ -8598,7 +8637,7 @@ def put_equal_to(
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -8608,7 +8647,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -8618,7 +8657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 
@@ -8638,7 +8677,7 @@ def put_not_equal_to(
 
 The left hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_one CasesCaseRule#operand_one}
 
 ---
 
@@ -8648,7 +8687,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The right hand operand in the condition.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#operand_two CasesCaseRule#operand_two}
 
 ---
 
@@ -8658,7 +8697,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The value of the outer rule if the condition evaluates to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cases_case_rule#result CasesCaseRule#result}
 
 ---
 

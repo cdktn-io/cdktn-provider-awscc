@@ -4,7 +4,7 @@
 
 ### SnsSubscription <a name="SnsSubscription" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription awscc_sns_subscription}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription awscc_sns_subscription}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.Initializer"></a>
 
@@ -126,7 +126,7 @@ Must be unique amongst siblings in the same scope
 
 The subscription's protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#protocol SnsSubscription#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#protocol SnsSubscription#protocol}
 
 ---
 
@@ -136,7 +136,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the topic to subscribe to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#topic_arn SnsSubscription#topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#topic_arn SnsSubscription#topic_arn}
 
 ---
 
@@ -148,7 +148,7 @@ The delivery policy JSON assigned to the subscription.
 
 Enables the subscriber to define the message delivery retry strategy in the case of an HTTP/S endpoint subscribed to the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#delivery_policy SnsSubscription#delivery_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#delivery_policy SnsSubscription#delivery_policy}
 
 ---
 
@@ -158,7 +158,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The subscription's endpoint. The endpoint value depends on the protocol that you specify.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#endpoint SnsSubscription#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#endpoint SnsSubscription#endpoint}
 
 ---
 
@@ -168,7 +168,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The filter policy JSON assigned to the subscription. Enables the subscriber to filter out unwanted messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#filter_policy SnsSubscription#filter_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#filter_policy SnsSubscription#filter_policy}
 
 ---
 
@@ -178,7 +178,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 This attribute lets you choose the filtering scope by using one of the following string value types: MessageAttributes (default) and MessageBody.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#filter_policy_scope SnsSubscription#filter_policy_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#filter_policy_scope SnsSubscription#filter_policy_scope}
 
 ---
 
@@ -190,7 +190,7 @@ When set to true, enables raw message delivery.
 
 Raw messages don't contain any JSON formatting and can be sent to Amazon SQS and HTTP/S endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#raw_message_delivery SnsSubscription#raw_message_delivery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#raw_message_delivery SnsSubscription#raw_message_delivery}
 
 ---
 
@@ -202,7 +202,7 @@ When specified, sends undeliverable messages to the specified Amazon SQS dead-le
 
 Messages that can't be delivered due to client errors are held in the dead-letter queue for further analysis or reprocessing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#redrive_policy SnsSubscription#redrive_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#redrive_policy SnsSubscription#redrive_policy}
 
 ---
 
@@ -212,7 +212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 For cross-region subscriptions, the region in which the topic resides.If no region is specified, AWS CloudFormation uses the region of the caller as the default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#region SnsSubscription#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#region SnsSubscription#region}
 
 ---
 
@@ -222,7 +222,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specifies whether Amazon SNS resends the notification to the subscription when a message's attribute changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#replay_policy SnsSubscription#replay_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#replay_policy SnsSubscription#replay_policy}
 
 ---
 
@@ -232,7 +232,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 This property applies only to Amazon Data Firehose delivery stream subscriptions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#subscription_role_arn SnsSubscription#subscription_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#subscription_role_arn SnsSubscription#subscription_role_arn}
 
 ---
 
@@ -248,6 +248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -260,6 +261,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.snsSubscription.SnsSubscription.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -373,6 +375,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.addMoveTarget"></a>
 
@@ -542,6 +560,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.snsSubscription.SnsSubscription.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -792,7 +831,7 @@ The construct id used in the generated config for the SnsSubscription to import.
 
 The id of the existing SnsSubscription that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1385,7 +1424,7 @@ protocol: str
 
 The subscription's protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#protocol SnsSubscription#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#protocol SnsSubscription#protocol}
 
 ---
 
@@ -1399,7 +1438,7 @@ topic_arn: str
 
 The ARN of the topic to subscribe to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#topic_arn SnsSubscription#topic_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#topic_arn SnsSubscription#topic_arn}
 
 ---
 
@@ -1415,7 +1454,7 @@ The delivery policy JSON assigned to the subscription.
 
 Enables the subscriber to define the message delivery retry strategy in the case of an HTTP/S endpoint subscribed to the topic.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#delivery_policy SnsSubscription#delivery_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#delivery_policy SnsSubscription#delivery_policy}
 
 ---
 
@@ -1429,7 +1468,7 @@ endpoint: str
 
 The subscription's endpoint. The endpoint value depends on the protocol that you specify.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#endpoint SnsSubscription#endpoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#endpoint SnsSubscription#endpoint}
 
 ---
 
@@ -1443,7 +1482,7 @@ filter_policy: str
 
 The filter policy JSON assigned to the subscription. Enables the subscriber to filter out unwanted messages.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#filter_policy SnsSubscription#filter_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#filter_policy SnsSubscription#filter_policy}
 
 ---
 
@@ -1457,7 +1496,7 @@ filter_policy_scope: str
 
 This attribute lets you choose the filtering scope by using one of the following string value types: MessageAttributes (default) and MessageBody.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#filter_policy_scope SnsSubscription#filter_policy_scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#filter_policy_scope SnsSubscription#filter_policy_scope}
 
 ---
 
@@ -1473,7 +1512,7 @@ When set to true, enables raw message delivery.
 
 Raw messages don't contain any JSON formatting and can be sent to Amazon SQS and HTTP/S endpoints.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#raw_message_delivery SnsSubscription#raw_message_delivery}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#raw_message_delivery SnsSubscription#raw_message_delivery}
 
 ---
 
@@ -1489,7 +1528,7 @@ When specified, sends undeliverable messages to the specified Amazon SQS dead-le
 
 Messages that can't be delivered due to client errors are held in the dead-letter queue for further analysis or reprocessing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#redrive_policy SnsSubscription#redrive_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#redrive_policy SnsSubscription#redrive_policy}
 
 ---
 
@@ -1503,7 +1542,7 @@ region: str
 
 For cross-region subscriptions, the region in which the topic resides.If no region is specified, AWS CloudFormation uses the region of the caller as the default.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#region SnsSubscription#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#region SnsSubscription#region}
 
 ---
 
@@ -1517,7 +1556,7 @@ replay_policy: str
 
 Specifies whether Amazon SNS resends the notification to the subscription when a message's attribute changes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#replay_policy SnsSubscription#replay_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#replay_policy SnsSubscription#replay_policy}
 
 ---
 
@@ -1531,7 +1570,7 @@ subscription_role_arn: str
 
 This property applies only to Amazon Data Firehose delivery stream subscriptions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/sns_subscription#subscription_role_arn SnsSubscription#subscription_role_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/sns_subscription#subscription_role_arn SnsSubscription#subscription_role_arn}
 
 ---
 

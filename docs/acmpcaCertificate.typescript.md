@@ -4,7 +4,7 @@
 
 ### AcmpcaCertificate <a name="AcmpcaCertificate" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate awscc_acmpca_certificate}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate awscc_acmpca_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -173,6 +175,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.addMoveTarget"></a>
 
@@ -319,6 +335,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.acmpcaCertificate.AcmpcaCertificate.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -549,7 +584,7 @@ The construct id used in the generated config for the AcmpcaCertificate to impor
 
 The id of the existing AcmpcaCertificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -960,7 +995,7 @@ public readonly extensions: AcmpcaCertificateApiPassthroughExtensions;
 
 Specifies X.509 extension information for a certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#extensions AcmpcaCertificate#extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#extensions AcmpcaCertificate#extensions}
 
 ---
 
@@ -976,7 +1011,7 @@ Contains information about the certificate subject.
 
 The Subject field in the certificate identifies the entity that owns or controls the public key in the certificate. The entity can be a user, computer, device, or service. The Subject must contain an X.500 distinguished name (DN). A DN is a sequence of relative distinguished names (RDNs). The RDNs are separated by commas in the certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#subject AcmpcaCertificate#subject}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#subject AcmpcaCertificate#subject}
 
 ---
 
@@ -1015,7 +1050,7 @@ Contains a sequence of one or more policy information terms, each of which consi
 For more information, see NIST's definition of [Object Identifier (OID)](https://docs.aws.amazon.com/https://csrc.nist.gov/glossary/term/Object_Identifier).
  In an end-entity certificate, these terms indicate the policy under which the certificate was issued and the purposes for which it may be used. In a CA certificate, these terms limit the set of policies for certification paths that include this certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#certificate_policies AcmpcaCertificate#certificate_policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#certificate_policies AcmpcaCertificate#certificate_policies}
 
 ---
 
@@ -1029,7 +1064,7 @@ public readonly customExtensions: IResolvable | AcmpcaCertificateApiPassthroughE
 
 Contains a sequence of one or more X.509 extensions, each of which consists of an object identifier (OID), a base64-encoded value, and the critical flag. For more information, see the [Global OID reference database.](https://docs.aws.amazon.com/https://oidref.com/2.5.29).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#custom_extensions AcmpcaCertificate#custom_extensions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#custom_extensions AcmpcaCertificate#custom_extensions}
 
 ---
 
@@ -1043,7 +1078,7 @@ public readonly extendedKeyUsage: IResolvable | AcmpcaCertificateApiPassthroughE
 
 Specifies additional purposes for which the certified public key may be used other than basic purposes indicated in the ``KeyUsage`` extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#extended_key_usage AcmpcaCertificate#extended_key_usage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#extended_key_usage AcmpcaCertificate#extended_key_usage}
 
 ---
 
@@ -1059,7 +1094,7 @@ Defines one or more purposes for which the key contained in the certificate can 
 
 Default value for each option is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#key_usage AcmpcaCertificate#key_usage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#key_usage AcmpcaCertificate#key_usage}
 
 ---
 
@@ -1075,7 +1110,7 @@ The subject alternative name extension allows identities to be bound to the subj
 
 These identities may be included in addition to or in place of the identity in the subject field of the certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#subject_alternative_names AcmpcaCertificate#subject_alternative_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#subject_alternative_names AcmpcaCertificate#subject_alternative_names}
 
 ---
 
@@ -1110,7 +1145,7 @@ Specifies the object identifier (OID) of the certificate policy under which the 
 
 For more information, see NIST's definition of [Object Identifier (OID)](https://docs.aws.amazon.com/https://csrc.nist.gov/glossary/term/Object_Identifier).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#cert_policy_id AcmpcaCertificate#cert_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#cert_policy_id AcmpcaCertificate#cert_policy_id}
 
 ---
 
@@ -1124,7 +1159,7 @@ public readonly policyQualifiers: IResolvable | AcmpcaCertificateApiPassthroughE
 
 Modifies the given ``CertPolicyId`` with a qualifier. AWS Private CA supports the certification practice statement (CPS) qualifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#policy_qualifiers AcmpcaCertificate#policy_qualifiers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#policy_qualifiers AcmpcaCertificate#policy_qualifiers}
 
 ---
 
@@ -1157,7 +1192,7 @@ public readonly policyQualifierId: string;
 
 Identifies the qualifier modifying a ``CertPolicyId``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#policy_qualifier_id AcmpcaCertificate#policy_qualifier_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#policy_qualifier_id AcmpcaCertificate#policy_qualifier_id}
 
 ---
 
@@ -1173,7 +1208,7 @@ Defines the qualifier type.
 
 AWS Private CA supports the use of a URI for a CPS qualifier in this field.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#qualifier AcmpcaCertificate#qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#qualifier AcmpcaCertificate#qualifier}
 
 ---
 
@@ -1205,7 +1240,7 @@ public readonly cpsUri: string;
 
 Contains a pointer to a certification practice statement (CPS) published by the CA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#cps_uri AcmpcaCertificate#cps_uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#cps_uri AcmpcaCertificate#cps_uri}
 
 ---
 
@@ -1239,7 +1274,7 @@ public readonly critical: boolean | IResolvable;
 
 Specifies the critical flag of the X.509 extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#critical AcmpcaCertificate#critical}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#critical AcmpcaCertificate#critical}
 
 ---
 
@@ -1253,7 +1288,7 @@ public readonly objectIdentifier: string;
 
 Specifies the object identifier (OID) of the X.509 extension. For more information, see the [Global OID reference database.](https://docs.aws.amazon.com/https://oidref.com/2.5.29).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#object_identifier AcmpcaCertificate#object_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#object_identifier AcmpcaCertificate#object_identifier}
 
 ---
 
@@ -1267,7 +1302,7 @@ public readonly value: string;
 
 Specifies the base64-encoded value of the X.509 extension.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
 
 ---
 
@@ -1300,7 +1335,7 @@ public readonly extendedKeyUsageObjectIdentifier: string;
 
 Specifies a custom ``ExtendedKeyUsage`` with an object identifier (OID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#extended_key_usage_object_identifier AcmpcaCertificate#extended_key_usage_object_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#extended_key_usage_object_identifier AcmpcaCertificate#extended_key_usage_object_identifier}
 
 ---
 
@@ -1314,7 +1349,7 @@ public readonly extendedKeyUsageType: string;
 
 Specifies a standard ``ExtendedKeyUsage`` as defined as in [RFC 5280](https://docs.aws.amazon.com/https://datatracker.ietf.org/doc/html/rfc5280#section-4.2.1.12).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#extended_key_usage_type AcmpcaCertificate#extended_key_usage_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#extended_key_usage_type AcmpcaCertificate#extended_key_usage_type}
 
 ---
 
@@ -1354,7 +1389,7 @@ public readonly crlSign: boolean | IResolvable;
 
 Key can be used to sign CRLs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#crl_sign AcmpcaCertificate#crl_sign}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#crl_sign AcmpcaCertificate#crl_sign}
 
 ---
 
@@ -1368,7 +1403,7 @@ public readonly dataEncipherment: boolean | IResolvable;
 
 Key can be used to decipher data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#data_encipherment AcmpcaCertificate#data_encipherment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#data_encipherment AcmpcaCertificate#data_encipherment}
 
 ---
 
@@ -1382,7 +1417,7 @@ public readonly decipherOnly: boolean | IResolvable;
 
 Key can be used only to decipher data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#decipher_only AcmpcaCertificate#decipher_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#decipher_only AcmpcaCertificate#decipher_only}
 
 ---
 
@@ -1396,7 +1431,7 @@ public readonly digitalSignature: boolean | IResolvable;
 
 Key can be used for digital signing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#digital_signature AcmpcaCertificate#digital_signature}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#digital_signature AcmpcaCertificate#digital_signature}
 
 ---
 
@@ -1410,7 +1445,7 @@ public readonly encipherOnly: boolean | IResolvable;
 
 Key can be used only to encipher data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#encipher_only AcmpcaCertificate#encipher_only}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#encipher_only AcmpcaCertificate#encipher_only}
 
 ---
 
@@ -1424,7 +1459,7 @@ public readonly keyAgreement: boolean | IResolvable;
 
 Key can be used in a key-agreement protocol.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#key_agreement AcmpcaCertificate#key_agreement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#key_agreement AcmpcaCertificate#key_agreement}
 
 ---
 
@@ -1438,7 +1473,7 @@ public readonly keyCertSign: boolean | IResolvable;
 
 Key can be used to sign certificates.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#key_cert_sign AcmpcaCertificate#key_cert_sign}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#key_cert_sign AcmpcaCertificate#key_cert_sign}
 
 ---
 
@@ -1452,7 +1487,7 @@ public readonly keyEncipherment: boolean | IResolvable;
 
 Key can be used to encipher data.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#key_encipherment AcmpcaCertificate#key_encipherment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#key_encipherment AcmpcaCertificate#key_encipherment}
 
 ---
 
@@ -1466,7 +1501,7 @@ public readonly nonRepudiation: boolean | IResolvable;
 
 Key can be used for non-repudiation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#non_repudiation AcmpcaCertificate#non_repudiation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#non_repudiation AcmpcaCertificate#non_repudiation}
 
 ---
 
@@ -1507,7 +1542,7 @@ Contains information about the certificate subject.
 
 The certificate can be one issued by your private certificate authority (CA) or it can be your private CA certificate. The Subject field in the certificate identifies the entity that owns or controls the public key in the certificate. The entity can be a user, computer, device, or service. The Subject must contain an X.500 distinguished name (DN). A DN is a sequence of relative distinguished names (RDNs). The RDNs are separated by commas in the certificate. The DN must be unique for each entity, but your private CA can issue more than one certificate with the same DN to the same entity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#directory_name AcmpcaCertificate#directory_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#directory_name AcmpcaCertificate#directory_name}
 
 ---
 
@@ -1521,7 +1556,7 @@ public readonly dnsName: string;
 
 Represents ``GeneralName`` as a DNS name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#dns_name AcmpcaCertificate#dns_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#dns_name AcmpcaCertificate#dns_name}
 
 ---
 
@@ -1535,7 +1570,7 @@ public readonly ediPartyName: AcmpcaCertificateApiPassthroughExtensionsSubjectAl
 
 Represents ``GeneralName`` as an ``EdiPartyName`` object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#edi_party_name AcmpcaCertificate#edi_party_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#edi_party_name AcmpcaCertificate#edi_party_name}
 
 ---
 
@@ -1549,7 +1584,7 @@ public readonly ipAddress: string;
 
 Represents ``GeneralName`` as an IPv4 or IPv6 address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#ip_address AcmpcaCertificate#ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#ip_address AcmpcaCertificate#ip_address}
 
 ---
 
@@ -1563,7 +1598,7 @@ public readonly otherName: AcmpcaCertificateApiPassthroughExtensionsSubjectAlter
 
 Represents ``GeneralName`` using an ``OtherName`` object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#other_name AcmpcaCertificate#other_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#other_name AcmpcaCertificate#other_name}
 
 ---
 
@@ -1577,7 +1612,7 @@ public readonly registeredId: string;
 
 Represents ``GeneralName`` as an object identifier (OID).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#registered_id AcmpcaCertificate#registered_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#registered_id AcmpcaCertificate#registered_id}
 
 ---
 
@@ -1591,7 +1626,7 @@ public readonly rfc822Name: string;
 
 Represents ``GeneralName`` as an [RFC 822](https://docs.aws.amazon.com/https://datatracker.ietf.org/doc/html/rfc822) email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#rfc_822_name AcmpcaCertificate#rfc_822_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#rfc_822_name AcmpcaCertificate#rfc_822_name}
 
 ---
 
@@ -1605,7 +1640,7 @@ public readonly uniformResourceIdentifier: string;
 
 Represents ``GeneralName`` as a URI.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#uniform_resource_identifier AcmpcaCertificate#uniform_resource_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#uniform_resource_identifier AcmpcaCertificate#uniform_resource_identifier}
 
 ---
 
@@ -1653,7 +1688,7 @@ For CA and end-entity certificates in a private PKI, the common name (CN) can be
 
 Note: In publicly trusted certificates, the common name must be a fully qualified domain name (FQDN) associated with the certificate subject.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#common_name AcmpcaCertificate#common_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#common_name AcmpcaCertificate#common_name}
 
 ---
 
@@ -1667,7 +1702,7 @@ public readonly country: string;
 
 Two-digit code that specifies the country in which the certificate subject located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#country AcmpcaCertificate#country}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#country AcmpcaCertificate#country}
 
 ---
 
@@ -1681,7 +1716,7 @@ public readonly customAttributes: IResolvable | AcmpcaCertificateApiPassthroughE
 
 Contains a sequence of one or more X.500 relative distinguished names (RDNs), each of which consists of an object identifier (OID) and a value. For more information, see NIST?s definition of [Object Identifier (OID)](https://docs.aws.amazon.com/https://csrc.nist.gov/glossary/term/Object_Identifier).   Custom attributes cannot be used in combination with standard attributes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#custom_attributes AcmpcaCertificate#custom_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#custom_attributes AcmpcaCertificate#custom_attributes}
 
 ---
 
@@ -1695,7 +1730,7 @@ public readonly distinguishedNameQualifier: string;
 
 Disambiguating information for the certificate subject.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#distinguished_name_qualifier AcmpcaCertificate#distinguished_name_qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#distinguished_name_qualifier AcmpcaCertificate#distinguished_name_qualifier}
 
 ---
 
@@ -1711,7 +1746,7 @@ Typically a qualifier appended to the name of an individual.
 
 Examples include Jr. for junior, Sr. for senior, and III for third.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#generation_qualifier AcmpcaCertificate#generation_qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#generation_qualifier AcmpcaCertificate#generation_qualifier}
 
 ---
 
@@ -1725,7 +1760,7 @@ public readonly givenName: string;
 
 First name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#given_name AcmpcaCertificate#given_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#given_name AcmpcaCertificate#given_name}
 
 ---
 
@@ -1739,7 +1774,7 @@ public readonly initials: string;
 
 Concatenation that typically contains the first letter of the *GivenName*, the first letter of the middle name if one exists, and the first letter of the *Surname*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#initials AcmpcaCertificate#initials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#initials AcmpcaCertificate#initials}
 
 ---
 
@@ -1753,7 +1788,7 @@ public readonly locality: string;
 
 The locality (such as a city or town) in which the certificate subject is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#locality AcmpcaCertificate#locality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#locality AcmpcaCertificate#locality}
 
 ---
 
@@ -1767,7 +1802,7 @@ public readonly organization: string;
 
 Legal name of the organization with which the certificate subject is affiliated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#organization AcmpcaCertificate#organization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#organization AcmpcaCertificate#organization}
 
 ---
 
@@ -1781,7 +1816,7 @@ public readonly organizationalUnit: string;
 
 A subdivision or unit of the organization (such as sales or finance) with which the certificate subject is affiliated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#organizational_unit AcmpcaCertificate#organizational_unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#organizational_unit AcmpcaCertificate#organizational_unit}
 
 ---
 
@@ -1797,7 +1832,7 @@ Typically a shortened version of a longer *GivenName*.
 
 For example, Jonathan is often shortened to John. Elizabeth is often shortened to Beth, Liz, or Eliza.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#pseudonym AcmpcaCertificate#pseudonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#pseudonym AcmpcaCertificate#pseudonym}
 
 ---
 
@@ -1811,7 +1846,7 @@ public readonly serialNumber: string;
 
 The certificate serial number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#serial_number AcmpcaCertificate#serial_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#serial_number AcmpcaCertificate#serial_number}
 
 ---
 
@@ -1825,7 +1860,7 @@ public readonly state: string;
 
 State in which the subject of the certificate is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#state AcmpcaCertificate#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#state AcmpcaCertificate#state}
 
 ---
 
@@ -1841,7 +1876,7 @@ Family name.
 
 In the US and the UK, for example, the surname of an individual is ordered last. In Asian cultures the surname is typically ordered first.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#surname AcmpcaCertificate#surname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#surname AcmpcaCertificate#surname}
 
 ---
 
@@ -1857,7 +1892,7 @@ A title such as Mr.
 
 or Ms., which is pre-pended to the name to refer formally to the certificate subject.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#title AcmpcaCertificate#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#title AcmpcaCertificate#title}
 
 ---
 
@@ -1890,7 +1925,7 @@ public readonly objectIdentifier: string;
 
 Specifies the object identifier (OID) of the attribute type of the relative distinguished name (RDN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#object_identifier AcmpcaCertificate#object_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#object_identifier AcmpcaCertificate#object_identifier}
 
 ---
 
@@ -1904,7 +1939,7 @@ public readonly value: string;
 
 Specifies the attribute value of relative distinguished name (RDN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
 
 ---
 
@@ -1937,7 +1972,7 @@ public readonly nameAssigner: string;
 
 Specifies the name assigner.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#name_assigner AcmpcaCertificate#name_assigner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#name_assigner AcmpcaCertificate#name_assigner}
 
 ---
 
@@ -1951,7 +1986,7 @@ public readonly partyName: string;
 
 Specifies the party name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#party_name AcmpcaCertificate#party_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#party_name AcmpcaCertificate#party_name}
 
 ---
 
@@ -1984,7 +2019,7 @@ public readonly typeId: string;
 
 Specifies an OID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#type_id AcmpcaCertificate#type_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#type_id AcmpcaCertificate#type_id}
 
 ---
 
@@ -1998,7 +2033,7 @@ public readonly value: string;
 
 Specifies an OID value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
 
 ---
 
@@ -2046,7 +2081,7 @@ For CA and end-entity certificates in a private PKI, the common name (CN) can be
 
 Note: In publicly trusted certificates, the common name must be a fully qualified domain name (FQDN) associated with the certificate subject.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#common_name AcmpcaCertificate#common_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#common_name AcmpcaCertificate#common_name}
 
 ---
 
@@ -2060,7 +2095,7 @@ public readonly country: string;
 
 Two-digit code that specifies the country in which the certificate subject located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#country AcmpcaCertificate#country}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#country AcmpcaCertificate#country}
 
 ---
 
@@ -2074,7 +2109,7 @@ public readonly customAttributes: IResolvable | AcmpcaCertificateApiPassthroughS
 
 Contains a sequence of one or more X.500 relative distinguished names (RDNs), each of which consists of an object identifier (OID) and a value. For more information, see NIST?s definition of [Object Identifier (OID)](https://docs.aws.amazon.com/https://csrc.nist.gov/glossary/term/Object_Identifier).   Custom attributes cannot be used in combination with standard attributes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#custom_attributes AcmpcaCertificate#custom_attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#custom_attributes AcmpcaCertificate#custom_attributes}
 
 ---
 
@@ -2088,7 +2123,7 @@ public readonly distinguishedNameQualifier: string;
 
 Disambiguating information for the certificate subject.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#distinguished_name_qualifier AcmpcaCertificate#distinguished_name_qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#distinguished_name_qualifier AcmpcaCertificate#distinguished_name_qualifier}
 
 ---
 
@@ -2104,7 +2139,7 @@ Typically a qualifier appended to the name of an individual.
 
 Examples include Jr. for junior, Sr. for senior, and III for third.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#generation_qualifier AcmpcaCertificate#generation_qualifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#generation_qualifier AcmpcaCertificate#generation_qualifier}
 
 ---
 
@@ -2118,7 +2153,7 @@ public readonly givenName: string;
 
 First name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#given_name AcmpcaCertificate#given_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#given_name AcmpcaCertificate#given_name}
 
 ---
 
@@ -2132,7 +2167,7 @@ public readonly initials: string;
 
 Concatenation that typically contains the first letter of the *GivenName*, the first letter of the middle name if one exists, and the first letter of the *Surname*.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#initials AcmpcaCertificate#initials}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#initials AcmpcaCertificate#initials}
 
 ---
 
@@ -2146,7 +2181,7 @@ public readonly locality: string;
 
 The locality (such as a city or town) in which the certificate subject is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#locality AcmpcaCertificate#locality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#locality AcmpcaCertificate#locality}
 
 ---
 
@@ -2160,7 +2195,7 @@ public readonly organization: string;
 
 Legal name of the organization with which the certificate subject is affiliated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#organization AcmpcaCertificate#organization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#organization AcmpcaCertificate#organization}
 
 ---
 
@@ -2174,7 +2209,7 @@ public readonly organizationalUnit: string;
 
 A subdivision or unit of the organization (such as sales or finance) with which the certificate subject is affiliated.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#organizational_unit AcmpcaCertificate#organizational_unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#organizational_unit AcmpcaCertificate#organizational_unit}
 
 ---
 
@@ -2190,7 +2225,7 @@ Typically a shortened version of a longer *GivenName*.
 
 For example, Jonathan is often shortened to John. Elizabeth is often shortened to Beth, Liz, or Eliza.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#pseudonym AcmpcaCertificate#pseudonym}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#pseudonym AcmpcaCertificate#pseudonym}
 
 ---
 
@@ -2204,7 +2239,7 @@ public readonly serialNumber: string;
 
 The certificate serial number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#serial_number AcmpcaCertificate#serial_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#serial_number AcmpcaCertificate#serial_number}
 
 ---
 
@@ -2218,7 +2253,7 @@ public readonly state: string;
 
 State in which the subject of the certificate is located.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#state AcmpcaCertificate#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#state AcmpcaCertificate#state}
 
 ---
 
@@ -2234,7 +2269,7 @@ Family name.
 
 In the US and the UK, for example, the surname of an individual is ordered last. In Asian cultures the surname is typically ordered first.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#surname AcmpcaCertificate#surname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#surname AcmpcaCertificate#surname}
 
 ---
 
@@ -2250,7 +2285,7 @@ A title such as Mr.
 
 or Ms., which is pre-pended to the name to refer formally to the certificate subject.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#title AcmpcaCertificate#title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#title AcmpcaCertificate#title}
 
 ---
 
@@ -2283,7 +2318,7 @@ public readonly objectIdentifier: string;
 
 Specifies the object identifier (OID) of the attribute type of the relative distinguished name (RDN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#object_identifier AcmpcaCertificate#object_identifier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#object_identifier AcmpcaCertificate#object_identifier}
 
 ---
 
@@ -2297,7 +2332,7 @@ public readonly value: string;
 
 Specifies the attribute value of relative distinguished name (RDN).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
 
 ---
 
@@ -2412,7 +2447,7 @@ public readonly certificateAuthorityArn: string;
 
 The Amazon Resource Name (ARN) for the private CA issues the certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#certificate_authority_arn AcmpcaCertificate#certificate_authority_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#certificate_authority_arn AcmpcaCertificate#certificate_authority_arn}
 
 ---
 
@@ -2426,7 +2461,7 @@ public readonly certificateSigningRequest: string;
 
 The certificate signing request (CSR) for the certificate.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#certificate_signing_request AcmpcaCertificate#certificate_signing_request}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#certificate_signing_request AcmpcaCertificate#certificate_signing_request}
 
 ---
 
@@ -2443,7 +2478,7 @@ The name of the algorithm that will be used to sign the certificate to be issued
 This parameter should not be confused with the ``SigningAlgorithm`` parameter used to sign a CSR in the ``CreateCertificateAuthority`` action.
   The specified signing algorithm family (RSA or ECDSA) must match the algorithm family of the CA's secret key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#signing_algorithm AcmpcaCertificate#signing_algorithm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#signing_algorithm AcmpcaCertificate#signing_algorithm}
 
 ---
 
@@ -2457,7 +2492,7 @@ public readonly validity: AcmpcaCertificateValidity;
 
 The period of time during which the certificate will be valid.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#validity AcmpcaCertificate#validity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#validity AcmpcaCertificate#validity}
 
 ---
 
@@ -2471,7 +2506,7 @@ public readonly apiPassthrough: AcmpcaCertificateApiPassthrough;
 
 Specifies X.509 certificate information to be included in the issued certificate. An ``APIPassthrough`` or ``APICSRPassthrough`` template variant must be selected, or else this parameter is ignored.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#api_passthrough AcmpcaCertificate#api_passthrough}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#api_passthrough AcmpcaCertificate#api_passthrough}
 
 ---
 
@@ -2487,7 +2522,7 @@ Specifies a custom configuration template to use when issuing a certificate.
 
 If this parameter is not provided, PCAshort defaults to the ``EndEntityCertificate/V1`` template. For more information about PCAshort templates, see [Using Templates](https://docs.aws.amazon.com/privateca/latest/userguide/UsingTemplates.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#template_arn AcmpcaCertificate#template_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#template_arn AcmpcaCertificate#template_arn}
 
 ---
 
@@ -2506,7 +2541,7 @@ This parameter sets the ?Not Before" date for the certificate.
  Unlike the ``Validity`` parameter, the ``ValidityNotBefore`` parameter is optional.
  The ``ValidityNotBefore`` value is expressed as an explicit date and time, using the ``Validity`` type value ``ABSOLUTE``.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#validity_not_before AcmpcaCertificate#validity_not_before}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#validity_not_before AcmpcaCertificate#validity_not_before}
 
 ---
 
@@ -2539,7 +2574,7 @@ public readonly type: string;
 
 Specifies whether the ``Value`` parameter represents days, months, or years.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#type AcmpcaCertificate#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#type AcmpcaCertificate#type}
 
 ---
 
@@ -2553,7 +2588,7 @@ public readonly value: number;
 
 A long integer interpreted according to the value of ``Type``, below.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
 
 ---
 
@@ -2586,7 +2621,7 @@ public readonly type: string;
 
 Specifies whether the ``Value`` parameter represents days, months, or years.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#type AcmpcaCertificate#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#type AcmpcaCertificate#type}
 
 ---
 
@@ -2600,7 +2635,7 @@ public readonly value: number;
 
 A long integer interpreted according to the value of ``Type``, below.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/acmpca_certificate#value AcmpcaCertificate#value}
 
 ---
 
