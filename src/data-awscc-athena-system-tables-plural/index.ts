@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/athena_system_tables_plural
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataAwsccAthenaSystemTablesPluralConfig extends cdktn.Terraform
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/athena_system_tables_plural awscc_athena_system_tables_plural}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural awscc_athena_system_tables_plural}
 */
 export class DataAwsccAthenaSystemTablesPlural extends cdktn.TerraformDataSource {
 
@@ -31,7 +31,7 @@ export class DataAwsccAthenaSystemTablesPlural extends cdktn.TerraformDataSource
   * Generates CDKTN code for importing a DataAwsccAthenaSystemTablesPlural resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsccAthenaSystemTablesPlural to import
-  * @param importFromId The id of the existing DataAwsccAthenaSystemTablesPlural that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/athena_system_tables_plural#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsccAthenaSystemTablesPlural that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsccAthenaSystemTablesPlural to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -43,7 +43,7 @@ export class DataAwsccAthenaSystemTablesPlural extends cdktn.TerraformDataSource
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/athena_system_tables_plural awscc_athena_system_tables_plural} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/athena_system_tables_plural awscc_athena_system_tables_plural} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -54,7 +54,7 @@ export class DataAwsccAthenaSystemTablesPlural extends cdktn.TerraformDataSource
       terraformResourceType: 'awscc_athena_system_tables_plural',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkmanager_context_stores
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_context_stores
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataAwsccNetworkmanagerContextStoresConfig extends cdktn.Terraf
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkmanager_context_stores awscc_networkmanager_context_stores}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_context_stores awscc_networkmanager_context_stores}
 */
 export class DataAwsccNetworkmanagerContextStores extends cdktn.TerraformDataSource {
 
@@ -31,7 +31,7 @@ export class DataAwsccNetworkmanagerContextStores extends cdktn.TerraformDataSou
   * Generates CDKTN code for importing a DataAwsccNetworkmanagerContextStores resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsccNetworkmanagerContextStores to import
-  * @param importFromId The id of the existing DataAwsccNetworkmanagerContextStores that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkmanager_context_stores#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsccNetworkmanagerContextStores that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_context_stores#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsccNetworkmanagerContextStores to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -43,7 +43,7 @@ export class DataAwsccNetworkmanagerContextStores extends cdktn.TerraformDataSou
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/networkmanager_context_stores awscc_networkmanager_context_stores} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/networkmanager_context_stores awscc_networkmanager_context_stores} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -54,7 +54,7 @@ export class DataAwsccNetworkmanagerContextStores extends cdktn.TerraformDataSou
       terraformResourceType: 'awscc_networkmanager_context_stores',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

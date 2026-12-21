@@ -1,0 +1,164 @@
+/**
+ * Copyright IBM Corp. 2021, 2026
+ * SPDX-License-Identifier: MPL-2.0
+ */
+
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_integration_connection
+// generated from terraform resource schema
+
+import { Construct } from 'constructs';
+import * as cdktn from 'cdktn';
+
+// Configuration
+
+export interface Amplifygen3IntegrationConnectionConfig extends cdktn.TerraformMetaArguments {
+  /**
+  * The ARN of the environment to connect the integration configuration to.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_integration_connection#environment_arn Amplifygen3IntegrationConnection#environment_arn}
+  */
+  readonly environmentArn: string;
+  /**
+  * The ARN of the integration configuration to connect.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_integration_connection#integration_arn Amplifygen3IntegrationConnection#integration_arn}
+  */
+  readonly integrationArn: string;
+}
+
+/**
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_integration_connection awscc_amplifygen3_integration_connection}
+*/
+export class Amplifygen3IntegrationConnection extends cdktn.TerraformResource {
+
+  // =================
+  // STATIC PROPERTIES
+  // =================
+  public static readonly tfResourceType = "awscc_amplifygen3_integration_connection";
+
+  // ==============
+  // STATIC Methods
+  // ==============
+  /**
+  * Generates CDKTN code for importing a Amplifygen3IntegrationConnection resource upon running "cdktn plan <stack-name>"
+  * @param scope The scope in which to define this construct
+  * @param importToId The construct id used in the generated config for the Amplifygen3IntegrationConnection to import
+  * @param importFromId The id of the existing Amplifygen3IntegrationConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_integration_connection#import import section} in the documentation of this resource for the id to use
+  * @param provider? Optional instance of the provider where the Amplifygen3IntegrationConnection to import is found
+  */
+  public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
+        return new cdktn.ImportableResource(scope, importToId, { terraformResourceType: "awscc_amplifygen3_integration_connection", importId: importFromId, provider });
+      }
+
+  // ===========
+  // INITIALIZER
+  // ===========
+
+  /**
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/amplifygen3_integration_connection awscc_amplifygen3_integration_connection} Resource
+  *
+  * @param scope The scope in which to define this construct
+  * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
+  * @param options Amplifygen3IntegrationConnectionConfig
+  */
+  public constructor(scope: Construct, id: string, config: Amplifygen3IntegrationConnectionConfig) {
+    super(scope, id, {
+      terraformResourceType: 'awscc_amplifygen3_integration_connection',
+      terraformGeneratorMetadata: {
+        providerName: 'awscc',
+        providerVersion: '1.112.0',
+        providerVersionConstraint: '~> 1.0'
+      },
+      provider: config.provider,
+      dependsOn: config.dependsOn,
+      count: config.count,
+      lifecycle: config.lifecycle,
+      provisioners: config.provisioners,
+      connection: config.connection,
+      forEach: config.forEach
+    });
+    this._environmentArn = config.environmentArn;
+    this._integrationArn = config.integrationArn;
+  }
+
+  // ==========
+  // ATTRIBUTES
+  // ==========
+
+  // connection_id - computed: true, optional: false, required: false
+  public get connectionId() {
+    return this.getStringAttribute('connection_id');
+  }
+
+  // created_at - computed: true, optional: false, required: false
+  public get createdAt() {
+    return this.getStringAttribute('created_at');
+  }
+
+  // environment_arn - computed: false, optional: false, required: true
+  private _environmentArn?: string; 
+  public get environmentArn() {
+    return this.getStringAttribute('environment_arn');
+  }
+  public set environmentArn(value: string) {
+    this._environmentArn = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get environmentArnInput() {
+    return this._environmentArn;
+  }
+
+  // id - computed: true, optional: false, required: false
+  public get id() {
+    return this.getStringAttribute('id');
+  }
+
+  // integration_arn - computed: false, optional: false, required: true
+  private _integrationArn?: string; 
+  public get integrationArn() {
+    return this.getStringAttribute('integration_arn');
+  }
+  public set integrationArn(value: string) {
+    this._integrationArn = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get integrationArnInput() {
+    return this._integrationArn;
+  }
+
+  // integration_name - computed: true, optional: false, required: false
+  public get integrationName() {
+    return this.getStringAttribute('integration_name');
+  }
+
+  // =========
+  // SYNTHESIS
+  // =========
+
+  protected synthesizeAttributes(): { [name: string]: any } {
+    return {
+      environment_arn: cdktn.stringToTerraform(this._environmentArn),
+      integration_arn: cdktn.stringToTerraform(this._integrationArn),
+    };
+  }
+
+  protected synthesizeHclAttributes(): { [name: string]: any } {
+    const attrs = {
+      environment_arn: {
+        value: cdktn.stringToHclTerraform(this._environmentArn),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+      integration_arn: {
+        value: cdktn.stringToHclTerraform(this._integrationArn),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+    };
+
+    // remove undefined attributes
+    return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined ))
+  }
+}
