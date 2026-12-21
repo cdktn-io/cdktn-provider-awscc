@@ -4,7 +4,7 @@
 
 ### ChimeChannel <a name="ChimeChannel" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel awscc_chime_channel}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel awscc_chime_channel}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.chimeChannel.ChimeChannel.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -179,6 +181,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.addMoveTarget"></a>
 
@@ -325,6 +341,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.chimeChannel.ChimeChannel.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -591,7 +626,7 @@ The construct id used in the generated config for the ChimeChannel to import.
 
 The id of the existing ChimeChannel that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1263,7 +1298,7 @@ public string AppInstanceArn { get; set; }
 
 The ARN of the AppInstance that contains the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#app_instance_arn ChimeChannel#app_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#app_instance_arn ChimeChannel#app_instance_arn}
 
 ---
 
@@ -1279,7 +1314,7 @@ The ARN of the AppInstanceUser or AppInstanceBot that performs every operation o
 
 Whichever of the two creates a channel automatically becomes one of its moderators, so the same ARN can subsequently read, update and delete the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#chime_bearer ChimeChannel#chime_bearer}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#chime_bearer ChimeChannel#chime_bearer}
 
 ---
 
@@ -1293,7 +1328,7 @@ public string Name { get; set; }
 
 The name of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#name ChimeChannel#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#name ChimeChannel#name}
 
 ---
 
@@ -1307,7 +1342,7 @@ public string ChannelId { get; set; }
 
 The ID of the channel. When omitted, the service generates a UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#channel_id ChimeChannel#channel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#channel_id ChimeChannel#channel_id}
 
 ---
 
@@ -1323,7 +1358,7 @@ The attributes required to configure and create an elastic channel.
 
 An elastic channel must use RESTRICTED mode, cannot be created with MemberArns, and is available only in some regions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#elastic_channel_configuration ChimeChannel#elastic_channel_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#elastic_channel_configuration ChimeChannel#elastic_channel_configuration}
 
 ---
 
@@ -1337,7 +1372,7 @@ public ChimeChannelExpirationSettings ExpirationSettings { get; set; }
 
 Settings that control the interval after which the channel is automatically deleted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#expiration_settings ChimeChannel#expiration_settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_settings ChimeChannel#expiration_settings}
 
 ---
 
@@ -1353,7 +1388,7 @@ The ARNs of the AppInstanceUsers to add to the channel as members when it is cre
 
 Cannot be combined with ElasticChannelConfiguration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#member_arns ChimeChannel#member_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#member_arns ChimeChannel#member_arns}
 
 ---
 
@@ -1367,7 +1402,7 @@ public string Metadata { get; set; }
 
 The metadata of the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#metadata ChimeChannel#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#metadata ChimeChannel#metadata}
 
 ---
 
@@ -1383,7 +1418,7 @@ The channel mode.
 
 In an UNRESTRICTED channel, members can add themselves and other members; in a RESTRICTED channel, only administrators and moderators can add members. An elastic channel must be RESTRICTED.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#mode ChimeChannel#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#mode ChimeChannel#mode}
 
 ---
 
@@ -1397,7 +1432,7 @@ public string[] ModeratorArns { get; set; }
 
 The ARNs of the AppInstanceUsers to add to the channel as moderators when it is created.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#moderator_arns ChimeChannel#moderator_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#moderator_arns ChimeChannel#moderator_arns}
 
 ---
 
@@ -1413,7 +1448,7 @@ The channel's privacy level.
 
 A PUBLIC channel is discoverable by anyone in the AppInstance; a PRIVATE channel is not. Privacy cannot be changed after creation.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#privacy ChimeChannel#privacy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#privacy ChimeChannel#privacy}
 
 ---
 
@@ -1427,7 +1462,7 @@ public IResolvable|ChimeChannelTags[] Tags { get; set; }
 
 The tags for the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#tags ChimeChannel#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#tags ChimeChannel#tags}
 
 ---
 
@@ -1478,7 +1513,7 @@ public double MaximumSubChannels { get; set; }
 
 The maximum number of SubChannels allowed in the elastic channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#maximum_sub_channels ChimeChannel#maximum_sub_channels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#maximum_sub_channels ChimeChannel#maximum_sub_channels}
 
 ---
 
@@ -1492,7 +1527,7 @@ public double MinimumMembershipPercentage { get; set; }
 
 The minimum allowed percentage of TargetMembershipsPerSubChannel users, used to balance members across SubChannels.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#minimum_membership_percentage ChimeChannel#minimum_membership_percentage}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#minimum_membership_percentage ChimeChannel#minimum_membership_percentage}
 
 ---
 
@@ -1506,7 +1541,7 @@ public double TargetMembershipsPerSubChannel { get; set; }
 
 The maximum number of members allowed in a SubChannel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#target_memberships_per_sub_channel ChimeChannel#target_memberships_per_sub_channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#target_memberships_per_sub_channel ChimeChannel#target_memberships_per_sub_channel}
 
 ---
 
@@ -1542,7 +1577,7 @@ public string ExpirationCriterion { get; set; }
 
 The condition the expiration period is measured from.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#expiration_criterion ChimeChannel#expiration_criterion}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_criterion ChimeChannel#expiration_criterion}
 
 ---
 
@@ -1556,7 +1591,7 @@ public double ExpirationDays { get; set; }
 
 The period in days after which the system automatically deletes the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#expiration_days ChimeChannel#expiration_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#expiration_days ChimeChannel#expiration_days}
 
 ---
 
@@ -1592,7 +1627,7 @@ public string Key { get; set; }
 
 The key in a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#key ChimeChannel#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#key ChimeChannel#key}
 
 ---
 
@@ -1606,7 +1641,7 @@ public string Value { get; set; }
 
 The value in a tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/chime_channel#value ChimeChannel#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/chime_channel#value ChimeChannel#value}
 
 ---
 

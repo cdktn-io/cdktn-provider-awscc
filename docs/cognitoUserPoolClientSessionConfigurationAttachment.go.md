@@ -4,7 +4,7 @@
 
 ### CognitoUserPoolClientSessionConfigurationAttachment <a name="CognitoUserPoolClientSessionConfigurationAttachment" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cognito_user_pool_client_session_configuration_attachment awscc_cognito_user_pool_client_session_configuration_attachment}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_client_session_configuration_attachment awscc_cognito_user_pool_client_session_configuration_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -168,6 +170,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.addMoveTarget"></a>
 
@@ -314,6 +330,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.cognitoUserPoolClientSessionConfigurationAttachment.CognitoUserPoolClientSessionConfigurationAttachment.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -502,7 +537,7 @@ The construct id used in the generated config for the CognitoUserPoolClientSessi
 
 The id of the existing CognitoUserPoolClientSessionConfigurationAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -892,7 +927,7 @@ ClientId *string
 
 The ID of the app client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#client_id CognitoUserPoolClientSessionConfigurationAttachment#client_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#client_id CognitoUserPoolClientSessionConfigurationAttachment#client_id}
 
 ---
 
@@ -906,7 +941,7 @@ SsoSession CognitoUserPoolClientSessionConfigurationAttachmentSsoSession
 
 Managed login single sign-on session settings for the app client.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#sso_session CognitoUserPoolClientSessionConfigurationAttachment#sso_session}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#sso_session CognitoUserPoolClientSessionConfigurationAttachment#sso_session}
 
 ---
 
@@ -920,7 +955,7 @@ UserPoolId *string
 
 The ID of the user pool.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#user_pool_id CognitoUserPoolClientSessionConfigurationAttachment#user_pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#user_pool_id CognitoUserPoolClientSessionConfigurationAttachment#user_pool_id}
 
 ---
 
@@ -956,7 +991,7 @@ The maximum time in minutes since the last authentication during which this app 
 
 0 means the app client always asks the user to sign in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#max_validity_minutes CognitoUserPoolClientSessionConfigurationAttachment#max_validity_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/cognito_user_pool_client_session_configuration_attachment#max_validity_minutes CognitoUserPoolClientSessionConfigurationAttachment#max_validity_minutes}
 
 ---
 

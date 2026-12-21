@@ -4,7 +4,7 @@
 
 ### DataAwsccDrsRecoveryPlans <a name="DataAwsccDrsRecoveryPlans" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/drs_recovery_plans awscc_drs_recovery_plans}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/drs_recovery_plans awscc_drs_recovery_plans}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 
 ---
@@ -163,6 +165,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getAnyMapAttribute"></a>
 
@@ -269,6 +285,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 ###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.getStringMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* *string
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.dataAwsccDrsRecoveryPlans.DataAwsccDrsRecoveryPlans.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
 
 ---
 
@@ -387,7 +422,7 @@ The construct id used in the generated config for the DataAwsccDrsRecoveryPlans 
 
 The id of the existing DataAwsccDrsRecoveryPlans that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/drs_recovery_plans#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/drs_recovery_plans#import import section} in the documentation of this resource for the id to use
 
 ---
 

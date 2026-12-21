@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,85 +15,97 @@ export interface WellarchitectedWorkloadConfig extends cdktn.TerraformMetaArgume
   /**
   * The list of Amazon Web Services account IDs associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#account_ids WellarchitectedWorkload#account_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#account_ids WellarchitectedWorkload#account_ids}
   */
   readonly accountIds?: string[];
   /**
   * The URL of the architectural design for the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#architectural_design WellarchitectedWorkload#architectural_design}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#architectural_design WellarchitectedWorkload#architectural_design}
   */
   readonly architecturalDesign?: string;
   /**
   * The list of Amazon Web Services Regions associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#aws_regions WellarchitectedWorkload#aws_regions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#aws_regions WellarchitectedWorkload#aws_regions}
   */
   readonly awsRegions?: string[];
   /**
   * The description for the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#description WellarchitectedWorkload#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#description WellarchitectedWorkload#description}
   */
   readonly description: string;
   /**
   * Discovery configuration associated to the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#discovery_config WellarchitectedWorkload#discovery_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#discovery_config WellarchitectedWorkload#discovery_config}
   */
   readonly discoveryConfig?: WellarchitectedWorkloadDiscoveryConfig;
   /**
   * The environment for the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#environment WellarchitectedWorkload#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#environment WellarchitectedWorkload#environment}
   */
   readonly environment: string;
   /**
   * The industry for the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#industry WellarchitectedWorkload#industry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry WellarchitectedWorkload#industry}
   */
   readonly industry?: string;
   /**
   * The industry type for the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#industry_type WellarchitectedWorkload#industry_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#industry_type WellarchitectedWorkload#industry_type}
   */
   readonly industryType?: string;
   /**
   * The list of lenses associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#lenses WellarchitectedWorkload#lenses}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#lenses WellarchitectedWorkload#lenses}
   */
   readonly lenses: string[];
   /**
   * The list of non-Amazon Web Services Regions associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#non_aws_regions WellarchitectedWorkload#non_aws_regions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#non_aws_regions WellarchitectedWorkload#non_aws_regions}
   */
   readonly nonAwsRegions?: string[];
   /**
   * The notes associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#notes WellarchitectedWorkload#notes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#notes WellarchitectedWorkload#notes}
   */
   readonly notes?: string;
   /**
+  * The priorities of the pillars, which are used to order items in the improvement plan. Each pillar is represented by its pillar ID.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#pillar_priorities WellarchitectedWorkload#pillar_priorities}
+  */
+  readonly pillarPriorities?: string[];
+  /**
+  * The list of profile ARNs associated with the workload.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#profile_arns WellarchitectedWorkload#profile_arns}
+  */
+  readonly profileArns?: string[];
+  /**
   * The review owner of the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#review_owner WellarchitectedWorkload#review_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#review_owner WellarchitectedWorkload#review_owner}
   */
   readonly reviewOwner?: string;
   /**
   * The tags associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#tags WellarchitectedWorkload#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#tags WellarchitectedWorkload#tags}
   */
   readonly tags?: WellarchitectedWorkloadTags[] | cdktn.IResolvable;
   /**
   * The name of the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#workload_name WellarchitectedWorkload#workload_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_name WellarchitectedWorkload#workload_name}
   */
   readonly workloadName: string;
 }
@@ -101,13 +113,13 @@ export interface WellarchitectedWorkloadDiscoveryConfig {
   /**
   * Discovery integration status in respect to Trusted Advisor for the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#trusted_advisor_integration_status WellarchitectedWorkload#trusted_advisor_integration_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#trusted_advisor_integration_status WellarchitectedWorkload#trusted_advisor_integration_status}
   */
   readonly trustedAdvisorIntegrationStatus?: string;
   /**
   * The mode to use for identifying resources associated with the workload.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#workload_resource_definition WellarchitectedWorkload#workload_resource_definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#workload_resource_definition WellarchitectedWorkload#workload_resource_definition}
   */
   readonly workloadResourceDefinition?: string[];
 }
@@ -230,11 +242,11 @@ export class WellarchitectedWorkloadDiscoveryConfigOutputReference extends cdktn
 }
 export interface WellarchitectedWorkloadTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#key WellarchitectedWorkload#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#value WellarchitectedWorkload#value}
   */
   readonly value?: string;
 }
@@ -379,7 +391,7 @@ export class WellarchitectedWorkloadTagsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload}
 */
 export class WellarchitectedWorkload extends cdktn.TerraformResource {
 
@@ -395,7 +407,7 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a WellarchitectedWorkload resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the WellarchitectedWorkload to import
-  * @param importFromId The id of the existing WellarchitectedWorkload that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing WellarchitectedWorkload that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the WellarchitectedWorkload to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -407,7 +419,7 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_workload awscc_wellarchitected_workload} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -418,7 +430,7 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
       terraformResourceType: 'awscc_wellarchitected_workload',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,
@@ -440,6 +452,8 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
     this._lenses = config.lenses;
     this._nonAwsRegions = config.nonAwsRegions;
     this._notes = config.notes;
+    this._pillarPriorities = config.pillarPriorities;
+    this._profileArns = config.profileArns;
     this._reviewOwner = config.reviewOwner;
     this._tags.internalValue = config.tags;
     this._workloadName = config.workloadName;
@@ -626,6 +640,38 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
     return this._notes;
   }
 
+  // pillar_priorities - computed: true, optional: true, required: false
+  private _pillarPriorities?: string[]; 
+  public get pillarPriorities() {
+    return this.getListAttribute('pillar_priorities');
+  }
+  public set pillarPriorities(value: string[]) {
+    this._pillarPriorities = value;
+  }
+  public resetPillarPriorities() {
+    this._pillarPriorities = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get pillarPrioritiesInput() {
+    return this._pillarPriorities;
+  }
+
+  // profile_arns - computed: true, optional: true, required: false
+  private _profileArns?: string[]; 
+  public get profileArns() {
+    return this.getListAttribute('profile_arns');
+  }
+  public set profileArns(value: string[]) {
+    this._profileArns = value;
+  }
+  public resetProfileArns() {
+    this._profileArns = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get profileArnsInput() {
+    return this._profileArns;
+  }
+
   // review_owner - computed: true, optional: true, required: false
   private _reviewOwner?: string; 
   public get reviewOwner() {
@@ -698,6 +744,8 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
       lenses: cdktn.listMapper(cdktn.stringToTerraform, false)(this._lenses),
       non_aws_regions: cdktn.listMapper(cdktn.stringToTerraform, false)(this._nonAwsRegions),
       notes: cdktn.stringToTerraform(this._notes),
+      pillar_priorities: cdktn.listMapper(cdktn.stringToTerraform, false)(this._pillarPriorities),
+      profile_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(this._profileArns),
       review_owner: cdktn.stringToTerraform(this._reviewOwner),
       tags: cdktn.listMapper(wellarchitectedWorkloadTagsToTerraform, false)(this._tags.internalValue),
       workload_name: cdktn.stringToTerraform(this._workloadName),
@@ -771,6 +819,18 @@ export class WellarchitectedWorkload extends cdktn.TerraformResource {
         isBlock: false,
         type: "simple",
         storageClassType: "string",
+      },
+      pillar_priorities: {
+        value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._pillarPriorities),
+        isBlock: false,
+        type: "list",
+        storageClassType: "stringList",
+      },
+      profile_arns: {
+        value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._profileArns),
+        isBlock: false,
+        type: "list",
+        storageClassType: "stringList",
       },
       review_owner: {
         value: cdktn.stringToHclTerraform(this._reviewOwner),

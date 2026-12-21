@@ -4,7 +4,7 @@
 
 ### Resourceexplorer2DefaultViewAssociation <a name="Resourceexplorer2DefaultViewAssociation" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/resourceexplorer2_default_view_association awscc_resourceexplorer2_default_view_association}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resourceexplorer2_default_view_association awscc_resourceexplorer2_default_view_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.Initializer"></a>
 
@@ -36,7 +36,7 @@ resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation(
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.Initializer.parameter.viewArn">view_arn</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}. |
+| <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.Initializer.parameter.viewArn">view_arn</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}. |
 
 ---
 
@@ -104,7 +104,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}.
 
 ---
 
@@ -120,6 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -132,6 +133,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -236,6 +238,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.addMoveTarget"></a>
 
@@ -405,6 +423,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociation.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -601,7 +640,7 @@ The construct id used in the generated config for the Resourceexplorer2DefaultVi
 
 The id of the existing Resourceexplorer2DefaultViewAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/resourceexplorer2_default_view_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resourceexplorer2_default_view_association#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -870,7 +909,7 @@ resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociationC
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociationConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociationConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociationConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociationConfig.property.viewArn">view_arn</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}. |
+| <code><a href="#@cdktn/provider-awscc.resourceexplorer2DefaultViewAssociation.Resourceexplorer2DefaultViewAssociationConfig.property.viewArn">view_arn</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}. |
 
 ---
 
@@ -952,7 +991,7 @@ view_arn: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/resourceexplorer2_default_view_association#view_arn Resourceexplorer2DefaultViewAssociation#view_arn}.
 
 ---
 

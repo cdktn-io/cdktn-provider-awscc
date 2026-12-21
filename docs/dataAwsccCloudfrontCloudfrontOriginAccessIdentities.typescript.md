@@ -4,7 +4,7 @@
 
 ### DataAwsccCloudfrontCloudfrontOriginAccessIdentities <a name="DataAwsccCloudfrontCloudfrontOriginAccessIdentities" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudfront_cloudfront_origin_access_identities awscc_cloudfront_cloudfront_origin_access_identities}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_cloudfront_origin_access_identities awscc_cloudfront_cloudfront_origin_access_identities}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.toHclTerraform">toHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getStringAttribute">getStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.instanceFqn">instanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 
 ---
@@ -163,6 +165,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getAnyMapAttribute"></a>
 
@@ -269,6 +285,25 @@ public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: stri
 ###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.getStringMapAttribute.parameter.terraformAttribute"></a>
 
 - *Type:* string
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.dataAwsccCloudfrontCloudfrontOriginAccessIdentities.DataAwsccCloudfrontCloudfrontOriginAccessIdentities.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
 
 ---
 
@@ -387,7 +422,7 @@ The construct id used in the generated config for the DataAwsccCloudfrontCloudfr
 
 The id of the existing DataAwsccCloudfrontCloudfrontOriginAccessIdentities that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/data-sources/cloudfront_cloudfront_origin_access_identities#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/data-sources/cloudfront_cloudfront_origin_access_identities#import import section} in the documentation of this resource for the id to use
 
 ---
 

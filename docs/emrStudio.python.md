@@ -4,7 +4,7 @@
 
 ### EmrStudio <a name="EmrStudio" id="@cdktn/provider-awscc.emrStudio.EmrStudio"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio awscc_emr_studio}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio awscc_emr_studio}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.emrStudio.EmrStudio.Initializer"></a>
 
@@ -140,7 +140,7 @@ Specifies whether the Studio authenticates users using single sign-on (SSO) or I
 
 Amazon EMR Studio currently only supports SSO authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#auth_mode EmrStudio#auth_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#auth_mode EmrStudio#auth_mode}
 
 ---
 
@@ -152,7 +152,7 @@ The default Amazon S3 location to back up EMR Studio Workspaces and notebook fil
 
 A Studio user can select an alternative Amazon S3 location when creating a Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#default_s3_location EmrStudio#default_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#default_s3_location EmrStudio#default_s3_location}
 
 ---
 
@@ -164,7 +164,7 @@ The ID of the Amazon EMR Studio Engine security group.
 
 The Engine security group allows inbound network traffic from the Workspace security group, and it must be in the same VPC specified by VpcId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#engine_security_group_id EmrStudio#engine_security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#engine_security_group_id EmrStudio#engine_security_group_id}
 
 ---
 
@@ -174,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A descriptive name for the Amazon EMR Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#name EmrStudio#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#name EmrStudio#name}
 
 ---
 
@@ -186,7 +186,7 @@ The IAM role that will be assumed by the Amazon EMR Studio.
 
 The service role provides a way for Amazon EMR Studio to interoperate with other AWS services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#service_role EmrStudio#service_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#service_role EmrStudio#service_role}
 
 ---
 
@@ -198,7 +198,7 @@ A list of up to 5 subnet IDs to associate with the Studio.
 
 The subnets must belong to the VPC specified by VpcId. Studio users can create a Workspace in any of the specified subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#subnet_ids EmrStudio#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#subnet_ids EmrStudio#subnet_ids}
 
 ---
 
@@ -208,7 +208,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the Amazon Virtual Private Cloud (Amazon VPC) to associate with the Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#vpc_id EmrStudio#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#vpc_id EmrStudio#vpc_id}
 
 ---
 
@@ -220,7 +220,7 @@ The ID of the Amazon EMR Studio Workspace security group.
 
 The Workspace security group allows outbound network traffic to resources in the Engine security group, and it must be in the same VPC specified by VpcId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#workspace_security_group_id EmrStudio#workspace_security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#workspace_security_group_id EmrStudio#workspace_security_group_id}
 
 ---
 
@@ -230,7 +230,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A detailed description of the Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#description EmrStudio#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#description EmrStudio#description}
 
 ---
 
@@ -240,7 +240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The AWS KMS key identifier (ARN) used to encrypt AWS EMR Studio workspace and notebook files when backed up to AWS S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#encryption_key_arn EmrStudio#encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#encryption_key_arn EmrStudio#encryption_key_arn}
 
 ---
 
@@ -250,7 +250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ARN of the IAM Identity Center instance to create the Studio application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idc_instance_arn EmrStudio#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idc_instance_arn EmrStudio#idc_instance_arn}
 
 ---
 
@@ -262,7 +262,7 @@ Specifies whether IAM Identity Center user assignment is REQUIRED or OPTIONAL.
 
 If the value is set to REQUIRED, users must be explicitly assigned to the Studio application to access the Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idc_user_assignment EmrStudio#idc_user_assignment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idc_user_assignment EmrStudio#idc_user_assignment}
 
 ---
 
@@ -274,7 +274,7 @@ Your identity provider's authentication endpoint.
 
 Amazon EMR Studio redirects federated users to this endpoint for authentication when logging in to a Studio with the Studio URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idp_auth_url EmrStudio#idp_auth_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idp_auth_url EmrStudio#idp_auth_url}
 
 ---
 
@@ -284,7 +284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The name of relay state parameter for external Identity Provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idp_relay_state_parameter_name EmrStudio#idp_relay_state_parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idp_relay_state_parameter_name EmrStudio#idp_relay_state_parameter_name}
 
 ---
 
@@ -296,7 +296,7 @@ A list of tags to associate with the Studio.
 
 Tags are user-defined key-value pairs that consist of a required key string with a maximum of 128 characters, and an optional value string with a maximum of 256 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#tags EmrStudio#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#tags EmrStudio#tags}
 
 ---
 
@@ -306,7 +306,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 A Boolean indicating whether to enable Trusted identity propagation for the Studio. The default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#trusted_identity_propagation_enabled EmrStudio#trusted_identity_propagation_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#trusted_identity_propagation_enabled EmrStudio#trusted_identity_propagation_enabled}
 
 ---
 
@@ -318,7 +318,7 @@ The IAM user role that will be assumed by users and groups logged in to a Studio
 
 The permissions attached to this IAM role can be scoped down for each user or group using session policies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#user_role EmrStudio#user_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#user_role EmrStudio#user_role}
 
 ---
 
@@ -334,6 +334,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.toHclTerraform">to_hcl_terraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.toMetadata">to_metadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.toTerraform">to_terraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.addDependsOn">add_depends_on</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.addMoveTarget">add_move_target</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.getAnyMapAttribute">get_any_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.getBooleanAttribute">get_boolean_attribute</a></code> | *No description.* |
@@ -346,6 +347,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.getStringMapAttribute">get_string_map_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.hasResourceMove">has_resource_move</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.importFrom">import_from</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.instanceFqn">instance_fqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.interpolationForAttribute">interpolation_for_attribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.moveFromId">move_from_id</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.emrStudio.EmrStudio.moveTo">move_to</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -460,6 +462,22 @@ def to_terraform() -> typing.Any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `add_depends_on` <a name="add_depends_on" id="@cdktn/provider-awscc.emrStudio.EmrStudio.addDependsOn"></a>
+
+```python
+def add_depends_on(
+  dependency: ITerraformDependable
+) -> None
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.emrStudio.EmrStudio.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `add_move_target` <a name="add_move_target" id="@cdktn/provider-awscc.emrStudio.EmrStudio.addMoveTarget"></a>
 
@@ -629,6 +647,27 @@ def import_from(
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.emrStudio.EmrStudio.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instance_fqn` <a name="instance_fqn" id="@cdktn/provider-awscc.emrStudio.EmrStudio.instanceFqn"></a>
+
+```python
+def instance_fqn(
+  key: str | typing.Union[int, float]
+) -> str
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.emrStudio.EmrStudio.instanceFqn.parameter.key"></a>
+
+- *Type:* str | typing.Union[int, float]
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -893,7 +932,7 @@ The construct id used in the generated config for the EmrStudio to import.
 
 The id of the existing EmrStudio that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1654,7 +1693,7 @@ Specifies whether the Studio authenticates users using single sign-on (SSO) or I
 
 Amazon EMR Studio currently only supports SSO authentication.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#auth_mode EmrStudio#auth_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#auth_mode EmrStudio#auth_mode}
 
 ---
 
@@ -1670,7 +1709,7 @@ The default Amazon S3 location to back up EMR Studio Workspaces and notebook fil
 
 A Studio user can select an alternative Amazon S3 location when creating a Workspace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#default_s3_location EmrStudio#default_s3_location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#default_s3_location EmrStudio#default_s3_location}
 
 ---
 
@@ -1686,7 +1725,7 @@ The ID of the Amazon EMR Studio Engine security group.
 
 The Engine security group allows inbound network traffic from the Workspace security group, and it must be in the same VPC specified by VpcId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#engine_security_group_id EmrStudio#engine_security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#engine_security_group_id EmrStudio#engine_security_group_id}
 
 ---
 
@@ -1700,7 +1739,7 @@ name: str
 
 A descriptive name for the Amazon EMR Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#name EmrStudio#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#name EmrStudio#name}
 
 ---
 
@@ -1716,7 +1755,7 @@ The IAM role that will be assumed by the Amazon EMR Studio.
 
 The service role provides a way for Amazon EMR Studio to interoperate with other AWS services.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#service_role EmrStudio#service_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#service_role EmrStudio#service_role}
 
 ---
 
@@ -1732,7 +1771,7 @@ A list of up to 5 subnet IDs to associate with the Studio.
 
 The subnets must belong to the VPC specified by VpcId. Studio users can create a Workspace in any of the specified subnets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#subnet_ids EmrStudio#subnet_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#subnet_ids EmrStudio#subnet_ids}
 
 ---
 
@@ -1746,7 +1785,7 @@ vpc_id: str
 
 The ID of the Amazon Virtual Private Cloud (Amazon VPC) to associate with the Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#vpc_id EmrStudio#vpc_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#vpc_id EmrStudio#vpc_id}
 
 ---
 
@@ -1762,7 +1801,7 @@ The ID of the Amazon EMR Studio Workspace security group.
 
 The Workspace security group allows outbound network traffic to resources in the Engine security group, and it must be in the same VPC specified by VpcId.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#workspace_security_group_id EmrStudio#workspace_security_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#workspace_security_group_id EmrStudio#workspace_security_group_id}
 
 ---
 
@@ -1776,7 +1815,7 @@ description: str
 
 A detailed description of the Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#description EmrStudio#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#description EmrStudio#description}
 
 ---
 
@@ -1790,7 +1829,7 @@ encryption_key_arn: str
 
 The AWS KMS key identifier (ARN) used to encrypt AWS EMR Studio workspace and notebook files when backed up to AWS S3.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#encryption_key_arn EmrStudio#encryption_key_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#encryption_key_arn EmrStudio#encryption_key_arn}
 
 ---
 
@@ -1804,7 +1843,7 @@ idc_instance_arn: str
 
 The ARN of the IAM Identity Center instance to create the Studio application.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idc_instance_arn EmrStudio#idc_instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idc_instance_arn EmrStudio#idc_instance_arn}
 
 ---
 
@@ -1820,7 +1859,7 @@ Specifies whether IAM Identity Center user assignment is REQUIRED or OPTIONAL.
 
 If the value is set to REQUIRED, users must be explicitly assigned to the Studio application to access the Studio.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idc_user_assignment EmrStudio#idc_user_assignment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idc_user_assignment EmrStudio#idc_user_assignment}
 
 ---
 
@@ -1836,7 +1875,7 @@ Your identity provider's authentication endpoint.
 
 Amazon EMR Studio redirects federated users to this endpoint for authentication when logging in to a Studio with the Studio URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idp_auth_url EmrStudio#idp_auth_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idp_auth_url EmrStudio#idp_auth_url}
 
 ---
 
@@ -1850,7 +1889,7 @@ idp_relay_state_parameter_name: str
 
 The name of relay state parameter for external Identity Provider.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#idp_relay_state_parameter_name EmrStudio#idp_relay_state_parameter_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#idp_relay_state_parameter_name EmrStudio#idp_relay_state_parameter_name}
 
 ---
 
@@ -1866,7 +1905,7 @@ A list of tags to associate with the Studio.
 
 Tags are user-defined key-value pairs that consist of a required key string with a maximum of 128 characters, and an optional value string with a maximum of 256 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#tags EmrStudio#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#tags EmrStudio#tags}
 
 ---
 
@@ -1880,7 +1919,7 @@ trusted_identity_propagation_enabled: bool | IResolvable
 
 A Boolean indicating whether to enable Trusted identity propagation for the Studio. The default value is false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#trusted_identity_propagation_enabled EmrStudio#trusted_identity_propagation_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#trusted_identity_propagation_enabled EmrStudio#trusted_identity_propagation_enabled}
 
 ---
 
@@ -1896,7 +1935,7 @@ The IAM user role that will be assumed by users and groups logged in to a Studio
 
 The permissions attached to this IAM role can be scoped down for each user or group using session policies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#user_role EmrStudio#user_role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#user_role EmrStudio#user_role}
 
 ---
 
@@ -1934,7 +1973,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 127 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#key EmrStudio#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#key EmrStudio#key}
 
 ---
 
@@ -1950,7 +1989,7 @@ The value for the tag.
 
 You can specify a value that is 0 to 255 Unicode characters in length. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/emr_studio#value EmrStudio#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/emr_studio#value EmrStudio#value}
 
 ---
 

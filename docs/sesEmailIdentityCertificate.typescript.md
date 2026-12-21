@@ -4,7 +4,7 @@
 
 ### SesEmailIdentityCertificate <a name="SesEmailIdentityCertificate" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ses_email_identity_certificate awscc_ses_email_identity_certificate}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_email_identity_certificate awscc_ses_email_identity_certificate}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -167,6 +169,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.addMoveTarget"></a>
 
@@ -313,6 +329,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.sesEmailIdentityCertificate.SesEmailIdentityCertificate.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -489,7 +524,7 @@ The construct id used in the generated config for the SesEmailIdentityCertificat
 
 The id of the existing SesEmailIdentityCertificate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ses_email_identity_certificate#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_email_identity_certificate#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -868,7 +903,7 @@ public readonly certificateArn: string;
 
 The ARN of the AWS Certificate Manager certificate to associate with the sender.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ses_email_identity_certificate#certificate_arn SesEmailIdentityCertificate#certificate_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_email_identity_certificate#certificate_arn SesEmailIdentityCertificate#certificate_arn}
 
 ---
 
@@ -882,7 +917,7 @@ public readonly emailIdentity: string;
 
 The email identity that owns the sender the certificate is associated with.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ses_email_identity_certificate#email_identity SesEmailIdentityCertificate#email_identity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_email_identity_certificate#email_identity SesEmailIdentityCertificate#email_identity}
 
 ---
 
@@ -896,7 +931,7 @@ public readonly fromAddress: string;
 
 The sender the certificate signs for. For an email address identity this is the identity itself.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/ses_email_identity_certificate#from_address SesEmailIdentityCertificate#from_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/ses_email_identity_certificate#from_address SesEmailIdentityCertificate#from_address}
 
 ---
 

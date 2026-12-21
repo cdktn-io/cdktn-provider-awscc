@@ -4,7 +4,7 @@
 
 ### XraySamplingRule <a name="XraySamplingRule" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule awscc_xray_sampling_rule}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule awscc_xray_sampling_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -176,6 +178,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.addMoveTarget"></a>
 
@@ -322,6 +338,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.xraySamplingRule.XraySamplingRule.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -576,7 +611,7 @@ The construct id used in the generated config for the XraySamplingRule to import
 
 The id of the existing XraySamplingRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -938,9 +973,9 @@ new XraySamplingRuleConfig {
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.ruleName">RuleName</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.samplingRule">SamplingRule</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule">XraySamplingRuleSamplingRule</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.samplingRuleRecord">SamplingRuleRecord</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord">XraySamplingRuleSamplingRuleRecord</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule_record XraySamplingRule#sampling_rule_record}. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.samplingRuleUpdate">SamplingRuleUpdate</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate">XraySamplingRuleSamplingRuleUpdate</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule_update XraySamplingRule#sampling_rule_update}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.samplingRule">SamplingRule</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule">XraySamplingRuleSamplingRule</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.samplingRuleRecord">SamplingRuleRecord</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord">XraySamplingRuleSamplingRuleRecord</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule_record XraySamplingRule#sampling_rule_record}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.samplingRuleUpdate">SamplingRuleUpdate</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate">XraySamplingRuleSamplingRuleUpdate</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule_update XraySamplingRule#sampling_rule_update}. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleConfig.property.tags">Tags</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleTags">XraySamplingRuleTags</a>[]</code> | An array of key-value pairs to apply to this resource. |
 
 ---
@@ -1025,7 +1060,7 @@ public string RuleName { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
 
 ---
 
@@ -1037,7 +1072,7 @@ public XraySamplingRuleSamplingRule SamplingRule { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule">XraySamplingRuleSamplingRule</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}.
 
 ---
 
@@ -1049,7 +1084,7 @@ public XraySamplingRuleSamplingRuleRecord SamplingRuleRecord { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord">XraySamplingRuleSamplingRuleRecord</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule_record XraySamplingRule#sampling_rule_record}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule_record XraySamplingRule#sampling_rule_record}.
 
 ---
 
@@ -1061,7 +1096,7 @@ public XraySamplingRuleSamplingRuleUpdate SamplingRuleUpdate { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate">XraySamplingRuleSamplingRuleUpdate</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule_update XraySamplingRule#sampling_rule_update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule_update XraySamplingRule#sampling_rule_update}.
 
 ---
 
@@ -1075,7 +1110,7 @@ public IResolvable|XraySamplingRuleTags[] Tags { get; set; }
 
 An array of key-value pairs to apply to this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#tags XraySamplingRule#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#tags XraySamplingRule#tags}
 
 ---
 
@@ -1117,7 +1152,7 @@ new XraySamplingRuleSamplingRule {
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.resourceArn">ResourceArn</a></code> | <code>string</code> | Matches the ARN of the AWS resource on which the service runs. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.ruleArn">RuleArn</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.ruleName">RuleName</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.samplingRateBoost">SamplingRateBoost</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleSamplingRateBoost">XraySamplingRuleSamplingRuleSamplingRateBoost</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.samplingRateBoost">SamplingRateBoost</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleSamplingRateBoost">XraySamplingRuleSamplingRuleSamplingRateBoost</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.serviceName">ServiceName</a></code> | <code>string</code> | Matches the name that the service uses to identify itself in segments. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.serviceType">ServiceType</a></code> | <code>string</code> | Matches the origin that the service uses to identify its type in segments. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRule.property.urlPath">UrlPath</a></code> | <code>string</code> | Matches the path from a request URL. |
@@ -1135,7 +1170,7 @@ public System.Collections.Generic.IDictionary<string, string> Attributes { get; 
 
 Matches attributes derived from the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#attributes XraySamplingRule#attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#attributes XraySamplingRule#attributes}
 
 ---
 
@@ -1149,7 +1184,7 @@ public double FixedRate { get; set; }
 
 The percentage of matching requests to instrument, after the reservoir is exhausted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#fixed_rate XraySamplingRule#fixed_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#fixed_rate XraySamplingRule#fixed_rate}
 
 ---
 
@@ -1163,7 +1198,7 @@ public string Host { get; set; }
 
 Matches the hostname from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#host XraySamplingRule#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#host XraySamplingRule#host}
 
 ---
 
@@ -1177,7 +1212,7 @@ public string HttpMethod { get; set; }
 
 Matches the HTTP method from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#http_method XraySamplingRule#http_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#http_method XraySamplingRule#http_method}
 
 ---
 
@@ -1191,7 +1226,7 @@ public double Priority { get; set; }
 
 The priority of the sampling rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#priority XraySamplingRule#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#priority XraySamplingRule#priority}
 
 ---
 
@@ -1207,7 +1242,7 @@ A fixed number of matching requests to instrument per second, prior to applying 
 
 The reservoir is not used directly by services, but applies to all services using the rule collectively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#reservoir_size XraySamplingRule#reservoir_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#reservoir_size XraySamplingRule#reservoir_size}
 
 ---
 
@@ -1221,7 +1256,7 @@ public string ResourceArn { get; set; }
 
 Matches the ARN of the AWS resource on which the service runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#resource_arn XraySamplingRule#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#resource_arn XraySamplingRule#resource_arn}
 
 ---
 
@@ -1235,7 +1270,7 @@ public string RuleArn { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_arn XraySamplingRule#rule_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_arn XraySamplingRule#rule_arn}
 
 ---
 
@@ -1249,7 +1284,7 @@ public string RuleName { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
 
 ---
 
@@ -1261,7 +1296,7 @@ public XraySamplingRuleSamplingRuleSamplingRateBoost SamplingRateBoost { get; se
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleSamplingRateBoost">XraySamplingRuleSamplingRuleSamplingRateBoost</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}.
 
 ---
 
@@ -1275,7 +1310,7 @@ public string ServiceName { get; set; }
 
 Matches the name that the service uses to identify itself in segments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#service_name XraySamplingRule#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#service_name XraySamplingRule#service_name}
 
 ---
 
@@ -1289,7 +1324,7 @@ public string ServiceType { get; set; }
 
 Matches the origin that the service uses to identify its type in segments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#service_type XraySamplingRule#service_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#service_type XraySamplingRule#service_type}
 
 ---
 
@@ -1303,7 +1338,7 @@ public string UrlPath { get; set; }
 
 Matches the path from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#url_path XraySamplingRule#url_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#url_path XraySamplingRule#url_path}
 
 ---
 
@@ -1317,7 +1352,7 @@ public double Version { get; set; }
 
 The version of the sampling rule format (1).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#version XraySamplingRule#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#version XraySamplingRule#version}
 
 ---
 
@@ -1341,7 +1376,7 @@ new XraySamplingRuleSamplingRuleRecord {
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord.property.createdAt">CreatedAt</a></code> | <code>string</code> | When the rule was created, in Unix time seconds. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord.property.modifiedAt">ModifiedAt</a></code> | <code>string</code> | When the rule was modified, in Unix time seconds. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord.property.samplingRule">SamplingRule</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule">XraySamplingRuleSamplingRuleRecordSamplingRule</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecord.property.samplingRule">SamplingRule</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule">XraySamplingRuleSamplingRuleRecordSamplingRule</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}. |
 
 ---
 
@@ -1355,7 +1390,7 @@ public string CreatedAt { get; set; }
 
 When the rule was created, in Unix time seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#created_at XraySamplingRule#created_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#created_at XraySamplingRule#created_at}
 
 ---
 
@@ -1369,7 +1404,7 @@ public string ModifiedAt { get; set; }
 
 When the rule was modified, in Unix time seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#modified_at XraySamplingRule#modified_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#modified_at XraySamplingRule#modified_at}
 
 ---
 
@@ -1381,7 +1416,7 @@ public XraySamplingRuleSamplingRuleRecordSamplingRule SamplingRule { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule">XraySamplingRuleSamplingRuleRecordSamplingRule</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rule XraySamplingRule#sampling_rule}.
 
 ---
 
@@ -1423,7 +1458,7 @@ new XraySamplingRuleSamplingRuleRecordSamplingRule {
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.resourceArn">ResourceArn</a></code> | <code>string</code> | Matches the ARN of the AWS resource on which the service runs. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.ruleArn">RuleArn</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.ruleName">RuleName</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.samplingRateBoost">SamplingRateBoost</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost">XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.samplingRateBoost">SamplingRateBoost</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost">XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.serviceName">ServiceName</a></code> | <code>string</code> | Matches the name that the service uses to identify itself in segments. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.serviceType">ServiceType</a></code> | <code>string</code> | Matches the origin that the service uses to identify its type in segments. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRule.property.urlPath">UrlPath</a></code> | <code>string</code> | Matches the path from a request URL. |
@@ -1441,7 +1476,7 @@ public System.Collections.Generic.IDictionary<string, string> Attributes { get; 
 
 Matches attributes derived from the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#attributes XraySamplingRule#attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#attributes XraySamplingRule#attributes}
 
 ---
 
@@ -1455,7 +1490,7 @@ public double FixedRate { get; set; }
 
 The percentage of matching requests to instrument, after the reservoir is exhausted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#fixed_rate XraySamplingRule#fixed_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#fixed_rate XraySamplingRule#fixed_rate}
 
 ---
 
@@ -1469,7 +1504,7 @@ public string Host { get; set; }
 
 Matches the hostname from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#host XraySamplingRule#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#host XraySamplingRule#host}
 
 ---
 
@@ -1483,7 +1518,7 @@ public string HttpMethod { get; set; }
 
 Matches the HTTP method from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#http_method XraySamplingRule#http_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#http_method XraySamplingRule#http_method}
 
 ---
 
@@ -1497,7 +1532,7 @@ public double Priority { get; set; }
 
 The priority of the sampling rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#priority XraySamplingRule#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#priority XraySamplingRule#priority}
 
 ---
 
@@ -1513,7 +1548,7 @@ A fixed number of matching requests to instrument per second, prior to applying 
 
 The reservoir is not used directly by services, but applies to all services using the rule collectively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#reservoir_size XraySamplingRule#reservoir_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#reservoir_size XraySamplingRule#reservoir_size}
 
 ---
 
@@ -1527,7 +1562,7 @@ public string ResourceArn { get; set; }
 
 Matches the ARN of the AWS resource on which the service runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#resource_arn XraySamplingRule#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#resource_arn XraySamplingRule#resource_arn}
 
 ---
 
@@ -1541,7 +1576,7 @@ public string RuleArn { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_arn XraySamplingRule#rule_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_arn XraySamplingRule#rule_arn}
 
 ---
 
@@ -1555,7 +1590,7 @@ public string RuleName { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
 
 ---
 
@@ -1567,7 +1602,7 @@ public XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost SamplingR
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost">XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}.
 
 ---
 
@@ -1581,7 +1616,7 @@ public string ServiceName { get; set; }
 
 Matches the name that the service uses to identify itself in segments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#service_name XraySamplingRule#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#service_name XraySamplingRule#service_name}
 
 ---
 
@@ -1595,7 +1630,7 @@ public string ServiceType { get; set; }
 
 Matches the origin that the service uses to identify its type in segments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#service_type XraySamplingRule#service_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#service_type XraySamplingRule#service_type}
 
 ---
 
@@ -1609,7 +1644,7 @@ public string UrlPath { get; set; }
 
 Matches the path from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#url_path XraySamplingRule#url_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#url_path XraySamplingRule#url_path}
 
 ---
 
@@ -1623,7 +1658,7 @@ public double Version { get; set; }
 
 The version of the sampling rule format (1).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#version XraySamplingRule#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#version XraySamplingRule#version}
 
 ---
 
@@ -1661,7 +1696,7 @@ Time window (in minutes) in which only one sampling rate boost can be triggered.
 
 After a boost occurs, no further boosts are allowed until the next window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#cooldown_window_minutes XraySamplingRule#cooldown_window_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#cooldown_window_minutes XraySamplingRule#cooldown_window_minutes}
 
 ---
 
@@ -1677,7 +1712,7 @@ The maximum sampling rate X-Ray will apply when it detects anomalies.
 
 X-Ray determines the appropriate rate between your baseline and the maximum, depending on anomaly activity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#max_rate XraySamplingRule#max_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#max_rate XraySamplingRule#max_rate}
 
 ---
 
@@ -1715,7 +1750,7 @@ Time window (in minutes) in which only one sampling rate boost can be triggered.
 
 After a boost occurs, no further boosts are allowed until the next window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#cooldown_window_minutes XraySamplingRule#cooldown_window_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#cooldown_window_minutes XraySamplingRule#cooldown_window_minutes}
 
 ---
 
@@ -1731,7 +1766,7 @@ The maximum sampling rate X-Ray will apply when it detects anomalies.
 
 X-Ray determines the appropriate rate between your baseline and the maximum, depending on anomaly activity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#max_rate XraySamplingRule#max_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#max_rate XraySamplingRule#max_rate}
 
 ---
 
@@ -1772,7 +1807,7 @@ new XraySamplingRuleSamplingRuleUpdate {
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.resourceArn">ResourceArn</a></code> | <code>string</code> | Matches the ARN of the AWS resource on which the service runs. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.ruleArn">RuleArn</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.ruleName">RuleName</a></code> | <code>string</code> | The ARN of the sampling rule. Specify a rule by either name or ARN, but not both. |
-| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.samplingRateBoost">SamplingRateBoost</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdateSamplingRateBoost">XraySamplingRuleSamplingRuleUpdateSamplingRateBoost</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}. |
+| <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.samplingRateBoost">SamplingRateBoost</a></code> | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdateSamplingRateBoost">XraySamplingRuleSamplingRuleUpdateSamplingRateBoost</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.serviceName">ServiceName</a></code> | <code>string</code> | Matches the name that the service uses to identify itself in segments. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.serviceType">ServiceType</a></code> | <code>string</code> | Matches the origin that the service uses to identify its type in segments. |
 | <code><a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdate.property.urlPath">UrlPath</a></code> | <code>string</code> | Matches the path from a request URL. |
@@ -1789,7 +1824,7 @@ public System.Collections.Generic.IDictionary<string, string> Attributes { get; 
 
 Matches attributes derived from the request.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#attributes XraySamplingRule#attributes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#attributes XraySamplingRule#attributes}
 
 ---
 
@@ -1803,7 +1838,7 @@ public double FixedRate { get; set; }
 
 The percentage of matching requests to instrument, after the reservoir is exhausted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#fixed_rate XraySamplingRule#fixed_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#fixed_rate XraySamplingRule#fixed_rate}
 
 ---
 
@@ -1817,7 +1852,7 @@ public string Host { get; set; }
 
 Matches the hostname from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#host XraySamplingRule#host}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#host XraySamplingRule#host}
 
 ---
 
@@ -1831,7 +1866,7 @@ public string HttpMethod { get; set; }
 
 Matches the HTTP method from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#http_method XraySamplingRule#http_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#http_method XraySamplingRule#http_method}
 
 ---
 
@@ -1845,7 +1880,7 @@ public double Priority { get; set; }
 
 The priority of the sampling rule.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#priority XraySamplingRule#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#priority XraySamplingRule#priority}
 
 ---
 
@@ -1861,7 +1896,7 @@ A fixed number of matching requests to instrument per second, prior to applying 
 
 The reservoir is not used directly by services, but applies to all services using the rule collectively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#reservoir_size XraySamplingRule#reservoir_size}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#reservoir_size XraySamplingRule#reservoir_size}
 
 ---
 
@@ -1875,7 +1910,7 @@ public string ResourceArn { get; set; }
 
 Matches the ARN of the AWS resource on which the service runs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#resource_arn XraySamplingRule#resource_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#resource_arn XraySamplingRule#resource_arn}
 
 ---
 
@@ -1889,7 +1924,7 @@ public string RuleArn { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_arn XraySamplingRule#rule_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_arn XraySamplingRule#rule_arn}
 
 ---
 
@@ -1903,7 +1938,7 @@ public string RuleName { get; set; }
 
 The ARN of the sampling rule. Specify a rule by either name or ARN, but not both.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#rule_name XraySamplingRule#rule_name}
 
 ---
 
@@ -1915,7 +1950,7 @@ public XraySamplingRuleSamplingRuleUpdateSamplingRateBoost SamplingRateBoost { g
 
 - *Type:* <a href="#@cdktn/provider-awscc.xraySamplingRule.XraySamplingRuleSamplingRuleUpdateSamplingRateBoost">XraySamplingRuleSamplingRuleUpdateSamplingRateBoost</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#sampling_rate_boost XraySamplingRule#sampling_rate_boost}.
 
 ---
 
@@ -1929,7 +1964,7 @@ public string ServiceName { get; set; }
 
 Matches the name that the service uses to identify itself in segments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#service_name XraySamplingRule#service_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#service_name XraySamplingRule#service_name}
 
 ---
 
@@ -1943,7 +1978,7 @@ public string ServiceType { get; set; }
 
 Matches the origin that the service uses to identify its type in segments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#service_type XraySamplingRule#service_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#service_type XraySamplingRule#service_type}
 
 ---
 
@@ -1957,7 +1992,7 @@ public string UrlPath { get; set; }
 
 Matches the path from a request URL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#url_path XraySamplingRule#url_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#url_path XraySamplingRule#url_path}
 
 ---
 
@@ -1995,7 +2030,7 @@ Time window (in minutes) in which only one sampling rate boost can be triggered.
 
 After a boost occurs, no further boosts are allowed until the next window.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#cooldown_window_minutes XraySamplingRule#cooldown_window_minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#cooldown_window_minutes XraySamplingRule#cooldown_window_minutes}
 
 ---
 
@@ -2011,7 +2046,7 @@ The maximum sampling rate X-Ray will apply when it detects anomalies.
 
 X-Ray determines the appropriate rate between your baseline and the maximum, depending on anomaly activity.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#max_rate XraySamplingRule#max_rate}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#max_rate XraySamplingRule#max_rate}
 
 ---
 
@@ -2047,7 +2082,7 @@ public string Key { get; set; }
 
 The key name of the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#key XraySamplingRule#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#key XraySamplingRule#key}
 
 ---
 
@@ -2061,7 +2096,7 @@ public string Value { get; set; }
 
 The value for the tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/xray_sampling_rule#value XraySamplingRule#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/xray_sampling_rule#value XraySamplingRule#value}
 
 ---
 

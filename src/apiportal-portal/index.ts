@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal
+// https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,43 +15,43 @@ export interface ApiportalPortalConfig extends cdktn.TerraformMetaArguments {
   /**
   * Represents an authorization configuration for a portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#authorization ApiportalPortal#authorization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#authorization ApiportalPortal#authorization}
   */
   readonly authorization: ApiportalPortalAuthorization;
   /**
   * Represents an endpoint configuration for a portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#endpoint_configuration ApiportalPortal#endpoint_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#endpoint_configuration ApiportalPortal#endpoint_configuration}
   */
   readonly endpointConfiguration: ApiportalPortalEndpointConfiguration;
   /**
   * The ARNs of the products included in the portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#included_product_arns ApiportalPortal#included_product_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#included_product_arns ApiportalPortal#included_product_arns}
   */
   readonly includedProductArns?: string[];
   /**
   * The logo URI
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#logo_uri ApiportalPortal#logo_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#logo_uri ApiportalPortal#logo_uri}
   */
   readonly logoUri?: string;
   /**
   * Contains the content that is visible to portal consumers including the themes, display names, and description.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#portal_content ApiportalPortal#portal_content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#portal_content ApiportalPortal#portal_content}
   */
   readonly portalContent: ApiportalPortalPortalContent;
   /**
   * The name of the Amazon CloudWatch RUM app monitor.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#rum_app_monitor_name ApiportalPortal#rum_app_monitor_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#rum_app_monitor_name ApiportalPortal#rum_app_monitor_name}
   */
   readonly rumAppMonitorName?: string;
   /**
   * The tags associated with a portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#tags ApiportalPortal#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#tags ApiportalPortal#tags}
   */
   readonly tags?: ApiportalPortalTags[] | cdktn.IResolvable;
 }
@@ -59,19 +59,19 @@ export interface ApiportalPortalAuthorizationAuthorizationConfigCognitoConfig {
   /**
   * The app client ID.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#app_client_id ApiportalPortal#app_client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#app_client_id ApiportalPortal#app_client_id}
   */
   readonly appClientId?: string;
   /**
   * The user pool ARN.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#user_pool_arn ApiportalPortal#user_pool_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#user_pool_arn ApiportalPortal#user_pool_arn}
   */
   readonly userPoolArn?: string;
   /**
   * The user pool domain.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#user_pool_domain ApiportalPortal#user_pool_domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#user_pool_domain ApiportalPortal#user_pool_domain}
   */
   readonly userPoolDomain?: string;
 }
@@ -225,13 +225,13 @@ export interface ApiportalPortalAuthorizationAuthorizationConfig {
   /**
   * The configuration for using Amazon Cognito user pools to control access to your portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#cognito_config ApiportalPortal#cognito_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#cognito_config ApiportalPortal#cognito_config}
   */
   readonly cognitoConfig?: ApiportalPortalAuthorizationAuthorizationConfigCognitoConfig;
   /**
   * Provide no authorization for your portal. This makes your portal publicly accessible on the web.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#none ApiportalPortal#none}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#none ApiportalPortal#none}
   */
   readonly none?: string;
 }
@@ -356,13 +356,13 @@ export interface ApiportalPortalAuthorization {
   /**
   * Exactly one of the members is set: None for no authorization, or CognitoConfig for Amazon Cognito.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#authorization_config ApiportalPortal#authorization_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#authorization_config ApiportalPortal#authorization_config}
   */
   readonly authorizationConfig: ApiportalPortalAuthorizationAuthorizationConfig;
   /**
   * Whether fine-grained access control is enforced for the portal. No default: the template states the posture explicitly.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#fine_grained_access_control ApiportalPortal#fine_grained_access_control}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#fine_grained_access_control ApiportalPortal#fine_grained_access_control}
   */
   readonly fineGrainedAccessControl: string;
 }
@@ -481,13 +481,13 @@ export interface ApiportalPortalEndpointConfigurationAcmManaged {
   /**
   * The certificate ARN.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#certificate_arn ApiportalPortal#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#certificate_arn ApiportalPortal#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
   * The domain name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#domain_name ApiportalPortal#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#domain_name ApiportalPortal#domain_name}
   */
   readonly domainName?: string;
 }
@@ -612,13 +612,13 @@ export interface ApiportalPortalEndpointConfiguration {
   /**
   * Represents a domain name and certificate for a portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#acm_managed ApiportalPortal#acm_managed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#acm_managed ApiportalPortal#acm_managed}
   */
   readonly acmManaged?: ApiportalPortalEndpointConfigurationAcmManaged;
   /**
   * Provide no authorization for your portal. This makes your portal publicly accessible on the web.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#none ApiportalPortal#none}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#none ApiportalPortal#none}
   */
   readonly none?: string;
 }
@@ -761,27 +761,27 @@ export class ApiportalPortalEndpointConfigurationOutputReference extends cdktn.C
 }
 export interface ApiportalPortalPortalContentThemeCustomColors {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#accent_color ApiportalPortal#accent_color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#accent_color ApiportalPortal#accent_color}
   */
   readonly accentColor: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#background_color ApiportalPortal#background_color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#background_color ApiportalPortal#background_color}
   */
   readonly backgroundColor: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#error_validation_color ApiportalPortal#error_validation_color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#error_validation_color ApiportalPortal#error_validation_color}
   */
   readonly errorValidationColor: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#header_color ApiportalPortal#header_color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#header_color ApiportalPortal#header_color}
   */
   readonly headerColor: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#navigation_color ApiportalPortal#navigation_color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#navigation_color ApiportalPortal#navigation_color}
   */
   readonly navigationColor: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#text_color ApiportalPortal#text_color}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#text_color ApiportalPortal#text_color}
   */
   readonly textColor: string;
 }
@@ -1004,7 +1004,7 @@ export interface ApiportalPortalPortalContentTheme {
   /**
   * Represents custom colors for a published portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#custom_colors ApiportalPortal#custom_colors}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#custom_colors ApiportalPortal#custom_colors}
   */
   readonly customColors: ApiportalPortalPortalContentThemeCustomColors;
 }
@@ -1102,19 +1102,19 @@ export interface ApiportalPortalPortalContent {
   /**
   * A description of the portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#description ApiportalPortal#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#description ApiportalPortal#description}
   */
   readonly description?: string;
   /**
   * The display name for the portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#display_name ApiportalPortal#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#display_name ApiportalPortal#display_name}
   */
   readonly displayName: string;
   /**
   * Defines the theme for a portal.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#theme ApiportalPortal#theme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#theme ApiportalPortal#theme}
   */
   readonly theme: ApiportalPortalPortalContentTheme;
 }
@@ -1319,11 +1319,11 @@ export class ApiportalPortalStatusExceptionOutputReference extends cdktn.Complex
 }
 export interface ApiportalPortalTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#key ApiportalPortal#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#key ApiportalPortal#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#value ApiportalPortal#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#value ApiportalPortal#value}
   */
   readonly value?: string;
 }
@@ -1468,7 +1468,7 @@ export class ApiportalPortalTagsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal awscc_apiportal_portal}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal awscc_apiportal_portal}
 */
 export class ApiportalPortal extends cdktn.TerraformResource {
 
@@ -1484,7 +1484,7 @@ export class ApiportalPortal extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ApiportalPortal resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ApiportalPortal to import
-  * @param importFromId The id of the existing ApiportalPortal that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ApiportalPortal that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ApiportalPortal to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1496,7 +1496,7 @@ export class ApiportalPortal extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/apiportal_portal awscc_apiportal_portal} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/apiportal_portal awscc_apiportal_portal} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1507,7 +1507,7 @@ export class ApiportalPortal extends cdktn.TerraformResource {
       terraformResourceType: 'awscc_apiportal_portal',
       terraformGeneratorMetadata: {
         providerName: 'awscc',
-        providerVersion: '1.111.0',
+        providerVersion: '1.112.0',
         providerVersionConstraint: '~> 1.0'
       },
       provider: config.provider,

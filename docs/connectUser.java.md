@@ -4,7 +4,7 @@
 
 ### ConnectUser <a name="ConnectUser" id="@cdktn/provider-awscc.connectUser.ConnectUser"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user awscc_connect_user}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user awscc_connect_user}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.connectUser.ConnectUser.Initializer"></a>
 
@@ -134,7 +134,7 @@ Must be unique amongst siblings in the same scope
 
 The identifier of the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#instance_arn ConnectUser#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#instance_arn ConnectUser#instance_arn}
 
 ---
 
@@ -144,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of the routing profile for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#routing_profile_arn ConnectUser#routing_profile_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#routing_profile_arn ConnectUser#routing_profile_arn}
 
 ---
 
@@ -154,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 One or more customer-managed or AWS-managed security profile ARNs for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#security_profile_arns ConnectUser#security_profile_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#security_profile_arns ConnectUser#security_profile_arns}
 
 ---
 
@@ -164,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The user name for the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#username ConnectUser#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#username ConnectUser#username}
 
 ---
 
@@ -174,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 After Contact Work configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_configs ConnectUser#after_contact_work_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_configs ConnectUser#after_contact_work_configs}
 
 ---
 
@@ -184,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Auto-accept configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#auto_accept_configs ConnectUser#auto_accept_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#auto_accept_configs ConnectUser#auto_accept_configs}
 
 ---
 
@@ -194,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of the user account in the directory used for identity management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#directory_user_id ConnectUser#directory_user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#directory_user_id ConnectUser#directory_user_id}
 
 ---
 
@@ -204,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The identifier of the hierarchy group for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#hierarchy_group_arn ConnectUser#hierarchy_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#hierarchy_group_arn ConnectUser#hierarchy_group_arn}
 
 ---
 
@@ -214,7 +214,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The information about the identity of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#identity_info ConnectUser#identity_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#identity_info ConnectUser#identity_info}
 
 ---
 
@@ -226,7 +226,7 @@ The password for the user account.
 
 A password is required if you are using Amazon Connect for identity management. Otherwise, it is an error to include a password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#password ConnectUser#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#password ConnectUser#password}
 
 ---
 
@@ -236,7 +236,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Persistent Connection configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#persistent_connection_configs ConnectUser#persistent_connection_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#persistent_connection_configs ConnectUser#persistent_connection_configs}
 
 ---
 
@@ -246,7 +246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The phone settings for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_config ConnectUser#phone_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_config ConnectUser#phone_config}
 
 ---
 
@@ -256,7 +256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Phone Number configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_number_configs ConnectUser#phone_number_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_number_configs ConnectUser#phone_number_configs}
 
 ---
 
@@ -266,7 +266,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#tags ConnectUser#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#tags ConnectUser#tags}
 
 ---
 
@@ -276,7 +276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 One or more predefined attributes assigned to a user, with a level that indicates how skilled they are.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#user_proficiencies ConnectUser#user_proficiencies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#user_proficiencies ConnectUser#user_proficiencies}
 
 ---
 
@@ -286,7 +286,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Voice Enhancement configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#voice_enhancement_configs ConnectUser#voice_enhancement_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#voice_enhancement_configs ConnectUser#voice_enhancement_configs}
 
 ---
 
@@ -302,6 +302,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -314,6 +315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.connectUser.ConnectUser.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -432,6 +434,20 @@ public java.lang.Object toTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-awscc.connectUser.ConnectUser.addDependsOn"></a>
+
+```java
+public void addDependsOn(ITerraformDependable dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-awscc.connectUser.ConnectUser.addDependsOn.parameter.dependency"></a>
+
+- *Type:* io.cdktn.cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-awscc.connectUser.ConnectUser.addMoveTarget"></a>
 
@@ -579,6 +595,25 @@ public void importFrom(java.lang.String id, TerraformProvider provider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-awscc.connectUser.ConnectUser.importFrom.parameter.provider"></a>
 
 - *Type:* io.cdktn.cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-awscc.connectUser.ConnectUser.instanceFqn"></a>
+
+```java
+public java.lang.String instanceFqn(java.lang.String|java.lang.Number key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-awscc.connectUser.ConnectUser.instanceFqn.parameter.key"></a>
+
+- *Type:* java.lang.String|java.lang.Number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -936,7 +971,7 @@ The construct id used in the generated config for the ConnectUser to import.
 
 The id of the existing ConnectUser that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1539,7 +1574,7 @@ public ConnectUserAfterContactWorkConfigsAfterContactWorkConfig getAfterContactW
 
 After Contact Work configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_config ConnectUser#after_contact_work_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_config ConnectUser#after_contact_work_config}
 
 ---
 
@@ -1553,7 +1588,7 @@ public ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfi
 
 After Contact Work configuration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#agent_first_callback_after_contact_work_config ConnectUser#agent_first_callback_after_contact_work_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#agent_first_callback_after_contact_work_config ConnectUser#agent_first_callback_after_contact_work_config}
 
 ---
 
@@ -1567,7 +1602,7 @@ public java.lang.String getChannel();
 
 The channels that agents can handle in the Contact Control Panel (CCP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#channel ConnectUser#channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#channel ConnectUser#channel}
 
 ---
 
@@ -1603,7 +1638,7 @@ public java.lang.String getAfterContactWorkMode();
 
 The after contact work (ACW) mode for the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_mode ConnectUser#after_contact_work_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_mode ConnectUser#after_contact_work_mode}
 
 ---
 
@@ -1617,7 +1652,7 @@ public java.lang.Number getAfterContactWorkTimeLimit();
 
 The After Call Work (ACW) timeout setting, in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_time_limit ConnectUser#after_contact_work_time_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_time_limit ConnectUser#after_contact_work_time_limit}
 
 ---
 
@@ -1653,7 +1688,7 @@ public java.lang.String getAfterContactWorkMode();
 
 The after contact work (ACW) mode for the channel.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_mode ConnectUser#after_contact_work_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_mode ConnectUser#after_contact_work_mode}
 
 ---
 
@@ -1667,7 +1702,7 @@ public java.lang.Number getAfterContactWorkTimeLimit();
 
 The After Call Work (ACW) timeout setting, in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_time_limit ConnectUser#after_contact_work_time_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_time_limit ConnectUser#after_contact_work_time_limit}
 
 ---
 
@@ -1705,7 +1740,7 @@ public java.lang.Boolean|IResolvable getAgentFirstCallbackAutoAccept();
 
 The agent first callback auto accept setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#agent_first_callback_auto_accept ConnectUser#agent_first_callback_auto_accept}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#agent_first_callback_auto_accept ConnectUser#agent_first_callback_auto_accept}
 
 ---
 
@@ -1719,7 +1754,7 @@ public java.lang.Boolean|IResolvable getAutoAccept();
 
 The Auto accept setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#auto_accept ConnectUser#auto_accept}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#auto_accept ConnectUser#auto_accept}
 
 ---
 
@@ -1733,7 +1768,7 @@ public java.lang.String getChannel();
 
 The channels that agents can handle in the Contact Control Panel (CCP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#channel ConnectUser#channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#channel ConnectUser#channel}
 
 ---
 
@@ -1881,7 +1916,7 @@ public java.lang.String getInstanceArn();
 
 The identifier of the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#instance_arn ConnectUser#instance_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#instance_arn ConnectUser#instance_arn}
 
 ---
 
@@ -1895,7 +1930,7 @@ public java.lang.String getRoutingProfileArn();
 
 The identifier of the routing profile for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#routing_profile_arn ConnectUser#routing_profile_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#routing_profile_arn ConnectUser#routing_profile_arn}
 
 ---
 
@@ -1909,7 +1944,7 @@ public java.util.List<java.lang.String> getSecurityProfileArns();
 
 One or more customer-managed or AWS-managed security profile ARNs for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#security_profile_arns ConnectUser#security_profile_arns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#security_profile_arns ConnectUser#security_profile_arns}
 
 ---
 
@@ -1923,7 +1958,7 @@ public java.lang.String getUsername();
 
 The user name for the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#username ConnectUser#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#username ConnectUser#username}
 
 ---
 
@@ -1937,7 +1972,7 @@ public IResolvable|java.util.List<ConnectUserAfterContactWorkConfigs> getAfterCo
 
 After Contact Work configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_configs ConnectUser#after_contact_work_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_configs ConnectUser#after_contact_work_configs}
 
 ---
 
@@ -1951,7 +1986,7 @@ public IResolvable|java.util.List<ConnectUserAutoAcceptConfigs> getAutoAcceptCon
 
 Auto-accept configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#auto_accept_configs ConnectUser#auto_accept_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#auto_accept_configs ConnectUser#auto_accept_configs}
 
 ---
 
@@ -1965,7 +2000,7 @@ public java.lang.String getDirectoryUserId();
 
 The identifier of the user account in the directory used for identity management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#directory_user_id ConnectUser#directory_user_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#directory_user_id ConnectUser#directory_user_id}
 
 ---
 
@@ -1979,7 +2014,7 @@ public java.lang.String getHierarchyGroupArn();
 
 The identifier of the hierarchy group for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#hierarchy_group_arn ConnectUser#hierarchy_group_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#hierarchy_group_arn ConnectUser#hierarchy_group_arn}
 
 ---
 
@@ -1993,7 +2028,7 @@ public ConnectUserIdentityInfo getIdentityInfo();
 
 The information about the identity of the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#identity_info ConnectUser#identity_info}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#identity_info ConnectUser#identity_info}
 
 ---
 
@@ -2009,7 +2044,7 @@ The password for the user account.
 
 A password is required if you are using Amazon Connect for identity management. Otherwise, it is an error to include a password.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#password ConnectUser#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#password ConnectUser#password}
 
 ---
 
@@ -2023,7 +2058,7 @@ public IResolvable|java.util.List<ConnectUserPersistentConnectionConfigs> getPer
 
 Persistent Connection configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#persistent_connection_configs ConnectUser#persistent_connection_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#persistent_connection_configs ConnectUser#persistent_connection_configs}
 
 ---
 
@@ -2037,7 +2072,7 @@ public ConnectUserPhoneConfig getPhoneConfig();
 
 The phone settings for the user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_config ConnectUser#phone_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_config ConnectUser#phone_config}
 
 ---
 
@@ -2051,7 +2086,7 @@ public IResolvable|java.util.List<ConnectUserPhoneNumberConfigs> getPhoneNumberC
 
 Phone Number configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_number_configs ConnectUser#phone_number_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_number_configs ConnectUser#phone_number_configs}
 
 ---
 
@@ -2065,7 +2100,7 @@ public IResolvable|java.util.List<ConnectUserTags> getTags();
 
 One or more tags.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#tags ConnectUser#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#tags ConnectUser#tags}
 
 ---
 
@@ -2079,7 +2114,7 @@ public IResolvable|java.util.List<ConnectUserUserProficiencies> getUserProficien
 
 One or more predefined attributes assigned to a user, with a level that indicates how skilled they are.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#user_proficiencies ConnectUser#user_proficiencies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#user_proficiencies ConnectUser#user_proficiencies}
 
 ---
 
@@ -2093,7 +2128,7 @@ public IResolvable|java.util.List<ConnectUserVoiceEnhancementConfigs> getVoiceEn
 
 Voice Enhancement configurations of a user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#voice_enhancement_configs ConnectUser#voice_enhancement_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#voice_enhancement_configs ConnectUser#voice_enhancement_configs}
 
 ---
 
@@ -2135,7 +2170,7 @@ public java.lang.String getEmail();
 
 The email address. If you are using SAML for identity management and include this parameter, an error is returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#email ConnectUser#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#email ConnectUser#email}
 
 ---
 
@@ -2149,7 +2184,7 @@ public java.lang.String getFirstName();
 
 The first name. This is required if you are using Amazon Connect or SAML for identity management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#first_name ConnectUser#first_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#first_name ConnectUser#first_name}
 
 ---
 
@@ -2163,7 +2198,7 @@ public java.lang.String getLastName();
 
 The last name. This is required if you are using Amazon Connect or SAML for identity management.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#last_name ConnectUser#last_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#last_name ConnectUser#last_name}
 
 ---
 
@@ -2177,7 +2212,7 @@ public java.lang.String getMobile();
 
 The mobile phone number.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#mobile ConnectUser#mobile}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#mobile ConnectUser#mobile}
 
 ---
 
@@ -2193,7 +2228,7 @@ The secondary email address.
 
 If you provide a secondary email, the user receives email notifications -- other than password reset notifications -- to this email address instead of to their primary email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#secondary_email ConnectUser#secondary_email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#secondary_email ConnectUser#secondary_email}
 
 ---
 
@@ -2229,7 +2264,7 @@ public java.lang.String getChannel();
 
 The channels that agents can handle in the Contact Control Panel (CCP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#channel ConnectUser#channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#channel ConnectUser#channel}
 
 ---
 
@@ -2243,7 +2278,7 @@ public java.lang.Boolean|IResolvable getPersistentConnection();
 
 The Persistent Connection setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#persistent_connection ConnectUser#persistent_connection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#persistent_connection ConnectUser#persistent_connection}
 
 ---
 
@@ -2285,7 +2320,7 @@ public java.lang.Number getAfterContactWorkTimeLimit();
 
 The After Call Work (ACW) timeout setting, in seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#after_contact_work_time_limit ConnectUser#after_contact_work_time_limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#after_contact_work_time_limit ConnectUser#after_contact_work_time_limit}
 
 ---
 
@@ -2299,7 +2334,7 @@ public java.lang.Boolean|IResolvable getAutoAccept();
 
 The Auto accept setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#auto_accept ConnectUser#auto_accept}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#auto_accept ConnectUser#auto_accept}
 
 ---
 
@@ -2313,7 +2348,7 @@ public java.lang.String getDeskPhoneNumber();
 
 The phone number for the user's desk phone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#desk_phone_number ConnectUser#desk_phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#desk_phone_number ConnectUser#desk_phone_number}
 
 ---
 
@@ -2327,7 +2362,7 @@ public java.lang.Boolean|IResolvable getPersistentConnection();
 
 The Persistent Connection setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#persistent_connection ConnectUser#persistent_connection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#persistent_connection ConnectUser#persistent_connection}
 
 ---
 
@@ -2341,7 +2376,7 @@ public java.lang.String getPhoneType();
 
 The phone type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_type ConnectUser#phone_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_type ConnectUser#phone_type}
 
 ---
 
@@ -2379,7 +2414,7 @@ public java.lang.String getChannel();
 
 The channels that agents can handle in the Contact Control Panel (CCP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#channel ConnectUser#channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#channel ConnectUser#channel}
 
 ---
 
@@ -2393,7 +2428,7 @@ public java.lang.String getPhoneNumber();
 
 The phone number for the user's desk phone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_number ConnectUser#phone_number}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_number ConnectUser#phone_number}
 
 ---
 
@@ -2407,7 +2442,7 @@ public java.lang.String getPhoneType();
 
 The phone type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#phone_type ConnectUser#phone_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#phone_type ConnectUser#phone_type}
 
 ---
 
@@ -2445,7 +2480,7 @@ The key name of the tag.
 
 You can specify a value that is 1 to 128 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#key ConnectUser#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#key ConnectUser#key}
 
 ---
 
@@ -2461,7 +2496,7 @@ The value for the tag.
 
 You can specify a value that is maximum of 256 Unicode characters in length and cannot be prefixed with aws:. You can use any of the following characters: the set of Unicode letters, digits, whitespace, _, ., /, =, +, and -.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#value ConnectUser#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#value ConnectUser#value}
 
 ---
 
@@ -2499,7 +2534,7 @@ public java.lang.String getAttributeName();
 
 The name of user's proficiency. You must use name of predefined attribute present in the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#attribute_name ConnectUser#attribute_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#attribute_name ConnectUser#attribute_name}
 
 ---
 
@@ -2513,7 +2548,7 @@ public java.lang.String getAttributeValue();
 
 The value of user's proficiency. You must use value of predefined attribute present in the Amazon Connect instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#attribute_value ConnectUser#attribute_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#attribute_value ConnectUser#attribute_value}
 
 ---
 
@@ -2527,7 +2562,7 @@ public java.lang.Number getLevel();
 
 The level of the proficiency. The valid values are 0 to 10.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#level ConnectUser#level}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#level ConnectUser#level}
 
 ---
 
@@ -2563,7 +2598,7 @@ public java.lang.String getChannel();
 
 The channels that agents can handle in the Contact Control Panel (CCP).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#channel ConnectUser#channel}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#channel ConnectUser#channel}
 
 ---
 
@@ -2577,7 +2612,7 @@ public java.lang.String getVoiceEnhancementMode();
 
 The Voice Enhancement Mode setting.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/connect_user#voice_enhancement_mode ConnectUser#voice_enhancement_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/connect_user#voice_enhancement_mode ConnectUser#voice_enhancement_mode}
 
 ---
 

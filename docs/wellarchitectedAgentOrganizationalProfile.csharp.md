@@ -4,7 +4,7 @@
 
 ### WellarchitectedAgentOrganizationalProfile <a name="WellarchitectedAgentOrganizationalProfile" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile awscc_wellarchitected_agent_organizational_profile}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile awscc_wellarchitected_agent_organizational_profile}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -173,6 +175,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.addMoveTarget"></a>
 
@@ -319,6 +335,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-awscc.wellarchitectedAgentOrganizationalProfile.WellarchitectedAgentOrganizationalProfile.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -537,7 +572,7 @@ The construct id used in the generated config for the WellarchitectedAgentOrgani
 
 The id of the existing WellarchitectedAgentOrganizationalProfile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1078,7 +1113,7 @@ public string Name { get; set; }
 
 The name of the organizational profile. Unique within the account and used as the last component of the ARN.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#name WellarchitectedAgentOrganizationalProfile#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#name WellarchitectedAgentOrganizationalProfile#name}
 
 ---
 
@@ -1092,7 +1127,7 @@ public string[] Pillars { get; set; }
 
 The list of Well-Architected pillars to focus on.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#pillars WellarchitectedAgentOrganizationalProfile#pillars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#pillars WellarchitectedAgentOrganizationalProfile#pillars}
 
 ---
 
@@ -1106,7 +1141,7 @@ public string BusinessOverview { get; set; }
 
 A business overview for the organizational profile used to improve recommendation quality.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#business_overview WellarchitectedAgentOrganizationalProfile#business_overview}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#business_overview WellarchitectedAgentOrganizationalProfile#business_overview}
 
 ---
 
@@ -1122,7 +1157,7 @@ Whether deletion protection is enabled for the organizational profile.
 
 When enabled, the profile cannot be deleted until deletion protection is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#deletion_protection WellarchitectedAgentOrganizationalProfile#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#deletion_protection WellarchitectedAgentOrganizationalProfile#deletion_protection}
 
 ---
 
@@ -1136,7 +1171,7 @@ public string Description { get; set; }
 
 A description of the organizational profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#description WellarchitectedAgentOrganizationalProfile#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#description WellarchitectedAgentOrganizationalProfile#description}
 
 ---
 
@@ -1150,7 +1185,7 @@ public string DisplayName { get; set; }
 
 The human-readable display name of the organizational profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#display_name WellarchitectedAgentOrganizationalProfile#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#display_name WellarchitectedAgentOrganizationalProfile#display_name}
 
 ---
 
@@ -1164,7 +1199,7 @@ public IResolvable|WellarchitectedAgentOrganizationalProfileTags[] Tags { get; s
 
 Key-value pairs to associate with the Agent Organizational Profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#tags WellarchitectedAgentOrganizationalProfile#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#tags WellarchitectedAgentOrganizationalProfile#tags}
 
 ---
 
@@ -1200,7 +1235,7 @@ public string Key { get; set; }
 
 The tag key.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#key WellarchitectedAgentOrganizationalProfile#key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#key WellarchitectedAgentOrganizationalProfile#key}
 
 ---
 
@@ -1214,7 +1249,7 @@ public string Value { get; set; }
 
 The tag value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.111.0/docs/resources/wellarchitected_agent_organizational_profile#value WellarchitectedAgentOrganizationalProfile#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/awscc/1.112.0/docs/resources/wellarchitected_agent_organizational_profile#value WellarchitectedAgentOrganizationalProfile#value}
 
 ---
 
