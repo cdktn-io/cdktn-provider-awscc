@@ -1903,142 +1903,11 @@ export interface SyntheticsCanaryVisualReferencesBaseScreenshots {
 }
 
 export function syntheticsCanaryVisualReferencesBaseScreenshotsToTerraform(struct?: SyntheticsCanaryVisualReferencesBaseScreenshots | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ignore_coordinates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.ignoreCoordinates),
-    screenshot_name: cdktn.stringToTerraform(struct!.screenshotName),
-  }
+  return syntheticsCanaryVisualReferenceBaseScreenshotsToTerraform(struct);
 }
-
 
 export function syntheticsCanaryVisualReferencesBaseScreenshotsToHclTerraform(struct?: SyntheticsCanaryVisualReferencesBaseScreenshots | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ignore_coordinates: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.ignoreCoordinates),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    screenshot_name: {
-      value: cdktn.stringToHclTerraform(struct!.screenshotName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SyntheticsCanaryVisualReferencesBaseScreenshotsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SyntheticsCanaryVisualReferencesBaseScreenshots | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ignoreCoordinates !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCoordinates = this._ignoreCoordinates;
-    }
-    if (this._screenshotName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.screenshotName = this._screenshotName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SyntheticsCanaryVisualReferencesBaseScreenshots | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ignoreCoordinates = undefined;
-      this._screenshotName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ignoreCoordinates = value.ignoreCoordinates;
-      this._screenshotName = value.screenshotName;
-    }
-  }
-
-  // ignore_coordinates - computed: true, optional: true, required: false
-  private _ignoreCoordinates?: string[]; 
-  public get ignoreCoordinates() {
-    return this.getListAttribute('ignore_coordinates');
-  }
-  public set ignoreCoordinates(value: string[]) {
-    this._ignoreCoordinates = value;
-  }
-  public resetIgnoreCoordinates() {
-    this._ignoreCoordinates = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCoordinatesInput() {
-    return this._ignoreCoordinates;
-  }
-
-  // screenshot_name - computed: true, optional: true, required: false
-  private _screenshotName?: string; 
-  public get screenshotName() {
-    return this.getStringAttribute('screenshot_name');
-  }
-  public set screenshotName(value: string) {
-    this._screenshotName = value;
-  }
-  public resetScreenshotName() {
-    this._screenshotName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get screenshotNameInput() {
-    return this._screenshotName;
-  }
-}
-
-export class SyntheticsCanaryVisualReferencesBaseScreenshotsList extends cdktn.ComplexList {
-  public internalValue? : SyntheticsCanaryVisualReferencesBaseScreenshots[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SyntheticsCanaryVisualReferencesBaseScreenshotsOutputReference {
-    return new SyntheticsCanaryVisualReferencesBaseScreenshotsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return syntheticsCanaryVisualReferenceBaseScreenshotsToHclTerraform(struct);
 }
 export interface SyntheticsCanaryVisualReferences {
   /**
@@ -2066,7 +1935,7 @@ export function syntheticsCanaryVisualReferencesToTerraform(struct?: SyntheticsC
   }
   return {
     base_canary_run_id: cdktn.stringToTerraform(struct!.baseCanaryRunId),
-    base_screenshots: cdktn.listMapper(syntheticsCanaryVisualReferencesBaseScreenshotsToTerraform, false)(struct!.baseScreenshots),
+    base_screenshots: cdktn.listMapper(syntheticsCanaryVisualReferenceBaseScreenshotsToTerraform, false)(struct!.baseScreenshots),
     browser_type: cdktn.stringToTerraform(struct!.browserType),
   }
 }
@@ -2085,10 +1954,10 @@ export function syntheticsCanaryVisualReferencesToHclTerraform(struct?: Syntheti
       storageClassType: "string",
     },
     base_screenshots: {
-      value: cdktn.listMapperHcl(syntheticsCanaryVisualReferencesBaseScreenshotsToHclTerraform, false)(struct!.baseScreenshots),
+      value: cdktn.listMapperHcl(syntheticsCanaryVisualReferenceBaseScreenshotsToHclTerraform, false)(struct!.baseScreenshots),
       isBlock: true,
       type: "list",
-      storageClassType: "SyntheticsCanaryVisualReferencesBaseScreenshotsList",
+      storageClassType: "SyntheticsCanaryVisualReferenceBaseScreenshotsList",
     },
     browser_type: {
       value: cdktn.stringToHclTerraform(struct!.browserType),
@@ -2175,7 +2044,7 @@ export class SyntheticsCanaryVisualReferencesOutputReference extends cdktn.Compl
   }
 
   // base_screenshots - computed: true, optional: true, required: false
-  private _baseScreenshots = new SyntheticsCanaryVisualReferencesBaseScreenshotsList(this, "base_screenshots", false);
+  private _baseScreenshots = new SyntheticsCanaryVisualReferenceBaseScreenshotsList(this, "base_screenshots", false);
   public get baseScreenshots() {
     return this._baseScreenshots;
   }
@@ -2186,7 +2055,7 @@ export class SyntheticsCanaryVisualReferencesOutputReference extends cdktn.Compl
     this._baseScreenshots.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get baseScreenshotsInput() {
+  public get baseScreenshotsInput(): SyntheticsCanaryVisualReferencesBaseScreenshots[] | cdktn.IResolvable | undefined {
     return this._baseScreenshots.internalValue;
   }
 

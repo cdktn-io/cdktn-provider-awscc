@@ -65,142 +65,11 @@ export interface ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy
 }
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsToTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    sort_order: cdktn.stringToTerraform(struct!.sortOrder),
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsDedupeStrategyFieldPriorityFieldsToTerraform(struct);
 }
-
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsToHclTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sort_order: {
-      value: cdktn.stringToHclTerraform(struct!.sortOrder),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFields | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._sortOrder !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sortOrder = this._sortOrder;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFields | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._sortOrder = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._sortOrder = value.sortOrder;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sort_order - computed: true, optional: true, required: false
-  private _sortOrder?: string; 
-  public get sortOrder() {
-    return this.getStringAttribute('sort_order');
-  }
-  public set sortOrder(value: string) {
-    this._sortOrder = value;
-  }
-  public resetSortOrder() {
-    this._sortOrder = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sortOrderInput() {
-    return this._sortOrder;
-  }
-}
-
-export class ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsList extends cdktn.ComplexList {
-  public internalValue? : ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFields[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsOutputReference {
-    return new ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsDedupeStrategyFieldPriorityFieldsToHclTerraform(struct);
 }
 export interface ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority {
   /**
@@ -212,91 +81,11 @@ export interface ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy
 }
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityToTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    fields: cdktn.listMapper(scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsToTerraform, false)(struct!.fields),
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsDedupeStrategyFieldPriorityToTerraform(struct);
 }
-
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityToHclTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    fields: {
-      value: cdktn.listMapperHcl(scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsToHclTerraform, false)(struct!.fields),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fields?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fields = this._fields?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fields.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fields.internalValue = value.fields;
-    }
-  }
-
-  // fields - computed: true, optional: true, required: false
-  private _fields = new ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFieldsList(this, "fields", false);
-  public get fields() {
-    return this._fields;
-  }
-  public putFields(value: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityFields[] | cdktn.IResolvable) {
-    this._fields.internalValue = value;
-  }
-  public resetFields() {
-    this._fields.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldsInput() {
-    return this._fields.internalValue;
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsDedupeStrategyFieldPriorityToHclTerraform(struct);
 }
 export interface ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy {
   /**
@@ -314,120 +103,11 @@ export interface ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy
 }
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyToTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_priority: scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityToTerraform(struct!.fieldPriority),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsDedupeStrategyToTerraform(struct);
 }
-
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyToHclTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_priority: {
-      value: scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityToHclTerraform(struct!.fieldPriority),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldPriority?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldPriority = this._fieldPriority?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fieldPriority.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fieldPriority.internalValue = value.fieldPriority;
-      this._type = value.type;
-    }
-  }
-
-  // field_priority - computed: true, optional: true, required: false
-  private _fieldPriority = new ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriorityOutputReference(this, "field_priority");
-  public get fieldPriority() {
-    return this._fieldPriority;
-  }
-  public putFieldPriority(value: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyFieldPriority) {
-    this._fieldPriority.internalValue = value;
-  }
-  public resetFieldPriority() {
-    this._fieldPriority.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldPriorityInput() {
-    return this._fieldPriority.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsDedupeStrategyToHclTerraform(struct);
 }
 export interface ScnDataIntegrationFlowSourcesDatasetSourceOptions {
   /**
@@ -451,149 +131,11 @@ export interface ScnDataIntegrationFlowSourcesDatasetSourceOptions {
 }
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsToTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dedupe_records: cdktn.booleanToTerraform(struct!.dedupeRecords),
-    dedupe_strategy: scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyToTerraform(struct!.dedupeStrategy),
-    load_type: cdktn.stringToTerraform(struct!.loadType),
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsToTerraform(struct);
 }
-
 
 export function scnDataIntegrationFlowSourcesDatasetSourceOptionsToHclTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSourceOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dedupe_records: {
-      value: cdktn.booleanToHclTerraform(struct!.dedupeRecords),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    dedupe_strategy: {
-      value: scnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyToHclTerraform(struct!.dedupeStrategy),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy",
-    },
-    load_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ScnDataIntegrationFlowSourcesDatasetSourceOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ScnDataIntegrationFlowSourcesDatasetSourceOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dedupeRecords !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dedupeRecords = this._dedupeRecords;
-    }
-    if (this._dedupeStrategy?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dedupeStrategy = this._dedupeStrategy?.internalValue;
-    }
-    if (this._loadType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadType = this._loadType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ScnDataIntegrationFlowSourcesDatasetSourceOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dedupeRecords = undefined;
-      this._dedupeStrategy.internalValue = undefined;
-      this._loadType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dedupeRecords = value.dedupeRecords;
-      this._dedupeStrategy.internalValue = value.dedupeStrategy;
-      this._loadType = value.loadType;
-    }
-  }
-
-  // dedupe_records - computed: true, optional: true, required: false
-  private _dedupeRecords?: boolean | cdktn.IResolvable; 
-  public get dedupeRecords() {
-    return this.getBooleanAttribute('dedupe_records');
-  }
-  public set dedupeRecords(value: boolean | cdktn.IResolvable) {
-    this._dedupeRecords = value;
-  }
-  public resetDedupeRecords() {
-    this._dedupeRecords = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dedupeRecordsInput() {
-    return this._dedupeRecords;
-  }
-
-  // dedupe_strategy - computed: true, optional: true, required: false
-  private _dedupeStrategy = new ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategyOutputReference(this, "dedupe_strategy");
-  public get dedupeStrategy() {
-    return this._dedupeStrategy;
-  }
-  public putDedupeStrategy(value: ScnDataIntegrationFlowSourcesDatasetSourceOptionsDedupeStrategy) {
-    this._dedupeStrategy.internalValue = value;
-  }
-  public resetDedupeStrategy() {
-    this._dedupeStrategy.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dedupeStrategyInput() {
-    return this._dedupeStrategy.internalValue;
-  }
-
-  // load_type - computed: true, optional: true, required: false
-  private _loadType?: string; 
-  public get loadType() {
-    return this.getStringAttribute('load_type');
-  }
-  public set loadType(value: string) {
-    this._loadType = value;
-  }
-  public resetLoadType() {
-    this._loadType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadTypeInput() {
-    return this._loadType;
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetOptionsToHclTerraform(struct);
 }
 export interface ScnDataIntegrationFlowSourcesDatasetSource {
   /**
@@ -611,120 +153,11 @@ export interface ScnDataIntegrationFlowSourcesDatasetSource {
 }
 
 export function scnDataIntegrationFlowSourcesDatasetSourceToTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dataset_identifier: cdktn.stringToTerraform(struct!.datasetIdentifier),
-    options: scnDataIntegrationFlowSourcesDatasetSourceOptionsToTerraform(struct!.options),
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetToTerraform(struct);
 }
-
 
 export function scnDataIntegrationFlowSourcesDatasetSourceToHclTerraform(struct?: ScnDataIntegrationFlowSourcesDatasetSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dataset_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.datasetIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    options: {
-      value: scnDataIntegrationFlowSourcesDatasetSourceOptionsToHclTerraform(struct!.options),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ScnDataIntegrationFlowSourcesDatasetSourceOptions",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ScnDataIntegrationFlowSourcesDatasetSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ScnDataIntegrationFlowSourcesDatasetSource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._datasetIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetIdentifier = this._datasetIdentifier;
-    }
-    if (this._options?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.options = this._options?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ScnDataIntegrationFlowSourcesDatasetSource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._datasetIdentifier = undefined;
-      this._options.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._datasetIdentifier = value.datasetIdentifier;
-      this._options.internalValue = value.options;
-    }
-  }
-
-  // dataset_identifier - computed: true, optional: true, required: false
-  private _datasetIdentifier?: string; 
-  public get datasetIdentifier() {
-    return this.getStringAttribute('dataset_identifier');
-  }
-  public set datasetIdentifier(value: string) {
-    this._datasetIdentifier = value;
-  }
-  public resetDatasetIdentifier() {
-    this._datasetIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetIdentifierInput() {
-    return this._datasetIdentifier;
-  }
-
-  // options - computed: true, optional: true, required: false
-  private _options = new ScnDataIntegrationFlowSourcesDatasetSourceOptionsOutputReference(this, "options");
-  public get options() {
-    return this._options;
-  }
-  public putOptions(value: ScnDataIntegrationFlowSourcesDatasetSourceOptions) {
-    this._options.internalValue = value;
-  }
-  public resetOptions() {
-    this._options.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get optionsInput() {
-    return this._options.internalValue;
-  }
+  return scnDataIntegrationFlowTargetDatasetTargetToHclTerraform(struct);
 }
 export interface ScnDataIntegrationFlowSourcesS3SourceOptions {
   /**
@@ -1021,7 +454,7 @@ export function scnDataIntegrationFlowSourcesToTerraform(struct?: ScnDataIntegra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    dataset_source: scnDataIntegrationFlowSourcesDatasetSourceToTerraform(struct!.datasetSource),
+    dataset_source: scnDataIntegrationFlowTargetDatasetTargetToTerraform(struct!.datasetSource),
     s3_source: scnDataIntegrationFlowSourcesS3SourceToTerraform(struct!.s3Source),
     source_name: cdktn.stringToTerraform(struct!.sourceName),
     source_type: cdktn.stringToTerraform(struct!.sourceType),
@@ -1036,10 +469,10 @@ export function scnDataIntegrationFlowSourcesToHclTerraform(struct?: ScnDataInte
   }
   const attrs = {
     dataset_source: {
-      value: scnDataIntegrationFlowSourcesDatasetSourceToHclTerraform(struct!.datasetSource),
+      value: scnDataIntegrationFlowTargetDatasetTargetToHclTerraform(struct!.datasetSource),
       isBlock: true,
       type: "struct",
-      storageClassType: "ScnDataIntegrationFlowSourcesDatasetSource",
+      storageClassType: "ScnDataIntegrationFlowTargetDatasetTarget",
     },
     s3_source: {
       value: scnDataIntegrationFlowSourcesS3SourceToHclTerraform(struct!.s3Source),
@@ -1128,7 +561,7 @@ export class ScnDataIntegrationFlowSourcesOutputReference extends cdktn.ComplexO
   }
 
   // dataset_source - computed: true, optional: true, required: false
-  private _datasetSource = new ScnDataIntegrationFlowSourcesDatasetSourceOutputReference(this, "dataset_source");
+  private _datasetSource = new ScnDataIntegrationFlowTargetDatasetTargetOutputReference(this, "dataset_source");
   public get datasetSource() {
     return this._datasetSource;
   }
@@ -1139,7 +572,7 @@ export class ScnDataIntegrationFlowSourcesOutputReference extends cdktn.ComplexO
     this._datasetSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datasetSourceInput() {
+  public get datasetSourceInput(): ScnDataIntegrationFlowSourcesDatasetSource | cdktn.IResolvable | undefined {
     return this._datasetSource.internalValue;
   }
 

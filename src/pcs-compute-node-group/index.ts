@@ -460,149 +460,11 @@ export interface PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedSc
 }
 
 export function pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceToTerraform(struct?: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    checksum: cdktn.stringToTerraform(struct!.checksum),
-    s3_version_id: cdktn.stringToTerraform(struct!.s3VersionId),
-    script_location: cdktn.stringToTerraform(struct!.scriptLocation),
-  }
+  return pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSourceToTerraform(struct);
 }
-
 
 export function pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceToHclTerraform(struct?: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    checksum: {
-      value: cdktn.stringToHclTerraform(struct!.checksum),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_version_id: {
-      value: cdktn.stringToHclTerraform(struct!.s3VersionId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    script_location: {
-      value: cdktn.stringToHclTerraform(struct!.scriptLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._checksum !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.checksum = this._checksum;
-    }
-    if (this._s3VersionId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3VersionId = this._s3VersionId;
-    }
-    if (this._scriptLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scriptLocation = this._scriptLocation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._checksum = undefined;
-      this._s3VersionId = undefined;
-      this._scriptLocation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._checksum = value.checksum;
-      this._s3VersionId = value.s3VersionId;
-      this._scriptLocation = value.scriptLocation;
-    }
-  }
-
-  // checksum - computed: true, optional: true, required: false
-  private _checksum?: string; 
-  public get checksum() {
-    return this.getStringAttribute('checksum');
-  }
-  public set checksum(value: string) {
-    this._checksum = value;
-  }
-  public resetChecksum() {
-    this._checksum = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get checksumInput() {
-    return this._checksum;
-  }
-
-  // s3_version_id - computed: true, optional: true, required: false
-  private _s3VersionId?: string; 
-  public get s3VersionId() {
-    return this.getStringAttribute('s3_version_id');
-  }
-  public set s3VersionId(value: string) {
-    this._s3VersionId = value;
-  }
-  public resetS3VersionId() {
-    this._s3VersionId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3VersionIdInput() {
-    return this._s3VersionId;
-  }
-
-  // script_location - computed: true, optional: true, required: false
-  private _scriptLocation?: string; 
-  public get scriptLocation() {
-    return this.getStringAttribute('script_location');
-  }
-  public set scriptLocation(value: string) {
-    this._scriptLocation = value;
-  }
-  public resetScriptLocation() {
-    this._scriptLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scriptLocationInput() {
-    return this._scriptLocation;
-  }
+  return pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSourceToHclTerraform(struct);
 }
 export interface PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped {
   /**
@@ -638,229 +500,11 @@ export interface PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped {
 }
 
 export function pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedToTerraform(struct?: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arguments: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.arguments),
-    execution_policy: cdktn.stringToTerraform(struct!.executionPolicy),
-    name: cdktn.stringToTerraform(struct!.name),
-    on_error: cdktn.stringToTerraform(struct!.onError),
-    script_source: pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceToTerraform(struct!.scriptSource),
-  }
+  return pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToTerraform(struct);
 }
-
 
 export function pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedToHclTerraform(struct?: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arguments: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.arguments),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    execution_policy: {
-      value: cdktn.stringToHclTerraform(struct!.executionPolicy),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    on_error: {
-      value: cdktn.stringToHclTerraform(struct!.onError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    script_source: {
-      value: pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceToHclTerraform(struct!.scriptSource),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arguments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arguments = this._arguments;
-    }
-    if (this._executionPolicy !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.executionPolicy = this._executionPolicy;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._onError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.onError = this._onError;
-    }
-    if (this._scriptSource?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scriptSource = this._scriptSource?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arguments = undefined;
-      this._executionPolicy = undefined;
-      this._name = undefined;
-      this._onError = undefined;
-      this._scriptSource.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arguments = value.arguments;
-      this._executionPolicy = value.executionPolicy;
-      this._name = value.name;
-      this._onError = value.onError;
-      this._scriptSource.internalValue = value.scriptSource;
-    }
-  }
-
-  // arguments - computed: true, optional: true, required: false
-  private _arguments?: string[]; 
-  public get arguments() {
-    return this.getListAttribute('arguments');
-  }
-  public set arguments(value: string[]) {
-    this._arguments = value;
-  }
-  public resetArguments() {
-    this._arguments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argumentsInput() {
-    return this._arguments;
-  }
-
-  // execution_policy - computed: true, optional: true, required: false
-  private _executionPolicy?: string; 
-  public get executionPolicy() {
-    return this.getStringAttribute('execution_policy');
-  }
-  public set executionPolicy(value: string) {
-    this._executionPolicy = value;
-  }
-  public resetExecutionPolicy() {
-    this._executionPolicy = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get executionPolicyInput() {
-    return this._executionPolicy;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // on_error - computed: true, optional: true, required: false
-  private _onError?: string; 
-  public get onError() {
-    return this.getStringAttribute('on_error');
-  }
-  public set onError(value: string) {
-    this._onError = value;
-  }
-  public resetOnError() {
-    this._onError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get onErrorInput() {
-    return this._onError;
-  }
-
-  // script_source - computed: true, optional: true, required: false
-  private _scriptSource = new PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceOutputReference(this, "script_source");
-  public get scriptSource() {
-    return this._scriptSource;
-  }
-  public putScriptSource(value: PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource) {
-    this._scriptSource.internalValue = value;
-  }
-  public resetScriptSource() {
-    this._scriptSource.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scriptSourceInput() {
-    return this._scriptSource.internalValue;
-  }
-}
-
-export class PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedList extends cdktn.ComplexList {
-  public internalValue? : PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedOutputReference {
-    return new PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToHclTerraform(struct);
 }
 export interface PcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSource {
   /**
@@ -1307,7 +951,7 @@ export function pcsComputeNodeGroupNodeLifecycleActionsStagesToTerraform(struct?
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    node_bootstrapped: cdktn.listMapper(pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedToTerraform, false)(struct!.nodeBootstrapped),
+    node_bootstrapped: cdktn.listMapper(pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToTerraform, false)(struct!.nodeBootstrapped),
     node_ready: cdktn.listMapper(pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToTerraform, false)(struct!.nodeReady),
   }
 }
@@ -1320,10 +964,10 @@ export function pcsComputeNodeGroupNodeLifecycleActionsStagesToHclTerraform(stru
   }
   const attrs = {
     node_bootstrapped: {
-      value: cdktn.listMapperHcl(pcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedToHclTerraform, false)(struct!.nodeBootstrapped),
+      value: cdktn.listMapperHcl(pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToHclTerraform, false)(struct!.nodeBootstrapped),
       isBlock: true,
       type: "list",
-      storageClassType: "PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedList",
+      storageClassType: "PcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyList",
     },
     node_ready: {
       value: cdktn.listMapperHcl(pcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToHclTerraform, false)(struct!.nodeReady),
@@ -1386,7 +1030,7 @@ export class PcsComputeNodeGroupNodeLifecycleActionsStagesOutputReference extend
   }
 
   // node_bootstrapped - computed: true, optional: true, required: false
-  private _nodeBootstrapped = new PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedList(this, "node_bootstrapped", false);
+  private _nodeBootstrapped = new PcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyList(this, "node_bootstrapped", false);
   public get nodeBootstrapped() {
     return this._nodeBootstrapped;
   }
@@ -1397,7 +1041,7 @@ export class PcsComputeNodeGroupNodeLifecycleActionsStagesOutputReference extend
     this._nodeBootstrapped.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nodeBootstrappedInput() {
+  public get nodeBootstrappedInput(): PcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped[] | cdktn.IResolvable | undefined {
     return this._nodeBootstrapped.internalValue;
   }
 

@@ -2404,149 +2404,11 @@ export interface Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinAp
 }
 
 export function kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocationToTerraform(struct?: Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    file_key: cdktn.stringToTerraform(struct!.fileKey),
-    object_version: cdktn.stringToTerraform(struct!.objectVersion),
-  }
+  return kinesisanalyticsv2ApplicationApplicationConfigurationApplicationCodeConfigurationCodeContentS3ContentLocationToTerraform(struct);
 }
-
 
 export function kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocationToHclTerraform(struct?: Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_key: {
-      value: cdktn.stringToHclTerraform(struct!.fileKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    object_version: {
-      value: cdktn.stringToHclTerraform(struct!.objectVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._fileKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileKey = this._fileKey;
-    }
-    if (this._objectVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectVersion = this._objectVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._fileKey = undefined;
-      this._objectVersion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._fileKey = value.fileKey;
-      this._objectVersion = value.objectVersion;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // file_key - computed: true, optional: true, required: false
-  private _fileKey?: string; 
-  public get fileKey() {
-    return this.getStringAttribute('file_key');
-  }
-  public set fileKey(value: string) {
-    this._fileKey = value;
-  }
-  public resetFileKey() {
-    this._fileKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileKeyInput() {
-    return this._fileKey;
-  }
-
-  // object_version - computed: true, optional: true, required: false
-  private _objectVersion?: string; 
-  public get objectVersion() {
-    return this.getStringAttribute('object_version');
-  }
-  public set objectVersion(value: string) {
-    this._objectVersion = value;
-  }
-  public resetObjectVersion() {
-    this._objectVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectVersionInput() {
-    return this._objectVersion;
-  }
+  return kinesisanalyticsv2ApplicationApplicationConfigurationApplicationCodeConfigurationCodeContentS3ContentLocationToHclTerraform(struct);
 }
 export interface Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfiguration {
   /**
@@ -2577,7 +2439,7 @@ export function kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApp
   return {
     artifact_type: cdktn.stringToTerraform(struct!.artifactType),
     maven_reference: kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationMavenReferenceToTerraform(struct!.mavenReference),
-    s3_content_location: kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocationToTerraform(struct!.s3ContentLocation),
+    s3_content_location: kinesisanalyticsv2ApplicationApplicationConfigurationApplicationCodeConfigurationCodeContentS3ContentLocationToTerraform(struct!.s3ContentLocation),
   }
 }
 
@@ -2601,10 +2463,10 @@ export function kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApp
       storageClassType: "Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationMavenReference",
     },
     s3_content_location: {
-      value: kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocationToHclTerraform(struct!.s3ContentLocation),
+      value: kinesisanalyticsv2ApplicationApplicationConfigurationApplicationCodeConfigurationCodeContentS3ContentLocationToHclTerraform(struct!.s3ContentLocation),
       isBlock: true,
       type: "struct",
-      storageClassType: "Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocation",
+      storageClassType: "Kinesisanalyticsv2ApplicationApplicationConfigurationApplicationCodeConfigurationCodeContentS3ContentLocation",
     },
   };
 
@@ -2701,7 +2563,7 @@ export class Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplic
   }
 
   // s3_content_location - computed: true, optional: true, required: false
-  private _s3ContentLocation = new Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocationOutputReference(this, "s3_content_location");
+  private _s3ContentLocation = new Kinesisanalyticsv2ApplicationApplicationConfigurationApplicationCodeConfigurationCodeContentS3ContentLocationOutputReference(this, "s3_content_location");
   public get s3ContentLocation() {
     return this._s3ContentLocation;
   }
@@ -2712,7 +2574,7 @@ export class Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplic
     this._s3ContentLocation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ContentLocationInput() {
+  public get s3ContentLocationInput(): Kinesisanalyticsv2ApplicationApplicationConfigurationZeppelinApplicationConfigurationCustomArtifactsConfigurationS3ContentLocation | cdktn.IResolvable | undefined {
     return this._s3ContentLocation.internalValue;
   }
 }

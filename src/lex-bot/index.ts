@@ -25,10 +25,7 @@ LexBotTestBotAliasSettings,
 lexBotTestBotAliasSettingsToTerraform, 
 lexBotTestBotAliasSettingsToHclTerraform, 
 LexBotTestBotAliasSettingsOutputReference, 
-LexBotTestBotAliasTags, 
-lexBotTestBotAliasTagsToTerraform, 
-lexBotTestBotAliasTagsToHclTerraform, 
-LexBotTestBotAliasTagsList} from './index-structs/index';
+LexBotTestBotAliasTags} from './index-structs/index';
 export * from './index-structs/index';
 import { Construct } from 'constructs';
 import * as cdktn from 'cdktn';
@@ -333,7 +330,7 @@ export class LexBot extends cdktn.TerraformResource {
   }
 
   // test_bot_alias_tags - computed: true, optional: true, required: false
-  private _testBotAliasTags = new LexBotTestBotAliasTagsList(this, "test_bot_alias_tags", true);
+  private _testBotAliasTags = new LexBotBotTagsList(this, "test_bot_alias_tags", true);
   public get testBotAliasTags() {
     return this._testBotAliasTags;
   }
@@ -344,7 +341,7 @@ export class LexBot extends cdktn.TerraformResource {
     this._testBotAliasTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get testBotAliasTagsInput() {
+  public get testBotAliasTagsInput(): LexBotTestBotAliasTags[] | cdktn.IResolvable | undefined {
     return this._testBotAliasTags.internalValue;
   }
 
@@ -364,7 +361,7 @@ export class LexBot extends cdktn.TerraformResource {
       name: cdktn.stringToTerraform(this._name),
       role_arn: cdktn.stringToTerraform(this._roleArn),
       test_bot_alias_settings: lexBotTestBotAliasSettingsToTerraform(this._testBotAliasSettings.internalValue),
-      test_bot_alias_tags: cdktn.listMapper(lexBotTestBotAliasTagsToTerraform, false)(this._testBotAliasTags.internalValue),
+      test_bot_alias_tags: cdktn.listMapper(lexBotBotTagsToTerraform, false)(this._testBotAliasTags.internalValue),
     };
   }
 
@@ -431,10 +428,10 @@ export class LexBot extends cdktn.TerraformResource {
         storageClassType: "LexBotTestBotAliasSettings",
       },
       test_bot_alias_tags: {
-        value: cdktn.listMapperHcl(lexBotTestBotAliasTagsToHclTerraform, false)(this._testBotAliasTags.internalValue),
+        value: cdktn.listMapperHcl(lexBotBotTagsToHclTerraform, false)(this._testBotAliasTags.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "LexBotTestBotAliasTagsList",
+        storageClassType: "LexBotBotTagsList",
       },
     };
 

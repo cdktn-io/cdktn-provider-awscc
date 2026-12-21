@@ -960,113 +960,11 @@ export interface AppsyncApiEventConfigDefaultPublishAuthModes {
 }
 
 export function appsyncApiEventConfigDefaultPublishAuthModesToTerraform(struct?: AppsyncApiEventConfigDefaultPublishAuthModes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_type: cdktn.stringToTerraform(struct!.authType),
-  }
+  return appsyncApiEventConfigConnectionAuthModesToTerraform(struct);
 }
-
 
 export function appsyncApiEventConfigDefaultPublishAuthModesToHclTerraform(struct?: AppsyncApiEventConfigDefaultPublishAuthModes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_type: {
-      value: cdktn.stringToHclTerraform(struct!.authType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncApiEventConfigDefaultPublishAuthModesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncApiEventConfigDefaultPublishAuthModes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authType = this._authType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncApiEventConfigDefaultPublishAuthModes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authType = value.authType;
-    }
-  }
-
-  // auth_type - computed: true, optional: true, required: false
-  private _authType?: string; 
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-  public set authType(value: string) {
-    this._authType = value;
-  }
-  public resetAuthType() {
-    this._authType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authTypeInput() {
-    return this._authType;
-  }
-}
-
-export class AppsyncApiEventConfigDefaultPublishAuthModesList extends cdktn.ComplexList {
-  public internalValue? : AppsyncApiEventConfigDefaultPublishAuthModes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncApiEventConfigDefaultPublishAuthModesOutputReference {
-    return new AppsyncApiEventConfigDefaultPublishAuthModesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncApiEventConfigConnectionAuthModesToHclTerraform(struct);
 }
 export interface AppsyncApiEventConfigDefaultSubscribeAuthModes {
   /**
@@ -1078,113 +976,11 @@ export interface AppsyncApiEventConfigDefaultSubscribeAuthModes {
 }
 
 export function appsyncApiEventConfigDefaultSubscribeAuthModesToTerraform(struct?: AppsyncApiEventConfigDefaultSubscribeAuthModes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_type: cdktn.stringToTerraform(struct!.authType),
-  }
+  return appsyncApiEventConfigConnectionAuthModesToTerraform(struct);
 }
-
 
 export function appsyncApiEventConfigDefaultSubscribeAuthModesToHclTerraform(struct?: AppsyncApiEventConfigDefaultSubscribeAuthModes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_type: {
-      value: cdktn.stringToHclTerraform(struct!.authType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncApiEventConfigDefaultSubscribeAuthModesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncApiEventConfigDefaultSubscribeAuthModes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authType = this._authType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncApiEventConfigDefaultSubscribeAuthModes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authType = value.authType;
-    }
-  }
-
-  // auth_type - computed: true, optional: true, required: false
-  private _authType?: string; 
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-  public set authType(value: string) {
-    this._authType = value;
-  }
-  public resetAuthType() {
-    this._authType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authTypeInput() {
-    return this._authType;
-  }
-}
-
-export class AppsyncApiEventConfigDefaultSubscribeAuthModesList extends cdktn.ComplexList {
-  public internalValue? : AppsyncApiEventConfigDefaultSubscribeAuthModes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncApiEventConfigDefaultSubscribeAuthModesOutputReference {
-    return new AppsyncApiEventConfigDefaultSubscribeAuthModesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncApiEventConfigConnectionAuthModesToHclTerraform(struct);
 }
 export interface AppsyncApiEventConfigLogConfig {
   /**
@@ -1356,8 +1152,8 @@ export function appsyncApiEventConfigToTerraform(struct?: AppsyncApiEventConfig 
   return {
     auth_providers: cdktn.listMapper(appsyncApiEventConfigAuthProvidersToTerraform, false)(struct!.authProviders),
     connection_auth_modes: cdktn.listMapper(appsyncApiEventConfigConnectionAuthModesToTerraform, false)(struct!.connectionAuthModes),
-    default_publish_auth_modes: cdktn.listMapper(appsyncApiEventConfigDefaultPublishAuthModesToTerraform, false)(struct!.defaultPublishAuthModes),
-    default_subscribe_auth_modes: cdktn.listMapper(appsyncApiEventConfigDefaultSubscribeAuthModesToTerraform, false)(struct!.defaultSubscribeAuthModes),
+    default_publish_auth_modes: cdktn.listMapper(appsyncApiEventConfigConnectionAuthModesToTerraform, false)(struct!.defaultPublishAuthModes),
+    default_subscribe_auth_modes: cdktn.listMapper(appsyncApiEventConfigConnectionAuthModesToTerraform, false)(struct!.defaultSubscribeAuthModes),
     log_config: appsyncApiEventConfigLogConfigToTerraform(struct!.logConfig),
   }
 }
@@ -1382,16 +1178,16 @@ export function appsyncApiEventConfigToHclTerraform(struct?: AppsyncApiEventConf
       storageClassType: "AppsyncApiEventConfigConnectionAuthModesList",
     },
     default_publish_auth_modes: {
-      value: cdktn.listMapperHcl(appsyncApiEventConfigDefaultPublishAuthModesToHclTerraform, false)(struct!.defaultPublishAuthModes),
+      value: cdktn.listMapperHcl(appsyncApiEventConfigConnectionAuthModesToHclTerraform, false)(struct!.defaultPublishAuthModes),
       isBlock: true,
       type: "list",
-      storageClassType: "AppsyncApiEventConfigDefaultPublishAuthModesList",
+      storageClassType: "AppsyncApiEventConfigConnectionAuthModesList",
     },
     default_subscribe_auth_modes: {
-      value: cdktn.listMapperHcl(appsyncApiEventConfigDefaultSubscribeAuthModesToHclTerraform, false)(struct!.defaultSubscribeAuthModes),
+      value: cdktn.listMapperHcl(appsyncApiEventConfigConnectionAuthModesToHclTerraform, false)(struct!.defaultSubscribeAuthModes),
       isBlock: true,
       type: "list",
-      storageClassType: "AppsyncApiEventConfigDefaultSubscribeAuthModesList",
+      storageClassType: "AppsyncApiEventConfigConnectionAuthModesList",
     },
     log_config: {
       value: appsyncApiEventConfigLogConfigToHclTerraform(struct!.logConfig),
@@ -1504,7 +1300,7 @@ export class AppsyncApiEventConfigOutputReference extends cdktn.ComplexObject {
   }
 
   // default_publish_auth_modes - computed: true, optional: true, required: false
-  private _defaultPublishAuthModes = new AppsyncApiEventConfigDefaultPublishAuthModesList(this, "default_publish_auth_modes", false);
+  private _defaultPublishAuthModes = new AppsyncApiEventConfigConnectionAuthModesList(this, "default_publish_auth_modes", false);
   public get defaultPublishAuthModes() {
     return this._defaultPublishAuthModes;
   }
@@ -1515,12 +1311,12 @@ export class AppsyncApiEventConfigOutputReference extends cdktn.ComplexObject {
     this._defaultPublishAuthModes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultPublishAuthModesInput() {
+  public get defaultPublishAuthModesInput(): AppsyncApiEventConfigDefaultPublishAuthModes[] | cdktn.IResolvable | undefined {
     return this._defaultPublishAuthModes.internalValue;
   }
 
   // default_subscribe_auth_modes - computed: true, optional: true, required: false
-  private _defaultSubscribeAuthModes = new AppsyncApiEventConfigDefaultSubscribeAuthModesList(this, "default_subscribe_auth_modes", false);
+  private _defaultSubscribeAuthModes = new AppsyncApiEventConfigConnectionAuthModesList(this, "default_subscribe_auth_modes", false);
   public get defaultSubscribeAuthModes() {
     return this._defaultSubscribeAuthModes;
   }
@@ -1531,7 +1327,7 @@ export class AppsyncApiEventConfigOutputReference extends cdktn.ComplexObject {
     this._defaultSubscribeAuthModes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultSubscribeAuthModesInput() {
+  public get defaultSubscribeAuthModesInput(): AppsyncApiEventConfigDefaultSubscribeAuthModes[] | cdktn.IResolvable | undefined {
     return this._defaultSubscribeAuthModes.internalValue;
   }
 

@@ -219,60 +219,11 @@ export interface DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArt
 }
 
 export function dataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationToTerraform(struct?: DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationToTerraform(struct);
 }
-
 
 export function dataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationToHclTerraform(struct?: DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccCleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationToHclTerraform(struct);
 }
 export interface DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifacts {
 }
@@ -326,7 +277,7 @@ export class DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifac
   }
 
   // location - computed: true, optional: false, required: false
-  private _location = new DataAwsccCleanroomsAnalysisTemplateSourceArtifactsAdditionalArtifactsLocationOutputReference(this, "location");
+  private _location = new DataAwsccCleanroomsAnalysisTemplateSourceArtifactsEntryPointLocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }

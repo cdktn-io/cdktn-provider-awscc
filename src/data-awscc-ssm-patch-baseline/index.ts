@@ -26,136 +26,21 @@ export interface DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGrou
 }
 
 export function dataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersToTerraform(struct?: DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSsmPatchBaselineGlobalFiltersPatchFiltersToTerraform(struct);
 }
-
 
 export function dataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersToHclTerraform(struct?: DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFilters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersOutputReference {
-    return new DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSsmPatchBaselineGlobalFiltersPatchFiltersToHclTerraform(struct);
 }
 export interface DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup {
 }
 
 export function dataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupToTerraform(struct?: DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSsmPatchBaselineGlobalFiltersToTerraform(struct);
 }
-
 
 export function dataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupToHclTerraform(struct?: DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroup | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // patch_filters - computed: true, optional: false, required: false
-  private _patchFilters = new DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupPatchFiltersList(this, "patch_filters", false);
-  public get patchFilters() {
-    return this._patchFilters;
-  }
+  return dataAwsccSsmPatchBaselineGlobalFiltersToHclTerraform(struct);
 }
 export interface DataAwsccSsmPatchBaselineApprovalRulesPatchRules {
 }
@@ -229,7 +114,7 @@ export class DataAwsccSsmPatchBaselineApprovalRulesPatchRulesOutputReference ext
   }
 
   // patch_filter_group - computed: true, optional: false, required: false
-  private _patchFilterGroup = new DataAwsccSsmPatchBaselineApprovalRulesPatchRulesPatchFilterGroupOutputReference(this, "patch_filter_group");
+  private _patchFilterGroup = new DataAwsccSsmPatchBaselineGlobalFiltersOutputReference(this, "patch_filter_group");
   public get patchFilterGroup() {
     return this._patchFilterGroup;
   }

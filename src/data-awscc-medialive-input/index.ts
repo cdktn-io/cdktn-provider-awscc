@@ -707,81 +707,11 @@ export interface DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110R
 }
 
 export function dataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsToTerraform(struct?: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToTerraform(struct);
 }
-
 
 export function dataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsToHclTerraform(struct?: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdps | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // media_index - computed: true, optional: false, required: false
-  public get mediaIndex() {
-    return this.getNumberAttribute('media_index');
-  }
-
-  // sdp_url - computed: true, optional: false, required: false
-  public get sdpUrl() {
-    return this.getStringAttribute('sdp_url');
-  }
-}
-
-export class DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsOutputReference {
-    return new DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsToHclTerraform(struct);
 }
 export interface DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdps {
 }
@@ -972,7 +902,7 @@ export class DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110Recei
   }
 
   // ancillary_sdps - computed: true, optional: false, required: false
-  private _ancillarySdps = new DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAncillarySdpsList(this, "ancillary_sdps", false);
+  private _ancillarySdps = new DataAwsccMedialiveInputSmpte2110ReceiverGroupSettingsSmpte2110ReceiverGroupsSdpSettingsAudioSdpsList(this, "ancillary_sdps", false);
   public get ancillarySdps() {
     return this._ancillarySdps;
   }
@@ -1364,60 +1294,11 @@ export interface DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryption
 }
 
 export function dataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryptionToTerraform(struct?: DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionToTerraform(struct);
 }
-
 
 export function dataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryptionToHclTerraform(struct?: DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // algorithm - computed: true, optional: false, required: false
-  public get algorithm() {
-    return this.getStringAttribute('algorithm');
-  }
-
-  // passphrase_secret_arn - computed: true, optional: false, required: false
-  public get passphraseSecretArn() {
-    return this.getStringAttribute('passphrase_secret_arn');
-  }
+  return dataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionToHclTerraform(struct);
 }
 export interface DataAwsccMedialiveInputSrtSettingsSrtListenerSettings {
 }
@@ -1469,7 +1350,7 @@ export class DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsOutputReferenc
   }
 
   // decryption - computed: true, optional: false, required: false
-  private _decryption = new DataAwsccMedialiveInputSrtSettingsSrtListenerSettingsDecryptionOutputReference(this, "decryption");
+  private _decryption = new DataAwsccMedialiveInputSrtSettingsSrtCallerSourcesDecryptionOutputReference(this, "decryption");
   public get decryption() {
     return this._decryption;
   }

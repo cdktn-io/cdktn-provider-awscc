@@ -619,229 +619,11 @@ export interface DmsMigrationProjectTargetDataProviderDescriptors {
 }
 
 export function dmsMigrationProjectTargetDataProviderDescriptorsToTerraform(struct?: DmsMigrationProjectTargetDataProviderDescriptors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_provider_arn: cdktn.stringToTerraform(struct!.dataProviderArn),
-    data_provider_identifier: cdktn.stringToTerraform(struct!.dataProviderIdentifier),
-    data_provider_name: cdktn.stringToTerraform(struct!.dataProviderName),
-    secrets_manager_access_role_arn: cdktn.stringToTerraform(struct!.secretsManagerAccessRoleArn),
-    secrets_manager_secret_id: cdktn.stringToTerraform(struct!.secretsManagerSecretId),
-  }
+  return dmsMigrationProjectSourceDataProviderDescriptorsToTerraform(struct);
 }
-
 
 export function dmsMigrationProjectTargetDataProviderDescriptorsToHclTerraform(struct?: DmsMigrationProjectTargetDataProviderDescriptors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_provider_arn: {
-      value: cdktn.stringToHclTerraform(struct!.dataProviderArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    data_provider_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.dataProviderIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    data_provider_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataProviderName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secrets_manager_access_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretsManagerAccessRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secrets_manager_secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretsManagerSecretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsMigrationProjectTargetDataProviderDescriptorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DmsMigrationProjectTargetDataProviderDescriptors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataProviderArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataProviderArn = this._dataProviderArn;
-    }
-    if (this._dataProviderIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataProviderIdentifier = this._dataProviderIdentifier;
-    }
-    if (this._dataProviderName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataProviderName = this._dataProviderName;
-    }
-    if (this._secretsManagerAccessRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretsManagerAccessRoleArn = this._secretsManagerAccessRoleArn;
-    }
-    if (this._secretsManagerSecretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretsManagerSecretId = this._secretsManagerSecretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsMigrationProjectTargetDataProviderDescriptors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataProviderArn = undefined;
-      this._dataProviderIdentifier = undefined;
-      this._dataProviderName = undefined;
-      this._secretsManagerAccessRoleArn = undefined;
-      this._secretsManagerSecretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataProviderArn = value.dataProviderArn;
-      this._dataProviderIdentifier = value.dataProviderIdentifier;
-      this._dataProviderName = value.dataProviderName;
-      this._secretsManagerAccessRoleArn = value.secretsManagerAccessRoleArn;
-      this._secretsManagerSecretId = value.secretsManagerSecretId;
-    }
-  }
-
-  // data_provider_arn - computed: true, optional: true, required: false
-  private _dataProviderArn?: string; 
-  public get dataProviderArn() {
-    return this.getStringAttribute('data_provider_arn');
-  }
-  public set dataProviderArn(value: string) {
-    this._dataProviderArn = value;
-  }
-  public resetDataProviderArn() {
-    this._dataProviderArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataProviderArnInput() {
-    return this._dataProviderArn;
-  }
-
-  // data_provider_identifier - computed: true, optional: true, required: false
-  private _dataProviderIdentifier?: string; 
-  public get dataProviderIdentifier() {
-    return this.getStringAttribute('data_provider_identifier');
-  }
-  public set dataProviderIdentifier(value: string) {
-    this._dataProviderIdentifier = value;
-  }
-  public resetDataProviderIdentifier() {
-    this._dataProviderIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataProviderIdentifierInput() {
-    return this._dataProviderIdentifier;
-  }
-
-  // data_provider_name - computed: true, optional: true, required: false
-  private _dataProviderName?: string; 
-  public get dataProviderName() {
-    return this.getStringAttribute('data_provider_name');
-  }
-  public set dataProviderName(value: string) {
-    this._dataProviderName = value;
-  }
-  public resetDataProviderName() {
-    this._dataProviderName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataProviderNameInput() {
-    return this._dataProviderName;
-  }
-
-  // secrets_manager_access_role_arn - computed: true, optional: true, required: false
-  private _secretsManagerAccessRoleArn?: string; 
-  public get secretsManagerAccessRoleArn() {
-    return this.getStringAttribute('secrets_manager_access_role_arn');
-  }
-  public set secretsManagerAccessRoleArn(value: string) {
-    this._secretsManagerAccessRoleArn = value;
-  }
-  public resetSecretsManagerAccessRoleArn() {
-    this._secretsManagerAccessRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsManagerAccessRoleArnInput() {
-    return this._secretsManagerAccessRoleArn;
-  }
-
-  // secrets_manager_secret_id - computed: true, optional: true, required: false
-  private _secretsManagerSecretId?: string; 
-  public get secretsManagerSecretId() {
-    return this.getStringAttribute('secrets_manager_secret_id');
-  }
-  public set secretsManagerSecretId(value: string) {
-    this._secretsManagerSecretId = value;
-  }
-  public resetSecretsManagerSecretId() {
-    this._secretsManagerSecretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsManagerSecretIdInput() {
-    return this._secretsManagerSecretId;
-  }
-}
-
-export class DmsMigrationProjectTargetDataProviderDescriptorsList extends cdktn.ComplexList {
-  public internalValue? : DmsMigrationProjectTargetDataProviderDescriptors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DmsMigrationProjectTargetDataProviderDescriptorsOutputReference {
-    return new DmsMigrationProjectTargetDataProviderDescriptorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dmsMigrationProjectSourceDataProviderDescriptorsToHclTerraform(struct);
 }
 
 /**
@@ -1048,7 +830,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
   }
 
   // target_data_provider_descriptors - computed: true, optional: true, required: false
-  private _targetDataProviderDescriptors = new DmsMigrationProjectTargetDataProviderDescriptorsList(this, "target_data_provider_descriptors", true);
+  private _targetDataProviderDescriptors = new DmsMigrationProjectSourceDataProviderDescriptorsList(this, "target_data_provider_descriptors", true);
   public get targetDataProviderDescriptors() {
     return this._targetDataProviderDescriptors;
   }
@@ -1059,7 +841,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
     this._targetDataProviderDescriptors.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetDataProviderDescriptorsInput() {
+  public get targetDataProviderDescriptorsInput(): DmsMigrationProjectTargetDataProviderDescriptors[] | cdktn.IResolvable | undefined {
     return this._targetDataProviderDescriptors.internalValue;
   }
 
@@ -1092,7 +874,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
       schema_conversion_application_attributes: dmsMigrationProjectSchemaConversionApplicationAttributesToTerraform(this._schemaConversionApplicationAttributes.internalValue),
       source_data_provider_descriptors: cdktn.listMapper(dmsMigrationProjectSourceDataProviderDescriptorsToTerraform, false)(this._sourceDataProviderDescriptors.internalValue),
       tags: cdktn.listMapper(dmsMigrationProjectTagsToTerraform, false)(this._tags.internalValue),
-      target_data_provider_descriptors: cdktn.listMapper(dmsMigrationProjectTargetDataProviderDescriptorsToTerraform, false)(this._targetDataProviderDescriptors.internalValue),
+      target_data_provider_descriptors: cdktn.listMapper(dmsMigrationProjectSourceDataProviderDescriptorsToTerraform, false)(this._targetDataProviderDescriptors.internalValue),
       transformation_rules: cdktn.stringToTerraform(this._transformationRules),
     };
   }
@@ -1142,10 +924,10 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
         storageClassType: "DmsMigrationProjectTagsList",
       },
       target_data_provider_descriptors: {
-        value: cdktn.listMapperHcl(dmsMigrationProjectTargetDataProviderDescriptorsToHclTerraform, false)(this._targetDataProviderDescriptors.internalValue),
+        value: cdktn.listMapperHcl(dmsMigrationProjectSourceDataProviderDescriptorsToHclTerraform, false)(this._targetDataProviderDescriptors.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "DmsMigrationProjectTargetDataProviderDescriptorsList",
+        storageClassType: "DmsMigrationProjectSourceDataProviderDescriptorsList",
       },
       transformation_rules: {
         value: cdktn.stringToHclTerraform(this._transformationRules),

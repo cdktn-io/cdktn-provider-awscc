@@ -273,60 +273,11 @@ export interface DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinati
 }
 
 export function dataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryptionToTerraform(struct?: DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionToTerraform(struct);
 }
-
 
 export function dataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryptionToHclTerraform(struct?: DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // kms_key_arn - computed: true, optional: false, required: false
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-
-  // sse_algorithm - computed: true, optional: false, required: false
-  public get sseAlgorithm() {
-    return this.getStringAttribute('sse_algorithm');
-  }
+  return dataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionToHclTerraform(struct);
 }
 export interface DataAwsccS3TablesStorageLensDataExportStorageLensTableDestination {
 }
@@ -378,7 +329,7 @@ export class DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationOu
   }
 
   // encryption - computed: true, optional: false, required: false
-  private _encryption = new DataAwsccS3TablesStorageLensDataExportStorageLensTableDestinationEncryptionOutputReference(this, "encryption");
+  private _encryption = new DataAwsccS3TablesStorageLensDataExportS3BucketDestinationEncryptionOutputReference(this, "encryption");
   public get encryption() {
     return this._encryption;
   }
@@ -518,60 +469,11 @@ export interface DataAwsccS3TablesStorageLensInclude {
 }
 
 export function dataAwsccS3TablesStorageLensIncludeToTerraform(struct?: DataAwsccS3TablesStorageLensInclude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3TablesStorageLensExcludeToTerraform(struct);
 }
-
 
 export function dataAwsccS3TablesStorageLensIncludeToHclTerraform(struct?: DataAwsccS3TablesStorageLensInclude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3TablesStorageLensIncludeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3TablesStorageLensInclude | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3TablesStorageLensInclude | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // regions - computed: true, optional: false, required: false
-  public get regions() {
-    return cdktn.Fn.tolist(this.getListAttribute('regions'));
-  }
-
-  // table_buckets - computed: true, optional: false, required: false
-  public get tableBuckets() {
-    return cdktn.Fn.tolist(this.getListAttribute('table_buckets'));
-  }
+  return dataAwsccS3TablesStorageLensExcludeToHclTerraform(struct);
 }
 export interface DataAwsccS3TablesStorageLensTags {
 }
@@ -749,7 +651,7 @@ export class DataAwsccS3TablesStorageLens extends cdktn.TerraformDataSource {
   }
 
   // include - computed: true, optional: false, required: false
-  private _include = new DataAwsccS3TablesStorageLensIncludeOutputReference(this, "include");
+  private _include = new DataAwsccS3TablesStorageLensExcludeOutputReference(this, "include");
   public get include() {
     return this._include;
   }

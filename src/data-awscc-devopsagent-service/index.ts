@@ -26,70 +26,11 @@ export interface DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentit
 }
 
 export function dataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentityToTerraform(struct?: DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsAzureIdentityToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentityToHclTerraform(struct?: DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // tenant_id - computed: true, optional: false, required: false
-  public get tenantId() {
-    return this.getStringAttribute('tenant_id');
-  }
-
-  // web_identity_role_arn - computed: true, optional: false, required: false
-  public get webIdentityRoleArn() {
-    return this.getStringAttribute('web_identity_role_arn');
-  }
-
-  // web_identity_token_audiences - computed: true, optional: false, required: false
-  public get webIdentityTokenAudiences() {
-    return this.getListAttribute('web_identity_token_audiences');
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsAzureIdentityToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceAdditionalServiceDetailsDynatrace {
 }
@@ -589,75 +530,11 @@ export interface DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSpl
 }
 
 export function dataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunkToTerraform(struct?: DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunkToHclTerraform(struct?: DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // api_key_header - computed: true, optional: false, required: false
-  public get apiKeyHeader() {
-    return this.getStringAttribute('api_key_header');
-  }
-
-  // authorization_method - computed: true, optional: false, required: false
-  public get authorizationMethod() {
-    return this.getStringAttribute('authorization_method');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceAdditionalServiceDetailsPagerDuty {
 }
@@ -817,7 +694,7 @@ export class DataAwsccDevopsagentServiceAdditionalServiceDetailsOutputReference 
   }
 
   // azure_identity - computed: true, optional: false, required: false
-  private _azureIdentity = new DataAwsccDevopsagentServiceAdditionalServiceDetailsAzureIdentityOutputReference(this, "azure_identity");
+  private _azureIdentity = new DataAwsccDevopsagentServiceServiceDetailsAzureIdentityOutputReference(this, "azure_identity");
   public get azureIdentity() {
     return this._azureIdentity;
   }
@@ -865,7 +742,7 @@ export class DataAwsccDevopsagentServiceAdditionalServiceDetailsOutputReference 
   }
 
   // mcp_server_splunk - computed: true, optional: false, required: false
-  private _mcpServerSplunk = new DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerSplunkOutputReference(this, "mcp_server_splunk");
+  private _mcpServerSplunk = new DataAwsccDevopsagentServiceAdditionalServiceDetailsMcpServerOutputReference(this, "mcp_server_splunk");
   public get mcpServerSplunk() {
     return this._mcpServerSplunk;
   }
@@ -1746,190 +1623,31 @@ export interface DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthor
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_header - computed: true, optional: false, required: false
-  public get authorizationHeader() {
-    return this.getStringAttribute('authorization_header');
-  }
-
-  // token_name - computed: true, optional: false, required: false
-  public get tokenName() {
-    return this.getStringAttribute('token_name');
-  }
-
-  // token_value - computed: true, optional: false, required: false
-  public get tokenValue() {
-    return this.getStringAttribute('token_value');
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig {
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bearer_token - computed: true, optional: false, required: false
-  private _bearerToken = new DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenOutputReference(this, "bearer_token");
-  public get bearerToken() {
-    return this._bearerToken;
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafana {
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafana): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafana): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafana | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafana | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_config - computed: true, optional: false, required: false
-  private _authorizationConfig = new DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigOutputReference(this, "authorization_config");
-  public get authorizationConfig() {
-    return this._authorizationConfig;
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsMcpServerNewRelicAuthorizationConfigApiKey {
 }
@@ -2269,65 +1987,11 @@ export interface DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthori
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization_header - computed: true, optional: false, required: false
-  public get authorizationHeader() {
-    return this.getStringAttribute('authorization_header');
-  }
-
-  // token_name - computed: true, optional: false, required: false
-  public get tokenName() {
-    return this.getStringAttribute('token_name');
-  }
-
-  // token_value - computed: true, optional: false, required: false
-  public get tokenValue() {
-    return this.getStringAttribute('token_value');
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfig {
 }
@@ -2379,7 +2043,7 @@ export class DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizati
   }
 
   // bearer_token - computed: true, optional: false, required: false
-  private _bearerToken = new DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenOutputReference(this, "bearer_token");
+  private _bearerToken = new DataAwsccDevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenOutputReference(this, "bearer_token");
   public get bearerToken() {
     return this._bearerToken;
   }
@@ -2458,125 +2122,21 @@ export interface DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorization
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_name - computed: true, optional: false, required: false
-  public get clientName() {
-    return this.getStringAttribute('client_name');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // exchange_parameters - computed: true, optional: false, required: false
-  public get exchangeParameters() {
-    return this.getStringAttribute('exchange_parameters');
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig {
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // o_auth_client_credentials - computed: true, optional: false, required: false
-  private _oAuthClientCredentials = new DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsOutputReference(this, "o_auth_client_credentials");
-  public get oAuthClientCredentials() {
-    return this._oAuthClientCredentials;
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsPagerDuty {
 }
@@ -2628,7 +2188,7 @@ export class DataAwsccDevopsagentServiceServiceDetailsPagerDutyOutputReference e
   }
 
   // authorization_config - computed: true, optional: false, required: false
-  private _authorizationConfig = new DataAwsccDevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOutputReference(this, "authorization_config");
+  private _authorizationConfig = new DataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOutputReference(this, "authorization_config");
   public get authorizationConfig() {
     return this._authorizationConfig;
   }
@@ -2642,125 +2202,21 @@ export interface DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizatio
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // client_name - computed: true, optional: false, required: false
-  public get clientName() {
-    return this.getStringAttribute('client_name');
-  }
-
-  // client_secret - computed: true, optional: false, required: false
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-
-  // exchange_parameters - computed: true, optional: false, required: false
-  public get exchangeParameters() {
-    return this.getStringAttribute('exchange_parameters');
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfig {
 }
 
 export function dataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigToTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigToHclTerraform(struct?: DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // o_auth_client_credentials - computed: true, optional: false, required: false
-  private _oAuthClientCredentials = new DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsOutputReference(this, "o_auth_client_credentials");
-  public get oAuthClientCredentials() {
-    return this._oAuthClientCredentials;
-  }
+  return dataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentServiceServiceDetailsServiceNow {
 }
@@ -2812,7 +2268,7 @@ export class DataAwsccDevopsagentServiceServiceDetailsServiceNowOutputReference 
   }
 
   // authorization_config - computed: true, optional: false, required: false
-  private _authorizationConfig = new DataAwsccDevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOutputReference(this, "authorization_config");
+  private _authorizationConfig = new DataAwsccDevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOutputReference(this, "authorization_config");
   public get authorizationConfig() {
     return this._authorizationConfig;
   }
@@ -2902,7 +2358,7 @@ export class DataAwsccDevopsagentServiceServiceDetailsOutputReference extends cd
   }
 
   // mcp_server_grafana - computed: true, optional: false, required: false
-  private _mcpServerGrafana = new DataAwsccDevopsagentServiceServiceDetailsMcpServerGrafanaOutputReference(this, "mcp_server_grafana");
+  private _mcpServerGrafana = new DataAwsccDevopsagentServiceServiceDetailsMcpServerSplunkOutputReference(this, "mcp_server_grafana");
   public get mcpServerGrafana() {
     return this._mcpServerGrafana;
   }

@@ -245,113 +245,11 @@ export interface NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpVal
 }
 
 export function networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesToTerraform(struct?: NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_definition: cdktn.stringToTerraform(struct!.addressDefinition),
-  }
+  return networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesToTerraform(struct);
 }
-
 
 export function networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesToHclTerraform(struct?: NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_definition: {
-      value: cdktn.stringToHclTerraform(struct!.addressDefinition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRanges | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressDefinition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressDefinition = this._addressDefinition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRanges | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressDefinition = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressDefinition = value.addressDefinition;
-    }
-  }
-
-  // address_definition - computed: true, optional: true, required: false
-  private _addressDefinition?: string; 
-  public get addressDefinition() {
-    return this.getStringAttribute('address_definition');
-  }
-  public set addressDefinition(value: string) {
-    this._addressDefinition = value;
-  }
-  public resetAddressDefinition() {
-    this._addressDefinition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressDefinitionInput() {
-    return this._addressDefinition;
-  }
-}
-
-export class NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesList extends cdktn.ComplexList {
-  public internalValue? : NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRanges[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesOutputReference {
-    return new NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesToHclTerraform(struct);
 }
 export interface NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRanges {
   /**
@@ -499,7 +397,7 @@ export function networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpVali
   }
   return {
     action: cdktn.stringToTerraform(struct!.action),
-    bypass_destination_validation_ip_ranges: cdktn.listMapper(networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesToTerraform, false)(struct!.bypassDestinationValidationIpRanges),
+    bypass_destination_validation_ip_ranges: cdktn.listMapper(networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesToTerraform, false)(struct!.bypassDestinationValidationIpRanges),
     dns_expiry_exception_policy: cdktn.stringToTerraform(struct!.dnsExpiryExceptionPolicy),
     dns_firewall_rule_group_id: cdktn.stringToTerraform(struct!.dnsFirewallRuleGroupId),
     source_ip_ranges: cdktn.listMapper(networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesToTerraform, false)(struct!.sourceIpRanges),
@@ -520,10 +418,10 @@ export function networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpVali
       storageClassType: "string",
     },
     bypass_destination_validation_ip_ranges: {
-      value: cdktn.listMapperHcl(networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesToHclTerraform, false)(struct!.bypassDestinationValidationIpRanges),
+      value: cdktn.listMapperHcl(networkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesToHclTerraform, false)(struct!.bypassDestinationValidationIpRanges),
       isBlock: true,
       type: "list",
-      storageClassType: "NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesList",
+      storageClassType: "NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesList",
     },
     dns_expiry_exception_policy: {
       value: cdktn.stringToHclTerraform(struct!.dnsExpiryExceptionPolicy),
@@ -632,7 +530,7 @@ export class NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidat
   }
 
   // bypass_destination_validation_ip_ranges - computed: true, optional: true, required: false
-  private _bypassDestinationValidationIpRanges = new NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRangesList(this, "bypass_destination_validation_ip_ranges", false);
+  private _bypassDestinationValidationIpRanges = new NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationSourceIpRangesList(this, "bypass_destination_validation_ip_ranges", false);
   public get bypassDestinationValidationIpRanges() {
     return this._bypassDestinationValidationIpRanges;
   }
@@ -643,7 +541,7 @@ export class NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidat
     this._bypassDestinationValidationIpRanges.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bypassDestinationValidationIpRangesInput() {
+  public get bypassDestinationValidationIpRangesInput(): NetworkfirewallFirewallPolicyFirewallPolicyRoute53ResolvedIpValidationBypassDestinationValidationIpRanges[] | cdktn.IResolvable | undefined {
     return this._bypassDestinationValidationIpRanges.internalValue;
   }
 

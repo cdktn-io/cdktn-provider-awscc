@@ -215,60 +215,11 @@ export interface DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpda
 }
 
 export function dataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToTerraform(struct?: DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicy {
 }
@@ -331,7 +282,7 @@ export class DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePo
   }
 
   // rollback_maximum_batch_size - computed: true, optional: false, required: false
-  private _rollbackMaximumBatchSize = new DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeOutputReference(this, "rollback_maximum_batch_size");
+  private _rollbackMaximumBatchSize = new DataAwsccSagemakerInferenceComponentDeploymentConfigRollingUpdatePolicyMaximumBatchSizeOutputReference(this, "rollback_maximum_batch_size");
   public get rollbackMaximumBatchSize() {
     return this._rollbackMaximumBatchSize;
   }
@@ -901,55 +852,11 @@ export interface DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCac
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfigToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfigToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable_caching - computed: true, optional: false, required: false
-  public get enableCaching() {
-    return this.getBooleanAttribute('enable_caching');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationDataCacheConfig {
 }
@@ -1250,7 +1157,7 @@ export class DataAwsccSagemakerInferenceComponentSpecificationOutputReference ex
   }
 
   // current_data_cache_config - computed: true, optional: false, required: false
-  private _currentDataCacheConfig = new DataAwsccSagemakerInferenceComponentSpecificationCurrentDataCacheConfigOutputReference(this, "current_data_cache_config");
+  private _currentDataCacheConfig = new DataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigOutputReference(this, "current_data_cache_config");
   public get currentDataCacheConfig() {
     return this._currentDataCacheConfig;
   }
@@ -1282,205 +1189,31 @@ export interface DataAwsccSagemakerInferenceComponentSpecificationsComputeResour
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirementsToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirements): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationComputeResourceRequirementsToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirementsToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirements): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirementsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirements | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirements | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_memory_required_in_mb - computed: true, optional: false, required: false
-  public get maxMemoryRequiredInMb() {
-    return this.getNumberAttribute('max_memory_required_in_mb');
-  }
-
-  // min_memory_required_in_mb - computed: true, optional: false, required: false
-  public get minMemoryRequiredInMb() {
-    return this.getNumberAttribute('min_memory_required_in_mb');
-  }
-
-  // number_of_accelerator_devices_required - computed: true, optional: false, required: false
-  public get numberOfAcceleratorDevicesRequired() {
-    return this.getNumberAttribute('number_of_accelerator_devices_required');
-  }
-
-  // number_of_cpu_cores_required - computed: true, optional: false, required: false
-  public get numberOfCpuCoresRequired() {
-    return this.getNumberAttribute('number_of_cpu_cores_required');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationComputeResourceRequirementsToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpoints {
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationContainerContainerMetricsConfigMetricsEndpointsToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpoints): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpoints | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpoints | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // metric_publish_frequency_in_seconds - computed: true, optional: false, required: false
-  public get metricPublishFrequencyInSeconds() {
-    return this.getNumberAttribute('metric_publish_frequency_in_seconds');
-  }
-
-  // metrics_endpoint_path - computed: true, optional: false, required: false
-  public get metricsEndpointPath() {
-    return this.getStringAttribute('metrics_endpoint_path');
-  }
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsOutputReference {
-    return new DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationContainerContainerMetricsConfigMetricsEndpointsToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfig {
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationContainerContainerMetricsConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // metrics_endpoints - computed: true, optional: false, required: false
-  private _metricsEndpoints = new DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigMetricsEndpointsList(this, "metrics_endpoints", false);
-  public get metricsEndpoints() {
-    return this._metricsEndpoints;
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationContainerContainerMetricsConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsContainer {
 }
@@ -1537,7 +1270,7 @@ export class DataAwsccSagemakerInferenceComponentSpecificationsContainerOutputRe
   }
 
   // container_metrics_config - computed: true, optional: false, required: false
-  private _containerMetricsConfig = new DataAwsccSagemakerInferenceComponentSpecificationsContainerContainerMetricsConfigOutputReference(this, "container_metrics_config");
+  private _containerMetricsConfig = new DataAwsccSagemakerInferenceComponentSpecificationContainerContainerMetricsConfigOutputReference(this, "container_metrics_config");
   public get containerMetricsConfig() {
     return this._containerMetricsConfig;
   }
@@ -1557,287 +1290,51 @@ export interface DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCa
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfigToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfigToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable_caching - computed: true, optional: false, required: false
-  public get enableCaching() {
-    return this.getBooleanAttribute('enable_caching');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfig {
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfigToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfigToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable_caching - computed: true, optional: false, required: false
-  public get enableCaching() {
-    return this.getBooleanAttribute('enable_caching');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalance {
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalanceToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationSchedulingConfigAvailabilityZoneBalanceToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalanceToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalanceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalance | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalance | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enforcement_mode - computed: true, optional: false, required: false
-  public get enforcementMode() {
-    return this.getStringAttribute('enforcement_mode');
-  }
-
-  // max_imbalance - computed: true, optional: false, required: false
-  public get maxImbalance() {
-    return this.getNumberAttribute('max_imbalance');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationSchedulingConfigAvailabilityZoneBalanceToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfig {
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationSchedulingConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // availability_zone_balance - computed: true, optional: false, required: false
-  private _availabilityZoneBalance = new DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigAvailabilityZoneBalanceOutputReference(this, "availability_zone_balance");
-  public get availabilityZoneBalance() {
-    return this._availabilityZoneBalance;
-  }
-
-  // placement_strategy - computed: true, optional: false, required: false
-  public get placementStrategy() {
-    return this.getStringAttribute('placement_strategy');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationSchedulingConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecificationsStartupParameters {
 }
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsStartupParametersToTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsStartupParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationStartupParametersToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerInferenceComponentSpecificationsStartupParametersToHclTerraform(struct?: DataAwsccSagemakerInferenceComponentSpecificationsStartupParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerInferenceComponentSpecificationsStartupParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerInferenceComponentSpecificationsStartupParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerInferenceComponentSpecificationsStartupParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // container_startup_health_check_timeout_in_seconds - computed: true, optional: false, required: false
-  public get containerStartupHealthCheckTimeoutInSeconds() {
-    return this.getNumberAttribute('container_startup_health_check_timeout_in_seconds');
-  }
-
-  // model_data_download_timeout_in_seconds - computed: true, optional: false, required: false
-  public get modelDataDownloadTimeoutInSeconds() {
-    return this.getNumberAttribute('model_data_download_timeout_in_seconds');
-  }
+  return dataAwsccSagemakerInferenceComponentSpecificationStartupParametersToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerInferenceComponentSpecifications {
 }
@@ -1891,7 +1388,7 @@ export class DataAwsccSagemakerInferenceComponentSpecificationsOutputReference e
   }
 
   // compute_resource_requirements - computed: true, optional: false, required: false
-  private _computeResourceRequirements = new DataAwsccSagemakerInferenceComponentSpecificationsComputeResourceRequirementsOutputReference(this, "compute_resource_requirements");
+  private _computeResourceRequirements = new DataAwsccSagemakerInferenceComponentSpecificationComputeResourceRequirementsOutputReference(this, "compute_resource_requirements");
   public get computeResourceRequirements() {
     return this._computeResourceRequirements;
   }
@@ -1903,13 +1400,13 @@ export class DataAwsccSagemakerInferenceComponentSpecificationsOutputReference e
   }
 
   // current_data_cache_config - computed: true, optional: false, required: false
-  private _currentDataCacheConfig = new DataAwsccSagemakerInferenceComponentSpecificationsCurrentDataCacheConfigOutputReference(this, "current_data_cache_config");
+  private _currentDataCacheConfig = new DataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigOutputReference(this, "current_data_cache_config");
   public get currentDataCacheConfig() {
     return this._currentDataCacheConfig;
   }
 
   // data_cache_config - computed: true, optional: false, required: false
-  private _dataCacheConfig = new DataAwsccSagemakerInferenceComponentSpecificationsDataCacheConfigOutputReference(this, "data_cache_config");
+  private _dataCacheConfig = new DataAwsccSagemakerInferenceComponentSpecificationDataCacheConfigOutputReference(this, "data_cache_config");
   public get dataCacheConfig() {
     return this._dataCacheConfig;
   }
@@ -1925,13 +1422,13 @@ export class DataAwsccSagemakerInferenceComponentSpecificationsOutputReference e
   }
 
   // scheduling_config - computed: true, optional: false, required: false
-  private _schedulingConfig = new DataAwsccSagemakerInferenceComponentSpecificationsSchedulingConfigOutputReference(this, "scheduling_config");
+  private _schedulingConfig = new DataAwsccSagemakerInferenceComponentSpecificationSchedulingConfigOutputReference(this, "scheduling_config");
   public get schedulingConfig() {
     return this._schedulingConfig;
   }
 
   // startup_parameters - computed: true, optional: false, required: false
-  private _startupParameters = new DataAwsccSagemakerInferenceComponentSpecificationsStartupParametersOutputReference(this, "startup_parameters");
+  private _startupParameters = new DataAwsccSagemakerInferenceComponentSpecificationStartupParametersOutputReference(this, "startup_parameters");
   public get startupParameters() {
     return this._startupParameters;
   }

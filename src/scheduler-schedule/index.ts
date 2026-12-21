@@ -1755,120 +1755,11 @@ export interface SchedulerScheduleTargetEventBridgePutEventsV2Parameters {
 }
 
 export function schedulerScheduleTargetEventBridgePutEventsV2ParametersToTerraform(struct?: SchedulerScheduleTargetEventBridgePutEventsV2Parameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detail_type: cdktn.stringToTerraform(struct!.detailType),
-    source: cdktn.stringToTerraform(struct!.source),
-  }
+  return schedulerScheduleTargetEventBridgeParametersToTerraform(struct);
 }
-
 
 export function schedulerScheduleTargetEventBridgePutEventsV2ParametersToHclTerraform(struct?: SchedulerScheduleTargetEventBridgePutEventsV2Parameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detail_type: {
-      value: cdktn.stringToHclTerraform(struct!.detailType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SchedulerScheduleTargetEventBridgePutEventsV2ParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SchedulerScheduleTargetEventBridgePutEventsV2Parameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detailType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detailType = this._detailType;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SchedulerScheduleTargetEventBridgePutEventsV2Parameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detailType = undefined;
-      this._source = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detailType = value.detailType;
-      this._source = value.source;
-    }
-  }
-
-  // detail_type - computed: true, optional: true, required: false
-  private _detailType?: string; 
-  public get detailType() {
-    return this.getStringAttribute('detail_type');
-  }
-  public set detailType(value: string) {
-    this._detailType = value;
-  }
-  public resetDetailType() {
-    this._detailType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detailTypeInput() {
-    return this._detailType;
-  }
-
-  // source - computed: true, optional: true, required: false
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  public resetSource() {
-    this._source = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
+  return schedulerScheduleTargetEventBridgeParametersToHclTerraform(struct);
 }
 export interface SchedulerScheduleTargetEventBridgePutRawEventsParameters {
   /**
@@ -2623,7 +2514,7 @@ export function schedulerScheduleTargetToTerraform(struct?: SchedulerScheduleTar
     dead_letter_config: schedulerScheduleTargetDeadLetterConfigToTerraform(struct!.deadLetterConfig),
     ecs_parameters: schedulerScheduleTargetEcsParametersToTerraform(struct!.ecsParameters),
     event_bridge_parameters: schedulerScheduleTargetEventBridgeParametersToTerraform(struct!.eventBridgeParameters),
-    event_bridge_put_events_v2_parameters: schedulerScheduleTargetEventBridgePutEventsV2ParametersToTerraform(struct!.eventBridgePutEventsV2Parameters),
+    event_bridge_put_events_v2_parameters: schedulerScheduleTargetEventBridgeParametersToTerraform(struct!.eventBridgePutEventsV2Parameters),
     event_bridge_put_raw_events_parameters: schedulerScheduleTargetEventBridgePutRawEventsParametersToTerraform(struct!.eventBridgePutRawEventsParameters),
     input: cdktn.stringToTerraform(struct!.input),
     kinesis_parameters: schedulerScheduleTargetKinesisParametersToTerraform(struct!.kinesisParameters),
@@ -2666,10 +2557,10 @@ export function schedulerScheduleTargetToHclTerraform(struct?: SchedulerSchedule
       storageClassType: "SchedulerScheduleTargetEventBridgeParameters",
     },
     event_bridge_put_events_v2_parameters: {
-      value: schedulerScheduleTargetEventBridgePutEventsV2ParametersToHclTerraform(struct!.eventBridgePutEventsV2Parameters),
+      value: schedulerScheduleTargetEventBridgeParametersToHclTerraform(struct!.eventBridgePutEventsV2Parameters),
       isBlock: true,
       type: "struct",
-      storageClassType: "SchedulerScheduleTargetEventBridgePutEventsV2Parameters",
+      storageClassType: "SchedulerScheduleTargetEventBridgeParameters",
     },
     event_bridge_put_raw_events_parameters: {
       value: schedulerScheduleTargetEventBridgePutRawEventsParametersToHclTerraform(struct!.eventBridgePutRawEventsParameters),
@@ -2889,7 +2780,7 @@ export class SchedulerScheduleTargetOutputReference extends cdktn.ComplexObject 
   }
 
   // event_bridge_put_events_v2_parameters - computed: true, optional: true, required: false
-  private _eventBridgePutEventsV2Parameters = new SchedulerScheduleTargetEventBridgePutEventsV2ParametersOutputReference(this, "event_bridge_put_events_v2_parameters");
+  private _eventBridgePutEventsV2Parameters = new SchedulerScheduleTargetEventBridgeParametersOutputReference(this, "event_bridge_put_events_v2_parameters");
   public get eventBridgePutEventsV2Parameters() {
     return this._eventBridgePutEventsV2Parameters;
   }
@@ -2900,7 +2791,7 @@ export class SchedulerScheduleTargetOutputReference extends cdktn.ComplexObject 
     this._eventBridgePutEventsV2Parameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get eventBridgePutEventsV2ParametersInput() {
+  public get eventBridgePutEventsV2ParametersInput(): SchedulerScheduleTargetEventBridgePutEventsV2Parameters | cdktn.IResolvable | undefined {
     return this._eventBridgePutEventsV2Parameters.internalValue;
   }
 

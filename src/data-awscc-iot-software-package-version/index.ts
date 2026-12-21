@@ -26,120 +26,21 @@ export interface DataAwsccIotSoftwarePackageVersionArtifactS3Location {
 }
 
 export function dataAwsccIotSoftwarePackageVersionArtifactS3LocationToTerraform(struct?: DataAwsccIotSoftwarePackageVersionArtifactS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotSoftwarePackageVersionSbomS3LocationToTerraform(struct);
 }
-
 
 export function dataAwsccIotSoftwarePackageVersionArtifactS3LocationToHclTerraform(struct?: DataAwsccIotSoftwarePackageVersionArtifactS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotSoftwarePackageVersionArtifactS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotSoftwarePackageVersionArtifactS3Location | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotSoftwarePackageVersionArtifactS3Location | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccIotSoftwarePackageVersionSbomS3LocationToHclTerraform(struct);
 }
 export interface DataAwsccIotSoftwarePackageVersionArtifact {
 }
 
 export function dataAwsccIotSoftwarePackageVersionArtifactToTerraform(struct?: DataAwsccIotSoftwarePackageVersionArtifact): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotSoftwarePackageVersionSbomToTerraform(struct);
 }
-
 
 export function dataAwsccIotSoftwarePackageVersionArtifactToHclTerraform(struct?: DataAwsccIotSoftwarePackageVersionArtifact): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotSoftwarePackageVersionArtifactOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotSoftwarePackageVersionArtifact | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotSoftwarePackageVersionArtifact | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // s3_location - computed: true, optional: false, required: false
-  private _s3Location = new DataAwsccIotSoftwarePackageVersionArtifactS3LocationOutputReference(this, "s3_location");
-  public get s3Location() {
-    return this._s3Location;
-  }
+  return dataAwsccIotSoftwarePackageVersionSbomToHclTerraform(struct);
 }
 export interface DataAwsccIotSoftwarePackageVersionSbomS3Location {
 }
@@ -400,7 +301,7 @@ export class DataAwsccIotSoftwarePackageVersion extends cdktn.TerraformDataSourc
   // ==========
 
   // artifact - computed: true, optional: false, required: false
-  private _artifact = new DataAwsccIotSoftwarePackageVersionArtifactOutputReference(this, "artifact");
+  private _artifact = new DataAwsccIotSoftwarePackageVersionSbomOutputReference(this, "artifact");
   public get artifact() {
     return this._artifact;
   }

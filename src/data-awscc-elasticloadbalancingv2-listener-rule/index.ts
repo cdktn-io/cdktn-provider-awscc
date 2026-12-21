@@ -1017,60 +1017,11 @@ export interface DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatter
 }
 
 export function dataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfigToTerraform(struct?: DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccElasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToTerraform(struct);
 }
-
 
 export function dataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfigToHclTerraform(struct?: DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // regex_values - computed: true, optional: false, required: false
-  public get regexValues() {
-    return cdktn.Fn.tolist(this.getListAttribute('regex_values'));
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
+  return dataAwsccElasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToHclTerraform(struct);
 }
 export interface DataAwsccElasticloadbalancingv2ListenerRuleConditionsQueryStringConfigValues {
 }
@@ -1341,7 +1292,7 @@ export class DataAwsccElasticloadbalancingv2ListenerRuleConditionsOutputReferenc
   }
 
   // path_pattern_config - computed: true, optional: false, required: false
-  private _pathPatternConfig = new DataAwsccElasticloadbalancingv2ListenerRuleConditionsPathPatternConfigOutputReference(this, "path_pattern_config");
+  private _pathPatternConfig = new DataAwsccElasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigOutputReference(this, "path_pattern_config");
   public get pathPatternConfig() {
     return this._pathPatternConfig;
   }
@@ -1471,136 +1422,21 @@ export interface DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeader
 }
 
 export function dataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesToTerraform(struct?: DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccElasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigRewritesToTerraform(struct);
 }
-
 
 export function dataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesToHclTerraform(struct?: DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // regex - computed: true, optional: false, required: false
-  public get regex() {
-    return this.getStringAttribute('regex');
-  }
-
-  // replace - computed: true, optional: false, required: false
-  public get replace() {
-    return this.getStringAttribute('replace');
-  }
-}
-
-export class DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesOutputReference {
-    return new DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccElasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigRewritesToHclTerraform(struct);
 }
 export interface DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig {
 }
 
 export function dataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigToTerraform(struct?: DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccElasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToTerraform(struct);
 }
-
 
 export function dataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigToHclTerraform(struct?: DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // rewrites - computed: true, optional: false, required: false
-  private _rewrites = new DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesList(this, "rewrites", true);
-  public get rewrites() {
-    return this._rewrites;
-  }
+  return dataAwsccElasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToHclTerraform(struct);
 }
 export interface DataAwsccElasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigRewrites {
 }
@@ -1789,7 +1625,7 @@ export class DataAwsccElasticloadbalancingv2ListenerRuleTransformsOutputReferenc
   }
 
   // host_header_rewrite_config - computed: true, optional: false, required: false
-  private _hostHeaderRewriteConfig = new DataAwsccElasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigOutputReference(this, "host_header_rewrite_config");
+  private _hostHeaderRewriteConfig = new DataAwsccElasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigOutputReference(this, "host_header_rewrite_config");
   public get hostHeaderRewriteConfig() {
     return this._hostHeaderRewriteConfig;
   }

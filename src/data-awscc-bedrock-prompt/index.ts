@@ -414,136 +414,21 @@ export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessages
 }
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointToTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointToHclTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContent {
 }
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentToTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContent): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentToHclTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContent): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContent | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContent | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cache_point - computed: true, optional: false, required: false
-  private _cachePoint = new DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointOutputReference(this, "cache_point");
-  public get cachePoint() {
-    return this._cachePoint;
-  }
-
-  // text - computed: true, optional: false, required: false
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentOutputReference {
-    return new DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemToHclTerraform(struct);
 }
 export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessages {
 }
@@ -597,7 +482,7 @@ export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesOutp
   }
 
   // content - computed: true, optional: false, required: false
-  private _content = new DataAwsccBedrockPromptVariantsTemplateConfigurationChatMessagesContentList(this, "content", false);
+  private _content = new DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemList(this, "content", false);
   public get content() {
     return this._content;
   }
@@ -630,55 +515,11 @@ export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCa
 }
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePointToTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePointToHclTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystem {
 }
@@ -732,7 +573,7 @@ export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemOutput
   }
 
   // cache_point - computed: true, optional: false, required: false
-  private _cachePoint = new DataAwsccBedrockPromptVariantsTemplateConfigurationChatSystemCachePointOutputReference(this, "cache_point");
+  private _cachePoint = new DataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointOutputReference(this, "cache_point");
   public get cachePoint() {
     return this._cachePoint;
   }
@@ -884,55 +725,11 @@ export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConf
 }
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointToTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointToHclTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsToolSpecInputSchema {
 }
@@ -1105,7 +902,7 @@ export class DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigur
   }
 
   // cache_point - computed: true, optional: false, required: false
-  private _cachePoint = new DataAwsccBedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointOutputReference(this, "cache_point");
+  private _cachePoint = new DataAwsccBedrockPromptVariantsTemplateConfigurationTextCachePointOutputReference(this, "cache_point");
   public get cachePoint() {
     return this._cachePoint;
   }
@@ -1327,76 +1124,11 @@ export interface DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVar
 }
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesToTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationChatInputVariablesToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesToHclTerraform(struct?: DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariables | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariables | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesOutputReference {
-    return new DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBedrockPromptVariantsTemplateConfigurationChatInputVariablesToHclTerraform(struct);
 }
 export interface DataAwsccBedrockPromptVariantsTemplateConfigurationTextTextS3Location {
 }
@@ -1518,7 +1250,7 @@ export class DataAwsccBedrockPromptVariantsTemplateConfigurationTextOutputRefere
   }
 
   // input_variables - computed: true, optional: false, required: false
-  private _inputVariables = new DataAwsccBedrockPromptVariantsTemplateConfigurationTextInputVariablesList(this, "input_variables", false);
+  private _inputVariables = new DataAwsccBedrockPromptVariantsTemplateConfigurationChatInputVariablesList(this, "input_variables", false);
   public get inputVariables() {
     return this._inputVariables;
   }

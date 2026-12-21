@@ -135,91 +135,11 @@ export interface CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsC
 }
 
 export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethodsToTerraform(struct?: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    items: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.items),
-  }
+  return cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct);
 }
-
 
 export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethodsToHclTerraform(struct?: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethods | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    items: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.items),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethodsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethods | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethods | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._items = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._items = value.items;
-    }
-  }
-
-  // items - computed: true, optional: true, required: false
-  private _items?: string[]; 
-  public get items() {
-    return this.getListAttribute('items');
-  }
-  public set items(value: string[]) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
+  return cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToHclTerraform(struct);
 }
 export interface CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins {
   /**
@@ -231,91 +151,11 @@ export interface CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsC
 }
 
 export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOriginsToTerraform(struct?: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    items: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.items),
-  }
+  return cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct);
 }
-
 
 export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOriginsToHclTerraform(struct?: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    items: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.items),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOriginsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._items = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._items = value.items;
-    }
-  }
-
-  // items - computed: true, optional: true, required: false
-  private _items?: string[]; 
-  public get items() {
-    return this.getListAttribute('items');
-  }
-  public set items(value: string[]) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
+  return cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToHclTerraform(struct);
 }
 export interface CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders {
   /**
@@ -327,91 +167,11 @@ export interface CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsC
 }
 
 export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeadersToTerraform(struct?: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    items: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.items),
-  }
+  return cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct);
 }
-
 
 export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeadersToHclTerraform(struct?: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    items: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.items),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._items = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._items = value.items;
-    }
-  }
-
-  // items - computed: true, optional: true, required: false
-  private _items?: string[]; 
-  public get items() {
-    return this.getListAttribute('items');
-  }
-  public set items(value: string[]) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
+  return cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToHclTerraform(struct);
 }
 export interface CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfig {
   /**
@@ -472,9 +232,9 @@ export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsCo
   return {
     access_control_allow_credentials: cdktn.booleanToTerraform(struct!.accessControlAllowCredentials),
     access_control_allow_headers: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct!.accessControlAllowHeaders),
-    access_control_allow_methods: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethodsToTerraform(struct!.accessControlAllowMethods),
-    access_control_allow_origins: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOriginsToTerraform(struct!.accessControlAllowOrigins),
-    access_control_expose_headers: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeadersToTerraform(struct!.accessControlExposeHeaders),
+    access_control_allow_methods: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct!.accessControlAllowMethods),
+    access_control_allow_origins: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct!.accessControlAllowOrigins),
+    access_control_expose_headers: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToTerraform(struct!.accessControlExposeHeaders),
     access_control_max_age_sec: cdktn.numberToTerraform(struct!.accessControlMaxAgeSec),
     origin_override: cdktn.booleanToTerraform(struct!.originOverride),
   }
@@ -500,22 +260,22 @@ export function cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsCo
       storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeaders",
     },
     access_control_allow_methods: {
-      value: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethodsToHclTerraform(struct!.accessControlAllowMethods),
+      value: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToHclTerraform(struct!.accessControlAllowMethods),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethods",
+      storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeaders",
     },
     access_control_allow_origins: {
-      value: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOriginsToHclTerraform(struct!.accessControlAllowOrigins),
+      value: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToHclTerraform(struct!.accessControlAllowOrigins),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins",
+      storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeaders",
     },
     access_control_expose_headers: {
-      value: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeadersToHclTerraform(struct!.accessControlExposeHeaders),
+      value: cloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersToHclTerraform(struct!.accessControlExposeHeaders),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders",
+      storageClassType: "CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeaders",
     },
     access_control_max_age_sec: {
       value: cdktn.numberToHclTerraform(struct!.accessControlMaxAgeSec),
@@ -646,7 +406,7 @@ export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfi
   }
 
   // access_control_allow_methods - computed: true, optional: true, required: false
-  private _accessControlAllowMethods = new CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethodsOutputReference(this, "access_control_allow_methods");
+  private _accessControlAllowMethods = new CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersOutputReference(this, "access_control_allow_methods");
   public get accessControlAllowMethods() {
     return this._accessControlAllowMethods;
   }
@@ -657,12 +417,12 @@ export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfi
     this._accessControlAllowMethods.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get accessControlAllowMethodsInput() {
+  public get accessControlAllowMethodsInput(): CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowMethods | cdktn.IResolvable | undefined {
     return this._accessControlAllowMethods.internalValue;
   }
 
   // access_control_allow_origins - computed: true, optional: true, required: false
-  private _accessControlAllowOrigins = new CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOriginsOutputReference(this, "access_control_allow_origins");
+  private _accessControlAllowOrigins = new CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersOutputReference(this, "access_control_allow_origins");
   public get accessControlAllowOrigins() {
     return this._accessControlAllowOrigins;
   }
@@ -673,12 +433,12 @@ export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfi
     this._accessControlAllowOrigins.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get accessControlAllowOriginsInput() {
+  public get accessControlAllowOriginsInput(): CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowOrigins | cdktn.IResolvable | undefined {
     return this._accessControlAllowOrigins.internalValue;
   }
 
   // access_control_expose_headers - computed: true, optional: true, required: false
-  private _accessControlExposeHeaders = new CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeadersOutputReference(this, "access_control_expose_headers");
+  private _accessControlExposeHeaders = new CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlAllowHeadersOutputReference(this, "access_control_expose_headers");
   public get accessControlExposeHeaders() {
     return this._accessControlExposeHeaders;
   }
@@ -689,7 +449,7 @@ export class CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfi
     this._accessControlExposeHeaders.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get accessControlExposeHeadersInput() {
+  public get accessControlExposeHeadersInput(): CloudfrontResponseHeadersPolicyResponseHeadersPolicyConfigCorsConfigAccessControlExposeHeaders | cdktn.IResolvable | undefined {
     return this._accessControlExposeHeaders.internalValue;
   }
 

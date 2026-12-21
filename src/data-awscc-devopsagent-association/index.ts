@@ -1842,247 +1842,31 @@ export interface DataAwsccDevopsagentAssociationConfigurationSourceAwsResources 
 }
 
 export function dataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesToTerraform(struct?: DataAwsccDevopsagentAssociationConfigurationSourceAwsResources): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentAssociationConfigurationAwsResourcesToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesToHclTerraform(struct?: DataAwsccDevopsagentAssociationConfigurationSourceAwsResources): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentAssociationConfigurationSourceAwsResources | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentAssociationConfigurationSourceAwsResources | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // resource_arn - computed: true, optional: false, required: false
-  public get resourceArn() {
-    return this.getStringAttribute('resource_arn');
-  }
-
-  // resource_metadata - computed: true, optional: false, required: false
-  public get resourceMetadata() {
-    return this.getStringAttribute('resource_metadata');
-  }
-
-  // resource_type - computed: true, optional: false, required: false
-  public get resourceType() {
-    return this.getStringAttribute('resource_type');
-  }
-}
-
-export class DataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesOutputReference {
-    return new DataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDevopsagentAssociationConfigurationAwsResourcesToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentAssociationConfigurationSourceAwsTags {
 }
 
 export function dataAwsccDevopsagentAssociationConfigurationSourceAwsTagsToTerraform(struct?: DataAwsccDevopsagentAssociationConfigurationSourceAwsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentAssociationConfigurationAwsTagsToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentAssociationConfigurationSourceAwsTagsToHclTerraform(struct?: DataAwsccDevopsagentAssociationConfigurationSourceAwsTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentAssociationConfigurationSourceAwsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentAssociationConfigurationSourceAwsTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentAssociationConfigurationSourceAwsTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccDevopsagentAssociationConfigurationSourceAwsTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDevopsagentAssociationConfigurationSourceAwsTagsOutputReference {
-    return new DataAwsccDevopsagentAssociationConfigurationSourceAwsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDevopsagentAssociationConfigurationAwsTagsToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentAssociationConfigurationSourceAws {
 }
 
 export function dataAwsccDevopsagentAssociationConfigurationSourceAwsToTerraform(struct?: DataAwsccDevopsagentAssociationConfigurationSourceAws): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDevopsagentAssociationConfigurationAwsToTerraform(struct);
 }
-
 
 export function dataAwsccDevopsagentAssociationConfigurationSourceAwsToHclTerraform(struct?: DataAwsccDevopsagentAssociationConfigurationSourceAws): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDevopsagentAssociationConfigurationSourceAwsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDevopsagentAssociationConfigurationSourceAws | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDevopsagentAssociationConfigurationSourceAws | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // account_id - computed: true, optional: false, required: false
-  public get accountId() {
-    return this.getStringAttribute('account_id');
-  }
-
-  // account_type - computed: true, optional: false, required: false
-  public get accountType() {
-    return this.getStringAttribute('account_type');
-  }
-
-  // agent_elevated_role_arn - computed: true, optional: false, required: false
-  public get agentElevatedRoleArn() {
-    return this.getStringAttribute('agent_elevated_role_arn');
-  }
-
-  // assumable_role_arn - computed: true, optional: false, required: false
-  public get assumableRoleArn() {
-    return this.getStringAttribute('assumable_role_arn');
-  }
-
-  // resources - computed: true, optional: false, required: false
-  private _resources = new DataAwsccDevopsagentAssociationConfigurationSourceAwsResourcesList(this, "resources", false);
-  public get resources() {
-    return this._resources;
-  }
-
-  // tags - computed: true, optional: false, required: false
-  private _tags = new DataAwsccDevopsagentAssociationConfigurationSourceAwsTagsList(this, "tags", false);
-  public get tags() {
-    return this._tags;
-  }
+  return dataAwsccDevopsagentAssociationConfigurationAwsToHclTerraform(struct);
 }
 export interface DataAwsccDevopsagentAssociationConfiguration {
 }
@@ -2230,7 +2014,7 @@ export class DataAwsccDevopsagentAssociationConfigurationOutputReference extends
   }
 
   // source_aws - computed: true, optional: false, required: false
-  private _sourceAws = new DataAwsccDevopsagentAssociationConfigurationSourceAwsOutputReference(this, "source_aws");
+  private _sourceAws = new DataAwsccDevopsagentAssociationConfigurationAwsOutputReference(this, "source_aws");
   public get sourceAws() {
     return this._sourceAws;
   }

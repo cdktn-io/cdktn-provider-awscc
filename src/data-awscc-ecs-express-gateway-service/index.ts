@@ -106,490 +106,71 @@ export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkCon
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServiceNetworkConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // security_groups - computed: true, optional: false, required: false
-  public get securityGroups() {
-    return this.getListAttribute('security_groups');
-  }
-
-  // subnets - computed: true, optional: false, required: false
-  public get subnets() {
-    return this.getListAttribute('subnets');
-  }
+  return dataAwsccEcsExpressGatewayServiceNetworkConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration {
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // log_group - computed: true, optional: false, required: false
-  public get logGroup() {
-    return this.getStringAttribute('log_group');
-  }
-
-  // log_stream_prefix - computed: true, optional: false, required: false
-  public get logStreamPrefix() {
-    return this.getStringAttribute('log_stream_prefix');
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerAwsLogsConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment {
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironment | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentOutputReference {
-    return new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerEnvironmentToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials {
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // credentials_parameter - computed: true, optional: false, required: false
-  public get credentialsParameter() {
-    return this.getStringAttribute('credentials_parameter');
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerRepositoryCredentialsToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets {
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerSecretsToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecrets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value_from - computed: true, optional: false, required: false
-  public get valueFrom() {
-    return this.getStringAttribute('value_from');
-  }
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsOutputReference {
-    return new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerSecretsToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainer {
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainer | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainer | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // aws_logs_configuration - computed: true, optional: false, required: false
-  private _awsLogsConfiguration = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerAwsLogsConfigurationOutputReference(this, "aws_logs_configuration");
-  public get awsLogsConfiguration() {
-    return this._awsLogsConfiguration;
-  }
-
-  // command - computed: true, optional: false, required: false
-  public get command() {
-    return this.getListAttribute('command');
-  }
-
-  // container_port - computed: true, optional: false, required: false
-  public get containerPort() {
-    return this.getNumberAttribute('container_port');
-  }
-
-  // environment - computed: true, optional: false, required: false
-  private _environment = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerEnvironmentList(this, "environment", false);
-  public get environment() {
-    return this._environment;
-  }
-
-  // image - computed: true, optional: false, required: false
-  public get image() {
-    return this.getStringAttribute('image');
-  }
-
-  // repository_credentials - computed: true, optional: false, required: false
-  private _repositoryCredentials = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerRepositoryCredentialsOutputReference(this, "repository_credentials");
-  public get repositoryCredentials() {
-    return this._repositoryCredentials;
-  }
-
-  // secrets - computed: true, optional: false, required: false
-  private _secrets = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerSecretsList(this, "secrets", false);
-  public get secrets() {
-    return this._secrets;
-  }
+  return dataAwsccEcsExpressGatewayServicePrimaryContainerToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTarget {
 }
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTargetToTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsExpressGatewayServiceScalingTargetToTerraform(struct);
 }
-
 
 export function dataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTargetToHclTerraform(struct?: DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTarget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTarget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auto_scaling_metric - computed: true, optional: false, required: false
-  public get autoScalingMetric() {
-    return this.getStringAttribute('auto_scaling_metric');
-  }
-
-  // auto_scaling_target_value - computed: true, optional: false, required: false
-  public get autoScalingTargetValue() {
-    return this.getNumberAttribute('auto_scaling_target_value');
-  }
-
-  // max_task_count - computed: true, optional: false, required: false
-  public get maxTaskCount() {
-    return this.getNumberAttribute('max_task_count');
-  }
-
-  // min_task_count - computed: true, optional: false, required: false
-  public get minTaskCount() {
-    return this.getNumberAttribute('min_task_count');
-  }
+  return dataAwsccEcsExpressGatewayServiceScalingTargetToHclTerraform(struct);
 }
 export interface DataAwsccEcsExpressGatewayServiceActiveConfigurations {
 }
@@ -674,19 +255,19 @@ export class DataAwsccEcsExpressGatewayServiceActiveConfigurationsOutputReferenc
   }
 
   // network_configuration - computed: true, optional: false, required: false
-  private _networkConfiguration = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsNetworkConfigurationOutputReference(this, "network_configuration");
+  private _networkConfiguration = new DataAwsccEcsExpressGatewayServiceNetworkConfigurationOutputReference(this, "network_configuration");
   public get networkConfiguration() {
     return this._networkConfiguration;
   }
 
   // primary_container - computed: true, optional: false, required: false
-  private _primaryContainer = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsPrimaryContainerOutputReference(this, "primary_container");
+  private _primaryContainer = new DataAwsccEcsExpressGatewayServicePrimaryContainerOutputReference(this, "primary_container");
   public get primaryContainer() {
     return this._primaryContainer;
   }
 
   // scaling_target - computed: true, optional: false, required: false
-  private _scalingTarget = new DataAwsccEcsExpressGatewayServiceActiveConfigurationsScalingTargetOutputReference(this, "scaling_target");
+  private _scalingTarget = new DataAwsccEcsExpressGatewayServiceScalingTargetOutputReference(this, "scaling_target");
   public get scalingTarget() {
     return this._scalingTarget;
   }

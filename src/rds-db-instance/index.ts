@@ -1619,65 +1619,11 @@ export interface RdsDbInstanceListenerEndpoint {
 }
 
 export function rdsDbInstanceListenerEndpointToTerraform(struct?: RdsDbInstanceListenerEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return rdsDbInstanceEndpointToTerraform(struct);
 }
-
 
 export function rdsDbInstanceListenerEndpointToHclTerraform(struct?: RdsDbInstanceListenerEndpoint): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class RdsDbInstanceListenerEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): RdsDbInstanceListenerEndpoint | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RdsDbInstanceListenerEndpoint | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address - computed: true, optional: false, required: false
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-
-  // hosted_zone_id - computed: true, optional: false, required: false
-  public get hostedZoneId() {
-    return this.getStringAttribute('hosted_zone_id');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getStringAttribute('port');
-  }
+  return rdsDbInstanceEndpointToHclTerraform(struct);
 }
 export interface RdsDbInstanceMasterUserSecret {
   /**
@@ -3106,7 +3052,7 @@ export class RdsDbInstance extends cdktn.TerraformResource {
   }
 
   // listener_endpoint - computed: true, optional: false, required: false
-  private _listenerEndpoint = new RdsDbInstanceListenerEndpointOutputReference(this, "listener_endpoint");
+  private _listenerEndpoint = new RdsDbInstanceEndpointOutputReference(this, "listener_endpoint");
   public get listenerEndpoint() {
     return this._listenerEndpoint;
   }

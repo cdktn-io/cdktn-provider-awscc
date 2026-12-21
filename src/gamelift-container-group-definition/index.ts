@@ -89,142 +89,11 @@ export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionDe
 }
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnToTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    condition: cdktn.stringToTerraform(struct!.condition),
-    container_name: cdktn.stringToTerraform(struct!.containerName),
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnToTerraform(struct);
 }
-
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnToHclTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    condition: {
-      value: cdktn.stringToHclTerraform(struct!.condition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    container_name: {
-      value: cdktn.stringToHclTerraform(struct!.containerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._condition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.condition = this._condition;
-    }
-    if (this._containerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerName = this._containerName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._condition = undefined;
-      this._containerName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._condition = value.condition;
-      this._containerName = value.containerName;
-    }
-  }
-
-  // condition - computed: true, optional: true, required: false
-  private _condition?: string; 
-  public get condition() {
-    return this.getStringAttribute('condition');
-  }
-  public set condition(value: string) {
-    this._condition = value;
-  }
-  public resetCondition() {
-    this._condition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionInput() {
-    return this._condition;
-  }
-
-  // container_name - computed: true, optional: true, required: false
-  private _containerName?: string; 
-  public get containerName() {
-    return this.getStringAttribute('container_name');
-  }
-  public set containerName(value: string) {
-    this._containerName = value;
-  }
-  public resetContainerName() {
-    this._containerName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerNameInput() {
-    return this._containerName;
-  }
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnList extends cdktn.ComplexList {
-  public internalValue? : GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnOutputReference {
-    return new GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnToHclTerraform(struct);
 }
 export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride {
   /**
@@ -242,142 +111,11 @@ export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionEn
 }
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideToTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideToTerraform(struct);
 }
-
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideToHclTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideList extends cdktn.ComplexList {
-  public internalValue? : GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideOutputReference {
-    return new GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideToHclTerraform(struct);
 }
 export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities {
   /**
@@ -389,91 +127,11 @@ export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionLi
 }
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesToTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.include),
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesToTerraform(struct);
 }
-
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesToHclTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.include),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._include !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.include = this._include;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._include = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._include = value.include;
-    }
-  }
-
-  // include - computed: true, optional: true, required: false
-  private _include?: string[]; 
-  public get include() {
-    return cdktn.Fn.tolist(this.getListAttribute('include'));
-  }
-  public set include(value: string[]) {
-    this._include = value;
-  }
-  public resetInclude() {
-    this._include = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeInput() {
-    return this._include;
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesToHclTerraform(struct);
 }
 export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints {
   /**
@@ -497,171 +155,11 @@ export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionMo
 }
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsToTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_level: cdktn.stringToTerraform(struct!.accessLevel),
-    container_path: cdktn.stringToTerraform(struct!.containerPath),
-    instance_path: cdktn.stringToTerraform(struct!.instancePath),
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsToTerraform(struct);
 }
-
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsToHclTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_level: {
-      value: cdktn.stringToHclTerraform(struct!.accessLevel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    container_path: {
-      value: cdktn.stringToHclTerraform(struct!.containerPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    instance_path: {
-      value: cdktn.stringToHclTerraform(struct!.instancePath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessLevel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessLevel = this._accessLevel;
-    }
-    if (this._containerPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerPath = this._containerPath;
-    }
-    if (this._instancePath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instancePath = this._instancePath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessLevel = undefined;
-      this._containerPath = undefined;
-      this._instancePath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessLevel = value.accessLevel;
-      this._containerPath = value.containerPath;
-      this._instancePath = value.instancePath;
-    }
-  }
-
-  // access_level - computed: true, optional: true, required: false
-  private _accessLevel?: string; 
-  public get accessLevel() {
-    return this.getStringAttribute('access_level');
-  }
-  public set accessLevel(value: string) {
-    this._accessLevel = value;
-  }
-  public resetAccessLevel() {
-    this._accessLevel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessLevelInput() {
-    return this._accessLevel;
-  }
-
-  // container_path - computed: true, optional: true, required: false
-  private _containerPath?: string; 
-  public get containerPath() {
-    return this.getStringAttribute('container_path');
-  }
-  public set containerPath(value: string) {
-    this._containerPath = value;
-  }
-  public resetContainerPath() {
-    this._containerPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerPathInput() {
-    return this._containerPath;
-  }
-
-  // instance_path - computed: true, optional: true, required: false
-  private _instancePath?: string; 
-  public get instancePath() {
-    return this.getStringAttribute('instance_path');
-  }
-  public set instancePath(value: string) {
-    this._instancePath = value;
-  }
-  public resetInstancePath() {
-    this._instancePath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instancePathInput() {
-    return this._instancePath;
-  }
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsList extends cdktn.ComplexList {
-  public internalValue? : GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsOutputReference {
-    return new GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsToHclTerraform(struct);
 }
 export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges {
   /**
@@ -685,171 +183,11 @@ export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionPo
 }
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesToTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    protocol: cdktn.stringToTerraform(struct!.protocol),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesToTerraform(struct);
 }
-
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesToHclTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    protocol: {
-      value: cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._protocol = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._protocol = value.protocol;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // protocol - computed: true, optional: true, required: false
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  public resetProtocol() {
-    this._protocol = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesList extends cdktn.ComplexList {
-  public internalValue? : GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesOutputReference {
-    return new GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationContainerPortRangesToHclTerraform(struct);
 }
 export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration {
   /**
@@ -861,91 +199,11 @@ export interface GameliftContainerGroupDefinitionGameServerContainerDefinitionPo
 }
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationToTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container_port_ranges: cdktn.listMapper(gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesToTerraform, false)(struct!.containerPortRanges),
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationToTerraform(struct);
 }
-
 
 export function gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationToHclTerraform(struct?: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container_port_ranges: {
-      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesToHclTerraform, false)(struct!.containerPortRanges),
-      isBlock: true,
-      type: "set",
-      storageClassType: "GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._containerPortRanges?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerPortRanges = this._containerPortRanges?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._containerPortRanges.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._containerPortRanges.internalValue = value.containerPortRanges;
-    }
-  }
-
-  // container_port_ranges - computed: true, optional: true, required: false
-  private _containerPortRanges = new GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRangesList(this, "container_port_ranges", true);
-  public get containerPortRanges() {
-    return this._containerPortRanges;
-  }
-  public putContainerPortRanges(value: GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationContainerPortRanges[] | cdktn.IResolvable) {
-    this._containerPortRanges.internalValue = value;
-  }
-  public resetContainerPortRanges() {
-    this._containerPortRanges.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerPortRangesInput() {
-    return this._containerPortRanges.internalValue;
-  }
+  return gameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationToHclTerraform(struct);
 }
 export interface GameliftContainerGroupDefinitionGameServerContainerDefinition {
   /**
@@ -1017,12 +275,12 @@ export function gameliftContainerGroupDefinitionGameServerContainerDefinitionToT
   }
   return {
     container_name: cdktn.stringToTerraform(struct!.containerName),
-    depends_on: cdktn.listMapper(gameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnToTerraform, false)(struct!.dependsOn),
-    environment_override: cdktn.listMapper(gameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideToTerraform, false)(struct!.environmentOverride),
+    depends_on: cdktn.listMapper(gameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnToTerraform, false)(struct!.dependsOn),
+    environment_override: cdktn.listMapper(gameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideToTerraform, false)(struct!.environmentOverride),
     image_uri: cdktn.stringToTerraform(struct!.imageUri),
-    linux_capabilities: gameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesToTerraform(struct!.linuxCapabilities),
-    mount_points: cdktn.listMapper(gameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsToTerraform, false)(struct!.mountPoints),
-    port_configuration: gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationToTerraform(struct!.portConfiguration),
+    linux_capabilities: gameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesToTerraform(struct!.linuxCapabilities),
+    mount_points: cdktn.listMapper(gameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsToTerraform, false)(struct!.mountPoints),
+    port_configuration: gameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationToTerraform(struct!.portConfiguration),
     resolved_image_digest: cdktn.stringToTerraform(struct!.resolvedImageDigest),
     server_sdk_version: cdktn.stringToTerraform(struct!.serverSdkVersion),
     vcpu: cdktn.numberToTerraform(struct!.vcpu),
@@ -1043,16 +301,16 @@ export function gameliftContainerGroupDefinitionGameServerContainerDefinitionToH
       storageClassType: "string",
     },
     depends_on: {
-      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnToHclTerraform, false)(struct!.dependsOn),
+      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnToHclTerraform, false)(struct!.dependsOn),
       isBlock: true,
       type: "list",
-      storageClassType: "GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnList",
+      storageClassType: "GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList",
     },
     environment_override: {
-      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideToHclTerraform, false)(struct!.environmentOverride),
+      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideToHclTerraform, false)(struct!.environmentOverride),
       isBlock: true,
       type: "set",
-      storageClassType: "GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideList",
+      storageClassType: "GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList",
     },
     image_uri: {
       value: cdktn.stringToHclTerraform(struct!.imageUri),
@@ -1061,22 +319,22 @@ export function gameliftContainerGroupDefinitionGameServerContainerDefinitionToH
       storageClassType: "string",
     },
     linux_capabilities: {
-      value: gameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesToHclTerraform(struct!.linuxCapabilities),
+      value: gameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesToHclTerraform(struct!.linuxCapabilities),
       isBlock: true,
       type: "struct",
-      storageClassType: "GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities",
+      storageClassType: "GameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilities",
     },
     mount_points: {
-      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsToHclTerraform, false)(struct!.mountPoints),
+      value: cdktn.listMapperHcl(gameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsToHclTerraform, false)(struct!.mountPoints),
       isBlock: true,
       type: "set",
-      storageClassType: "GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsList",
+      storageClassType: "GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList",
     },
     port_configuration: {
-      value: gameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationToHclTerraform(struct!.portConfiguration),
+      value: gameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationToHclTerraform(struct!.portConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration",
+      storageClassType: "GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfiguration",
     },
     resolved_image_digest: {
       value: cdktn.stringToHclTerraform(struct!.resolvedImageDigest),
@@ -1215,7 +473,7 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
   }
 
   // depends_on - computed: true, optional: true, required: false
-  private _dependsOn = new GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOnList(this, "depends_on", false);
+  private _dependsOn = new GameliftContainerGroupDefinitionSupportContainerDefinitionsDependsOnList(this, "depends_on", false);
   public get dependsOn() {
     return this._dependsOn;
   }
@@ -1226,12 +484,12 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
     this._dependsOn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dependsOnInput() {
+  public get dependsOnInput(): GameliftContainerGroupDefinitionGameServerContainerDefinitionDependsOn[] | cdktn.IResolvable | undefined {
     return this._dependsOn.internalValue;
   }
 
   // environment_override - computed: true, optional: true, required: false
-  private _environmentOverride = new GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverrideList(this, "environment_override", true);
+  private _environmentOverride = new GameliftContainerGroupDefinitionSupportContainerDefinitionsEnvironmentOverrideList(this, "environment_override", true);
   public get environmentOverride() {
     return this._environmentOverride;
   }
@@ -1242,7 +500,7 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
     this._environmentOverride.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentOverrideInput() {
+  public get environmentOverrideInput(): GameliftContainerGroupDefinitionGameServerContainerDefinitionEnvironmentOverride[] | cdktn.IResolvable | undefined {
     return this._environmentOverride.internalValue;
   }
 
@@ -1263,7 +521,7 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
   }
 
   // linux_capabilities - computed: true, optional: true, required: false
-  private _linuxCapabilities = new GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilitiesOutputReference(this, "linux_capabilities");
+  private _linuxCapabilities = new GameliftContainerGroupDefinitionSupportContainerDefinitionsLinuxCapabilitiesOutputReference(this, "linux_capabilities");
   public get linuxCapabilities() {
     return this._linuxCapabilities;
   }
@@ -1274,12 +532,12 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
     this._linuxCapabilities.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get linuxCapabilitiesInput() {
+  public get linuxCapabilitiesInput(): GameliftContainerGroupDefinitionGameServerContainerDefinitionLinuxCapabilities | cdktn.IResolvable | undefined {
     return this._linuxCapabilities.internalValue;
   }
 
   // mount_points - computed: true, optional: true, required: false
-  private _mountPoints = new GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPointsList(this, "mount_points", true);
+  private _mountPoints = new GameliftContainerGroupDefinitionSupportContainerDefinitionsMountPointsList(this, "mount_points", true);
   public get mountPoints() {
     return this._mountPoints;
   }
@@ -1290,12 +548,12 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
     this._mountPoints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mountPointsInput() {
+  public get mountPointsInput(): GameliftContainerGroupDefinitionGameServerContainerDefinitionMountPoints[] | cdktn.IResolvable | undefined {
     return this._mountPoints.internalValue;
   }
 
   // port_configuration - computed: true, optional: true, required: false
-  private _portConfiguration = new GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfigurationOutputReference(this, "port_configuration");
+  private _portConfiguration = new GameliftContainerGroupDefinitionSupportContainerDefinitionsPortConfigurationOutputReference(this, "port_configuration");
   public get portConfiguration() {
     return this._portConfiguration;
   }
@@ -1306,7 +564,7 @@ export class GameliftContainerGroupDefinitionGameServerContainerDefinitionOutput
     this._portConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get portConfigurationInput() {
+  public get portConfigurationInput(): GameliftContainerGroupDefinitionGameServerContainerDefinitionPortConfiguration | cdktn.IResolvable | undefined {
     return this._portConfiguration.internalValue;
   }
 

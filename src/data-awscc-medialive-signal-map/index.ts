@@ -26,246 +26,31 @@ export interface DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinations {
 }
 
 export function dataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsToTerraform(struct?: DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapSourcesToTerraform(struct);
 }
-
 
 export function dataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsToHclTerraform(struct?: DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinations | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinations | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsOutputReference {
-    return new DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapSourcesToHclTerraform(struct);
 }
 export interface DataAwsccMedialiveSignalMapFailedMediaResourceMapSources {
 }
 
 export function dataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesToTerraform(struct?: DataAwsccMedialiveSignalMapFailedMediaResourceMapSources): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapSourcesToTerraform(struct);
 }
-
 
 export function dataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesToHclTerraform(struct?: DataAwsccMedialiveSignalMapFailedMediaResourceMapSources): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMedialiveSignalMapFailedMediaResourceMapSources | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMedialiveSignalMapFailedMediaResourceMapSources | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesOutputReference {
-    return new DataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapSourcesToHclTerraform(struct);
 }
 export interface DataAwsccMedialiveSignalMapFailedMediaResourceMap {
 }
 
 export function dataAwsccMedialiveSignalMapFailedMediaResourceMapToTerraform(struct?: DataAwsccMedialiveSignalMapFailedMediaResourceMap): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapToTerraform(struct);
 }
-
 
 export function dataAwsccMedialiveSignalMapFailedMediaResourceMapToHclTerraform(struct?: DataAwsccMedialiveSignalMapFailedMediaResourceMap): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMedialiveSignalMapFailedMediaResourceMapOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): DataAwsccMedialiveSignalMapFailedMediaResourceMap | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMedialiveSignalMapFailedMediaResourceMap | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // destinations - computed: true, optional: false, required: false
-  private _destinations = new DataAwsccMedialiveSignalMapFailedMediaResourceMapDestinationsList(this, "destinations", false);
-  public get destinations() {
-    return this._destinations;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // sources - computed: true, optional: false, required: false
-  private _sources = new DataAwsccMedialiveSignalMapFailedMediaResourceMapSourcesList(this, "sources", false);
-  public get sources() {
-    return this._sources;
-  }
-}
-
-export class DataAwsccMedialiveSignalMapFailedMediaResourceMapMap extends cdktn.ComplexMap {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): DataAwsccMedialiveSignalMapFailedMediaResourceMapOutputReference {
-    return new DataAwsccMedialiveSignalMapFailedMediaResourceMapOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapToHclTerraform(struct);
 }
 export interface DataAwsccMedialiveSignalMapLastSuccessfulMonitorDeployment {
 }
@@ -330,81 +115,11 @@ export interface DataAwsccMedialiveSignalMapMediaResourceMapDestinations {
 }
 
 export function dataAwsccMedialiveSignalMapMediaResourceMapDestinationsToTerraform(struct?: DataAwsccMedialiveSignalMapMediaResourceMapDestinations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapSourcesToTerraform(struct);
 }
-
 
 export function dataAwsccMedialiveSignalMapMediaResourceMapDestinationsToHclTerraform(struct?: DataAwsccMedialiveSignalMapMediaResourceMapDestinations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMedialiveSignalMapMediaResourceMapDestinationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccMedialiveSignalMapMediaResourceMapDestinations | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMedialiveSignalMapMediaResourceMapDestinations | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccMedialiveSignalMapMediaResourceMapDestinationsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccMedialiveSignalMapMediaResourceMapDestinationsOutputReference {
-    return new DataAwsccMedialiveSignalMapMediaResourceMapDestinationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccMedialiveSignalMapMediaResourceMapSourcesToHclTerraform(struct);
 }
 export interface DataAwsccMedialiveSignalMapMediaResourceMapSources {
 }
@@ -537,7 +252,7 @@ export class DataAwsccMedialiveSignalMapMediaResourceMapOutputReference extends 
   }
 
   // destinations - computed: true, optional: false, required: false
-  private _destinations = new DataAwsccMedialiveSignalMapMediaResourceMapDestinationsList(this, "destinations", false);
+  private _destinations = new DataAwsccMedialiveSignalMapMediaResourceMapSourcesList(this, "destinations", false);
   public get destinations() {
     return this._destinations;
   }
@@ -740,7 +455,7 @@ export class DataAwsccMedialiveSignalMap extends cdktn.TerraformDataSource {
   }
 
   // failed_media_resource_map - computed: true, optional: false, required: false
-  private _failedMediaResourceMap = new DataAwsccMedialiveSignalMapFailedMediaResourceMapMap(this, "failed_media_resource_map");
+  private _failedMediaResourceMap = new DataAwsccMedialiveSignalMapMediaResourceMapMap(this, "failed_media_resource_map");
   public get failedMediaResourceMap() {
     return this._failedMediaResourceMap;
   }

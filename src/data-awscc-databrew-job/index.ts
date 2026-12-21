@@ -26,189 +26,31 @@ export interface DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirect
 }
 
 export function dataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectoryToTerraform(struct?: DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobOutputLocationToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectoryToHclTerraform(struct?: DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // bucket_owner - computed: true, optional: false, required: false
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccDatabrewJobOutputLocationToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptions {
 }
 
 export function dataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsToTerraform(struct?: DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsToHclTerraform(struct?: DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // table_name - computed: true, optional: false, required: false
-  public get tableName() {
-    return this.getStringAttribute('table_name');
-  }
-
-  // temp_directory - computed: true, optional: false, required: false
-  private _tempDirectory = new DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsTempDirectoryOutputReference(this, "temp_directory");
-  public get tempDirectory() {
-    return this._tempDirectory;
-  }
+  return dataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocation {
 }
 
 export function dataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocationToTerraform(struct?: DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobOutputLocationToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocationToHclTerraform(struct?: DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // bucket_owner - computed: true, optional: false, required: false
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccDatabrewJobOutputLocationToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobDataCatalogOutputsS3Options {
 }
@@ -260,7 +102,7 @@ export class DataAwsccDatabrewJobDataCatalogOutputsS3OptionsOutputReference exte
   }
 
   // location - computed: true, optional: false, required: false
-  private _location = new DataAwsccDatabrewJobDataCatalogOutputsS3OptionsLocationOutputReference(this, "location");
+  private _location = new DataAwsccDatabrewJobOutputLocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }
@@ -327,7 +169,7 @@ export class DataAwsccDatabrewJobDataCatalogOutputsOutputReference extends cdktn
   }
 
   // database_options - computed: true, optional: false, required: false
-  private _databaseOptions = new DataAwsccDatabrewJobDataCatalogOutputsDatabaseOptionsOutputReference(this, "database_options");
+  private _databaseOptions = new DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsOutputReference(this, "database_options");
   public get databaseOptions() {
     return this._databaseOptions;
   }
@@ -371,65 +213,11 @@ export interface DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectory
 }
 
 export function dataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectoryToTerraform(struct?: DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobOutputLocationToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectoryToHclTerraform(struct?: DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // bucket_owner - computed: true, optional: false, required: false
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccDatabrewJobOutputLocationToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobDatabaseOutputsDatabaseOptions {
 }
@@ -486,7 +274,7 @@ export class DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsOutputReference e
   }
 
   // temp_directory - computed: true, optional: false, required: false
-  private _tempDirectory = new DataAwsccDatabrewJobDatabaseOutputsDatabaseOptionsTempDirectoryOutputReference(this, "temp_directory");
+  private _tempDirectory = new DataAwsccDatabrewJobOutputLocationOutputReference(this, "temp_directory");
   public get tempDirectory() {
     return this._tempDirectory;
   }
@@ -813,65 +601,11 @@ export interface DataAwsccDatabrewJobOutputsLocation {
 }
 
 export function dataAwsccDatabrewJobOutputsLocationToTerraform(struct?: DataAwsccDatabrewJobOutputsLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobOutputLocationToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobOutputsLocationToHclTerraform(struct?: DataAwsccDatabrewJobOutputsLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobOutputsLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobOutputsLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobOutputsLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // bucket_owner - computed: true, optional: false, required: false
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccDatabrewJobOutputLocationToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobOutputs {
 }
@@ -941,7 +675,7 @@ export class DataAwsccDatabrewJobOutputsOutputReference extends cdktn.ComplexObj
   }
 
   // location - computed: true, optional: false, required: false
-  private _location = new DataAwsccDatabrewJobOutputsLocationOutputReference(this, "location");
+  private _location = new DataAwsccDatabrewJobOutputLocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }
@@ -984,222 +718,31 @@ export interface DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigu
 }
 
 export function dataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsToTerraform(struct?: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobProfileConfigurationProfileColumnsToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsToHclTerraform(struct?: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // regex - computed: true, optional: false, required: false
-  public get regex() {
-    return this.getStringAttribute('regex');
-  }
-}
-
-export class DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsOutputReference {
-    return new DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDatabrewJobProfileConfigurationProfileColumnsToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverrides {
 }
 
 export function dataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesToTerraform(struct?: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverrides): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesToHclTerraform(struct?: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverrides): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverrides | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverrides | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // parameters - computed: true, optional: false, required: false
-  private _parameters = new cdktn.StringMap(this, "parameters");
-  public get parameters() {
-    return this._parameters;
-  }
-
-  // statistic - computed: true, optional: false, required: false
-  public get statistic() {
-    return this.getStringAttribute('statistic');
-  }
-}
-
-export class DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesOutputReference {
-    return new DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOverridesToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatistics {
 }
 
 export function dataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsToTerraform(struct?: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatistics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsToHclTerraform(struct?: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatistics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatistics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatistics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // included_statistics - computed: true, optional: false, required: false
-  public get includedStatistics() {
-    return this.getListAttribute('included_statistics');
-  }
-
-  // overrides - computed: true, optional: false, required: false
-  private _overrides = new DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOverridesList(this, "overrides", false);
-  public get overrides() {
-    return this._overrides;
-  }
+  return dataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurations {
 }
@@ -1253,13 +796,13 @@ export class DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurati
   }
 
   // selectors - computed: true, optional: false, required: false
-  private _selectors = new DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsSelectorsList(this, "selectors", false);
+  private _selectors = new DataAwsccDatabrewJobProfileConfigurationProfileColumnsList(this, "selectors", false);
   public get selectors() {
     return this._selectors;
   }
 
   // statistics - computed: true, optional: false, required: false
-  private _statistics = new DataAwsccDatabrewJobProfileConfigurationColumnStatisticsConfigurationsStatisticsOutputReference(this, "statistics");
+  private _statistics = new DataAwsccDatabrewJobProfileConfigurationDatasetStatisticsConfigurationOutputReference(this, "statistics");
   public get statistics() {
     return this._statistics;
   }

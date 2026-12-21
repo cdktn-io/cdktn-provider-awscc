@@ -97,120 +97,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -228,149 +119,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters {
   /**
@@ -384,142 +137,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -533,142 +155,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration {
   /**
@@ -682,120 +173,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions {
   /**
@@ -805,91 +187,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -903,120 +205,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -1034,149 +227,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -1186,91 +241,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -1284,120 +259,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration {
   /**
@@ -1435,294 +301,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration {
   /**
@@ -1740,149 +323,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinat
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnetIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIds = this._subnetIds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._securityGroupIds = undefined;
-      this._subnetIds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnetIds = value.subnetIds;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnet_ids - computed: true, optional: true, required: false
-  private _subnetIds?: string[]; 
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-  public set subnetIds(value: string[]) {
-    this._subnetIds = value;
-  }
-  public resetSubnetIds() {
-    this._subnetIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdsInput() {
-    return this._subnetIds;
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfiguration {
   /**
@@ -1933,16 +378,16 @@ export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinati
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    buffering_hints: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     collection_endpoint: cdktn.stringToTerraform(struct!.collectionEndpoint),
     index_name: cdktn.stringToTerraform(struct!.indexName),
-    processing_configuration: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
-    vpc_configuration: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
+    vpc_configuration: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
   }
 }
 
@@ -1954,16 +399,16 @@ export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinati
   }
   const attrs = {
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     collection_endpoint: {
       value: cdktn.stringToHclTerraform(struct!.collectionEndpoint),
@@ -1978,16 +423,16 @@ export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinati
       storageClassType: "string",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -2002,16 +447,16 @@ export function kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinati
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     vpc_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
+      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfiguration",
     },
   };
 
@@ -2116,7 +561,7 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -2127,12 +572,12 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -2143,7 +588,7 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -2180,7 +625,7 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -2191,12 +636,12 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -2207,7 +652,7 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 
@@ -2244,7 +689,7 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -2255,12 +700,12 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
   // vpc_configuration - computed: true, optional: true, required: false
-  private _vpcConfiguration = new KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
+  private _vpcConfiguration = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
   public get vpcConfiguration() {
     return this._vpcConfiguration;
   }
@@ -2271,7 +716,7 @@ export class KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationC
     this._vpcConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vpcConfigurationInput() {
+  public get vpcConfigurationInput(): KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
     return this._vpcConfiguration.internalValue;
   }
 }
@@ -2287,120 +732,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -2418,149 +754,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions {
   /**
@@ -2570,91 +768,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_document_id_format: cdktn.stringToTerraform(struct!.defaultDocumentIdFormat),
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationDocumentIdOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_document_id_format: {
-      value: cdktn.stringToHclTerraform(struct!.defaultDocumentIdFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultDocumentIdFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultDocumentIdFormat = this._defaultDocumentIdFormat;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultDocumentIdFormat = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultDocumentIdFormat = value.defaultDocumentIdFormat;
-    }
-  }
-
-  // default_document_id_format - computed: true, optional: true, required: false
-  private _defaultDocumentIdFormat?: string; 
-  public get defaultDocumentIdFormat() {
-    return this.getStringAttribute('default_document_id_format');
-  }
-  public set defaultDocumentIdFormat(value: string) {
-    this._defaultDocumentIdFormat = value;
-  }
-  public resetDefaultDocumentIdFormat() {
-    this._defaultDocumentIdFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultDocumentIdFormatInput() {
-    return this._defaultDocumentIdFormat;
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationDocumentIdOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters {
   /**
@@ -2668,142 +786,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -2817,142 +804,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration {
   /**
@@ -2966,120 +822,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions {
   /**
@@ -3089,91 +836,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -3187,120 +854,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -3318,149 +876,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -3470,91 +890,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -3568,120 +908,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration {
   /**
@@ -3719,294 +950,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration {
   /**
@@ -4024,149 +972,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIds),
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnetIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIds = this._subnetIds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._roleArn = undefined;
-      this._securityGroupIds = undefined;
-      this._subnetIds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._roleArn = value.roleArn;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnetIds = value.subnetIds;
-    }
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnet_ids - computed: true, optional: true, required: false
-  private _subnetIds?: string[]; 
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-  public set subnetIds(value: string[]) {
-    this._subnetIds = value;
-  }
-  public resetSubnetIds() {
-    this._subnetIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdsInput() {
-    return this._subnetIds;
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration {
   /**
@@ -4228,468 +1038,11 @@ export interface KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestination
 }
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    buffering_hints: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    cluster_endpoint: cdktn.stringToTerraform(struct!.clusterEndpoint),
-    document_id_options: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptionsToTerraform(struct!.documentIdOptions),
-    domain_arn: cdktn.stringToTerraform(struct!.domainArn),
-    index_name: cdktn.stringToTerraform(struct!.indexName),
-    index_rotation_period: cdktn.stringToTerraform(struct!.indexRotationPeriod),
-    processing_configuration: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
-    type_name: cdktn.stringToTerraform(struct!.typeName),
-    vpc_configuration: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions",
-    },
-    cluster_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.clusterEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    document_id_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptionsToHclTerraform(struct!.documentIdOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions",
-    },
-    domain_arn: {
-      value: cdktn.stringToHclTerraform(struct!.domainArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_name: {
-      value: cdktn.stringToHclTerraform(struct!.indexName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    index_rotation_period: {
-      value: cdktn.stringToHclTerraform(struct!.indexRotationPeriod),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration",
-    },
-    retry_options: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_backup_mode: {
-      value: cdktn.stringToHclTerraform(struct!.s3BackupMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration",
-    },
-    type_name: {
-      value: cdktn.stringToHclTerraform(struct!.typeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    vpc_configuration: {
-      value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._clusterEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clusterEndpoint = this._clusterEndpoint;
-    }
-    if (this._documentIdOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.documentIdOptions = this._documentIdOptions?.internalValue;
-    }
-    if (this._domainArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domainArn = this._domainArn;
-    }
-    if (this._indexName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexName = this._indexName;
-    }
-    if (this._indexRotationPeriod !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexRotationPeriod = this._indexRotationPeriod;
-    }
-    if (this._processingConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processingConfiguration = this._processingConfiguration?.internalValue;
-    }
-    if (this._retryOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retryOptions = this._retryOptions?.internalValue;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._s3BackupMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3BackupMode = this._s3BackupMode;
-    }
-    if (this._s3Configuration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Configuration = this._s3Configuration?.internalValue;
-    }
-    if (this._typeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.typeName = this._typeName;
-    }
-    if (this._vpcConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vpcConfiguration = this._vpcConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._clusterEndpoint = undefined;
-      this._documentIdOptions.internalValue = undefined;
-      this._domainArn = undefined;
-      this._indexName = undefined;
-      this._indexRotationPeriod = undefined;
-      this._processingConfiguration.internalValue = undefined;
-      this._retryOptions.internalValue = undefined;
-      this._roleArn = undefined;
-      this._s3BackupMode = undefined;
-      this._s3Configuration.internalValue = undefined;
-      this._typeName = undefined;
-      this._vpcConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._clusterEndpoint = value.clusterEndpoint;
-      this._documentIdOptions.internalValue = value.documentIdOptions;
-      this._domainArn = value.domainArn;
-      this._indexName = value.indexName;
-      this._indexRotationPeriod = value.indexRotationPeriod;
-      this._processingConfiguration.internalValue = value.processingConfiguration;
-      this._retryOptions.internalValue = value.retryOptions;
-      this._roleArn = value.roleArn;
-      this._s3BackupMode = value.s3BackupMode;
-      this._s3Configuration.internalValue = value.s3Configuration;
-      this._typeName = value.typeName;
-      this._vpcConfiguration.internalValue = value.vpcConfiguration;
-    }
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // cluster_endpoint - computed: true, optional: true, required: false
-  private _clusterEndpoint?: string; 
-  public get clusterEndpoint() {
-    return this.getStringAttribute('cluster_endpoint');
-  }
-  public set clusterEndpoint(value: string) {
-    this._clusterEndpoint = value;
-  }
-  public resetClusterEndpoint() {
-    this._clusterEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clusterEndpointInput() {
-    return this._clusterEndpoint;
-  }
-
-  // document_id_options - computed: true, optional: true, required: false
-  private _documentIdOptions = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptionsOutputReference(this, "document_id_options");
-  public get documentIdOptions() {
-    return this._documentIdOptions;
-  }
-  public putDocumentIdOptions(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationDocumentIdOptions) {
-    this._documentIdOptions.internalValue = value;
-  }
-  public resetDocumentIdOptions() {
-    this._documentIdOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get documentIdOptionsInput() {
-    return this._documentIdOptions.internalValue;
-  }
-
-  // domain_arn - computed: true, optional: true, required: false
-  private _domainArn?: string; 
-  public get domainArn() {
-    return this.getStringAttribute('domain_arn');
-  }
-  public set domainArn(value: string) {
-    this._domainArn = value;
-  }
-  public resetDomainArn() {
-    this._domainArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainArnInput() {
-    return this._domainArn;
-  }
-
-  // index_name - computed: true, optional: true, required: false
-  private _indexName?: string; 
-  public get indexName() {
-    return this.getStringAttribute('index_name');
-  }
-  public set indexName(value: string) {
-    this._indexName = value;
-  }
-  public resetIndexName() {
-    this._indexName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexNameInput() {
-    return this._indexName;
-  }
-
-  // index_rotation_period - computed: true, optional: true, required: false
-  private _indexRotationPeriod?: string; 
-  public get indexRotationPeriod() {
-    return this.getStringAttribute('index_rotation_period');
-  }
-  public set indexRotationPeriod(value: string) {
-    this._indexRotationPeriod = value;
-  }
-  public resetIndexRotationPeriod() {
-    this._indexRotationPeriod = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexRotationPeriodInput() {
-    return this._indexRotationPeriod;
-  }
-
-  // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
-  public get processingConfiguration() {
-    return this._processingConfiguration;
-  }
-  public putProcessingConfiguration(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationProcessingConfiguration) {
-    this._processingConfiguration.internalValue = value;
-  }
-  public resetProcessingConfiguration() {
-    this._processingConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
-    return this._processingConfiguration.internalValue;
-  }
-
-  // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
-  public get retryOptions() {
-    return this._retryOptions;
-  }
-  public putRetryOptions(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationRetryOptions) {
-    this._retryOptions.internalValue = value;
-  }
-  public resetRetryOptions() {
-    this._retryOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
-    return this._retryOptions.internalValue;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // s3_backup_mode - computed: true, optional: true, required: false
-  private _s3BackupMode?: string; 
-  public get s3BackupMode() {
-    return this.getStringAttribute('s3_backup_mode');
-  }
-  public set s3BackupMode(value: string) {
-    this._s3BackupMode = value;
-  }
-  public resetS3BackupMode() {
-    this._s3BackupMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3BackupModeInput() {
-    return this._s3BackupMode;
-  }
-
-  // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
-  public get s3Configuration() {
-    return this._s3Configuration;
-  }
-  public putS3Configuration(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationS3Configuration) {
-    this._s3Configuration.internalValue = value;
-  }
-  public resetS3Configuration() {
-    this._s3Configuration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
-    return this._s3Configuration.internalValue;
-  }
-
-  // type_name - computed: true, optional: true, required: false
-  private _typeName?: string; 
-  public get typeName() {
-    return this.getStringAttribute('type_name');
-  }
-  public set typeName(value: string) {
-    this._typeName = value;
-  }
-  public resetTypeName() {
-    this._typeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeNameInput() {
-    return this._typeName;
-  }
-
-  // vpc_configuration - computed: true, optional: true, required: false
-  private _vpcConfiguration = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfigurationOutputReference(this, "vpc_configuration");
-  public get vpcConfiguration() {
-    return this._vpcConfiguration;
-  }
-  public putVpcConfiguration(value: KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationVpcConfiguration) {
-    this._vpcConfiguration.internalValue = value;
-  }
-  public resetVpcConfiguration() {
-    this._vpcConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vpcConfigurationInput() {
-    return this._vpcConfiguration.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns {
   /**
@@ -4703,120 +1056,11 @@ export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns
 }
 
 export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumnsToTerraform(struct?: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclude: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclude),
-    include: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.include),
-  }
+  return kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumnsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclude: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exclude),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    include: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.include),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exclude !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclude = this._exclude;
-    }
-    if (this._include !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.include = this._include;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._exclude = undefined;
-      this._include = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._exclude = value.exclude;
-      this._include = value.include;
-    }
-  }
-
-  // exclude - computed: true, optional: true, required: false
-  private _exclude?: string[]; 
-  public get exclude() {
-    return this.getListAttribute('exclude');
-  }
-  public set exclude(value: string[]) {
-    this._exclude = value;
-  }
-  public resetExclude() {
-    this._exclude = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeInput() {
-    return this._exclude;
-  }
-
-  // include - computed: true, optional: true, required: false
-  private _include?: string[]; 
-  public get include() {
-    return this.getListAttribute('include');
-  }
-  public set include(value: string[]) {
-    this._include = value;
-  }
-  public resetInclude() {
-    this._include = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeInput() {
-    return this._include;
-  }
+  return kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration {
   /**
@@ -4834,149 +1078,11 @@ export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabas
 }
 
 export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfiguration {
   /**
@@ -4991,7 +1097,7 @@ export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabase
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    secrets_manager_configuration: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
+    secrets_manager_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
   }
 }
 
@@ -5003,10 +1109,10 @@ export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabase
   }
   const attrs = {
     secrets_manager_configuration: {
-      value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfiguration",
     },
   };
 
@@ -5057,7 +1163,7 @@ export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSou
   }
 
   // secrets_manager_configuration - computed: true, optional: true, required: false
-  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
+  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
   public get secretsManagerConfiguration() {
     return this._secretsManagerConfiguration;
   }
@@ -5068,7 +1174,7 @@ export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSou
     this._secretsManagerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretsManagerConfigurationInput() {
+  public get secretsManagerConfigurationInput(): KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
     return this._secretsManagerConfiguration.internalValue;
   }
 }
@@ -5178,120 +1284,11 @@ export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabas
 }
 
 export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabasesToTerraform(struct?: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclude: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclude),
-    include: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.include),
-  }
+  return kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabasesToHclTerraform(struct?: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabases | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclude: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exclude),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    include: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.include),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabasesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabases | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exclude !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclude = this._exclude;
-    }
-    if (this._include !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.include = this._include;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabases | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._exclude = undefined;
-      this._include = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._exclude = value.exclude;
-      this._include = value.include;
-    }
-  }
-
-  // exclude - computed: true, optional: true, required: false
-  private _exclude?: string[]; 
-  public get exclude() {
-    return this.getListAttribute('exclude');
-  }
-  public set exclude(value: string[]) {
-    this._exclude = value;
-  }
-  public resetExclude() {
-    this._exclude = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeInput() {
-    return this._exclude;
-  }
-
-  // include - computed: true, optional: true, required: false
-  private _include?: string[]; 
-  public get include() {
-    return this.getListAttribute('include');
-  }
-  public set include(value: string[]) {
-    this._include = value;
-  }
-  public resetInclude() {
-    this._include = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeInput() {
-    return this._include;
-  }
+  return kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTables {
   /**
@@ -5481,10 +1478,10 @@ export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    columns: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumnsToTerraform(struct!.columns),
+    columns: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToTerraform(struct!.columns),
     database_source_authentication_configuration: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationToTerraform(struct!.databaseSourceAuthenticationConfiguration),
     database_source_vpc_configuration: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceVpcConfigurationToTerraform(struct!.databaseSourceVpcConfiguration),
-    databases: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabasesToTerraform(struct!.databases),
+    databases: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToTerraform(struct!.databases),
     digest: cdktn.stringToTerraform(struct!.digest),
     endpoint: cdktn.stringToTerraform(struct!.endpoint),
     port: cdktn.numberToTerraform(struct!.port),
@@ -5505,10 +1502,10 @@ export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationToHclTer
   }
   const attrs = {
     columns: {
-      value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumnsToHclTerraform(struct!.columns),
+      value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToHclTerraform(struct!.columns),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns",
+      storageClassType: "KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTables",
     },
     database_source_authentication_configuration: {
       value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceAuthenticationConfigurationToHclTerraform(struct!.databaseSourceAuthenticationConfiguration),
@@ -5523,10 +1520,10 @@ export function kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationToHclTer
       storageClassType: "KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabaseSourceVpcConfiguration",
     },
     databases: {
-      value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabasesToHclTerraform(struct!.databases),
+      value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesToHclTerraform(struct!.databases),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabases",
+      storageClassType: "KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTables",
     },
     digest: {
       value: cdktn.stringToHclTerraform(struct!.digest),
@@ -5703,7 +1700,7 @@ export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationOutputRefer
   }
 
   // columns - computed: true, optional: true, required: false
-  private _columns = new KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumnsOutputReference(this, "columns");
+  private _columns = new KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesOutputReference(this, "columns");
   public get columns() {
     return this._columns;
   }
@@ -5714,7 +1711,7 @@ export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationOutputRefer
     this._columns.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get columnsInput() {
+  public get columnsInput(): KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationColumns | cdktn.IResolvable | undefined {
     return this._columns.internalValue;
   }
 
@@ -5751,7 +1748,7 @@ export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationOutputRefer
   }
 
   // databases - computed: true, optional: true, required: false
-  private _databases = new KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabasesOutputReference(this, "databases");
+  private _databases = new KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationTablesOutputReference(this, "databases");
   public get databases() {
     return this._databases;
   }
@@ -5762,7 +1759,7 @@ export class KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationOutputRefer
     this._databases.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get databasesInput() {
+  public get databasesInput(): KinesisfirehoseDeliveryStreamDatabaseSourceConfigurationDatabases | cdktn.IResolvable | undefined {
     return this._databases.internalValue;
   }
 
@@ -6143,120 +2140,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -6274,149 +2162,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationDocumentIdOptions {
   /**
@@ -6524,142 +2274,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -6673,142 +2292,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration {
   /**
@@ -6822,120 +2310,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions {
   /**
@@ -6945,91 +2324,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -7043,120 +2342,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -7174,149 +2364,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -7326,91 +2378,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -7424,120 +2396,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration {
   /**
@@ -7575,294 +2438,11 @@ export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurat
 }
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfiguration {
   /**
@@ -8089,18 +2669,18 @@ export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurati
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    buffering_hints: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     cluster_endpoint: cdktn.stringToTerraform(struct!.clusterEndpoint),
     document_id_options: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationDocumentIdOptionsToTerraform(struct!.documentIdOptions),
     domain_arn: cdktn.stringToTerraform(struct!.domainArn),
     index_name: cdktn.stringToTerraform(struct!.indexName),
     index_rotation_period: cdktn.stringToTerraform(struct!.indexRotationPeriod),
-    processing_configuration: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
     type_name: cdktn.stringToTerraform(struct!.typeName),
     vpc_configuration: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationVpcConfigurationToTerraform(struct!.vpcConfiguration),
   }
@@ -8114,16 +2694,16 @@ export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurati
   }
   const attrs = {
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     cluster_endpoint: {
       value: cdktn.stringToHclTerraform(struct!.clusterEndpoint),
@@ -8156,16 +2736,16 @@ export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurati
       storageClassType: "string",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -8180,10 +2760,10 @@ export function kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurati
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     type_name: {
       value: cdktn.stringToHclTerraform(struct!.typeName),
@@ -8324,7 +2904,7 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -8335,12 +2915,12 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -8351,7 +2931,7 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -8436,7 +3016,7 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -8447,12 +3027,12 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -8463,7 +3043,7 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 
@@ -8500,7 +3080,7 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -8511,7 +3091,7 @@ export class KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationO
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
@@ -8559,120 +3139,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -8690,149 +3161,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDataFormatConversionConfigurationInputFormatConfigurationDeserializerHiveJsonSerDe {
   /**
@@ -10640,91 +4973,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfiguration {
   /**
@@ -10744,7 +4997,7 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationD
   }
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
-    retry_options: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
   }
 }
 
@@ -10762,10 +5015,10 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationD
       storageClassType: "boolean",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
   };
 
@@ -10838,7 +5091,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDyna
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -10849,7 +5102,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDyna
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 }
@@ -10861,91 +5114,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration {
   /**
@@ -10959,120 +5132,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters {
   /**
@@ -11086,142 +5150,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -11235,142 +5168,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration {
   /**
@@ -11384,120 +5186,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints {
   /**
@@ -11511,120 +5204,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions {
   /**
@@ -11642,149 +5226,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -11794,91 +5240,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration {
   /**
@@ -11892,120 +5258,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration {
   /**
@@ -12043,294 +5300,11 @@ export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration
 }
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamExtendedS3DestinationConfiguration {
   /**
@@ -12402,19 +5376,19 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationT
   }
   return {
     bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
     custom_time_zone: cdktn.stringToTerraform(struct!.customTimeZone),
     data_format_conversion_configuration: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDataFormatConversionConfigurationToTerraform(struct!.dataFormatConversionConfiguration),
     dynamic_partitioning_configuration: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfigurationToTerraform(struct!.dynamicPartitioningConfiguration),
-    encryption_configuration: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
+    encryption_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
     error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
     file_extension: cdktn.stringToTerraform(struct!.fileExtension),
     prefix: cdktn.stringToTerraform(struct!.prefix),
-    processing_configuration: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    s3_backup_configuration: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationToTerraform(struct!.s3BackupConfiguration),
+    s3_backup_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3BackupConfiguration),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
   }
 }
@@ -12433,16 +5407,16 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationT
       storageClassType: "string",
     },
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     compression_format: {
       value: cdktn.stringToHclTerraform(struct!.compressionFormat),
@@ -12469,10 +5443,10 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationT
       storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationDynamicPartitioningConfiguration",
     },
     encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfiguration",
     },
     error_output_prefix: {
       value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
@@ -12493,10 +5467,10 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationT
       storageClassType: "string",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -12505,10 +5479,10 @@ export function kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationT
       storageClassType: "string",
     },
     s3_backup_configuration: {
-      value: kinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationToHclTerraform(struct!.s3BackupConfiguration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3BackupConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     s3_backup_mode: {
       value: cdktn.stringToHclTerraform(struct!.s3BackupMode),
@@ -12665,7 +5639,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -12676,12 +5650,12 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -12692,7 +5666,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -12761,7 +5735,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
   }
 
   // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
+  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
   public get encryptionConfiguration() {
     return this._encryptionConfiguration;
   }
@@ -12772,7 +5746,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
     this._encryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
+  public get encryptionConfigurationInput(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._encryptionConfiguration.internalValue;
   }
 
@@ -12825,7 +5799,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -12836,7 +5810,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
@@ -12857,7 +5831,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
   }
 
   // s3_backup_configuration - computed: true, optional: true, required: false
-  private _s3BackupConfiguration = new KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfigurationOutputReference(this, "s3_backup_configuration");
+  private _s3BackupConfiguration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_backup_configuration");
   public get s3BackupConfiguration() {
     return this._s3BackupConfiguration;
   }
@@ -12868,7 +5842,7 @@ export class KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationOutp
     this._s3BackupConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3BackupConfigurationInput() {
+  public get s3BackupConfigurationInput(): KinesisfirehoseDeliveryStreamExtendedS3DestinationConfigurationS3BackupConfiguration | cdktn.IResolvable | undefined {
     return this._s3BackupConfiguration.internalValue;
   }
 
@@ -12900,120 +5874,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -13031,149 +5896,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationEndpointConfiguration {
   /**
@@ -13347,142 +6074,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -13496,142 +6092,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration {
   /**
@@ -13645,120 +6110,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRequestConfigurationCommonAttributes {
   /**
@@ -14044,91 +6400,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -14142,120 +6418,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -14273,149 +6440,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -14425,91 +6454,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -14523,120 +6472,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration {
   /**
@@ -14674,294 +6514,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration {
   /**
@@ -14979,149 +6536,11 @@ export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurati
 }
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfiguration {
   /**
@@ -15172,16 +6591,16 @@ export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfiguratio
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    buffering_hints: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     endpoint_configuration: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationEndpointConfigurationToTerraform(struct!.endpointConfiguration),
-    processing_configuration: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
     request_configuration: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRequestConfigurationToTerraform(struct!.requestConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
-    secrets_manager_configuration: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
+    secrets_manager_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
   }
 }
 
@@ -15193,16 +6612,16 @@ export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfiguratio
   }
   const attrs = {
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     endpoint_configuration: {
       value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationEndpointConfigurationToHclTerraform(struct!.endpointConfiguration),
@@ -15211,10 +6630,10 @@ export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfiguratio
       storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationEndpointConfiguration",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     request_configuration: {
       value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRequestConfigurationToHclTerraform(struct!.requestConfiguration),
@@ -15223,10 +6642,10 @@ export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfiguratio
       storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRequestConfiguration",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -15241,16 +6660,16 @@ export function kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfiguratio
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     secrets_manager_configuration: {
-      value: kinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfiguration",
     },
   };
 
@@ -15355,7 +6774,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -15366,12 +6785,12 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -15382,7 +6801,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -15403,7 +6822,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -15414,7 +6833,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
@@ -15435,7 +6854,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -15446,7 +6865,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 
@@ -15483,7 +6902,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -15494,12 +6913,12 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
   // secrets_manager_configuration - computed: true, optional: true, required: false
-  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
+  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
   public get secretsManagerConfiguration() {
     return this._secretsManagerConfiguration;
   }
@@ -15510,7 +6929,7 @@ export class KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationOu
     this._secretsManagerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretsManagerConfigurationInput() {
+  public get secretsManagerConfigurationInput(): KinesisfirehoseDeliveryStreamHttpEndpointDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
     return this._secretsManagerConfiguration.internalValue;
   }
 }
@@ -15526,120 +6945,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBuf
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCatalogConfiguration {
   /**
@@ -15784,149 +7094,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationClo
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationDestinationTableConfigurationListPartitionSpecIdentity {
   /**
@@ -16398,142 +7570,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationPro
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -16547,142 +7588,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationPro
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration {
   /**
@@ -16696,120 +7606,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationPro
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions {
   /**
@@ -16819,91 +7620,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRet
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -16917,120 +7638,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3C
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -17048,149 +7660,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3C
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -17200,91 +7674,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3C
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -17298,120 +7692,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3C
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration {
   /**
@@ -17449,294 +7734,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3C
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration {
   /**
@@ -17746,91 +7748,11 @@ export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSch
 }
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfiguration {
   /**
@@ -17984,16 +7906,16 @@ export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationToTe
   }
   return {
     append_only: cdktn.booleanToTerraform(struct!.appendOnly),
-    buffering_hints: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
     catalog_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCatalogConfigurationToTerraform(struct!.catalogConfiguration),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     destination_table_configuration_list: cdktn.listMapper(kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationDestinationTableConfigurationListStructToTerraform, false)(struct!.destinationTableConfigurationList),
-    processing_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    s3_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
     s_3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    schema_evolution_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfigurationToTerraform(struct!.schemaEvolutionConfiguration),
+    schema_evolution_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationToTerraform(struct!.schemaEvolutionConfiguration),
     table_creation_configuration: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationToTerraform(struct!.tableCreationConfiguration),
   }
 }
@@ -18012,10 +7934,10 @@ export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationToHc
       storageClassType: "boolean",
     },
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     catalog_configuration: {
       value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCatalogConfigurationToHclTerraform(struct!.catalogConfiguration),
@@ -18024,10 +7946,10 @@ export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationToHc
       storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCatalogConfiguration",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     destination_table_configuration_list: {
       value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationDestinationTableConfigurationListStructToHclTerraform, false)(struct!.destinationTableConfigurationList),
@@ -18036,16 +7958,16 @@ export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationToHc
       storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationDestinationTableConfigurationListStructList",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -18054,10 +7976,10 @@ export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationToHc
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     s_3_backup_mode: {
       value: cdktn.stringToHclTerraform(struct!.s3BackupMode),
@@ -18066,10 +7988,10 @@ export function kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationToHc
       storageClassType: "string",
     },
     schema_evolution_configuration: {
-      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfigurationToHclTerraform(struct!.schemaEvolutionConfiguration),
+      value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationToHclTerraform(struct!.schemaEvolutionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfiguration",
     },
     table_creation_configuration: {
       value: kinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationToHclTerraform(struct!.tableCreationConfiguration),
@@ -18208,7 +8130,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -18219,7 +8141,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
@@ -18240,7 +8162,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -18251,7 +8173,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -18272,7 +8194,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -18283,12 +8205,12 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -18299,7 +8221,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 
@@ -18320,7 +8242,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -18331,7 +8253,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
@@ -18352,7 +8274,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
   }
 
   // schema_evolution_configuration - computed: true, optional: true, required: false
-  private _schemaEvolutionConfiguration = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfigurationOutputReference(this, "schema_evolution_configuration");
+  private _schemaEvolutionConfiguration = new KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationTableCreationConfigurationOutputReference(this, "schema_evolution_configuration");
   public get schemaEvolutionConfiguration() {
     return this._schemaEvolutionConfiguration;
   }
@@ -18363,7 +8285,7 @@ export class KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationOutputR
     this._schemaEvolutionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get schemaEvolutionConfigurationInput() {
+  public get schemaEvolutionConfigurationInput(): KinesisfirehoseDeliveryStreamIcebergDestinationConfigurationSchemaEvolutionConfiguration | cdktn.IResolvable | undefined {
     return this._schemaEvolutionConfiguration.internalValue;
   }
 
@@ -18846,149 +8768,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCl
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCopyCommand {
   /**
@@ -19162,142 +8946,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationPr
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -19311,142 +8964,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationPr
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration {
   /**
@@ -19460,120 +8982,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationPr
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions {
   /**
@@ -19583,91 +8996,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRe
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints {
   /**
@@ -19681,120 +9014,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions {
   /**
@@ -19812,149 +9036,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -19964,91 +9050,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration {
   /**
@@ -20062,120 +9068,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration {
   /**
@@ -20213,294 +9110,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -20514,120 +9128,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -20645,149 +9150,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -20797,91 +9164,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -20895,120 +9182,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration {
   /**
@@ -21046,294 +9224,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration {
   /**
@@ -21351,149 +9246,11 @@ export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSe
 }
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamRedshiftDestinationConfiguration {
   /**
@@ -21552,17 +9309,17 @@ export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     cluster_jdbcurl: cdktn.stringToTerraform(struct!.clusterJdbcurl),
     copy_command: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCopyCommandToTerraform(struct!.copyCommand),
     password: cdktn.stringToTerraform(struct!.password),
-    processing_configuration: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    s3_backup_configuration: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationToTerraform(struct!.s3BackupConfiguration),
+    s3_backup_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3BackupConfiguration),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
-    secrets_manager_configuration: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
+    secrets_manager_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
     username: cdktn.stringToTerraform(struct!.username),
   }
 }
@@ -21575,10 +9332,10 @@ export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationToH
   }
   const attrs = {
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     cluster_jdbcurl: {
       value: cdktn.stringToHclTerraform(struct!.clusterJdbcurl),
@@ -21599,16 +9356,16 @@ export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationToH
       storageClassType: "string",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -21617,10 +9374,10 @@ export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationToH
       storageClassType: "string",
     },
     s3_backup_configuration: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationToHclTerraform(struct!.s3BackupConfiguration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3BackupConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     s3_backup_mode: {
       value: cdktn.stringToHclTerraform(struct!.s3BackupMode),
@@ -21629,16 +9386,16 @@ export function kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationToH
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     secrets_manager_configuration: {
-      value: kinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfiguration",
     },
     username: {
       value: cdktn.stringToHclTerraform(struct!.username),
@@ -21761,7 +9518,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -21772,7 +9529,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -21825,7 +9582,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -21836,12 +9593,12 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -21852,7 +9609,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 
@@ -21873,7 +9630,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
   }
 
   // s3_backup_configuration - computed: true, optional: true, required: false
-  private _s3BackupConfiguration = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfigurationOutputReference(this, "s3_backup_configuration");
+  private _s3BackupConfiguration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_backup_configuration");
   public get s3BackupConfiguration() {
     return this._s3BackupConfiguration;
   }
@@ -21884,7 +9641,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
     this._s3BackupConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3BackupConfigurationInput() {
+  public get s3BackupConfigurationInput(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3BackupConfiguration | cdktn.IResolvable | undefined {
     return this._s3BackupConfiguration.internalValue;
   }
 
@@ -21905,7 +9662,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -21916,12 +9673,12 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
   // secrets_manager_configuration - computed: true, optional: true, required: false
-  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
+  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
   public get secretsManagerConfiguration() {
     return this._secretsManagerConfiguration;
   }
@@ -21932,7 +9689,7 @@ export class KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationOutput
     this._secretsManagerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretsManagerConfigurationInput() {
+  public get secretsManagerConfigurationInput(): KinesisfirehoseDeliveryStreamRedshiftDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
     return this._secretsManagerConfiguration.internalValue;
   }
 
@@ -22797,120 +10554,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationB
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -22928,149 +10576,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationC
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters {
   /**
@@ -23084,142 +10594,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationP
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterName = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterName = value.parameterName;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_name - computed: true, optional: true, required: false
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  public resetParameterName() {
-    this._parameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference {
-    return new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors {
   /**
@@ -23233,142 +10612,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationP
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameters: cdktn.listMapper(kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersToTerraform, false)(struct!.parameters),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameters: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersToHclTerraform, false)(struct!.parameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersList",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameters = this._parameters?.internalValue;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameters.internalValue = value.parameters;
-      this._type = value.type;
-    }
-  }
-
-  // parameters - computed: true, optional: true, required: false
-  private _parameters = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParametersList(this, "parameters", false);
-  public get parameters() {
-    return this._parameters;
-  }
-  public putParameters(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsParameters[] | cdktn.IResolvable) {
-    this._parameters.internalValue = value;
-  }
-  public resetParameters() {
-    this._parameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
-    return this._parameters.internalValue;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsList extends cdktn.ComplexList {
-  public internalValue? : KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsOutputReference {
-    return new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration {
   /**
@@ -23382,120 +10630,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationP
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    processors: cdktn.listMapper(kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsToTerraform, false)(struct!.processors),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    processors: {
-      value: cdktn.listMapperHcl(kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsToHclTerraform, false)(struct!.processors),
-      isBlock: true,
-      type: "list",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._processors?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.processors = this._processors?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._processors.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._processors.internalValue = value.processors;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // processors - computed: true, optional: true, required: false
-  private _processors = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessorsList(this, "processors", false);
-  public get processors() {
-    return this._processors;
-  }
-  public putProcessors(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationProcessors[] | cdktn.IResolvable) {
-    this._processors.internalValue = value;
-  }
-  public resetProcessors() {
-    this._processors.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get processorsInput() {
-    return this._processors.internalValue;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions {
   /**
@@ -23505,91 +10644,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationR
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    duration_in_seconds: cdktn.numberToTerraform(struct!.durationInSeconds),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    duration_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.durationInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._durationInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.durationInSeconds = this._durationInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._durationInSeconds = value.durationInSeconds;
-    }
-  }
-
-  // duration_in_seconds - computed: true, optional: true, required: false
-  private _durationInSeconds?: number; 
-  public get durationInSeconds() {
-    return this.getNumberAttribute('duration_in_seconds');
-  }
-  public set durationInSeconds(value: number) {
-    this._durationInSeconds = value;
-  }
-  public resetDurationInSeconds() {
-    this._durationInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get durationInSecondsInput() {
-    return this._durationInSeconds;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints {
   /**
@@ -23603,120 +10662,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -23734,149 +10684,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -23886,91 +10698,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -23984,120 +10716,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration {
   /**
@@ -24135,294 +10758,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration {
   /**
@@ -24440,149 +10780,11 @@ export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS
 }
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._roleArn = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._roleArn = value.roleArn;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSnowflakeRoleConfiguration {
   /**
@@ -24895,21 +11097,21 @@ export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationTo
   }
   return {
     account_url: cdktn.stringToTerraform(struct!.accountUrl),
-    buffering_hints: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     content_column_name: cdktn.stringToTerraform(struct!.contentColumnName),
     data_loading_option: cdktn.stringToTerraform(struct!.dataLoadingOption),
     database: cdktn.stringToTerraform(struct!.database),
     key_passphrase: cdktn.stringToTerraform(struct!.keyPassphrase),
     meta_data_column_name: cdktn.stringToTerraform(struct!.metaDataColumnName),
     private_key: cdktn.stringToTerraform(struct!.privateKey),
-    processing_configuration: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
-    retry_options: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
+    processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
+    retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
     schema: cdktn.stringToTerraform(struct!.schema),
-    secrets_manager_configuration: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
+    secrets_manager_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
     snowflake_role_configuration: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSnowflakeRoleConfigurationToTerraform(struct!.snowflakeRoleConfiguration),
     snowflake_vpc_configuration: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSnowflakeVpcConfigurationToTerraform(struct!.snowflakeVpcConfiguration),
     table: cdktn.stringToTerraform(struct!.table),
@@ -24931,16 +11133,16 @@ export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationTo
       storageClassType: "string",
     },
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     content_column_name: {
       value: cdktn.stringToHclTerraform(struct!.contentColumnName),
@@ -24979,16 +11181,16 @@ export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationTo
       storageClassType: "string",
     },
     processing_configuration: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToHclTerraform(struct!.processingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfiguration",
     },
     retry_options: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToHclTerraform(struct!.retryOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptions",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -25003,10 +11205,10 @@ export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationTo
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     schema: {
       value: cdktn.stringToHclTerraform(struct!.schema),
@@ -25015,10 +11217,10 @@ export function kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationTo
       storageClassType: "string",
     },
     secrets_manager_configuration: {
-      value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
+      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration",
+      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfiguration",
     },
     snowflake_role_configuration: {
       value: kinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSnowflakeRoleConfigurationToHclTerraform(struct!.snowflakeRoleConfiguration),
@@ -25223,7 +11425,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -25234,12 +11436,12 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -25250,7 +11452,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -25351,7 +11553,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
   }
 
   // processing_configuration - computed: true, optional: true, required: false
-  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
+  private _processingConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationOutputReference(this, "processing_configuration");
   public get processingConfiguration() {
     return this._processingConfiguration;
   }
@@ -25362,12 +11564,12 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
     this._processingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get processingConfigurationInput() {
+  public get processingConfigurationInput(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationProcessingConfiguration | cdktn.IResolvable | undefined {
     return this._processingConfiguration.internalValue;
   }
 
   // retry_options - computed: true, optional: true, required: false
-  private _retryOptions = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
+  private _retryOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsOutputReference(this, "retry_options");
   public get retryOptions() {
     return this._retryOptions;
   }
@@ -25378,7 +11580,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
     this._retryOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retryOptionsInput() {
+  public get retryOptionsInput(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationRetryOptions | cdktn.IResolvable | undefined {
     return this._retryOptions.internalValue;
   }
 
@@ -25415,7 +11617,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -25426,7 +11628,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
@@ -25447,7 +11649,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
   }
 
   // secrets_manager_configuration - computed: true, optional: true, required: false
-  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
+  private _secretsManagerConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationOutputReference(this, "secrets_manager_configuration");
   public get secretsManagerConfiguration() {
     return this._secretsManagerConfiguration;
   }
@@ -25458,7 +11660,7 @@ export class KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationOutpu
     this._secretsManagerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretsManagerConfigurationInput() {
+  public get secretsManagerConfigurationInput(): KinesisfirehoseDeliveryStreamSnowflakeDestinationConfigurationSecretsManagerConfiguration | cdktn.IResolvable | undefined {
     return this._secretsManagerConfiguration.internalValue;
   }
 
@@ -25538,120 +11740,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBuff
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions {
   /**
@@ -25669,149 +11762,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationClou
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationProcessorsParameters {
   /**
@@ -26344,120 +12299,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Co
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval_in_seconds: cdktn.numberToTerraform(struct!.intervalInSeconds),
-    size_in_m_bs: cdktn.numberToTerraform(struct!.sizeInMBs),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.intervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_m_bs: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInMBs),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._intervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalInSeconds = this._intervalInSeconds;
-    }
-    if (this._sizeInMBs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInMBs = this._sizeInMBs;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = undefined;
-      this._sizeInMBs = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._intervalInSeconds = value.intervalInSeconds;
-      this._sizeInMBs = value.sizeInMBs;
-    }
-  }
-
-  // interval_in_seconds - computed: true, optional: true, required: false
-  private _intervalInSeconds?: number; 
-  public get intervalInSeconds() {
-    return this.getNumberAttribute('interval_in_seconds');
-  }
-  public set intervalInSeconds(value: number) {
-    this._intervalInSeconds = value;
-  }
-  public resetIntervalInSeconds() {
-    this._intervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInSecondsInput() {
-    return this._intervalInSeconds;
-  }
-
-  // size_in_m_bs - computed: true, optional: true, required: false
-  private _sizeInMBs?: number; 
-  public get sizeInMBs() {
-    return this.getNumberAttribute('size_in_m_bs');
-  }
-  public set sizeInMBs(value: number) {
-    this._sizeInMBs = value;
-  }
-  public resetSizeInMBs() {
-    this._sizeInMBs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInMBsInput() {
-    return this._sizeInMBs;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions {
   /**
@@ -26475,149 +12321,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Co
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group_name: cdktn.stringToTerraform(struct!.logGroupName),
-    log_stream_name: cdktn.stringToTerraform(struct!.logStreamName),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group_name: {
-      value: cdktn.stringToHclTerraform(struct!.logGroupName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroupName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroupName = this._logGroupName;
-    }
-    if (this._logStreamName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamName = this._logStreamName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroupName = undefined;
-      this._logStreamName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroupName = value.logGroupName;
-      this._logStreamName = value.logStreamName;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group_name - computed: true, optional: true, required: false
-  private _logGroupName?: string; 
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-  public set logGroupName(value: string) {
-    this._logGroupName = value;
-  }
-  public resetLogGroupName() {
-    this._logGroupName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupNameInput() {
-    return this._logGroupName;
-  }
-
-  // log_stream_name - computed: true, optional: true, required: false
-  private _logStreamName?: string; 
-  public get logStreamName() {
-    return this.getStringAttribute('log_stream_name');
-  }
-  public set logStreamName(value: string) {
-    this._logStreamName = value;
-  }
-  public resetLogStreamName() {
-    this._logStreamName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNameInput() {
-    return this._logStreamName;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig {
   /**
@@ -26627,91 +12335,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Co
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    awskms_key_arn: cdktn.stringToTerraform(struct!.awskmsKeyArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    awskms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.awskmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._awskmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.awskmsKeyArn = this._awskmsKeyArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._awskmsKeyArn = value.awskmsKeyArn;
-    }
-  }
-
-  // awskms_key_arn - computed: true, optional: true, required: false
-  private _awskmsKeyArn?: string; 
-  public get awskmsKeyArn() {
-    return this.getStringAttribute('awskms_key_arn');
-  }
-  public set awskmsKeyArn(value: string) {
-    this._awskmsKeyArn = value;
-  }
-  public resetAwskmsKeyArn() {
-    this._awskmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get awskmsKeyArnInput() {
-    return this._awskmsKeyArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration {
   /**
@@ -26725,120 +12353,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Co
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_encryption_config: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToTerraform(struct!.kmsEncryptionConfig),
-    no_encryption_config: cdktn.stringToTerraform(struct!.noEncryptionConfig),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_encryption_config: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigToHclTerraform(struct!.kmsEncryptionConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig",
-    },
-    no_encryption_config: {
-      value: cdktn.stringToHclTerraform(struct!.noEncryptionConfig),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsEncryptionConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsEncryptionConfig = this._kmsEncryptionConfig?.internalValue;
-    }
-    if (this._noEncryptionConfig !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noEncryptionConfig = this._noEncryptionConfig;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = undefined;
-      this._noEncryptionConfig = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsEncryptionConfig.internalValue = value.kmsEncryptionConfig;
-      this._noEncryptionConfig = value.noEncryptionConfig;
-    }
-  }
-
-  // kms_encryption_config - computed: true, optional: true, required: false
-  private _kmsEncryptionConfig = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfigOutputReference(this, "kms_encryption_config");
-  public get kmsEncryptionConfig() {
-    return this._kmsEncryptionConfig;
-  }
-  public putKmsEncryptionConfig(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationKmsEncryptionConfig) {
-    this._kmsEncryptionConfig.internalValue = value;
-  }
-  public resetKmsEncryptionConfig() {
-    this._kmsEncryptionConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsEncryptionConfigInput() {
-    return this._kmsEncryptionConfig.internalValue;
-  }
-
-  // no_encryption_config - computed: true, optional: true, required: false
-  private _noEncryptionConfig?: string; 
-  public get noEncryptionConfig() {
-    return this.getStringAttribute('no_encryption_config');
-  }
-  public set noEncryptionConfig(value: string) {
-    this._noEncryptionConfig = value;
-  }
-  public resetNoEncryptionConfig() {
-    this._noEncryptionConfig = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noEncryptionConfigInput() {
-    return this._noEncryptionConfig;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration {
   /**
@@ -26876,294 +12395,11 @@ export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Co
 }
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationToTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    buffering_hints: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
-    compression_format: cdktn.stringToTerraform(struct!.compressionFormat),
-    encryption_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct);
 }
-
 
 export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationToHclTerraform(struct?: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHints",
-    },
-    cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions",
-    },
-    compression_format: {
-      value: cdktn.stringToHclTerraform(struct!.compressionFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_configuration: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._bufferingHints?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bufferingHints = this._bufferingHints?.internalValue;
-    }
-    if (this._cloudwatchLoggingOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingOptions = this._cloudwatchLoggingOptions?.internalValue;
-    }
-    if (this._compressionFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.compressionFormat = this._compressionFormat;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._bufferingHints.internalValue = undefined;
-      this._cloudwatchLoggingOptions.internalValue = undefined;
-      this._compressionFormat = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-      this._errorOutputPrefix = undefined;
-      this._prefix = undefined;
-      this._roleArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._bufferingHints.internalValue = value.bufferingHints;
-      this._cloudwatchLoggingOptions.internalValue = value.cloudwatchLoggingOptions;
-      this._compressionFormat = value.compressionFormat;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._prefix = value.prefix;
-      this._roleArn = value.roleArn;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHintsOutputReference(this, "buffering_hints");
-  public get bufferingHints() {
-    return this._bufferingHints;
-  }
-  public putBufferingHints(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationBufferingHints) {
-    this._bufferingHints.internalValue = value;
-  }
-  public resetBufferingHints() {
-    this._bufferingHints.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
-    return this._bufferingHints.internalValue;
-  }
-
-  // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
-  public get cloudwatchLoggingOptions() {
-    return this._cloudwatchLoggingOptions;
-  }
-  public putCloudwatchLoggingOptions(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationCloudwatchLoggingOptions) {
-    this._cloudwatchLoggingOptions.internalValue = value;
-  }
-  public resetCloudwatchLoggingOptions() {
-    this._cloudwatchLoggingOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
-    return this._cloudwatchLoggingOptions.internalValue;
-  }
-
-  // compression_format - computed: true, optional: true, required: false
-  private _compressionFormat?: string; 
-  public get compressionFormat() {
-    return this.getStringAttribute('compression_format');
-  }
-  public set compressionFormat(value: string) {
-    this._compressionFormat = value;
-  }
-  public resetCompressionFormat() {
-    this._compressionFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get compressionFormatInput() {
-    return this._compressionFormat;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
+  return kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct);
 }
 export interface KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfiguration {
   /**
@@ -27378,8 +12614,8 @@ export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationToTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    buffering_hints: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
-    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
+    buffering_hints: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToTerraform(struct!.bufferingHints),
+    cloudwatch_logging_options: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToTerraform(struct!.cloudwatchLoggingOptions),
     hec_acknowledgment_timeout_in_seconds: cdktn.numberToTerraform(struct!.hecAcknowledgmentTimeoutInSeconds),
     hec_endpoint: cdktn.stringToTerraform(struct!.hecEndpoint),
     hec_endpoint_type: cdktn.stringToTerraform(struct!.hecEndpointType),
@@ -27387,7 +12623,7 @@ export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationToTer
     processing_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationProcessingConfigurationToTerraform(struct!.processingConfiguration),
     retry_options: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationRetryOptionsToTerraform(struct!.retryOptions),
     s3_backup_mode: cdktn.stringToTerraform(struct!.s3BackupMode),
-    s3_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationToTerraform(struct!.s3Configuration),
+    s3_configuration: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToTerraform(struct!.s3Configuration),
     secrets_manager_configuration: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToTerraform(struct!.secretsManagerConfiguration),
   }
 }
@@ -27400,16 +12636,16 @@ export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationToHcl
   }
   const attrs = {
     buffering_hints: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsToHclTerraform(struct!.bufferingHints),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHints",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHints",
     },
     cloudwatch_logging_options: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsToHclTerraform(struct!.cloudwatchLoggingOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptions",
     },
     hec_acknowledgment_timeout_in_seconds: {
       value: cdktn.numberToHclTerraform(struct!.hecAcknowledgmentTimeoutInSeconds),
@@ -27454,10 +12690,10 @@ export function kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationToHcl
       storageClassType: "string",
     },
     s3_configuration: {
-      value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationToHclTerraform(struct!.s3Configuration),
+      value: kinesisfirehoseDeliveryStreamS3DestinationConfigurationToHclTerraform(struct!.s3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration",
+      storageClassType: "KinesisfirehoseDeliveryStreamS3DestinationConfiguration",
     },
     secrets_manager_configuration: {
       value: kinesisfirehoseDeliveryStreamSplunkDestinationConfigurationSecretsManagerConfigurationToHclTerraform(struct!.secretsManagerConfiguration),
@@ -27574,7 +12810,7 @@ export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationOutputRe
   }
 
   // buffering_hints - computed: true, optional: true, required: false
-  private _bufferingHints = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
+  private _bufferingHints = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationBufferingHintsOutputReference(this, "buffering_hints");
   public get bufferingHints() {
     return this._bufferingHints;
   }
@@ -27585,12 +12821,12 @@ export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationOutputRe
     this._bufferingHints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bufferingHintsInput() {
+  public get bufferingHintsInput(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationBufferingHints | cdktn.IResolvable | undefined {
     return this._bufferingHints.internalValue;
   }
 
   // cloudwatch_logging_options - computed: true, optional: true, required: false
-  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
+  private _cloudwatchLoggingOptions = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationCloudwatchLoggingOptionsOutputReference(this, "cloudwatch_logging_options");
   public get cloudwatchLoggingOptions() {
     return this._cloudwatchLoggingOptions;
   }
@@ -27601,7 +12837,7 @@ export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationOutputRe
     this._cloudwatchLoggingOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingOptionsInput() {
+  public get cloudwatchLoggingOptionsInput(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationCloudwatchLoggingOptions | cdktn.IResolvable | undefined {
     return this._cloudwatchLoggingOptions.internalValue;
   }
 
@@ -27718,7 +12954,7 @@ export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationOutputRe
   }
 
   // s3_configuration - computed: true, optional: true, required: false
-  private _s3Configuration = new KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3ConfigurationOutputReference(this, "s3_configuration");
+  private _s3Configuration = new KinesisfirehoseDeliveryStreamS3DestinationConfigurationOutputReference(this, "s3_configuration");
   public get s3Configuration() {
     return this._s3Configuration;
   }
@@ -27729,7 +12965,7 @@ export class KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationOutputRe
     this._s3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get s3ConfigurationInput() {
+  public get s3ConfigurationInput(): KinesisfirehoseDeliveryStreamSplunkDestinationConfigurationS3Configuration | cdktn.IResolvable | undefined {
     return this._s3Configuration.internalValue;
   }
 
@@ -27991,7 +13227,7 @@ export class KinesisfirehoseDeliveryStream extends cdktn.TerraformResource {
   }
 
   // amazonopensearchservice_destination_configuration - computed: true, optional: true, required: false
-  private _amazonopensearchserviceDestinationConfiguration = new KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationOutputReference(this, "amazonopensearchservice_destination_configuration");
+  private _amazonopensearchserviceDestinationConfiguration = new KinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationOutputReference(this, "amazonopensearchservice_destination_configuration");
   public get amazonopensearchserviceDestinationConfiguration() {
     return this._amazonopensearchserviceDestinationConfiguration;
   }
@@ -28002,7 +13238,7 @@ export class KinesisfirehoseDeliveryStream extends cdktn.TerraformResource {
     this._amazonopensearchserviceDestinationConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amazonopensearchserviceDestinationConfigurationInput() {
+  public get amazonopensearchserviceDestinationConfigurationInput(): KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration | cdktn.IResolvable | undefined {
     return this._amazonopensearchserviceDestinationConfiguration.internalValue;
   }
 
@@ -28279,7 +13515,7 @@ export class KinesisfirehoseDeliveryStream extends cdktn.TerraformResource {
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
       amazon_open_search_serverless_destination_configuration: kinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfigurationToTerraform(this._amazonOpenSearchServerlessDestinationConfiguration.internalValue),
-      amazonopensearchservice_destination_configuration: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationToTerraform(this._amazonopensearchserviceDestinationConfiguration.internalValue),
+      amazonopensearchservice_destination_configuration: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationToTerraform(this._amazonopensearchserviceDestinationConfiguration.internalValue),
       database_source_configuration: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationToTerraform(this._databaseSourceConfiguration.internalValue),
       delivery_stream_encryption_configuration_input: kinesisfirehoseDeliveryStreamDeliveryStreamEncryptionConfigurationInputToTerraform(this._deliveryStreamEncryptionConfigurationInput.internalValue),
       delivery_stream_name: cdktn.stringToTerraform(this._deliveryStreamName),
@@ -28308,10 +13544,10 @@ export class KinesisfirehoseDeliveryStream extends cdktn.TerraformResource {
         storageClassType: "KinesisfirehoseDeliveryStreamAmazonOpenSearchServerlessDestinationConfiguration",
       },
       amazonopensearchservice_destination_configuration: {
-        value: kinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfigurationToHclTerraform(this._amazonopensearchserviceDestinationConfiguration.internalValue),
+        value: kinesisfirehoseDeliveryStreamElasticsearchDestinationConfigurationToHclTerraform(this._amazonopensearchserviceDestinationConfiguration.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "KinesisfirehoseDeliveryStreamAmazonopensearchserviceDestinationConfiguration",
+        storageClassType: "KinesisfirehoseDeliveryStreamElasticsearchDestinationConfiguration",
       },
       database_source_configuration: {
         value: kinesisfirehoseDeliveryStreamDatabaseSourceConfigurationToHclTerraform(this._databaseSourceConfiguration.internalValue),

@@ -270,65 +270,11 @@ export interface DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDire
 }
 
 export function dataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectoryToTerraform(struct?: DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewDatasetInputS3InputDefinitionToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectoryToHclTerraform(struct?: DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // bucket_owner - computed: true, optional: false, required: false
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccDatabrewDatasetInputS3InputDefinitionToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewDatasetInputDataCatalogInputDefinition {
 }
@@ -395,7 +341,7 @@ export class DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionOutputRefere
   }
 
   // temp_directory - computed: true, optional: false, required: false
-  private _tempDirectory = new DataAwsccDatabrewDatasetInputDataCatalogInputDefinitionTempDirectoryOutputReference(this, "temp_directory");
+  private _tempDirectory = new DataAwsccDatabrewDatasetInputS3InputDefinitionOutputReference(this, "temp_directory");
   public get tempDirectory() {
     return this._tempDirectory;
   }
@@ -404,65 +350,11 @@ export interface DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirecto
 }
 
 export function dataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectoryToTerraform(struct?: DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewDatasetInputS3InputDefinitionToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectoryToHclTerraform(struct?: DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // bucket_owner - computed: true, optional: false, required: false
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccDatabrewDatasetInputS3InputDefinitionToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewDatasetInputDatabaseInputDefinition {
 }
@@ -529,7 +421,7 @@ export class DataAwsccDatabrewDatasetInputDatabaseInputDefinitionOutputReference
   }
 
   // temp_directory - computed: true, optional: false, required: false
-  private _tempDirectory = new DataAwsccDatabrewDatasetInputDatabaseInputDefinitionTempDirectoryOutputReference(this, "temp_directory");
+  private _tempDirectory = new DataAwsccDatabrewDatasetInputS3InputDefinitionOutputReference(this, "temp_directory");
   public get tempDirectory() {
     return this._tempDirectory;
   }
@@ -997,141 +889,21 @@ export interface DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFi
 }
 
 export function dataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapToTerraform(struct?: DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewDatasetPathOptionsLastModifiedDateConditionValuesMapToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapToHclTerraform(struct?: DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-
-  // value_reference - computed: true, optional: false, required: false
-  public get valueReference() {
-    return this.getStringAttribute('value_reference');
-  }
-}
-
-export class DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapOutputReference {
-    return new DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDatabrewDatasetPathOptionsLastModifiedDateConditionValuesMapToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilter {
 }
 
 export function dataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterToTerraform(struct?: DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatabrewDatasetPathOptionsLastModifiedDateConditionToTerraform(struct);
 }
-
 
 export function dataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterToHclTerraform(struct?: DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // expression - computed: true, optional: false, required: false
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-
-  // values_map - computed: true, optional: false, required: false
-  private _valuesMap = new DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapList(this, "values_map", false);
-  public get valuesMap() {
-    return this._valuesMap;
-  }
+  return dataAwsccDatabrewDatasetPathOptionsLastModifiedDateConditionToHclTerraform(struct);
 }
 export interface DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameter {
 }
@@ -1194,7 +966,7 @@ export class DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterOutput
   }
 
   // filter - computed: true, optional: false, required: false
-  private _filter = new DataAwsccDatabrewDatasetPathOptionsParametersDatasetParameterFilterOutputReference(this, "filter");
+  private _filter = new DataAwsccDatabrewDatasetPathOptionsLastModifiedDateConditionOutputReference(this, "filter");
   public get filter() {
     return this._filter;
   }

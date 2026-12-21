@@ -26,134 +26,21 @@ export interface DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLamb
 }
 
 export function dataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigToTerraform(struct?: DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncGraphQlApiLambdaAuthorizerConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigToHclTerraform(struct?: DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorizer_result_ttl_in_seconds - computed: true, optional: false, required: false
-  public get authorizerResultTtlInSeconds() {
-    return this.getNumberAttribute('authorizer_result_ttl_in_seconds');
-  }
-
-  // authorizer_uri - computed: true, optional: false, required: false
-  public get authorizerUri() {
-    return this.getStringAttribute('authorizer_uri');
-  }
-
-  // identity_validation_expression - computed: true, optional: false, required: false
-  public get identityValidationExpression() {
-    return this.getStringAttribute('identity_validation_expression');
-  }
+  return dataAwsccAppsyncGraphQlApiLambdaAuthorizerConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig {
 }
 
 export function dataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigToTerraform(struct?: DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppsyncGraphQlApiOpenIdConnectConfigToTerraform(struct);
 }
-
 
 export function dataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigToHclTerraform(struct?: DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auth_ttl - computed: true, optional: false, required: false
-  public get authTtl() {
-    return this.getNumberAttribute('auth_ttl');
-  }
-
-  // client_id - computed: true, optional: false, required: false
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-
-  // iat_ttl - computed: true, optional: false, required: false
-  public get iatTtl() {
-    return this.getNumberAttribute('iat_ttl');
-  }
-
-  // issuer - computed: true, optional: false, required: false
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
+  return dataAwsccAppsyncGraphQlApiOpenIdConnectConfigToHclTerraform(struct);
 }
 export interface DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig {
 }
@@ -276,13 +163,13 @@ export class DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOutputRe
   }
 
   // lambda_authorizer_config - computed: true, optional: false, required: false
-  private _lambdaAuthorizerConfig = new DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigOutputReference(this, "lambda_authorizer_config");
+  private _lambdaAuthorizerConfig = new DataAwsccAppsyncGraphQlApiLambdaAuthorizerConfigOutputReference(this, "lambda_authorizer_config");
   public get lambdaAuthorizerConfig() {
     return this._lambdaAuthorizerConfig;
   }
 
   // open_id_connect_config - computed: true, optional: false, required: false
-  private _openIdConnectConfig = new DataAwsccAppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigOutputReference(this, "open_id_connect_config");
+  private _openIdConnectConfig = new DataAwsccAppsyncGraphQlApiOpenIdConnectConfigOutputReference(this, "open_id_connect_config");
   public get openIdConnectConfig() {
     return this._openIdConnectConfig;
   }

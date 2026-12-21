@@ -256,120 +256,11 @@ export interface ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContac
 }
 
 export function connectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigToTerraform(struct?: ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    after_contact_work_mode: cdktn.stringToTerraform(struct!.afterContactWorkMode),
-    after_contact_work_time_limit: cdktn.numberToTerraform(struct!.afterContactWorkTimeLimit),
-  }
+  return connectUserAfterContactWorkConfigsAfterContactWorkConfigToTerraform(struct);
 }
-
 
 export function connectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigToHclTerraform(struct?: ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    after_contact_work_mode: {
-      value: cdktn.stringToHclTerraform(struct!.afterContactWorkMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    after_contact_work_time_limit: {
-      value: cdktn.numberToHclTerraform(struct!.afterContactWorkTimeLimit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._afterContactWorkMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.afterContactWorkMode = this._afterContactWorkMode;
-    }
-    if (this._afterContactWorkTimeLimit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.afterContactWorkTimeLimit = this._afterContactWorkTimeLimit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._afterContactWorkMode = undefined;
-      this._afterContactWorkTimeLimit = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._afterContactWorkMode = value.afterContactWorkMode;
-      this._afterContactWorkTimeLimit = value.afterContactWorkTimeLimit;
-    }
-  }
-
-  // after_contact_work_mode - computed: true, optional: true, required: false
-  private _afterContactWorkMode?: string; 
-  public get afterContactWorkMode() {
-    return this.getStringAttribute('after_contact_work_mode');
-  }
-  public set afterContactWorkMode(value: string) {
-    this._afterContactWorkMode = value;
-  }
-  public resetAfterContactWorkMode() {
-    this._afterContactWorkMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get afterContactWorkModeInput() {
-    return this._afterContactWorkMode;
-  }
-
-  // after_contact_work_time_limit - computed: true, optional: true, required: false
-  private _afterContactWorkTimeLimit?: number; 
-  public get afterContactWorkTimeLimit() {
-    return this.getNumberAttribute('after_contact_work_time_limit');
-  }
-  public set afterContactWorkTimeLimit(value: number) {
-    this._afterContactWorkTimeLimit = value;
-  }
-  public resetAfterContactWorkTimeLimit() {
-    this._afterContactWorkTimeLimit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get afterContactWorkTimeLimitInput() {
-    return this._afterContactWorkTimeLimit;
-  }
+  return connectUserAfterContactWorkConfigsAfterContactWorkConfigToHclTerraform(struct);
 }
 export interface ConnectUserAfterContactWorkConfigs {
   /**
@@ -399,7 +290,7 @@ export function connectUserAfterContactWorkConfigsToTerraform(struct?: ConnectUs
   }
   return {
     after_contact_work_config: connectUserAfterContactWorkConfigsAfterContactWorkConfigToTerraform(struct!.afterContactWorkConfig),
-    agent_first_callback_after_contact_work_config: connectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigToTerraform(struct!.agentFirstCallbackAfterContactWorkConfig),
+    agent_first_callback_after_contact_work_config: connectUserAfterContactWorkConfigsAfterContactWorkConfigToTerraform(struct!.agentFirstCallbackAfterContactWorkConfig),
     channel: cdktn.stringToTerraform(struct!.channel),
   }
 }
@@ -418,10 +309,10 @@ export function connectUserAfterContactWorkConfigsToHclTerraform(struct?: Connec
       storageClassType: "ConnectUserAfterContactWorkConfigsAfterContactWorkConfig",
     },
     agent_first_callback_after_contact_work_config: {
-      value: connectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigToHclTerraform(struct!.agentFirstCallbackAfterContactWorkConfig),
+      value: connectUserAfterContactWorkConfigsAfterContactWorkConfigToHclTerraform(struct!.agentFirstCallbackAfterContactWorkConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig",
+      storageClassType: "ConnectUserAfterContactWorkConfigsAfterContactWorkConfig",
     },
     channel: {
       value: cdktn.stringToHclTerraform(struct!.channel),
@@ -508,7 +399,7 @@ export class ConnectUserAfterContactWorkConfigsOutputReference extends cdktn.Com
   }
 
   // agent_first_callback_after_contact_work_config - computed: true, optional: true, required: false
-  private _agentFirstCallbackAfterContactWorkConfig = new ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfigOutputReference(this, "agent_first_callback_after_contact_work_config");
+  private _agentFirstCallbackAfterContactWorkConfig = new ConnectUserAfterContactWorkConfigsAfterContactWorkConfigOutputReference(this, "agent_first_callback_after_contact_work_config");
   public get agentFirstCallbackAfterContactWorkConfig() {
     return this._agentFirstCallbackAfterContactWorkConfig;
   }
@@ -519,7 +410,7 @@ export class ConnectUserAfterContactWorkConfigsOutputReference extends cdktn.Com
     this._agentFirstCallbackAfterContactWorkConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get agentFirstCallbackAfterContactWorkConfigInput() {
+  public get agentFirstCallbackAfterContactWorkConfigInput(): ConnectUserAfterContactWorkConfigsAgentFirstCallbackAfterContactWorkConfig | cdktn.IResolvable | undefined {
     return this._agentFirstCallbackAfterContactWorkConfig.internalValue;
   }
 

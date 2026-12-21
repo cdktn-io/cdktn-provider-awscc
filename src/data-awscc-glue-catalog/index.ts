@@ -176,136 +176,21 @@ export interface DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipal {
 }
 
 export function dataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipalToTerraform(struct?: DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueCatalogCreateTableDefaultPermissionsPrincipalToTerraform(struct);
 }
-
 
 export function dataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipalToHclTerraform(struct?: DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_lake_principal_identifier - computed: true, optional: false, required: false
-  public get dataLakePrincipalIdentifier() {
-    return this.getStringAttribute('data_lake_principal_identifier');
-  }
+  return dataAwsccGlueCatalogCreateTableDefaultPermissionsPrincipalToHclTerraform(struct);
 }
 export interface DataAwsccGlueCatalogCreateDatabaseDefaultPermissions {
 }
 
 export function dataAwsccGlueCatalogCreateDatabaseDefaultPermissionsToTerraform(struct?: DataAwsccGlueCatalogCreateDatabaseDefaultPermissions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueCatalogCreateTableDefaultPermissionsToTerraform(struct);
 }
-
 
 export function dataAwsccGlueCatalogCreateDatabaseDefaultPermissionsToHclTerraform(struct?: DataAwsccGlueCatalogCreateDatabaseDefaultPermissions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccGlueCatalogCreateDatabaseDefaultPermissions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueCatalogCreateDatabaseDefaultPermissions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // permissions - computed: true, optional: false, required: false
-  public get permissions() {
-    return this.getListAttribute('permissions');
-  }
-
-  // principal - computed: true, optional: false, required: false
-  private _principal = new DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference(this, "principal");
-  public get principal() {
-    return this._principal;
-  }
-}
-
-export class DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsOutputReference {
-    return new DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccGlueCatalogCreateTableDefaultPermissionsToHclTerraform(struct);
 }
 export interface DataAwsccGlueCatalogCreateTableDefaultPermissionsPrincipal {
 }
@@ -635,190 +520,31 @@ export interface DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyn
 }
 
 export function dataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorToTerraform(struct?: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsErrorToTerraform(struct);
 }
-
 
 export function dataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorToHclTerraform(struct?: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_code - computed: true, optional: false, required: false
-  public get errorCode() {
-    return this.getStringAttribute('error_code');
-  }
-
-  // error_message - computed: true, optional: false, required: false
-  public get errorMessage() {
-    return this.getStringAttribute('error_message');
-  }
+  return dataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsErrorToHclTerraform(struct);
 }
 export interface DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails {
 }
 
 export function dataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsToTerraform(struct?: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsToHclTerraform(struct?: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // crawler_arn - computed: true, optional: false, required: false
-  public get crawlerArn() {
-    return this.getStringAttribute('crawler_arn');
-  }
-
-  // error - computed: true, optional: false, required: false
-  private _error = new DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsErrorOutputReference(this, "error");
-  public get error() {
-    return this._error;
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationManagedCrawlerDetailsToHclTerraform(struct);
 }
 export interface DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration {
 }
 
 export function dataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationToTerraform(struct?: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationToHclTerraform(struct?: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // managed_crawler_details - computed: true, optional: false, required: false
-  private _managedCrawlerDetails = new DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationManagedCrawlerDetailsOutputReference(this, "managed_crawler_details");
-  public get managedCrawlerDetails() {
-    return this._managedCrawlerDetails;
-  }
-
-  // refresh_interval_minutes - computed: true, optional: false, required: false
-  public get refreshIntervalMinutes() {
-    return this.getNumberAttribute('refresh_interval_minutes');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccGlueCatalogFederatedCatalogSyncConfiguration {
 }
@@ -876,7 +602,7 @@ export class DataAwsccGlueCatalogFederatedCatalogSyncConfigurationOutputReferenc
   }
 
   // lineage_sync_configuration - computed: true, optional: false, required: false
-  private _lineageSyncConfiguration = new DataAwsccGlueCatalogFederatedCatalogSyncConfigurationLineageSyncConfigurationOutputReference(this, "lineage_sync_configuration");
+  private _lineageSyncConfiguration = new DataAwsccGlueCatalogFederatedCatalogSyncConfigurationAssetsSyncConfigurationOutputReference(this, "lineage_sync_configuration");
   public get lineageSyncConfiguration() {
     return this._lineageSyncConfiguration;
   }
@@ -1166,7 +892,7 @@ export class DataAwsccGlueCatalog extends cdktn.TerraformDataSource {
   }
 
   // create_database_default_permissions - computed: true, optional: false, required: false
-  private _createDatabaseDefaultPermissions = new DataAwsccGlueCatalogCreateDatabaseDefaultPermissionsList(this, "create_database_default_permissions", false);
+  private _createDatabaseDefaultPermissions = new DataAwsccGlueCatalogCreateTableDefaultPermissionsList(this, "create_database_default_permissions", false);
   public get createDatabaseDefaultPermissions() {
     return this._createDatabaseDefaultPermissions;
   }

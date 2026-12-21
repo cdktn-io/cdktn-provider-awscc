@@ -121,130 +121,11 @@ export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguratio
 }
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningToTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scope_type: cdktn.stringToTerraform(struct!.scopeType),
-    scope_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopeValues),
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningToHclTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scope_type: {
-      value: cdktn.stringToHclTerraform(struct!.scopeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopeValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeType = this._scopeType;
-    }
-    if (this._scopeValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeValues = this._scopeValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scopeType = undefined;
-      this._scopeValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scopeType = value.scopeType;
-      this._scopeValues = value.scopeValues;
-    }
-  }
-
-  // scope_type - computed: true, optional: true, required: false
-  private _scopeType?: string; 
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-  public set scopeType(value: string) {
-    this._scopeType = value;
-  }
-  public resetScopeType() {
-    this._scopeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeTypeInput() {
-    return this._scopeType;
-  }
-
-  // scope_values - computed: true, optional: true, required: false
-  private _scopeValues?: string[]; 
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-  public set scopeValues(value: string[]) {
-    this._scopeValues = value;
-  }
-  public resetScopeValues() {
-    this._scopeValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeValuesInput() {
-    return this._scopeValues;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning {
   /**
@@ -260,130 +141,11 @@ export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguratio
 }
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningToTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scope_type: cdktn.stringToTerraform(struct!.scopeType),
-    scope_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopeValues),
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningToHclTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scope_type: {
-      value: cdktn.stringToHclTerraform(struct!.scopeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopeValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeType = this._scopeType;
-    }
-    if (this._scopeValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeValues = this._scopeValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scopeType = undefined;
-      this._scopeValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scopeType = value.scopeType;
-      this._scopeValues = value.scopeValues;
-    }
-  }
-
-  // scope_type - computed: true, optional: true, required: false
-  private _scopeType?: string; 
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-  public set scopeType(value: string) {
-    this._scopeType = value;
-  }
-  public resetScopeType() {
-    this._scopeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeTypeInput() {
-    return this._scopeType;
-  }
-
-  // scope_values - computed: true, optional: true, required: false
-  private _scopeValues?: string[]; 
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-  public set scopeValues(value: string[]) {
-    this._scopeValues = value;
-  }
-  public resetScopeValues() {
-    this._scopeValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeValuesInput() {
-    return this._scopeValues;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning {
   /**
@@ -399,130 +161,11 @@ export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguratio
 }
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningToTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scope_type: cdktn.stringToTerraform(struct!.scopeType),
-    scope_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopeValues),
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningToHclTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scope_type: {
-      value: cdktn.stringToHclTerraform(struct!.scopeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopeValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeType = this._scopeType;
-    }
-    if (this._scopeValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeValues = this._scopeValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scopeType = undefined;
-      this._scopeValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scopeType = value.scopeType;
-      this._scopeValues = value.scopeValues;
-    }
-  }
-
-  // scope_type - computed: true, optional: true, required: false
-  private _scopeType?: string; 
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-  public set scopeType(value: string) {
-    this._scopeType = value;
-  }
-  public resetScopeType() {
-    this._scopeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeTypeInput() {
-    return this._scopeType;
-  }
-
-  // scope_values - computed: true, optional: true, required: false
-  private _scopeValues?: string[]; 
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-  public set scopeValues(value: string[]) {
-    this._scopeValues = value;
-  }
-  public resetScopeValues() {
-    this._scopeValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeValuesInput() {
-    return this._scopeValues;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration {
   /**
@@ -546,149 +189,11 @@ export interface Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguratio
 }
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationToTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container_image_scanning: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningToTerraform(struct!.containerImageScanning),
-    serverless_scanning: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningToTerraform(struct!.serverlessScanning),
-    vm_scanning: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningToTerraform(struct!.vmScanning),
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationToTerraform(struct);
 }
-
 
 export function inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationToHclTerraform(struct?: Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container_image_scanning: {
-      value: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningToHclTerraform(struct!.containerImageScanning),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning",
-    },
-    serverless_scanning: {
-      value: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningToHclTerraform(struct!.serverlessScanning),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning",
-    },
-    vm_scanning: {
-      value: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningToHclTerraform(struct!.vmScanning),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._containerImageScanning?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerImageScanning = this._containerImageScanning?.internalValue;
-    }
-    if (this._serverlessScanning?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverlessScanning = this._serverlessScanning?.internalValue;
-    }
-    if (this._vmScanning?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vmScanning = this._vmScanning?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._containerImageScanning.internalValue = undefined;
-      this._serverlessScanning.internalValue = undefined;
-      this._vmScanning.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._containerImageScanning.internalValue = value.containerImageScanning;
-      this._serverlessScanning.internalValue = value.serverlessScanning;
-      this._vmScanning.internalValue = value.vmScanning;
-    }
-  }
-
-  // container_image_scanning - computed: true, optional: true, required: false
-  private _containerImageScanning = new Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningOutputReference(this, "container_image_scanning");
-  public get containerImageScanning() {
-    return this._containerImageScanning;
-  }
-  public putContainerImageScanning(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning) {
-    this._containerImageScanning.internalValue = value;
-  }
-  public resetContainerImageScanning() {
-    this._containerImageScanning.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerImageScanningInput() {
-    return this._containerImageScanning.internalValue;
-  }
-
-  // serverless_scanning - computed: true, optional: true, required: false
-  private _serverlessScanning = new Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningOutputReference(this, "serverless_scanning");
-  public get serverlessScanning() {
-    return this._serverlessScanning;
-  }
-  public putServerlessScanning(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning) {
-    this._serverlessScanning.internalValue = value;
-  }
-  public resetServerlessScanning() {
-    this._serverlessScanning.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverlessScanningInput() {
-    return this._serverlessScanning.internalValue;
-  }
-
-  // vm_scanning - computed: true, optional: true, required: false
-  private _vmScanning = new Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningOutputReference(this, "vm_scanning");
-  public get vmScanning() {
-    return this._vmScanning;
-  }
-  public putVmScanning(value: Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning) {
-    this._vmScanning.internalValue = value;
-  }
-  public resetVmScanning() {
-    this._vmScanning.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vmScanningInput() {
-    return this._vmScanning.internalValue;
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationToHclTerraform(struct);
 }
 export interface Inspectorv2ConnectorProviderConfigurationAzure {
   /**
@@ -726,7 +231,7 @@ export function inspectorv2ConnectorProviderConfigurationAzureToTerraform(struct
     auto_install_vm_scanner: cdktn.booleanToTerraform(struct!.autoInstallVmScanner),
     aws_config_connector_arn: cdktn.stringToTerraform(struct!.awsConfigConnectorArn),
     azure_regions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.azureRegions),
-    scope_configuration: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationToTerraform(struct!.scopeConfiguration),
+    scope_configuration: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationToTerraform(struct!.scopeConfiguration),
   }
 }
 
@@ -756,10 +261,10 @@ export function inspectorv2ConnectorProviderConfigurationAzureToHclTerraform(str
       storageClassType: "stringList",
     },
     scope_configuration: {
-      value: inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationToHclTerraform(struct!.scopeConfiguration),
+      value: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationToHclTerraform(struct!.scopeConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration",
+      storageClassType: "Inspectorv2ConnectorProviderConfigurationGcpScopeConfiguration",
     },
   };
 
@@ -876,7 +381,7 @@ export class Inspectorv2ConnectorProviderConfigurationAzureOutputReference exten
   }
 
   // scope_configuration - computed: true, optional: true, required: false
-  private _scopeConfiguration = new Inspectorv2ConnectorProviderConfigurationAzureScopeConfigurationOutputReference(this, "scope_configuration");
+  private _scopeConfiguration = new Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationOutputReference(this, "scope_configuration");
   public get scopeConfiguration() {
     return this._scopeConfiguration;
   }
@@ -887,7 +392,7 @@ export class Inspectorv2ConnectorProviderConfigurationAzureOutputReference exten
     this._scopeConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scopeConfigurationInput() {
+  public get scopeConfigurationInput(): Inspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | cdktn.IResolvable | undefined {
     return this._scopeConfiguration.internalValue;
   }
 }
@@ -905,130 +410,11 @@ export interface Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationC
 }
 
 export function inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningToTerraform(struct?: Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scope_type: cdktn.stringToTerraform(struct!.scopeType),
-    scope_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopeValues),
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningToHclTerraform(struct?: Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scope_type: {
-      value: cdktn.stringToHclTerraform(struct!.scopeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopeValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeType = this._scopeType;
-    }
-    if (this._scopeValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeValues = this._scopeValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scopeType = undefined;
-      this._scopeValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scopeType = value.scopeType;
-      this._scopeValues = value.scopeValues;
-    }
-  }
-
-  // scope_type - computed: true, optional: true, required: false
-  private _scopeType?: string; 
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-  public set scopeType(value: string) {
-    this._scopeType = value;
-  }
-  public resetScopeType() {
-    this._scopeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeTypeInput() {
-    return this._scopeType;
-  }
-
-  // scope_values - computed: true, optional: true, required: false
-  private _scopeValues?: string[]; 
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-  public set scopeValues(value: string[]) {
-    this._scopeValues = value;
-  }
-  public resetScopeValues() {
-    this._scopeValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeValuesInput() {
-    return this._scopeValues;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning {
   /**
@@ -1044,130 +430,11 @@ export interface Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationS
 }
 
 export function inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningToTerraform(struct?: Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scope_type: cdktn.stringToTerraform(struct!.scopeType),
-    scope_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopeValues),
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningToHclTerraform(struct?: Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scope_type: {
-      value: cdktn.stringToHclTerraform(struct!.scopeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopeValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeType = this._scopeType;
-    }
-    if (this._scopeValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopeValues = this._scopeValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scopeType = undefined;
-      this._scopeValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scopeType = value.scopeType;
-      this._scopeValues = value.scopeValues;
-    }
-  }
-
-  // scope_type - computed: true, optional: true, required: false
-  private _scopeType?: string; 
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-  public set scopeType(value: string) {
-    this._scopeType = value;
-  }
-  public resetScopeType() {
-    this._scopeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeTypeInput() {
-    return this._scopeType;
-  }
-
-  // scope_values - computed: true, optional: true, required: false
-  private _scopeValues?: string[]; 
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-  public set scopeValues(value: string[]) {
-    this._scopeValues = value;
-  }
-  public resetScopeValues() {
-    this._scopeValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeValuesInput() {
-    return this._scopeValues;
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanning {
   /**
@@ -1335,8 +602,8 @@ export function inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationTo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    container_image_scanning: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningToTerraform(struct!.containerImageScanning),
-    serverless_scanning: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningToTerraform(struct!.serverlessScanning),
+    container_image_scanning: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct!.containerImageScanning),
+    serverless_scanning: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct!.serverlessScanning),
     vm_scanning: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct!.vmScanning),
   }
 }
@@ -1349,16 +616,16 @@ export function inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationTo
   }
   const attrs = {
     container_image_scanning: {
-      value: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningToHclTerraform(struct!.containerImageScanning),
+      value: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct!.containerImageScanning),
       isBlock: true,
       type: "struct",
-      storageClassType: "Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning",
+      storageClassType: "Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanning",
     },
     serverless_scanning: {
-      value: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningToHclTerraform(struct!.serverlessScanning),
+      value: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct!.serverlessScanning),
       isBlock: true,
       type: "struct",
-      storageClassType: "Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning",
+      storageClassType: "Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanning",
     },
     vm_scanning: {
       value: inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct!.vmScanning),
@@ -1427,7 +694,7 @@ export class Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationOutpu
   }
 
   // container_image_scanning - computed: true, optional: true, required: false
-  private _containerImageScanning = new Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningOutputReference(this, "container_image_scanning");
+  private _containerImageScanning = new Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningOutputReference(this, "container_image_scanning");
   public get containerImageScanning() {
     return this._containerImageScanning;
   }
@@ -1438,12 +705,12 @@ export class Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationOutpu
     this._containerImageScanning.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get containerImageScanningInput() {
+  public get containerImageScanningInput(): Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | cdktn.IResolvable | undefined {
     return this._containerImageScanning.internalValue;
   }
 
   // serverless_scanning - computed: true, optional: true, required: false
-  private _serverlessScanning = new Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningOutputReference(this, "serverless_scanning");
+  private _serverlessScanning = new Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningOutputReference(this, "serverless_scanning");
   public get serverlessScanning() {
     return this._serverlessScanning;
   }
@@ -1454,7 +721,7 @@ export class Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationOutpu
     this._serverlessScanning.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serverlessScanningInput() {
+  public get serverlessScanningInput(): Inspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | cdktn.IResolvable | undefined {
     return this._serverlessScanning.internalValue;
   }
 

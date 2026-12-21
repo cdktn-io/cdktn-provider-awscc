@@ -26,81 +26,11 @@ export interface DataAwsccElasticloadbalancingproxyProxyAttributes {
 }
 
 export function dataAwsccElasticloadbalancingproxyProxyAttributesToTerraform(struct?: DataAwsccElasticloadbalancingproxyProxyAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccElasticloadbalancingproxyProxyTagsToTerraform(struct);
 }
-
 
 export function dataAwsccElasticloadbalancingproxyProxyAttributesToHclTerraform(struct?: DataAwsccElasticloadbalancingproxyProxyAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccElasticloadbalancingproxyProxyAttributes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccElasticloadbalancingproxyProxyAttributes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccElasticloadbalancingproxyProxyAttributesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference {
-    return new DataAwsccElasticloadbalancingproxyProxyAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccElasticloadbalancingproxyProxyTagsToHclTerraform(struct);
 }
 export interface DataAwsccElasticloadbalancingproxyProxyAvailabilityZones {
 }
@@ -191,55 +121,11 @@ export interface DataAwsccElasticloadbalancingproxyProxyConfigurationArchive {
 }
 
 export function dataAwsccElasticloadbalancingproxyProxyConfigurationArchiveToTerraform(struct?: DataAwsccElasticloadbalancingproxyProxyConfigurationArchive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccElasticloadbalancingproxyProxyConfigurationFileToTerraform(struct);
 }
-
 
 export function dataAwsccElasticloadbalancingproxyProxyConfigurationArchiveToHclTerraform(struct?: DataAwsccElasticloadbalancingproxyProxyConfigurationArchive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccElasticloadbalancingproxyProxyConfigurationArchive | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccElasticloadbalancingproxyProxyConfigurationArchive | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // configuration_bytes - computed: true, optional: false, required: false
-  public get configurationBytes() {
-    return this.getStringAttribute('configuration_bytes');
-  }
+  return dataAwsccElasticloadbalancingproxyProxyConfigurationFileToHclTerraform(struct);
 }
 export interface DataAwsccElasticloadbalancingproxyProxyConfigurationFile {
 }
@@ -568,7 +454,7 @@ export class DataAwsccElasticloadbalancingproxyProxy extends cdktn.TerraformData
   }
 
   // attributes - computed: true, optional: false, required: false
-  private _attributes = new DataAwsccElasticloadbalancingproxyProxyAttributesList(this, "attributes", false);
+  private _attributes = new DataAwsccElasticloadbalancingproxyProxyTagsList(this, "attributes", false);
   public get attributes() {
     return this._attributes;
   }
@@ -580,7 +466,7 @@ export class DataAwsccElasticloadbalancingproxyProxy extends cdktn.TerraformData
   }
 
   // configuration_archive - computed: true, optional: false, required: false
-  private _configurationArchive = new DataAwsccElasticloadbalancingproxyProxyConfigurationArchiveOutputReference(this, "configuration_archive");
+  private _configurationArchive = new DataAwsccElasticloadbalancingproxyProxyConfigurationFileOutputReference(this, "configuration_archive");
   public get configurationArchive() {
     return this._configurationArchive;
   }

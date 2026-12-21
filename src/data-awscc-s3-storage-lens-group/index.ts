@@ -26,276 +26,41 @@ export interface DataAwsccS3StorageLensGroupFilterAndMatchAnyTag {
 }
 
 export function dataAwsccS3StorageLensGroupFilterAndMatchAnyTagToTerraform(struct?: DataAwsccS3StorageLensGroupFilterAndMatchAnyTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchAnyTagToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterAndMatchAnyTagToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterAndMatchAnyTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterAndMatchAnyTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterAndMatchAnyTag | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterAndMatchAnyTag | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccS3StorageLensGroupFilterAndMatchAnyTagList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccS3StorageLensGroupFilterAndMatchAnyTagOutputReference {
-    return new DataAwsccS3StorageLensGroupFilterAndMatchAnyTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchAnyTagToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterAndMatchObjectAge {
 }
 
 export function dataAwsccS3StorageLensGroupFilterAndMatchObjectAgeToTerraform(struct?: DataAwsccS3StorageLensGroupFilterAndMatchObjectAge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectAgeToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterAndMatchObjectAgeToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterAndMatchObjectAge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterAndMatchObjectAgeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterAndMatchObjectAge | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterAndMatchObjectAge | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // days_greater_than - computed: true, optional: false, required: false
-  public get daysGreaterThan() {
-    return this.getNumberAttribute('days_greater_than');
-  }
-
-  // days_less_than - computed: true, optional: false, required: false
-  public get daysLessThan() {
-    return this.getNumberAttribute('days_less_than');
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectAgeToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterAndMatchObjectSize {
 }
 
 export function dataAwsccS3StorageLensGroupFilterAndMatchObjectSizeToTerraform(struct?: DataAwsccS3StorageLensGroupFilterAndMatchObjectSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectSizeToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterAndMatchObjectSizeToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterAndMatchObjectSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterAndMatchObjectSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterAndMatchObjectSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterAndMatchObjectSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bytes_greater_than - computed: true, optional: false, required: false
-  public get bytesGreaterThan() {
-    return this.getNumberAttribute('bytes_greater_than');
-  }
-
-  // bytes_less_than - computed: true, optional: false, required: false
-  public get bytesLessThan() {
-    return this.getNumberAttribute('bytes_less_than');
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectSizeToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterAnd {
 }
 
 export function dataAwsccS3StorageLensGroupFilterAndToTerraform(struct?: DataAwsccS3StorageLensGroupFilterAnd): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterOrToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterAndToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterAnd): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterAnd | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterAnd | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // match_any_prefix - computed: true, optional: false, required: false
-  public get matchAnyPrefix() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_any_prefix'));
-  }
-
-  // match_any_suffix - computed: true, optional: false, required: false
-  public get matchAnySuffix() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_any_suffix'));
-  }
-
-  // match_any_tag - computed: true, optional: false, required: false
-  private _matchAnyTag = new DataAwsccS3StorageLensGroupFilterAndMatchAnyTagList(this, "match_any_tag", true);
-  public get matchAnyTag() {
-    return this._matchAnyTag;
-  }
-
-  // match_object_age - computed: true, optional: false, required: false
-  private _matchObjectAge = new DataAwsccS3StorageLensGroupFilterAndMatchObjectAgeOutputReference(this, "match_object_age");
-  public get matchObjectAge() {
-    return this._matchObjectAge;
-  }
-
-  // match_object_size - computed: true, optional: false, required: false
-  private _matchObjectSize = new DataAwsccS3StorageLensGroupFilterAndMatchObjectSizeOutputReference(this, "match_object_size");
-  public get matchObjectSize() {
-    return this._matchObjectSize;
-  }
+  return dataAwsccS3StorageLensGroupFilterOrToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterMatchAnyTag {
 }
@@ -499,199 +264,31 @@ export interface DataAwsccS3StorageLensGroupFilterOrMatchAnyTag {
 }
 
 export function dataAwsccS3StorageLensGroupFilterOrMatchAnyTagToTerraform(struct?: DataAwsccS3StorageLensGroupFilterOrMatchAnyTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchAnyTagToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterOrMatchAnyTagToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterOrMatchAnyTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterOrMatchAnyTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterOrMatchAnyTag | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterOrMatchAnyTag | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccS3StorageLensGroupFilterOrMatchAnyTagList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccS3StorageLensGroupFilterOrMatchAnyTagOutputReference {
-    return new DataAwsccS3StorageLensGroupFilterOrMatchAnyTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchAnyTagToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterOrMatchObjectAge {
 }
 
 export function dataAwsccS3StorageLensGroupFilterOrMatchObjectAgeToTerraform(struct?: DataAwsccS3StorageLensGroupFilterOrMatchObjectAge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectAgeToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterOrMatchObjectAgeToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterOrMatchObjectAge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterOrMatchObjectAgeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterOrMatchObjectAge | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterOrMatchObjectAge | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // days_greater_than - computed: true, optional: false, required: false
-  public get daysGreaterThan() {
-    return this.getNumberAttribute('days_greater_than');
-  }
-
-  // days_less_than - computed: true, optional: false, required: false
-  public get daysLessThan() {
-    return this.getNumberAttribute('days_less_than');
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectAgeToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterOrMatchObjectSize {
 }
 
 export function dataAwsccS3StorageLensGroupFilterOrMatchObjectSizeToTerraform(struct?: DataAwsccS3StorageLensGroupFilterOrMatchObjectSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectSizeToTerraform(struct);
 }
-
 
 export function dataAwsccS3StorageLensGroupFilterOrMatchObjectSizeToHclTerraform(struct?: DataAwsccS3StorageLensGroupFilterOrMatchObjectSize): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccS3StorageLensGroupFilterOrMatchObjectSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccS3StorageLensGroupFilterOrMatchObjectSize | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccS3StorageLensGroupFilterOrMatchObjectSize | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bytes_greater_than - computed: true, optional: false, required: false
-  public get bytesGreaterThan() {
-    return this.getNumberAttribute('bytes_greater_than');
-  }
-
-  // bytes_less_than - computed: true, optional: false, required: false
-  public get bytesLessThan() {
-    return this.getNumberAttribute('bytes_less_than');
-  }
+  return dataAwsccS3StorageLensGroupFilterMatchObjectSizeToHclTerraform(struct);
 }
 export interface DataAwsccS3StorageLensGroupFilterOr {
 }
@@ -753,19 +350,19 @@ export class DataAwsccS3StorageLensGroupFilterOrOutputReference extends cdktn.Co
   }
 
   // match_any_tag - computed: true, optional: false, required: false
-  private _matchAnyTag = new DataAwsccS3StorageLensGroupFilterOrMatchAnyTagList(this, "match_any_tag", true);
+  private _matchAnyTag = new DataAwsccS3StorageLensGroupFilterMatchAnyTagList(this, "match_any_tag", true);
   public get matchAnyTag() {
     return this._matchAnyTag;
   }
 
   // match_object_age - computed: true, optional: false, required: false
-  private _matchObjectAge = new DataAwsccS3StorageLensGroupFilterOrMatchObjectAgeOutputReference(this, "match_object_age");
+  private _matchObjectAge = new DataAwsccS3StorageLensGroupFilterMatchObjectAgeOutputReference(this, "match_object_age");
   public get matchObjectAge() {
     return this._matchObjectAge;
   }
 
   // match_object_size - computed: true, optional: false, required: false
-  private _matchObjectSize = new DataAwsccS3StorageLensGroupFilterOrMatchObjectSizeOutputReference(this, "match_object_size");
+  private _matchObjectSize = new DataAwsccS3StorageLensGroupFilterMatchObjectSizeOutputReference(this, "match_object_size");
   public get matchObjectSize() {
     return this._matchObjectSize;
   }
@@ -820,7 +417,7 @@ export class DataAwsccS3StorageLensGroupFilterOutputReference extends cdktn.Comp
   }
 
   // and - computed: true, optional: false, required: false
-  private _and = new DataAwsccS3StorageLensGroupFilterAndOutputReference(this, "and");
+  private _and = new DataAwsccS3StorageLensGroupFilterOrOutputReference(this, "and");
   public get and() {
     return this._and;
   }

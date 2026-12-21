@@ -2474,120 +2474,11 @@ export interface SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAn
 }
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisToTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: true, optional: true, required: false
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  public resetAnalyzer() {
-    this._analyzer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: true, optional: true, required: false
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  public resetResultField() {
-    this._resultField = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct {
   /**
@@ -2601,120 +2492,11 @@ export interface SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIs
 }
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_lists: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.addressLists),
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_lists: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.addressLists),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLists !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLists = this._addressLists;
-    }
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressLists = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressLists = value.addressLists;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // address_lists - computed: true, optional: true, required: false
-  private _addressLists?: string[]; 
-  public get addressLists() {
-    return this.getListAttribute('address_lists');
-  }
-  public set addressLists(value: string[]) {
-    this._addressLists = value;
-  }
-  public resetAddressLists() {
-    this._addressLists = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressListsInput() {
-    return this._addressLists;
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate {
   /**
@@ -2732,149 +2514,11 @@ export interface SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate {
 }
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateToTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analysis: sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisToTerraform(struct!.analysis),
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-    is_in_address_list: sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct!.isInAddressList),
-  }
+  return sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analysis: {
-      value: sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis",
-    },
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_in_address_list: {
-      value: sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct!.isInAddressList),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analysis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analysis = this._analysis?.internalValue;
-    }
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    if (this._isInAddressList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isInAddressList = this._isInAddressList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analysis.internalValue = undefined;
-      this._attribute = undefined;
-      this._isInAddressList.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analysis.internalValue = value.analysis;
-      this._attribute = value.attribute;
-      this._isInAddressList.internalValue = value.isInAddressList;
-    }
-  }
-
-  // analysis - computed: true, optional: true, required: false
-  private _analysis = new SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysisOutputReference(this, "analysis");
-  public get analysis() {
-    return this._analysis;
-  }
-  public putAnalysis(value: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateAnalysis) {
-    this._analysis.internalValue = value;
-  }
-  public resetAnalysis() {
-    this._analysis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
-    return this._analysis.internalValue;
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-
-  // is_in_address_list - computed: true, optional: true, required: false
-  private _isInAddressList = new SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStructOutputReference(this, "is_in_address_list");
-  public get isInAddressList() {
-    return this._isInAddressList;
-  }
-  public putIsInAddressList(value: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateIsInAddressListStruct) {
-    this._isInAddressList.internalValue = value;
-  }
-  public resetIsInAddressList() {
-    this._isInAddressList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isInAddressListInput() {
-    return this._isInAddressList.internalValue;
-  }
+  return sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsBooleanExpression {
   /**
@@ -2888,120 +2532,11 @@ export interface SesMailManagerRuleSetRulesConditionsBooleanExpression {
 }
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionToTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    evaluate: sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateToTerraform(struct!.evaluate),
-    operator: cdktn.stringToTerraform(struct!.operator),
-  }
+  return sesMailManagerRuleSetRulesUnlessBooleanExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsBooleanExpressionToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsBooleanExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    evaluate: {
-      value: sesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateToHclTerraform(struct!.evaluate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsBooleanExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsBooleanExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsBooleanExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = undefined;
-      this._operator = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = value.evaluate;
-      this._operator = value.operator;
-    }
-  }
-
-  // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: SesMailManagerRuleSetRulesConditionsBooleanExpressionEvaluate) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
+  return sesMailManagerRuleSetRulesUnlessBooleanExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsDmarcExpression {
   /**
@@ -3015,120 +2550,11 @@ export interface SesMailManagerRuleSetRulesConditionsDmarcExpression {
 }
 
 export function sesMailManagerRuleSetRulesConditionsDmarcExpressionToTerraform(struct?: SesMailManagerRuleSetRulesConditionsDmarcExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return sesMailManagerRuleSetRulesUnlessDmarcExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsDmarcExpressionToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsDmarcExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsDmarcExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsDmarcExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsDmarcExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._values = value.values;
-    }
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return sesMailManagerRuleSetRulesUnlessDmarcExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate {
   /**
@@ -3138,91 +2564,11 @@ export interface SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate {
 }
 
 export function sesMailManagerRuleSetRulesConditionsIpExpressionEvaluateToTerraform(struct?: SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsIpExpressionEvaluateToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsIpExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsIpExpression {
   /**
@@ -3240,149 +2586,11 @@ export interface SesMailManagerRuleSetRulesConditionsIpExpression {
 }
 
 export function sesMailManagerRuleSetRulesConditionsIpExpressionToTerraform(struct?: SesMailManagerRuleSetRulesConditionsIpExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    evaluate: sesMailManagerRuleSetRulesConditionsIpExpressionEvaluateToTerraform(struct!.evaluate),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsIpExpressionToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsIpExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    evaluate: {
-      value: sesMailManagerRuleSetRulesConditionsIpExpressionEvaluateToHclTerraform(struct!.evaluate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsIpExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsIpExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsIpExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = value.evaluate;
-      this._operator = value.operator;
-      this._values = value.values;
-    }
-  }
-
-  // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerRuleSetRulesConditionsIpExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: SesMailManagerRuleSetRulesConditionsIpExpressionEvaluate) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate {
   /**
@@ -3392,91 +2600,11 @@ export interface SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate {
 }
 
 export function sesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateToTerraform(struct?: SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsNumberExpression {
   /**
@@ -3494,149 +2622,11 @@ export interface SesMailManagerRuleSetRulesConditionsNumberExpression {
 }
 
 export function sesMailManagerRuleSetRulesConditionsNumberExpressionToTerraform(struct?: SesMailManagerRuleSetRulesConditionsNumberExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    evaluate: sesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateToTerraform(struct!.evaluate),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return sesMailManagerRuleSetRulesUnlessNumberExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsNumberExpressionToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsNumberExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    evaluate: {
-      value: sesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateToHclTerraform(struct!.evaluate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsNumberExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsNumberExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsNumberExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = value.evaluate;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: SesMailManagerRuleSetRulesConditionsNumberExpressionEvaluate) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return sesMailManagerRuleSetRulesUnlessNumberExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis {
   /**
@@ -3650,120 +2640,11 @@ export interface SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAna
 }
 
 export function sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisToTerraform(struct?: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: true, optional: true, required: false
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  public resetAnalyzer() {
-    this._analyzer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: true, optional: true, required: false
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  public resetResultField() {
-    this._resultField = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate {
   /**
@@ -3785,178 +2666,11 @@ export interface SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate {
 }
 
 export function sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateToTerraform(struct?: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analysis: sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisToTerraform(struct!.analysis),
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-    client_certificate_attribute: cdktn.stringToTerraform(struct!.clientCertificateAttribute),
-    mime_header_attribute: cdktn.stringToTerraform(struct!.mimeHeaderAttribute),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analysis: {
-      value: sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis",
-    },
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_certificate_attribute: {
-      value: cdktn.stringToHclTerraform(struct!.clientCertificateAttribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_header_attribute: {
-      value: cdktn.stringToHclTerraform(struct!.mimeHeaderAttribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analysis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analysis = this._analysis?.internalValue;
-    }
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    if (this._clientCertificateAttribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientCertificateAttribute = this._clientCertificateAttribute;
-    }
-    if (this._mimeHeaderAttribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeHeaderAttribute = this._mimeHeaderAttribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analysis.internalValue = undefined;
-      this._attribute = undefined;
-      this._clientCertificateAttribute = undefined;
-      this._mimeHeaderAttribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analysis.internalValue = value.analysis;
-      this._attribute = value.attribute;
-      this._clientCertificateAttribute = value.clientCertificateAttribute;
-      this._mimeHeaderAttribute = value.mimeHeaderAttribute;
-    }
-  }
-
-  // analysis - computed: true, optional: true, required: false
-  private _analysis = new SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
-  public get analysis() {
-    return this._analysis;
-  }
-  public putAnalysis(value: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateAnalysis) {
-    this._analysis.internalValue = value;
-  }
-  public resetAnalysis() {
-    this._analysis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
-    return this._analysis.internalValue;
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-
-  // client_certificate_attribute - computed: true, optional: true, required: false
-  private _clientCertificateAttribute?: string; 
-  public get clientCertificateAttribute() {
-    return this.getStringAttribute('client_certificate_attribute');
-  }
-  public set clientCertificateAttribute(value: string) {
-    this._clientCertificateAttribute = value;
-  }
-  public resetClientCertificateAttribute() {
-    this._clientCertificateAttribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientCertificateAttributeInput() {
-    return this._clientCertificateAttribute;
-  }
-
-  // mime_header_attribute - computed: true, optional: true, required: false
-  private _mimeHeaderAttribute?: string; 
-  public get mimeHeaderAttribute() {
-    return this.getStringAttribute('mime_header_attribute');
-  }
-  public set mimeHeaderAttribute(value: string) {
-    this._mimeHeaderAttribute = value;
-  }
-  public resetMimeHeaderAttribute() {
-    this._mimeHeaderAttribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeHeaderAttributeInput() {
-    return this._mimeHeaderAttribute;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsStringExpression {
   /**
@@ -3974,149 +2688,11 @@ export interface SesMailManagerRuleSetRulesConditionsStringExpression {
 }
 
 export function sesMailManagerRuleSetRulesConditionsStringExpressionToTerraform(struct?: SesMailManagerRuleSetRulesConditionsStringExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    evaluate: sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateToTerraform(struct!.evaluate),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsStringExpressionToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsStringExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    evaluate: {
-      value: sesMailManagerRuleSetRulesConditionsStringExpressionEvaluateToHclTerraform(struct!.evaluate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsStringExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsStringExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsStringExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = value.evaluate;
-      this._operator = value.operator;
-      this._values = value.values;
-    }
-  }
-
-  // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerRuleSetRulesConditionsStringExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: SesMailManagerRuleSetRulesConditionsStringExpressionEvaluate) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis {
   /**
@@ -4130,120 +2706,11 @@ export interface SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAn
 }
 
 export function sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisToTerraform(struct?: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: true, optional: true, required: false
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  public resetAnalyzer() {
-    this._analyzer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: true, optional: true, required: false
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  public resetResultField() {
-    this._resultField = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate {
   /**
@@ -4257,120 +2724,11 @@ export interface SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate {
 }
 
 export function sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateToTerraform(struct?: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analysis: sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisToTerraform(struct!.analysis),
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analysis: {
-      value: sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis",
-    },
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analysis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analysis = this._analysis?.internalValue;
-    }
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analysis.internalValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analysis.internalValue = value.analysis;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // analysis - computed: true, optional: true, required: false
-  private _analysis = new SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysisOutputReference(this, "analysis");
-  public get analysis() {
-    return this._analysis;
-  }
-  public putAnalysis(value: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateAnalysis) {
-    this._analysis.internalValue = value;
-  }
-  public resetAnalysis() {
-    this._analysis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
-    return this._analysis.internalValue;
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditionsVerdictExpression {
   /**
@@ -4388,149 +2746,11 @@ export interface SesMailManagerRuleSetRulesConditionsVerdictExpression {
 }
 
 export function sesMailManagerRuleSetRulesConditionsVerdictExpressionToTerraform(struct?: SesMailManagerRuleSetRulesConditionsVerdictExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    evaluate: sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateToTerraform(struct!.evaluate),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return sesMailManagerRuleSetRulesUnlessVerdictExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsVerdictExpressionToHclTerraform(struct?: SesMailManagerRuleSetRulesConditionsVerdictExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    evaluate: {
-      value: sesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateToHclTerraform(struct!.evaluate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsVerdictExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditionsVerdictExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditionsVerdictExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = value.evaluate;
-      this._operator = value.operator;
-      this._values = value.values;
-    }
-  }
-
-  // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: SesMailManagerRuleSetRulesConditionsVerdictExpressionEvaluate) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return sesMailManagerRuleSetRulesUnlessVerdictExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesConditions {
   /**
@@ -4560,258 +2780,11 @@ export interface SesMailManagerRuleSetRulesConditions {
 }
 
 export function sesMailManagerRuleSetRulesConditionsToTerraform(struct?: SesMailManagerRuleSetRulesConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_expression: sesMailManagerRuleSetRulesConditionsBooleanExpressionToTerraform(struct!.booleanExpression),
-    dmarc_expression: sesMailManagerRuleSetRulesConditionsDmarcExpressionToTerraform(struct!.dmarcExpression),
-    ip_expression: sesMailManagerRuleSetRulesConditionsIpExpressionToTerraform(struct!.ipExpression),
-    number_expression: sesMailManagerRuleSetRulesConditionsNumberExpressionToTerraform(struct!.numberExpression),
-    string_expression: sesMailManagerRuleSetRulesConditionsStringExpressionToTerraform(struct!.stringExpression),
-    verdict_expression: sesMailManagerRuleSetRulesConditionsVerdictExpressionToTerraform(struct!.verdictExpression),
-  }
+  return sesMailManagerRuleSetRulesUnlessToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesConditionsToHclTerraform(struct?: SesMailManagerRuleSetRulesConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_expression: {
-      value: sesMailManagerRuleSetRulesConditionsBooleanExpressionToHclTerraform(struct!.booleanExpression),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsBooleanExpression",
-    },
-    dmarc_expression: {
-      value: sesMailManagerRuleSetRulesConditionsDmarcExpressionToHclTerraform(struct!.dmarcExpression),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsDmarcExpression",
-    },
-    ip_expression: {
-      value: sesMailManagerRuleSetRulesConditionsIpExpressionToHclTerraform(struct!.ipExpression),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsIpExpression",
-    },
-    number_expression: {
-      value: sesMailManagerRuleSetRulesConditionsNumberExpressionToHclTerraform(struct!.numberExpression),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsNumberExpression",
-    },
-    string_expression: {
-      value: sesMailManagerRuleSetRulesConditionsStringExpressionToHclTerraform(struct!.stringExpression),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsStringExpression",
-    },
-    verdict_expression: {
-      value: sesMailManagerRuleSetRulesConditionsVerdictExpressionToHclTerraform(struct!.verdictExpression),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsVerdictExpression",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesConditions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanExpression = this._booleanExpression?.internalValue;
-    }
-    if (this._dmarcExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dmarcExpression = this._dmarcExpression?.internalValue;
-    }
-    if (this._ipExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipExpression = this._ipExpression?.internalValue;
-    }
-    if (this._numberExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberExpression = this._numberExpression?.internalValue;
-    }
-    if (this._stringExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringExpression = this._stringExpression?.internalValue;
-    }
-    if (this._verdictExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.verdictExpression = this._verdictExpression?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesConditions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanExpression.internalValue = undefined;
-      this._dmarcExpression.internalValue = undefined;
-      this._ipExpression.internalValue = undefined;
-      this._numberExpression.internalValue = undefined;
-      this._stringExpression.internalValue = undefined;
-      this._verdictExpression.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanExpression.internalValue = value.booleanExpression;
-      this._dmarcExpression.internalValue = value.dmarcExpression;
-      this._ipExpression.internalValue = value.ipExpression;
-      this._numberExpression.internalValue = value.numberExpression;
-      this._stringExpression.internalValue = value.stringExpression;
-      this._verdictExpression.internalValue = value.verdictExpression;
-    }
-  }
-
-  // boolean_expression - computed: true, optional: true, required: false
-  private _booleanExpression = new SesMailManagerRuleSetRulesConditionsBooleanExpressionOutputReference(this, "boolean_expression");
-  public get booleanExpression() {
-    return this._booleanExpression;
-  }
-  public putBooleanExpression(value: SesMailManagerRuleSetRulesConditionsBooleanExpression) {
-    this._booleanExpression.internalValue = value;
-  }
-  public resetBooleanExpression() {
-    this._booleanExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanExpressionInput() {
-    return this._booleanExpression.internalValue;
-  }
-
-  // dmarc_expression - computed: true, optional: true, required: false
-  private _dmarcExpression = new SesMailManagerRuleSetRulesConditionsDmarcExpressionOutputReference(this, "dmarc_expression");
-  public get dmarcExpression() {
-    return this._dmarcExpression;
-  }
-  public putDmarcExpression(value: SesMailManagerRuleSetRulesConditionsDmarcExpression) {
-    this._dmarcExpression.internalValue = value;
-  }
-  public resetDmarcExpression() {
-    this._dmarcExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dmarcExpressionInput() {
-    return this._dmarcExpression.internalValue;
-  }
-
-  // ip_expression - computed: true, optional: true, required: false
-  private _ipExpression = new SesMailManagerRuleSetRulesConditionsIpExpressionOutputReference(this, "ip_expression");
-  public get ipExpression() {
-    return this._ipExpression;
-  }
-  public putIpExpression(value: SesMailManagerRuleSetRulesConditionsIpExpression) {
-    this._ipExpression.internalValue = value;
-  }
-  public resetIpExpression() {
-    this._ipExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipExpressionInput() {
-    return this._ipExpression.internalValue;
-  }
-
-  // number_expression - computed: true, optional: true, required: false
-  private _numberExpression = new SesMailManagerRuleSetRulesConditionsNumberExpressionOutputReference(this, "number_expression");
-  public get numberExpression() {
-    return this._numberExpression;
-  }
-  public putNumberExpression(value: SesMailManagerRuleSetRulesConditionsNumberExpression) {
-    this._numberExpression.internalValue = value;
-  }
-  public resetNumberExpression() {
-    this._numberExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberExpressionInput() {
-    return this._numberExpression.internalValue;
-  }
-
-  // string_expression - computed: true, optional: true, required: false
-  private _stringExpression = new SesMailManagerRuleSetRulesConditionsStringExpressionOutputReference(this, "string_expression");
-  public get stringExpression() {
-    return this._stringExpression;
-  }
-  public putStringExpression(value: SesMailManagerRuleSetRulesConditionsStringExpression) {
-    this._stringExpression.internalValue = value;
-  }
-  public resetStringExpression() {
-    this._stringExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringExpressionInput() {
-    return this._stringExpression.internalValue;
-  }
-
-  // verdict_expression - computed: true, optional: true, required: false
-  private _verdictExpression = new SesMailManagerRuleSetRulesConditionsVerdictExpressionOutputReference(this, "verdict_expression");
-  public get verdictExpression() {
-    return this._verdictExpression;
-  }
-  public putVerdictExpression(value: SesMailManagerRuleSetRulesConditionsVerdictExpression) {
-    this._verdictExpression.internalValue = value;
-  }
-  public resetVerdictExpression() {
-    this._verdictExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get verdictExpressionInput() {
-    return this._verdictExpression.internalValue;
-  }
-}
-
-export class SesMailManagerRuleSetRulesConditionsList extends cdktn.ComplexList {
-  public internalValue? : SesMailManagerRuleSetRulesConditions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SesMailManagerRuleSetRulesConditionsOutputReference {
-    return new SesMailManagerRuleSetRulesConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sesMailManagerRuleSetRulesUnlessToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis {
   /**
@@ -4825,120 +2798,11 @@ export interface SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalys
 }
 
 export function sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisToTerraform(struct?: SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: true, optional: true, required: false
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  public resetAnalyzer() {
-    this._analyzer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: true, optional: true, required: false
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  public resetResultField() {
-    this._resultField = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStruct {
   /**
@@ -5088,7 +2952,7 @@ export function sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    analysis: sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisToTerraform(struct!.analysis),
+    analysis: sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct!.analysis),
     attribute: cdktn.stringToTerraform(struct!.attribute),
     is_in_address_list: sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct!.isInAddressList),
   }
@@ -5102,10 +2966,10 @@ export function sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateToHclTe
   }
   const attrs = {
     analysis: {
-      value: sesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
+      value: sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
       isBlock: true,
       type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis",
+      storageClassType: "SesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysis",
     },
     attribute: {
       value: cdktn.stringToHclTerraform(struct!.attribute),
@@ -5180,7 +3044,7 @@ export class SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateOutputRefe
   }
 
   // analysis - computed: true, optional: true, required: false
-  private _analysis = new SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysisOutputReference(this, "analysis");
+  private _analysis = new SesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
   public get analysis() {
     return this._analysis;
   }
@@ -5191,7 +3055,7 @@ export class SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateOutputRefe
     this._analysis.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
+  public get analysisInput(): SesMailManagerRuleSetRulesUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
     return this._analysis.internalValue;
   }
 
@@ -5743,91 +3607,11 @@ export interface SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate {
 }
 
 export function sesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateToTerraform(struct?: SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateToHclTerraform(struct?: SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesUnlessNumberExpression {
   /**
@@ -5850,7 +3634,7 @@ export function sesMailManagerRuleSetRulesUnlessNumberExpressionToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    evaluate: sesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateToTerraform(struct!.evaluate),
+    evaluate: sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToTerraform(struct!.evaluate),
     operator: cdktn.stringToTerraform(struct!.operator),
     value: cdktn.numberToTerraform(struct!.value),
   }
@@ -5864,10 +3648,10 @@ export function sesMailManagerRuleSetRulesUnlessNumberExpressionToHclTerraform(s
   }
   const attrs = {
     evaluate: {
-      value: sesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateToHclTerraform(struct!.evaluate),
+      value: sesMailManagerRuleSetRulesUnlessIpExpressionEvaluateToHclTerraform(struct!.evaluate),
       isBlock: true,
       type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate",
+      storageClassType: "SesMailManagerRuleSetRulesUnlessIpExpressionEvaluate",
     },
     operator: {
       value: cdktn.stringToHclTerraform(struct!.operator),
@@ -5942,7 +3726,7 @@ export class SesMailManagerRuleSetRulesUnlessNumberExpressionOutputReference ext
   }
 
   // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluateOutputReference(this, "evaluate");
+  private _evaluate = new SesMailManagerRuleSetRulesUnlessIpExpressionEvaluateOutputReference(this, "evaluate");
   public get evaluate() {
     return this._evaluate;
   }
@@ -5953,7 +3737,7 @@ export class SesMailManagerRuleSetRulesUnlessNumberExpressionOutputReference ext
     this._evaluate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
+  public get evaluateInput(): SesMailManagerRuleSetRulesUnlessNumberExpressionEvaluate | cdktn.IResolvable | undefined {
     return this._evaluate.internalValue;
   }
 
@@ -6481,120 +4265,11 @@ export interface SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalys
 }
 
 export function sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisToTerraform(struct?: SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisToHclTerraform(struct?: SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: true, optional: true, required: false
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  public resetAnalyzer() {
-    this._analyzer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: true, optional: true, required: false
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  public resetResultField() {
-    this._resultField = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
+  return sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluate {
   /**
@@ -6613,7 +4288,7 @@ export function sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    analysis: sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisToTerraform(struct!.analysis),
+    analysis: sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToTerraform(struct!.analysis),
     attribute: cdktn.stringToTerraform(struct!.attribute),
   }
 }
@@ -6626,10 +4301,10 @@ export function sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateToHclTe
   }
   const attrs = {
     analysis: {
-      value: sesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
+      value: sesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
       isBlock: true,
       type: "struct",
-      storageClassType: "SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis",
+      storageClassType: "SesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysis",
     },
     attribute: {
       value: cdktn.stringToHclTerraform(struct!.attribute),
@@ -6692,7 +4367,7 @@ export class SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateOutputRefe
   }
 
   // analysis - computed: true, optional: true, required: false
-  private _analysis = new SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysisOutputReference(this, "analysis");
+  private _analysis = new SesMailManagerRuleSetRulesUnlessStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
   public get analysis() {
     return this._analysis;
   }
@@ -6703,7 +4378,7 @@ export class SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateOutputRefe
     this._analysis.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
+  public get analysisInput(): SesMailManagerRuleSetRulesUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
     return this._analysis.internalValue;
   }
 
@@ -7190,7 +4865,7 @@ export function sesMailManagerRuleSetRulesToTerraform(struct?: SesMailManagerRul
   }
   return {
     actions: cdktn.listMapper(sesMailManagerRuleSetRulesActionsToTerraform, false)(struct!.actions),
-    conditions: cdktn.listMapper(sesMailManagerRuleSetRulesConditionsToTerraform, false)(struct!.conditions),
+    conditions: cdktn.listMapper(sesMailManagerRuleSetRulesUnlessToTerraform, false)(struct!.conditions),
     name: cdktn.stringToTerraform(struct!.name),
     unless: cdktn.listMapper(sesMailManagerRuleSetRulesUnlessToTerraform, false)(struct!.unless),
   }
@@ -7210,10 +4885,10 @@ export function sesMailManagerRuleSetRulesToHclTerraform(struct?: SesMailManager
       storageClassType: "SesMailManagerRuleSetRulesActionsList",
     },
     conditions: {
-      value: cdktn.listMapperHcl(sesMailManagerRuleSetRulesConditionsToHclTerraform, false)(struct!.conditions),
+      value: cdktn.listMapperHcl(sesMailManagerRuleSetRulesUnlessToHclTerraform, false)(struct!.conditions),
       isBlock: true,
       type: "list",
-      storageClassType: "SesMailManagerRuleSetRulesConditionsList",
+      storageClassType: "SesMailManagerRuleSetRulesUnlessList",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -7309,7 +4984,7 @@ export class SesMailManagerRuleSetRulesOutputReference extends cdktn.ComplexObje
   }
 
   // conditions - computed: true, optional: true, required: false
-  private _conditions = new SesMailManagerRuleSetRulesConditionsList(this, "conditions", false);
+  private _conditions = new SesMailManagerRuleSetRulesUnlessList(this, "conditions", false);
   public get conditions() {
     return this._conditions;
   }
@@ -7320,7 +4995,7 @@ export class SesMailManagerRuleSetRulesOutputReference extends cdktn.ComplexObje
     this._conditions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conditionsInput() {
+  public get conditionsInput(): SesMailManagerRuleSetRulesConditions[] | cdktn.IResolvable | undefined {
     return this._conditions.internalValue;
   }
 

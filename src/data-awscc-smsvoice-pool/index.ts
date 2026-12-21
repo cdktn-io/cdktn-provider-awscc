@@ -80,55 +80,11 @@ export interface DataAwsccSmsvoicePoolMandatoryKeywordsStop {
 }
 
 export function dataAwsccSmsvoicePoolMandatoryKeywordsStopToTerraform(struct?: DataAwsccSmsvoicePoolMandatoryKeywordsStop): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSmsvoicePoolMandatoryKeywordsHelpToTerraform(struct);
 }
-
 
 export function dataAwsccSmsvoicePoolMandatoryKeywordsStopToHclTerraform(struct?: DataAwsccSmsvoicePoolMandatoryKeywordsStop): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSmsvoicePoolMandatoryKeywordsStopOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSmsvoicePoolMandatoryKeywordsStop | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSmsvoicePoolMandatoryKeywordsStop | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
+  return dataAwsccSmsvoicePoolMandatoryKeywordsHelpToHclTerraform(struct);
 }
 export interface DataAwsccSmsvoicePoolMandatoryKeywords {
 }
@@ -186,7 +142,7 @@ export class DataAwsccSmsvoicePoolMandatoryKeywordsOutputReference extends cdktn
   }
 
   // stop - computed: true, optional: false, required: false
-  private _stop = new DataAwsccSmsvoicePoolMandatoryKeywordsStopOutputReference(this, "stop");
+  private _stop = new DataAwsccSmsvoicePoolMandatoryKeywordsHelpOutputReference(this, "stop");
   public get stop() {
     return this._stop;
   }

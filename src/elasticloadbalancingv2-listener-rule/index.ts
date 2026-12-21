@@ -2883,120 +2883,11 @@ export interface Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig {
 }
 
 export function elasticloadbalancingv2ListenerRuleConditionsPathPatternConfigToTerraform(struct?: Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    regex_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.regexValues),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToTerraform(struct);
 }
-
 
 export function elasticloadbalancingv2ListenerRuleConditionsPathPatternConfigToHclTerraform(struct?: Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    regex_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.regexValues),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._regexValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regexValues = this._regexValues;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._regexValues = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._regexValues = value.regexValues;
-      this._values = value.values;
-    }
-  }
-
-  // regex_values - computed: true, optional: true, required: false
-  private _regexValues?: string[]; 
-  public get regexValues() {
-    return cdktn.Fn.tolist(this.getListAttribute('regex_values'));
-  }
-  public set regexValues(value: string[]) {
-    this._regexValues = value;
-  }
-  public resetRegexValues() {
-    this._regexValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regexValuesInput() {
-    return this._regexValues;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToHclTerraform(struct);
 }
 export interface Elasticloadbalancingv2ListenerRuleConditionsQueryStringConfigValues {
   /**
@@ -3463,7 +3354,7 @@ export function elasticloadbalancingv2ListenerRuleConditionsToTerraform(struct?:
     host_header_config: elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToTerraform(struct!.hostHeaderConfig),
     http_header_config: elasticloadbalancingv2ListenerRuleConditionsHttpHeaderConfigToTerraform(struct!.httpHeaderConfig),
     http_request_method_config: elasticloadbalancingv2ListenerRuleConditionsHttpRequestMethodConfigToTerraform(struct!.httpRequestMethodConfig),
-    path_pattern_config: elasticloadbalancingv2ListenerRuleConditionsPathPatternConfigToTerraform(struct!.pathPatternConfig),
+    path_pattern_config: elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToTerraform(struct!.pathPatternConfig),
     query_string_config: elasticloadbalancingv2ListenerRuleConditionsQueryStringConfigToTerraform(struct!.queryStringConfig),
     regex_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.regexValues),
     source_ip_config: elasticloadbalancingv2ListenerRuleConditionsSourceIpConfigToTerraform(struct!.sourceIpConfig),
@@ -3503,10 +3394,10 @@ export function elasticloadbalancingv2ListenerRuleConditionsToHclTerraform(struc
       storageClassType: "Elasticloadbalancingv2ListenerRuleConditionsHttpRequestMethodConfig",
     },
     path_pattern_config: {
-      value: elasticloadbalancingv2ListenerRuleConditionsPathPatternConfigToHclTerraform(struct!.pathPatternConfig),
+      value: elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigToHclTerraform(struct!.pathPatternConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig",
+      storageClassType: "Elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfig",
     },
     query_string_config: {
       value: elasticloadbalancingv2ListenerRuleConditionsQueryStringConfigToHclTerraform(struct!.queryStringConfig),
@@ -3695,7 +3586,7 @@ export class Elasticloadbalancingv2ListenerRuleConditionsOutputReference extends
   }
 
   // path_pattern_config - computed: true, optional: true, required: false
-  private _pathPatternConfig = new Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfigOutputReference(this, "path_pattern_config");
+  private _pathPatternConfig = new Elasticloadbalancingv2ListenerRuleConditionsHostHeaderConfigOutputReference(this, "path_pattern_config");
   public get pathPatternConfig() {
     return this._pathPatternConfig;
   }
@@ -3706,7 +3597,7 @@ export class Elasticloadbalancingv2ListenerRuleConditionsOutputReference extends
     this._pathPatternConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pathPatternConfigInput() {
+  public get pathPatternConfigInput(): Elasticloadbalancingv2ListenerRuleConditionsPathPatternConfig | cdktn.IResolvable | undefined {
     return this._pathPatternConfig.internalValue;
   }
 
@@ -3963,142 +3854,11 @@ export interface Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteCo
 }
 
 export function elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesToTerraform(struct?: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    regex: cdktn.stringToTerraform(struct!.regex),
-    replace: cdktn.stringToTerraform(struct!.replace),
-  }
+  return elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigRewritesToTerraform(struct);
 }
-
 
 export function elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesToHclTerraform(struct?: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    regex: {
-      value: cdktn.stringToHclTerraform(struct!.regex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    replace: {
-      value: cdktn.stringToHclTerraform(struct!.replace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._regex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regex = this._regex;
-    }
-    if (this._replace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.replace = this._replace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._regex = undefined;
-      this._replace = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._regex = value.regex;
-      this._replace = value.replace;
-    }
-  }
-
-  // regex - computed: true, optional: true, required: false
-  private _regex?: string; 
-  public get regex() {
-    return this.getStringAttribute('regex');
-  }
-  public set regex(value: string) {
-    this._regex = value;
-  }
-  public resetRegex() {
-    this._regex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regexInput() {
-    return this._regex;
-  }
-
-  // replace - computed: true, optional: true, required: false
-  private _replace?: string; 
-  public get replace() {
-    return this.getStringAttribute('replace');
-  }
-  public set replace(value: string) {
-    this._replace = value;
-  }
-  public resetReplace() {
-    this._replace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get replaceInput() {
-    return this._replace;
-  }
-}
-
-export class Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesList extends cdktn.ComplexList {
-  public internalValue? : Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesOutputReference {
-    return new Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigRewritesToHclTerraform(struct);
 }
 export interface Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig {
   /**
@@ -4108,91 +3868,11 @@ export interface Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteCo
 }
 
 export function elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigToTerraform(struct?: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rewrites: cdktn.listMapper(elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesToTerraform, false)(struct!.rewrites),
-  }
+  return elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToTerraform(struct);
 }
-
 
 export function elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigToHclTerraform(struct?: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rewrites: {
-      value: cdktn.listMapperHcl(elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesToHclTerraform, false)(struct!.rewrites),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rewrites?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rewrites = this._rewrites?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rewrites.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rewrites.internalValue = value.rewrites;
-    }
-  }
-
-  // rewrites - computed: true, optional: true, required: false
-  private _rewrites = new Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewritesList(this, "rewrites", true);
-  public get rewrites() {
-    return this._rewrites;
-  }
-  public putRewrites(value: Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigRewrites[] | cdktn.IResolvable) {
-    this._rewrites.internalValue = value;
-  }
-  public resetRewrites() {
-    this._rewrites.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rewritesInput() {
-    return this._rewrites.internalValue;
-  }
+  return elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToHclTerraform(struct);
 }
 export interface Elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigRewrites {
   /**
@@ -4462,7 +4142,7 @@ export function elasticloadbalancingv2ListenerRuleTransformsToTerraform(struct?:
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    host_header_rewrite_config: elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigToTerraform(struct!.hostHeaderRewriteConfig),
+    host_header_rewrite_config: elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToTerraform(struct!.hostHeaderRewriteConfig),
     type: cdktn.stringToTerraform(struct!.type),
     url_rewrite_config: elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToTerraform(struct!.urlRewriteConfig),
   }
@@ -4476,10 +4156,10 @@ export function elasticloadbalancingv2ListenerRuleTransformsToHclTerraform(struc
   }
   const attrs = {
     host_header_rewrite_config: {
-      value: elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigToHclTerraform(struct!.hostHeaderRewriteConfig),
+      value: elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigToHclTerraform(struct!.hostHeaderRewriteConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig",
+      storageClassType: "Elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfig",
     },
     type: {
       value: cdktn.stringToHclTerraform(struct!.type),
@@ -4556,7 +4236,7 @@ export class Elasticloadbalancingv2ListenerRuleTransformsOutputReference extends
   }
 
   // host_header_rewrite_config - computed: true, optional: true, required: false
-  private _hostHeaderRewriteConfig = new Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfigOutputReference(this, "host_header_rewrite_config");
+  private _hostHeaderRewriteConfig = new Elasticloadbalancingv2ListenerRuleTransformsUrlRewriteConfigOutputReference(this, "host_header_rewrite_config");
   public get hostHeaderRewriteConfig() {
     return this._hostHeaderRewriteConfig;
   }
@@ -4567,7 +4247,7 @@ export class Elasticloadbalancingv2ListenerRuleTransformsOutputReference extends
     this._hostHeaderRewriteConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hostHeaderRewriteConfigInput() {
+  public get hostHeaderRewriteConfigInput(): Elasticloadbalancingv2ListenerRuleTransformsHostHeaderRewriteConfig | cdktn.IResolvable | undefined {
     return this._hostHeaderRewriteConfig.internalValue;
   }
 

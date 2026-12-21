@@ -206,142 +206,11 @@ export interface BackupRestoreTestingSelectionProtectedResourceConditionsStringN
 }
 
 export function backupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsToTerraform(struct?: BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEquals | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return backupRestoreTestingSelectionProtectedResourceConditionsStringEqualsToTerraform(struct);
 }
-
 
 export function backupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsToHclTerraform(struct?: BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEquals | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEquals | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEquals | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsList extends cdktn.ComplexList {
-  public internalValue? : BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEquals[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsOutputReference {
-    return new BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return backupRestoreTestingSelectionProtectedResourceConditionsStringEqualsToHclTerraform(struct);
 }
 export interface BackupRestoreTestingSelectionProtectedResourceConditions {
   /**
@@ -361,7 +230,7 @@ export function backupRestoreTestingSelectionProtectedResourceConditionsToTerraf
   }
   return {
     string_equals: cdktn.listMapper(backupRestoreTestingSelectionProtectedResourceConditionsStringEqualsToTerraform, false)(struct!.stringEquals),
-    string_not_equals: cdktn.listMapper(backupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsToTerraform, false)(struct!.stringNotEquals),
+    string_not_equals: cdktn.listMapper(backupRestoreTestingSelectionProtectedResourceConditionsStringEqualsToTerraform, false)(struct!.stringNotEquals),
   }
 }
 
@@ -379,10 +248,10 @@ export function backupRestoreTestingSelectionProtectedResourceConditionsToHclTer
       storageClassType: "BackupRestoreTestingSelectionProtectedResourceConditionsStringEqualsList",
     },
     string_not_equals: {
-      value: cdktn.listMapperHcl(backupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsToHclTerraform, false)(struct!.stringNotEquals),
+      value: cdktn.listMapperHcl(backupRestoreTestingSelectionProtectedResourceConditionsStringEqualsToHclTerraform, false)(struct!.stringNotEquals),
       isBlock: true,
       type: "list",
-      storageClassType: "BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsList",
+      storageClassType: "BackupRestoreTestingSelectionProtectedResourceConditionsStringEqualsList",
     },
   };
 
@@ -455,7 +324,7 @@ export class BackupRestoreTestingSelectionProtectedResourceConditionsOutputRefer
   }
 
   // string_not_equals - computed: true, optional: true, required: false
-  private _stringNotEquals = new BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEqualsList(this, "string_not_equals", false);
+  private _stringNotEquals = new BackupRestoreTestingSelectionProtectedResourceConditionsStringEqualsList(this, "string_not_equals", false);
   public get stringNotEquals() {
     return this._stringNotEquals;
   }
@@ -466,7 +335,7 @@ export class BackupRestoreTestingSelectionProtectedResourceConditionsOutputRefer
     this._stringNotEquals.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringNotEqualsInput() {
+  public get stringNotEqualsInput(): BackupRestoreTestingSelectionProtectedResourceConditionsStringNotEquals[] | cdktn.IResolvable | undefined {
     return this._stringNotEquals.internalValue;
   }
 }

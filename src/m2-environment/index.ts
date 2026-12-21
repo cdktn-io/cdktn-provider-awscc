@@ -336,120 +336,11 @@ export interface M2EnvironmentStorageConfigurationsFsx {
 }
 
 export function m2EnvironmentStorageConfigurationsFsxToTerraform(struct?: M2EnvironmentStorageConfigurationsFsx | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_system_id: cdktn.stringToTerraform(struct!.fileSystemId),
-    mount_point: cdktn.stringToTerraform(struct!.mountPoint),
-  }
+  return m2EnvironmentStorageConfigurationsEfsToTerraform(struct);
 }
-
 
 export function m2EnvironmentStorageConfigurationsFsxToHclTerraform(struct?: M2EnvironmentStorageConfigurationsFsx | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_system_id: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mount_point: {
-      value: cdktn.stringToHclTerraform(struct!.mountPoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class M2EnvironmentStorageConfigurationsFsxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): M2EnvironmentStorageConfigurationsFsx | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileSystemId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemId = this._fileSystemId;
-    }
-    if (this._mountPoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPoint = this._mountPoint;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: M2EnvironmentStorageConfigurationsFsx | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fileSystemId = undefined;
-      this._mountPoint = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fileSystemId = value.fileSystemId;
-      this._mountPoint = value.mountPoint;
-    }
-  }
-
-  // file_system_id - computed: true, optional: true, required: false
-  private _fileSystemId?: string; 
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-  public set fileSystemId(value: string) {
-    this._fileSystemId = value;
-  }
-  public resetFileSystemId() {
-    this._fileSystemId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemIdInput() {
-    return this._fileSystemId;
-  }
-
-  // mount_point - computed: true, optional: true, required: false
-  private _mountPoint?: string; 
-  public get mountPoint() {
-    return this.getStringAttribute('mount_point');
-  }
-  public set mountPoint(value: string) {
-    this._mountPoint = value;
-  }
-  public resetMountPoint() {
-    this._mountPoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPointInput() {
-    return this._mountPoint;
-  }
+  return m2EnvironmentStorageConfigurationsEfsToHclTerraform(struct);
 }
 export interface M2EnvironmentStorageConfigurations {
   /**
@@ -473,7 +364,7 @@ export function m2EnvironmentStorageConfigurationsToTerraform(struct?: M2Environ
   }
   return {
     efs: m2EnvironmentStorageConfigurationsEfsToTerraform(struct!.efs),
-    fsx: m2EnvironmentStorageConfigurationsFsxToTerraform(struct!.fsx),
+    fsx: m2EnvironmentStorageConfigurationsEfsToTerraform(struct!.fsx),
   }
 }
 
@@ -491,10 +382,10 @@ export function m2EnvironmentStorageConfigurationsToHclTerraform(struct?: M2Envi
       storageClassType: "M2EnvironmentStorageConfigurationsEfs",
     },
     fsx: {
-      value: m2EnvironmentStorageConfigurationsFsxToHclTerraform(struct!.fsx),
+      value: m2EnvironmentStorageConfigurationsEfsToHclTerraform(struct!.fsx),
       isBlock: true,
       type: "struct",
-      storageClassType: "M2EnvironmentStorageConfigurationsFsx",
+      storageClassType: "M2EnvironmentStorageConfigurationsEfs",
     },
   };
 
@@ -569,7 +460,7 @@ export class M2EnvironmentStorageConfigurationsOutputReference extends cdktn.Com
   }
 
   // fsx - computed: true, optional: true, required: false
-  private _fsx = new M2EnvironmentStorageConfigurationsFsxOutputReference(this, "fsx");
+  private _fsx = new M2EnvironmentStorageConfigurationsEfsOutputReference(this, "fsx");
   public get fsx() {
     return this._fsx;
   }
@@ -580,7 +471,7 @@ export class M2EnvironmentStorageConfigurationsOutputReference extends cdktn.Com
     this._fsx.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fsxInput() {
+  public get fsxInput(): M2EnvironmentStorageConfigurationsFsx | cdktn.IResolvable | undefined {
     return this._fsx.internalValue;
   }
 }

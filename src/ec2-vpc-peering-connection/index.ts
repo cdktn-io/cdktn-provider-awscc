@@ -87,149 +87,11 @@ export interface Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions {
 }
 
 export function ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsToTerraform(struct?: Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allow_dns_resolution_from_remote_vpc: cdktn.booleanToTerraform(struct!.allowDnsResolutionFromRemoteVpc),
-    allow_multipath_resilience: cdktn.booleanToTerraform(struct!.allowMultipathResilience),
-    multipath_resilience_mode: cdktn.stringToTerraform(struct!.multipathResilienceMode),
-  }
+  return ec2VpcPeeringConnectionVpcPeeringConnectionOptionsToTerraform(struct);
 }
-
 
 export function ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsToHclTerraform(struct?: Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allow_dns_resolution_from_remote_vpc: {
-      value: cdktn.booleanToHclTerraform(struct!.allowDnsResolutionFromRemoteVpc),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    allow_multipath_resilience: {
-      value: cdktn.booleanToHclTerraform(struct!.allowMultipathResilience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    multipath_resilience_mode: {
-      value: cdktn.stringToHclTerraform(struct!.multipathResilienceMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowDnsResolutionFromRemoteVpc !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowDnsResolutionFromRemoteVpc = this._allowDnsResolutionFromRemoteVpc;
-    }
-    if (this._allowMultipathResilience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowMultipathResilience = this._allowMultipathResilience;
-    }
-    if (this._multipathResilienceMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.multipathResilienceMode = this._multipathResilienceMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowDnsResolutionFromRemoteVpc = undefined;
-      this._allowMultipathResilience = undefined;
-      this._multipathResilienceMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowDnsResolutionFromRemoteVpc = value.allowDnsResolutionFromRemoteVpc;
-      this._allowMultipathResilience = value.allowMultipathResilience;
-      this._multipathResilienceMode = value.multipathResilienceMode;
-    }
-  }
-
-  // allow_dns_resolution_from_remote_vpc - computed: true, optional: true, required: false
-  private _allowDnsResolutionFromRemoteVpc?: boolean | cdktn.IResolvable; 
-  public get allowDnsResolutionFromRemoteVpc() {
-    return this.getBooleanAttribute('allow_dns_resolution_from_remote_vpc');
-  }
-  public set allowDnsResolutionFromRemoteVpc(value: boolean | cdktn.IResolvable) {
-    this._allowDnsResolutionFromRemoteVpc = value;
-  }
-  public resetAllowDnsResolutionFromRemoteVpc() {
-    this._allowDnsResolutionFromRemoteVpc = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowDnsResolutionFromRemoteVpcInput() {
-    return this._allowDnsResolutionFromRemoteVpc;
-  }
-
-  // allow_multipath_resilience - computed: true, optional: true, required: false
-  private _allowMultipathResilience?: boolean | cdktn.IResolvable; 
-  public get allowMultipathResilience() {
-    return this.getBooleanAttribute('allow_multipath_resilience');
-  }
-  public set allowMultipathResilience(value: boolean | cdktn.IResolvable) {
-    this._allowMultipathResilience = value;
-  }
-  public resetAllowMultipathResilience() {
-    this._allowMultipathResilience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowMultipathResilienceInput() {
-    return this._allowMultipathResilience;
-  }
-
-  // multipath_resilience_mode - computed: true, optional: true, required: false
-  private _multipathResilienceMode?: string; 
-  public get multipathResilienceMode() {
-    return this.getStringAttribute('multipath_resilience_mode');
-  }
-  public set multipathResilienceMode(value: string) {
-    this._multipathResilienceMode = value;
-  }
-  public resetMultipathResilienceMode() {
-    this._multipathResilienceMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get multipathResilienceModeInput() {
-    return this._multipathResilienceMode;
-  }
+  return ec2VpcPeeringConnectionVpcPeeringConnectionOptionsToHclTerraform(struct);
 }
 export interface Ec2VpcPeeringConnectionTags {
   /**
@@ -705,7 +567,7 @@ export class Ec2VpcPeeringConnection extends cdktn.TerraformResource {
   }
 
   // peer_vpc_peering_connection_options - computed: true, optional: true, required: false
-  private _peerVpcPeeringConnectionOptions = new Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsOutputReference(this, "peer_vpc_peering_connection_options");
+  private _peerVpcPeeringConnectionOptions = new Ec2VpcPeeringConnectionVpcPeeringConnectionOptionsOutputReference(this, "peer_vpc_peering_connection_options");
   public get peerVpcPeeringConnectionOptions() {
     return this._peerVpcPeeringConnectionOptions;
   }
@@ -716,7 +578,7 @@ export class Ec2VpcPeeringConnection extends cdktn.TerraformResource {
     this._peerVpcPeeringConnectionOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get peerVpcPeeringConnectionOptionsInput() {
+  public get peerVpcPeeringConnectionOptionsInput(): Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions | cdktn.IResolvable | undefined {
     return this._peerVpcPeeringConnectionOptions.internalValue;
   }
 
@@ -781,7 +643,7 @@ export class Ec2VpcPeeringConnection extends cdktn.TerraformResource {
       peer_region: cdktn.stringToTerraform(this._peerRegion),
       peer_role_arn: cdktn.stringToTerraform(this._peerRoleArn),
       peer_vpc_id: cdktn.stringToTerraform(this._peerVpcId),
-      peer_vpc_peering_connection_options: ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsToTerraform(this._peerVpcPeeringConnectionOptions.internalValue),
+      peer_vpc_peering_connection_options: ec2VpcPeeringConnectionVpcPeeringConnectionOptionsToTerraform(this._peerVpcPeeringConnectionOptions.internalValue),
       tags: cdktn.listMapper(ec2VpcPeeringConnectionTagsToTerraform, false)(this._tags.internalValue),
       vpc_id: cdktn.stringToTerraform(this._vpcId),
       vpc_peering_connection_options: ec2VpcPeeringConnectionVpcPeeringConnectionOptionsToTerraform(this._vpcPeeringConnectionOptions.internalValue),
@@ -821,10 +683,10 @@ export class Ec2VpcPeeringConnection extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       peer_vpc_peering_connection_options: {
-        value: ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptionsToHclTerraform(this._peerVpcPeeringConnectionOptions.internalValue),
+        value: ec2VpcPeeringConnectionVpcPeeringConnectionOptionsToHclTerraform(this._peerVpcPeeringConnectionOptions.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "Ec2VpcPeeringConnectionPeerVpcPeeringConnectionOptions",
+        storageClassType: "Ec2VpcPeeringConnectionVpcPeeringConnectionOptions",
       },
       tags: {
         value: cdktn.listMapperHcl(ec2VpcPeeringConnectionTagsToHclTerraform, false)(this._tags.internalValue),

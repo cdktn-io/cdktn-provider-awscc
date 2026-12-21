@@ -516,113 +516,11 @@ export interface CasesLayoutContentBasicTopPanelSectionsFieldGroupFields {
 }
 
 export function casesLayoutContentBasicTopPanelSectionsFieldGroupFieldsToTerraform(struct?: CasesLayoutContentBasicTopPanelSectionsFieldGroupFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-  }
+  return casesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsToTerraform(struct);
 }
-
 
 export function casesLayoutContentBasicTopPanelSectionsFieldGroupFieldsToHclTerraform(struct?: CasesLayoutContentBasicTopPanelSectionsFieldGroupFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CasesLayoutContentBasicTopPanelSectionsFieldGroupFields | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesLayoutContentBasicTopPanelSectionsFieldGroupFields | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-}
-
-export class CasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsList extends cdktn.ComplexList {
-  public internalValue? : CasesLayoutContentBasicTopPanelSectionsFieldGroupFields[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsOutputReference {
-    return new CasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return casesLayoutContentBasicMoreInfoSectionsFieldGroupFieldsToHclTerraform(struct);
 }
 export interface CasesLayoutContentBasicTopPanelSectionsFieldGroup {
   /**
@@ -640,120 +538,11 @@ export interface CasesLayoutContentBasicTopPanelSectionsFieldGroup {
 }
 
 export function casesLayoutContentBasicTopPanelSectionsFieldGroupToTerraform(struct?: CasesLayoutContentBasicTopPanelSectionsFieldGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    fields: cdktn.listMapper(casesLayoutContentBasicTopPanelSectionsFieldGroupFieldsToTerraform, false)(struct!.fields),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return casesLayoutContentBasicMoreInfoSectionsFieldGroupToTerraform(struct);
 }
-
 
 export function casesLayoutContentBasicTopPanelSectionsFieldGroupToHclTerraform(struct?: CasesLayoutContentBasicTopPanelSectionsFieldGroup | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    fields: {
-      value: cdktn.listMapperHcl(casesLayoutContentBasicTopPanelSectionsFieldGroupFieldsToHclTerraform, false)(struct!.fields),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesLayoutContentBasicTopPanelSectionsFieldGroupOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesLayoutContentBasicTopPanelSectionsFieldGroup | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fields?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fields = this._fields?.internalValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesLayoutContentBasicTopPanelSectionsFieldGroup | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fields.internalValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fields.internalValue = value.fields;
-      this._name = value.name;
-    }
-  }
-
-  // fields - computed: true, optional: true, required: false
-  private _fields = new CasesLayoutContentBasicTopPanelSectionsFieldGroupFieldsList(this, "fields", false);
-  public get fields() {
-    return this._fields;
-  }
-  public putFields(value: CasesLayoutContentBasicTopPanelSectionsFieldGroupFields[] | cdktn.IResolvable) {
-    this._fields.internalValue = value;
-  }
-  public resetFields() {
-    this._fields.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldsInput() {
-    return this._fields.internalValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return casesLayoutContentBasicMoreInfoSectionsFieldGroupToHclTerraform(struct);
 }
 export interface CasesLayoutContentBasicTopPanelSections {
   /**
@@ -765,113 +554,11 @@ export interface CasesLayoutContentBasicTopPanelSections {
 }
 
 export function casesLayoutContentBasicTopPanelSectionsToTerraform(struct?: CasesLayoutContentBasicTopPanelSections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_group: casesLayoutContentBasicTopPanelSectionsFieldGroupToTerraform(struct!.fieldGroup),
-  }
+  return casesLayoutContentBasicMoreInfoSectionsToTerraform(struct);
 }
-
 
 export function casesLayoutContentBasicTopPanelSectionsToHclTerraform(struct?: CasesLayoutContentBasicTopPanelSections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_group: {
-      value: casesLayoutContentBasicTopPanelSectionsFieldGroupToHclTerraform(struct!.fieldGroup),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CasesLayoutContentBasicTopPanelSectionsFieldGroup",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesLayoutContentBasicTopPanelSectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CasesLayoutContentBasicTopPanelSections | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldGroup?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldGroup = this._fieldGroup?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesLayoutContentBasicTopPanelSections | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fieldGroup.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fieldGroup.internalValue = value.fieldGroup;
-    }
-  }
-
-  // field_group - computed: true, optional: true, required: false
-  private _fieldGroup = new CasesLayoutContentBasicTopPanelSectionsFieldGroupOutputReference(this, "field_group");
-  public get fieldGroup() {
-    return this._fieldGroup;
-  }
-  public putFieldGroup(value: CasesLayoutContentBasicTopPanelSectionsFieldGroup) {
-    this._fieldGroup.internalValue = value;
-  }
-  public resetFieldGroup() {
-    this._fieldGroup.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldGroupInput() {
-    return this._fieldGroup.internalValue;
-  }
-}
-
-export class CasesLayoutContentBasicTopPanelSectionsList extends cdktn.ComplexList {
-  public internalValue? : CasesLayoutContentBasicTopPanelSections[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CasesLayoutContentBasicTopPanelSectionsOutputReference {
-    return new CasesLayoutContentBasicTopPanelSectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return casesLayoutContentBasicMoreInfoSectionsToHclTerraform(struct);
 }
 export interface CasesLayoutContentBasicTopPanel {
   /**
@@ -883,91 +570,11 @@ export interface CasesLayoutContentBasicTopPanel {
 }
 
 export function casesLayoutContentBasicTopPanelToTerraform(struct?: CasesLayoutContentBasicTopPanel | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sections: cdktn.listMapper(casesLayoutContentBasicTopPanelSectionsToTerraform, false)(struct!.sections),
-  }
+  return casesLayoutContentBasicMoreInfoToTerraform(struct);
 }
-
 
 export function casesLayoutContentBasicTopPanelToHclTerraform(struct?: CasesLayoutContentBasicTopPanel | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sections: {
-      value: cdktn.listMapperHcl(casesLayoutContentBasicTopPanelSectionsToHclTerraform, false)(struct!.sections),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CasesLayoutContentBasicTopPanelSectionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CasesLayoutContentBasicTopPanelOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CasesLayoutContentBasicTopPanel | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sections?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sections = this._sections?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CasesLayoutContentBasicTopPanel | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._sections.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._sections.internalValue = value.sections;
-    }
-  }
-
-  // sections - computed: true, optional: true, required: false
-  private _sections = new CasesLayoutContentBasicTopPanelSectionsList(this, "sections", false);
-  public get sections() {
-    return this._sections;
-  }
-  public putSections(value: CasesLayoutContentBasicTopPanelSections[] | cdktn.IResolvable) {
-    this._sections.internalValue = value;
-  }
-  public resetSections() {
-    this._sections.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sectionsInput() {
-    return this._sections.internalValue;
-  }
+  return casesLayoutContentBasicMoreInfoToHclTerraform(struct);
 }
 export interface CasesLayoutContentBasic {
   /**
@@ -991,7 +598,7 @@ export function casesLayoutContentBasicToTerraform(struct?: CasesLayoutContentBa
   }
   return {
     more_info: casesLayoutContentBasicMoreInfoToTerraform(struct!.moreInfo),
-    top_panel: casesLayoutContentBasicTopPanelToTerraform(struct!.topPanel),
+    top_panel: casesLayoutContentBasicMoreInfoToTerraform(struct!.topPanel),
   }
 }
 
@@ -1009,10 +616,10 @@ export function casesLayoutContentBasicToHclTerraform(struct?: CasesLayoutConten
       storageClassType: "CasesLayoutContentBasicMoreInfo",
     },
     top_panel: {
-      value: casesLayoutContentBasicTopPanelToHclTerraform(struct!.topPanel),
+      value: casesLayoutContentBasicMoreInfoToHclTerraform(struct!.topPanel),
       isBlock: true,
       type: "struct",
-      storageClassType: "CasesLayoutContentBasicTopPanel",
+      storageClassType: "CasesLayoutContentBasicMoreInfo",
     },
   };
 
@@ -1085,7 +692,7 @@ export class CasesLayoutContentBasicOutputReference extends cdktn.ComplexObject 
   }
 
   // top_panel - computed: true, optional: true, required: false
-  private _topPanel = new CasesLayoutContentBasicTopPanelOutputReference(this, "top_panel");
+  private _topPanel = new CasesLayoutContentBasicMoreInfoOutputReference(this, "top_panel");
   public get topPanel() {
     return this._topPanel;
   }
@@ -1096,7 +703,7 @@ export class CasesLayoutContentBasicOutputReference extends cdktn.ComplexObject 
     this._topPanel.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get topPanelInput() {
+  public get topPanelInput(): CasesLayoutContentBasicTopPanel | cdktn.IResolvable | undefined {
     return this._topPanel.internalValue;
   }
 }

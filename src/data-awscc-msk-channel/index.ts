@@ -139,65 +139,11 @@ export interface DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQue
 }
 
 export function dataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3ToTerraform(struct?: DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMskChannelS3DestinationConfigurationDeadLetterQueueS3ToTerraform(struct);
 }
-
 
 export function dataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3ToHclTerraform(struct?: DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: false, required: false
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-
-  // error_output_prefix - computed: true, optional: false, required: false
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-
-  // expected_bucket_owner - computed: true, optional: false, required: false
-  public get expectedBucketOwner() {
-    return this.getStringAttribute('expected_bucket_owner');
-  }
+  return dataAwsccMskChannelS3DestinationConfigurationDeadLetterQueueS3ToHclTerraform(struct);
 }
 export interface DataAwsccMskChannelIcebergDestinationConfigurationDestinationTableListPartitionSpecSourceListStruct {
 }
@@ -599,7 +545,7 @@ export class DataAwsccMskChannelIcebergDestinationConfigurationOutputReference e
   }
 
   // dead_letter_queue_s3 - computed: true, optional: false, required: false
-  private _deadLetterQueueS3 = new DataAwsccMskChannelIcebergDestinationConfigurationDeadLetterQueueS3OutputReference(this, "dead_letter_queue_s3");
+  private _deadLetterQueueS3 = new DataAwsccMskChannelS3DestinationConfigurationDeadLetterQueueS3OutputReference(this, "dead_letter_queue_s3");
   public get deadLetterQueueS3() {
     return this._deadLetterQueueS3;
   }

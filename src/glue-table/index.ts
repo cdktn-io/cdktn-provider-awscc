@@ -1921,171 +1921,11 @@ export interface GlueTableTableInputStorageDescriptorColumns {
 }
 
 export function glueTableTableInputStorageDescriptorColumnsToTerraform(struct?: GlueTableTableInputStorageDescriptorColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comment: cdktn.stringToTerraform(struct!.comment),
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return glueTableTableInputPartitionKeysToTerraform(struct);
 }
-
 
 export function glueTableTableInputStorageDescriptorColumnsToHclTerraform(struct?: GlueTableTableInputStorageDescriptorColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comment: {
-      value: cdktn.stringToHclTerraform(struct!.comment),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueTableTableInputStorageDescriptorColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueTableTableInputStorageDescriptorColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comment !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comment = this._comment;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueTableTableInputStorageDescriptorColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comment = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comment = value.comment;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // comment - computed: true, optional: true, required: false
-  private _comment?: string; 
-  public get comment() {
-    return this.getStringAttribute('comment');
-  }
-  public set comment(value: string) {
-    this._comment = value;
-  }
-  public resetComment() {
-    this._comment = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commentInput() {
-    return this._comment;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GlueTableTableInputStorageDescriptorColumnsList extends cdktn.ComplexList {
-  public internalValue? : GlueTableTableInputStorageDescriptorColumns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueTableTableInputStorageDescriptorColumnsOutputReference {
-    return new GlueTableTableInputStorageDescriptorColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueTableTableInputPartitionKeysToHclTerraform(struct);
 }
 export interface GlueTableTableInputStorageDescriptorSchemaReferenceSchemaId {
   /**
@@ -2992,7 +2832,7 @@ export function glueTableTableInputStorageDescriptorToTerraform(struct?: GlueTab
   }
   return {
     bucket_columns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.bucketColumns),
-    columns: cdktn.listMapper(glueTableTableInputStorageDescriptorColumnsToTerraform, false)(struct!.columns),
+    columns: cdktn.listMapper(glueTableTableInputPartitionKeysToTerraform, false)(struct!.columns),
     compressed: cdktn.booleanToTerraform(struct!.compressed),
     input_format: cdktn.stringToTerraform(struct!.inputFormat),
     location: cdktn.stringToTerraform(struct!.location),
@@ -3021,10 +2861,10 @@ export function glueTableTableInputStorageDescriptorToHclTerraform(struct?: Glue
       storageClassType: "stringList",
     },
     columns: {
-      value: cdktn.listMapperHcl(glueTableTableInputStorageDescriptorColumnsToHclTerraform, false)(struct!.columns),
+      value: cdktn.listMapperHcl(glueTableTableInputPartitionKeysToHclTerraform, false)(struct!.columns),
       isBlock: true,
       type: "list",
-      storageClassType: "GlueTableTableInputStorageDescriptorColumnsList",
+      storageClassType: "GlueTableTableInputPartitionKeysList",
     },
     compressed: {
       value: cdktn.booleanToHclTerraform(struct!.compressed),
@@ -3229,7 +3069,7 @@ export class GlueTableTableInputStorageDescriptorOutputReference extends cdktn.C
   }
 
   // columns - computed: true, optional: true, required: false
-  private _columns = new GlueTableTableInputStorageDescriptorColumnsList(this, "columns", false);
+  private _columns = new GlueTableTableInputPartitionKeysList(this, "columns", false);
   public get columns() {
     return this._columns;
   }
@@ -3240,7 +3080,7 @@ export class GlueTableTableInputStorageDescriptorOutputReference extends cdktn.C
     this._columns.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get columnsInput() {
+  public get columnsInput(): GlueTableTableInputStorageDescriptorColumns[] | cdktn.IResolvable | undefined {
     return this._columns.internalValue;
   }
 

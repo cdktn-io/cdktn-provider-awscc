@@ -481,120 +481,11 @@ export interface SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRo
 }
 
 export function sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToTerraform(struct?: SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToHclTerraform(struct?: SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicy {
   /**
@@ -618,7 +509,7 @@ export function sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRol
   }
   return {
     maximum_batch_size: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct!.maximumBatchSize),
-    rollback_maximum_batch_size: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToTerraform(struct!.rollbackMaximumBatchSize),
+    rollback_maximum_batch_size: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct!.rollbackMaximumBatchSize),
   }
 }
 
@@ -636,10 +527,10 @@ export function sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRol
       storageClassType: "SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize",
     },
     rollback_maximum_batch_size: {
-      value: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToHclTerraform(struct!.rollbackMaximumBatchSize),
+      value: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct!.rollbackMaximumBatchSize),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize",
+      storageClassType: "SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize",
     },
   };
 
@@ -712,7 +603,7 @@ export class SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollin
   }
 
   // rollback_maximum_batch_size - computed: true, optional: true, required: false
-  private _rollbackMaximumBatchSize = new SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeOutputReference(this, "rollback_maximum_batch_size");
+  private _rollbackMaximumBatchSize = new SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeOutputReference(this, "rollback_maximum_batch_size");
   public get rollbackMaximumBatchSize() {
     return this._rollbackMaximumBatchSize;
   }
@@ -723,7 +614,7 @@ export class SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollin
     this._rollbackMaximumBatchSize.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rollbackMaximumBatchSizeInput() {
+  public get rollbackMaximumBatchSizeInput(): SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable | undefined {
     return this._rollbackMaximumBatchSize.internalValue;
   }
 }
@@ -2626,120 +2517,11 @@ export interface SagemakerClusterInstanceGroupsOverrideVpcConfig {
 }
 
 export function sagemakerClusterInstanceGroupsOverrideVpcConfigToTerraform(struct?: SagemakerClusterInstanceGroupsOverrideVpcConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnets: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnets),
-  }
+  return sagemakerClusterVpcConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsOverrideVpcConfigToHclTerraform(struct?: SagemakerClusterInstanceGroupsOverrideVpcConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnets: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnets),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsOverrideVpcConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsOverrideVpcConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnets !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnets = this._subnets;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsOverrideVpcConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = undefined;
-      this._subnets = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnets = value.subnets;
-    }
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnets - computed: true, optional: true, required: false
-  private _subnets?: string[]; 
-  public get subnets() {
-    return this.getListAttribute('subnets');
-  }
-  public set subnets(value: string[]) {
-    this._subnets = value;
-  }
-  public resetSubnets() {
-    this._subnets = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetsInput() {
-    return this._subnets;
-  }
+  return sagemakerClusterVpcConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration {
   /**
@@ -2751,113 +2533,11 @@ export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentCo
 }
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationToTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    alarm_name: cdktn.stringToTerraform(struct!.alarmName),
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigAutoRollbackConfigurationToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationToHclTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    alarm_name: {
-      value: cdktn.stringToHclTerraform(struct!.alarmName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._alarmName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.alarmName = this._alarmName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._alarmName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._alarmName = value.alarmName;
-    }
-  }
-
-  // alarm_name - computed: true, optional: true, required: false
-  private _alarmName?: string; 
-  public get alarmName() {
-    return this.getStringAttribute('alarm_name');
-  }
-  public set alarmName(value: string) {
-    this._alarmName = value;
-  }
-  public resetAlarmName() {
-    this._alarmName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get alarmNameInput() {
-    return this._alarmName;
-  }
-}
-
-export class SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationList extends cdktn.ComplexList {
-  public internalValue? : SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationOutputReference {
-    return new SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigAutoRollbackConfigurationToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize {
   /**
@@ -2875,120 +2555,11 @@ export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentCo
 }
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize {
   /**
@@ -3006,120 +2577,11 @@ export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentCo
 }
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToHclTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy {
   /**
@@ -3137,120 +2599,11 @@ export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentCo
 }
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyToTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    maximum_batch_size: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToTerraform(struct!.maximumBatchSize),
-    rollback_maximum_batch_size: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToTerraform(struct!.rollbackMaximumBatchSize),
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyToHclTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    maximum_batch_size: {
-      value: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeToHclTerraform(struct!.maximumBatchSize),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize",
-    },
-    rollback_maximum_batch_size: {
-      value: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeToHclTerraform(struct!.rollbackMaximumBatchSize),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maximumBatchSize?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumBatchSize = this._maximumBatchSize?.internalValue;
-    }
-    if (this._rollbackMaximumBatchSize?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rollbackMaximumBatchSize = this._rollbackMaximumBatchSize?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maximumBatchSize.internalValue = undefined;
-      this._rollbackMaximumBatchSize.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maximumBatchSize.internalValue = value.maximumBatchSize;
-      this._rollbackMaximumBatchSize.internalValue = value.rollbackMaximumBatchSize;
-    }
-  }
-
-  // maximum_batch_size - computed: true, optional: true, required: false
-  private _maximumBatchSize = new SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSizeOutputReference(this, "maximum_batch_size");
-  public get maximumBatchSize() {
-    return this._maximumBatchSize;
-  }
-  public putMaximumBatchSize(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyMaximumBatchSize) {
-    this._maximumBatchSize.internalValue = value;
-  }
-  public resetMaximumBatchSize() {
-    this._maximumBatchSize.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumBatchSizeInput() {
-    return this._maximumBatchSize.internalValue;
-  }
-
-  // rollback_maximum_batch_size - computed: true, optional: true, required: false
-  private _rollbackMaximumBatchSize = new SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSizeOutputReference(this, "rollback_maximum_batch_size");
-  public get rollbackMaximumBatchSize() {
-    return this._rollbackMaximumBatchSize;
-  }
-  public putRollbackMaximumBatchSize(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyRollbackMaximumBatchSize) {
-    this._rollbackMaximumBatchSize.internalValue = value;
-  }
-  public resetRollbackMaximumBatchSize() {
-    this._rollbackMaximumBatchSize.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rollbackMaximumBatchSizeInput() {
-    return this._rollbackMaximumBatchSize.internalValue;
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigRollingUpdatePolicyToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig {
   /**
@@ -3274,149 +2627,11 @@ export interface SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentCo
 }
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigToTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_rollback_configuration: cdktn.listMapper(sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationToTerraform, false)(struct!.autoRollbackConfiguration),
-    rolling_update_policy: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyToTerraform(struct!.rollingUpdatePolicy),
-    wait_interval_in_seconds: cdktn.numberToTerraform(struct!.waitIntervalInSeconds),
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigToHclTerraform(struct?: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_rollback_configuration: {
-      value: cdktn.listMapperHcl(sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationToHclTerraform, false)(struct!.autoRollbackConfiguration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationList",
-    },
-    rolling_update_policy: {
-      value: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyToHclTerraform(struct!.rollingUpdatePolicy),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy",
-    },
-    wait_interval_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.waitIntervalInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoRollbackConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoRollbackConfiguration = this._autoRollbackConfiguration?.internalValue;
-    }
-    if (this._rollingUpdatePolicy?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rollingUpdatePolicy = this._rollingUpdatePolicy?.internalValue;
-    }
-    if (this._waitIntervalInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.waitIntervalInSeconds = this._waitIntervalInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoRollbackConfiguration.internalValue = undefined;
-      this._rollingUpdatePolicy.internalValue = undefined;
-      this._waitIntervalInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoRollbackConfiguration.internalValue = value.autoRollbackConfiguration;
-      this._rollingUpdatePolicy.internalValue = value.rollingUpdatePolicy;
-      this._waitIntervalInSeconds = value.waitIntervalInSeconds;
-    }
-  }
-
-  // auto_rollback_configuration - computed: true, optional: true, required: false
-  private _autoRollbackConfiguration = new SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfigurationList(this, "auto_rollback_configuration", false);
-  public get autoRollbackConfiguration() {
-    return this._autoRollbackConfiguration;
-  }
-  public putAutoRollbackConfiguration(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigAutoRollbackConfiguration[] | cdktn.IResolvable) {
-    this._autoRollbackConfiguration.internalValue = value;
-  }
-  public resetAutoRollbackConfiguration() {
-    this._autoRollbackConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoRollbackConfigurationInput() {
-    return this._autoRollbackConfiguration.internalValue;
-  }
-
-  // rolling_update_policy - computed: true, optional: true, required: false
-  private _rollingUpdatePolicy = new SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicyOutputReference(this, "rolling_update_policy");
-  public get rollingUpdatePolicy() {
-    return this._rollingUpdatePolicy;
-  }
-  public putRollingUpdatePolicy(value: SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigRollingUpdatePolicy) {
-    this._rollingUpdatePolicy.internalValue = value;
-  }
-  public resetRollingUpdatePolicy() {
-    this._rollingUpdatePolicy.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rollingUpdatePolicyInput() {
-    return this._rollingUpdatePolicy.internalValue;
-  }
-
-  // wait_interval_in_seconds - computed: true, optional: true, required: false
-  private _waitIntervalInSeconds?: number; 
-  public get waitIntervalInSeconds() {
-    return this.getNumberAttribute('wait_interval_in_seconds');
-  }
-  public set waitIntervalInSeconds(value: number) {
-    this._waitIntervalInSeconds = value;
-  }
-  public resetWaitIntervalInSeconds() {
-    this._waitIntervalInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get waitIntervalInSecondsInput() {
-    return this._waitIntervalInSeconds;
-  }
+  return sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterInstanceGroupsScheduledUpdateConfig {
   /**
@@ -3439,7 +2654,7 @@ export function sagemakerClusterInstanceGroupsScheduledUpdateConfigToTerraform(s
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    deployment_config: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigToTerraform(struct!.deploymentConfig),
+    deployment_config: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigToTerraform(struct!.deploymentConfig),
     schedule_expression: cdktn.stringToTerraform(struct!.scheduleExpression),
   }
 }
@@ -3452,10 +2667,10 @@ export function sagemakerClusterInstanceGroupsScheduledUpdateConfigToHclTerrafor
   }
   const attrs = {
     deployment_config: {
-      value: sagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigToHclTerraform(struct!.deploymentConfig),
+      value: sagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigToHclTerraform(struct!.deploymentConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig",
+      storageClassType: "SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfig",
     },
     schedule_expression: {
       value: cdktn.stringToHclTerraform(struct!.scheduleExpression),
@@ -3518,7 +2733,7 @@ export class SagemakerClusterInstanceGroupsScheduledUpdateConfigOutputReference 
   }
 
   // deployment_config - computed: true, optional: true, required: false
-  private _deploymentConfig = new SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfigOutputReference(this, "deployment_config");
+  private _deploymentConfig = new SagemakerClusterInstanceGroupsAutoPatchConfigDeploymentConfigOutputReference(this, "deployment_config");
   public get deploymentConfig() {
     return this._deploymentConfig;
   }
@@ -3529,7 +2744,7 @@ export class SagemakerClusterInstanceGroupsScheduledUpdateConfigOutputReference 
     this._deploymentConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deploymentConfigInput() {
+  public get deploymentConfigInput(): SagemakerClusterInstanceGroupsScheduledUpdateConfigDeploymentConfig | cdktn.IResolvable | undefined {
     return this._deploymentConfig.internalValue;
   }
 
@@ -3831,7 +3046,7 @@ export function sagemakerClusterInstanceGroupsToTerraform(struct?: SagemakerClus
     min_instance_count: cdktn.numberToTerraform(struct!.minInstanceCount),
     network_interface: sagemakerClusterInstanceGroupsNetworkInterfaceToTerraform(struct!.networkInterface),
     on_start_deep_health_checks: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.onStartDeepHealthChecks),
-    override_vpc_config: sagemakerClusterInstanceGroupsOverrideVpcConfigToTerraform(struct!.overrideVpcConfig),
+    override_vpc_config: sagemakerClusterVpcConfigToTerraform(struct!.overrideVpcConfig),
     scheduled_update_config: sagemakerClusterInstanceGroupsScheduledUpdateConfigToTerraform(struct!.scheduledUpdateConfig),
     slurm_config: sagemakerClusterInstanceGroupsSlurmConfigToTerraform(struct!.slurmConfig),
     threads_per_core: cdktn.numberToTerraform(struct!.threadsPerCore),
@@ -3943,10 +3158,10 @@ export function sagemakerClusterInstanceGroupsToHclTerraform(struct?: SagemakerC
       storageClassType: "stringList",
     },
     override_vpc_config: {
-      value: sagemakerClusterInstanceGroupsOverrideVpcConfigToHclTerraform(struct!.overrideVpcConfig),
+      value: sagemakerClusterVpcConfigToHclTerraform(struct!.overrideVpcConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerClusterInstanceGroupsOverrideVpcConfig",
+      storageClassType: "SagemakerClusterVpcConfig",
     },
     scheduled_update_config: {
       value: sagemakerClusterInstanceGroupsScheduledUpdateConfigToHclTerraform(struct!.scheduledUpdateConfig),
@@ -4399,7 +3614,7 @@ export class SagemakerClusterInstanceGroupsOutputReference extends cdktn.Complex
   }
 
   // override_vpc_config - computed: true, optional: true, required: false
-  private _overrideVpcConfig = new SagemakerClusterInstanceGroupsOverrideVpcConfigOutputReference(this, "override_vpc_config");
+  private _overrideVpcConfig = new SagemakerClusterVpcConfigOutputReference(this, "override_vpc_config");
   public get overrideVpcConfig() {
     return this._overrideVpcConfig;
   }
@@ -4410,7 +3625,7 @@ export class SagemakerClusterInstanceGroupsOutputReference extends cdktn.Complex
     this._overrideVpcConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get overrideVpcConfigInput() {
+  public get overrideVpcConfigInput(): SagemakerClusterInstanceGroupsOverrideVpcConfig | cdktn.IResolvable | undefined {
     return this._overrideVpcConfig.internalValue;
   }
 
@@ -5302,149 +4517,11 @@ export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsE
 }
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfigToTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    root_volume: cdktn.booleanToTerraform(struct!.rootVolume),
-    volume_kms_key_id: cdktn.stringToTerraform(struct!.volumeKmsKeyId),
-    volume_size_in_gb: cdktn.numberToTerraform(struct!.volumeSizeInGb),
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsEbsVolumeConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfigToHclTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    root_volume: {
-      value: cdktn.booleanToHclTerraform(struct!.rootVolume),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    volume_kms_key_id: {
-      value: cdktn.stringToHclTerraform(struct!.volumeKmsKeyId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    volume_size_in_gb: {
-      value: cdktn.numberToHclTerraform(struct!.volumeSizeInGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rootVolume !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rootVolume = this._rootVolume;
-    }
-    if (this._volumeKmsKeyId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.volumeKmsKeyId = this._volumeKmsKeyId;
-    }
-    if (this._volumeSizeInGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.volumeSizeInGb = this._volumeSizeInGb;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rootVolume = undefined;
-      this._volumeKmsKeyId = undefined;
-      this._volumeSizeInGb = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rootVolume = value.rootVolume;
-      this._volumeKmsKeyId = value.volumeKmsKeyId;
-      this._volumeSizeInGb = value.volumeSizeInGb;
-    }
-  }
-
-  // root_volume - computed: true, optional: true, required: false
-  private _rootVolume?: boolean | cdktn.IResolvable; 
-  public get rootVolume() {
-    return this.getBooleanAttribute('root_volume');
-  }
-  public set rootVolume(value: boolean | cdktn.IResolvable) {
-    this._rootVolume = value;
-  }
-  public resetRootVolume() {
-    this._rootVolume = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rootVolumeInput() {
-    return this._rootVolume;
-  }
-
-  // volume_kms_key_id - computed: true, optional: true, required: false
-  private _volumeKmsKeyId?: string; 
-  public get volumeKmsKeyId() {
-    return this.getStringAttribute('volume_kms_key_id');
-  }
-  public set volumeKmsKeyId(value: string) {
-    this._volumeKmsKeyId = value;
-  }
-  public resetVolumeKmsKeyId() {
-    this._volumeKmsKeyId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get volumeKmsKeyIdInput() {
-    return this._volumeKmsKeyId;
-  }
-
-  // volume_size_in_gb - computed: true, optional: true, required: false
-  private _volumeSizeInGb?: number; 
-  public get volumeSizeInGb() {
-    return this.getNumberAttribute('volume_size_in_gb');
-  }
-  public set volumeSizeInGb(value: number) {
-    this._volumeSizeInGb = value;
-  }
-  public resetVolumeSizeInGb() {
-    this._volumeSizeInGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get volumeSizeInGbInput() {
-    return this._volumeSizeInGb;
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsEbsVolumeConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig {
   /**
@@ -5468,149 +4545,11 @@ export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsF
 }
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfigToTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dns_name: cdktn.stringToTerraform(struct!.dnsName),
-    mount_name: cdktn.stringToTerraform(struct!.mountName),
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsFsxLustreConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfigToHclTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dns_name: {
-      value: cdktn.stringToHclTerraform(struct!.dnsName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mount_name: {
-      value: cdktn.stringToHclTerraform(struct!.mountName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dnsName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dnsName = this._dnsName;
-    }
-    if (this._mountName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountName = this._mountName;
-    }
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dnsName = undefined;
-      this._mountName = undefined;
-      this._mountPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dnsName = value.dnsName;
-      this._mountName = value.mountName;
-      this._mountPath = value.mountPath;
-    }
-  }
-
-  // dns_name - computed: true, optional: true, required: false
-  private _dnsName?: string; 
-  public get dnsName() {
-    return this.getStringAttribute('dns_name');
-  }
-  public set dnsName(value: string) {
-    this._dnsName = value;
-  }
-  public resetDnsName() {
-    this._dnsName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dnsNameInput() {
-    return this._dnsName;
-  }
-
-  // mount_name - computed: true, optional: true, required: false
-  private _mountName?: string; 
-  public get mountName() {
-    return this.getStringAttribute('mount_name');
-  }
-  public set mountName(value: string) {
-    this._mountName = value;
-  }
-  public resetMountName() {
-    this._mountName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountNameInput() {
-    return this._mountName;
-  }
-
-  // mount_path - computed: true, optional: true, required: false
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  public resetMountPath() {
-    this._mountPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsFsxLustreConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig {
   /**
@@ -5628,120 +4567,11 @@ export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsF
 }
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigToTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dns_name: cdktn.stringToTerraform(struct!.dnsName),
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigToHclTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dns_name: {
-      value: cdktn.stringToHclTerraform(struct!.dnsName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dnsName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dnsName = this._dnsName;
-    }
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dnsName = undefined;
-      this._mountPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dnsName = value.dnsName;
-      this._mountPath = value.mountPath;
-    }
-  }
-
-  // dns_name - computed: true, optional: true, required: false
-  private _dnsName?: string; 
-  public get dnsName() {
-    return this.getStringAttribute('dns_name');
-  }
-  public set dnsName(value: string) {
-    this._dnsName = value;
-  }
-  public resetDnsName() {
-    this._dnsName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dnsNameInput() {
-    return this._dnsName;
-  }
-
-  // mount_path - computed: true, optional: true, required: false
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  public resetMountPath() {
-    this._mountPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs {
   /**
@@ -5765,171 +4595,11 @@ export interface SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs 
 }
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsToTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ebs_volume_config: sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfigToTerraform(struct!.ebsVolumeConfig),
-    fsx_lustre_config: sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfigToTerraform(struct!.fsxLustreConfig),
-    fsx_open_zfs_config: sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigToTerraform(struct!.fsxOpenZfsConfig),
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsToTerraform(struct);
 }
-
 
 export function sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsToHclTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ebs_volume_config: {
-      value: sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfigToHclTerraform(struct!.ebsVolumeConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfig",
-    },
-    fsx_lustre_config: {
-      value: sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfigToHclTerraform(struct!.fsxLustreConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig",
-    },
-    fsx_open_zfs_config: {
-      value: sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigToHclTerraform(struct!.fsxOpenZfsConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ebsVolumeConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ebsVolumeConfig = this._ebsVolumeConfig?.internalValue;
-    }
-    if (this._fsxLustreConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fsxLustreConfig = this._fsxLustreConfig?.internalValue;
-    }
-    if (this._fsxOpenZfsConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fsxOpenZfsConfig = this._fsxOpenZfsConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ebsVolumeConfig.internalValue = undefined;
-      this._fsxLustreConfig.internalValue = undefined;
-      this._fsxOpenZfsConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ebsVolumeConfig.internalValue = value.ebsVolumeConfig;
-      this._fsxLustreConfig.internalValue = value.fsxLustreConfig;
-      this._fsxOpenZfsConfig.internalValue = value.fsxOpenZfsConfig;
-    }
-  }
-
-  // ebs_volume_config - computed: true, optional: true, required: false
-  private _ebsVolumeConfig = new SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfigOutputReference(this, "ebs_volume_config");
-  public get ebsVolumeConfig() {
-    return this._ebsVolumeConfig;
-  }
-  public putEbsVolumeConfig(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsEbsVolumeConfig) {
-    this._ebsVolumeConfig.internalValue = value;
-  }
-  public resetEbsVolumeConfig() {
-    this._ebsVolumeConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ebsVolumeConfigInput() {
-    return this._ebsVolumeConfig.internalValue;
-  }
-
-  // fsx_lustre_config - computed: true, optional: true, required: false
-  private _fsxLustreConfig = new SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfigOutputReference(this, "fsx_lustre_config");
-  public get fsxLustreConfig() {
-    return this._fsxLustreConfig;
-  }
-  public putFsxLustreConfig(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxLustreConfig) {
-    this._fsxLustreConfig.internalValue = value;
-  }
-  public resetFsxLustreConfig() {
-    this._fsxLustreConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fsxLustreConfigInput() {
-    return this._fsxLustreConfig.internalValue;
-  }
-
-  // fsx_open_zfs_config - computed: true, optional: true, required: false
-  private _fsxOpenZfsConfig = new SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfigOutputReference(this, "fsx_open_zfs_config");
-  public get fsxOpenZfsConfig() {
-    return this._fsxOpenZfsConfig;
-  }
-  public putFsxOpenZfsConfig(value: SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsFsxOpenZfsConfig) {
-    this._fsxOpenZfsConfig.internalValue = value;
-  }
-  public resetFsxOpenZfsConfig() {
-    this._fsxOpenZfsConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fsxOpenZfsConfigInput() {
-    return this._fsxOpenZfsConfig.internalValue;
-  }
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsList extends cdktn.ComplexList {
-  public internalValue? : SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsOutputReference {
-    return new SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerClusterInstanceGroupsInstanceStorageConfigsToHclTerraform(struct);
 }
 export interface SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig {
   /**
@@ -5947,120 +4617,11 @@ export interface SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig {
 }
 
 export function sagemakerClusterRestrictedInstanceGroupsOverrideVpcConfigToTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIds),
-    subnets: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnets),
-  }
+  return sagemakerClusterVpcConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterRestrictedInstanceGroupsOverrideVpcConfigToHclTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    security_group_ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnets: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnets),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._securityGroupIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIds = this._securityGroupIds;
-    }
-    if (this._subnets !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnets = this._subnets;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = undefined;
-      this._subnets = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._securityGroupIds = value.securityGroupIds;
-      this._subnets = value.subnets;
-    }
-  }
-
-  // security_group_ids - computed: true, optional: true, required: false
-  private _securityGroupIds?: string[]; 
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-  public set securityGroupIds(value: string[]) {
-    this._securityGroupIds = value;
-  }
-  public resetSecurityGroupIds() {
-    this._securityGroupIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdsInput() {
-    return this._securityGroupIds;
-  }
-
-  // subnets - computed: true, optional: true, required: false
-  private _subnets?: string[]; 
-  public get subnets() {
-    return this.getListAttribute('subnets');
-  }
-  public set subnets(value: string[]) {
-    this._subnets = value;
-  }
-  public resetSubnets() {
-    this._subnets = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetsInput() {
-    return this._subnets;
-  }
+  return sagemakerClusterVpcConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterRestrictedInstanceGroups {
   /**
@@ -6142,10 +4703,10 @@ export function sagemakerClusterRestrictedInstanceGroupsToTerraform(struct?: Sag
     execution_role: cdktn.stringToTerraform(struct!.executionRole),
     instance_count: cdktn.numberToTerraform(struct!.instanceCount),
     instance_group_name: cdktn.stringToTerraform(struct!.instanceGroupName),
-    instance_storage_configs: cdktn.listMapper(sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsToTerraform, false)(struct!.instanceStorageConfigs),
+    instance_storage_configs: cdktn.listMapper(sagemakerClusterInstanceGroupsInstanceStorageConfigsToTerraform, false)(struct!.instanceStorageConfigs),
     instance_type: cdktn.stringToTerraform(struct!.instanceType),
     on_start_deep_health_checks: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.onStartDeepHealthChecks),
-    override_vpc_config: sagemakerClusterRestrictedInstanceGroupsOverrideVpcConfigToTerraform(struct!.overrideVpcConfig),
+    override_vpc_config: sagemakerClusterVpcConfigToTerraform(struct!.overrideVpcConfig),
     threads_per_core: cdktn.numberToTerraform(struct!.threadsPerCore),
     training_plan_arn: cdktn.stringToTerraform(struct!.trainingPlanArn),
   }
@@ -6189,10 +4750,10 @@ export function sagemakerClusterRestrictedInstanceGroupsToHclTerraform(struct?: 
       storageClassType: "string",
     },
     instance_storage_configs: {
-      value: cdktn.listMapperHcl(sagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsToHclTerraform, false)(struct!.instanceStorageConfigs),
+      value: cdktn.listMapperHcl(sagemakerClusterInstanceGroupsInstanceStorageConfigsToHclTerraform, false)(struct!.instanceStorageConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsList",
+      storageClassType: "SagemakerClusterInstanceGroupsInstanceStorageConfigsList",
     },
     instance_type: {
       value: cdktn.stringToHclTerraform(struct!.instanceType),
@@ -6207,10 +4768,10 @@ export function sagemakerClusterRestrictedInstanceGroupsToHclTerraform(struct?: 
       storageClassType: "stringList",
     },
     override_vpc_config: {
-      value: sagemakerClusterRestrictedInstanceGroupsOverrideVpcConfigToHclTerraform(struct!.overrideVpcConfig),
+      value: sagemakerClusterVpcConfigToHclTerraform(struct!.overrideVpcConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig",
+      storageClassType: "SagemakerClusterVpcConfig",
     },
     threads_per_core: {
       value: cdktn.numberToHclTerraform(struct!.threadsPerCore),
@@ -6415,7 +4976,7 @@ export class SagemakerClusterRestrictedInstanceGroupsOutputReference extends cdk
   }
 
   // instance_storage_configs - computed: true, optional: true, required: false
-  private _instanceStorageConfigs = new SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigsList(this, "instance_storage_configs", false);
+  private _instanceStorageConfigs = new SagemakerClusterInstanceGroupsInstanceStorageConfigsList(this, "instance_storage_configs", false);
   public get instanceStorageConfigs() {
     return this._instanceStorageConfigs;
   }
@@ -6426,7 +4987,7 @@ export class SagemakerClusterRestrictedInstanceGroupsOutputReference extends cdk
     this._instanceStorageConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get instanceStorageConfigsInput() {
+  public get instanceStorageConfigsInput(): SagemakerClusterRestrictedInstanceGroupsInstanceStorageConfigs[] | cdktn.IResolvable | undefined {
     return this._instanceStorageConfigs.internalValue;
   }
 
@@ -6463,7 +5024,7 @@ export class SagemakerClusterRestrictedInstanceGroupsOutputReference extends cdk
   }
 
   // override_vpc_config - computed: true, optional: true, required: false
-  private _overrideVpcConfig = new SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfigOutputReference(this, "override_vpc_config");
+  private _overrideVpcConfig = new SagemakerClusterVpcConfigOutputReference(this, "override_vpc_config");
   public get overrideVpcConfig() {
     return this._overrideVpcConfig;
   }
@@ -6474,7 +5035,7 @@ export class SagemakerClusterRestrictedInstanceGroupsOutputReference extends cdk
     this._overrideVpcConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get overrideVpcConfigInput() {
+  public get overrideVpcConfigInput(): SagemakerClusterRestrictedInstanceGroupsOverrideVpcConfig | cdktn.IResolvable | undefined {
     return this._overrideVpcConfig.internalValue;
   }
 
@@ -6546,120 +5107,11 @@ export interface SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironment
 }
 
 export function sagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfigToTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    per_unit_storage_throughput: cdktn.numberToTerraform(struct!.perUnitStorageThroughput),
-    size_in_gi_b: cdktn.numberToTerraform(struct!.sizeInGiB),
-  }
+  return sagemakerClusterRestrictedInstanceGroupsEnvironmentConfigFsxLustreConfigToTerraform(struct);
 }
-
 
 export function sagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfigToHclTerraform(struct?: SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    per_unit_storage_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.perUnitStorageThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size_in_gi_b: {
-      value: cdktn.numberToHclTerraform(struct!.sizeInGiB),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._perUnitStorageThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.perUnitStorageThroughput = this._perUnitStorageThroughput;
-    }
-    if (this._sizeInGiB !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sizeInGiB = this._sizeInGiB;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._perUnitStorageThroughput = undefined;
-      this._sizeInGiB = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._perUnitStorageThroughput = value.perUnitStorageThroughput;
-      this._sizeInGiB = value.sizeInGiB;
-    }
-  }
-
-  // per_unit_storage_throughput - computed: true, optional: true, required: false
-  private _perUnitStorageThroughput?: number; 
-  public get perUnitStorageThroughput() {
-    return this.getNumberAttribute('per_unit_storage_throughput');
-  }
-  public set perUnitStorageThroughput(value: number) {
-    this._perUnitStorageThroughput = value;
-  }
-  public resetPerUnitStorageThroughput() {
-    this._perUnitStorageThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get perUnitStorageThroughputInput() {
-    return this._perUnitStorageThroughput;
-  }
-
-  // size_in_gi_b - computed: true, optional: true, required: false
-  private _sizeInGiB?: number; 
-  public get sizeInGiB() {
-    return this.getNumberAttribute('size_in_gi_b');
-  }
-  public set sizeInGiB(value: number) {
-    this._sizeInGiB = value;
-  }
-  public resetSizeInGiB() {
-    this._sizeInGiB = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInGiBInput() {
-    return this._sizeInGiB;
-  }
+  return sagemakerClusterRestrictedInstanceGroupsEnvironmentConfigFsxLustreConfigToHclTerraform(struct);
 }
 export interface SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfig {
   /**
@@ -6682,7 +5134,7 @@ export function sagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentC
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    fsx_lustre_config: sagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfigToTerraform(struct!.fsxLustreConfig),
+    fsx_lustre_config: sagemakerClusterRestrictedInstanceGroupsEnvironmentConfigFsxLustreConfigToTerraform(struct!.fsxLustreConfig),
     fsx_lustre_deletion_policy: cdktn.stringToTerraform(struct!.fsxLustreDeletionPolicy),
   }
 }
@@ -6695,10 +5147,10 @@ export function sagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentC
   }
   const attrs = {
     fsx_lustre_config: {
-      value: sagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfigToHclTerraform(struct!.fsxLustreConfig),
+      value: sagemakerClusterRestrictedInstanceGroupsEnvironmentConfigFsxLustreConfigToHclTerraform(struct!.fsxLustreConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfig",
+      storageClassType: "SagemakerClusterRestrictedInstanceGroupsEnvironmentConfigFsxLustreConfig",
     },
     fsx_lustre_deletion_policy: {
       value: cdktn.stringToHclTerraform(struct!.fsxLustreDeletionPolicy),
@@ -6761,7 +5213,7 @@ export class SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConf
   }
 
   // fsx_lustre_config - computed: true, optional: true, required: false
-  private _fsxLustreConfig = new SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfigOutputReference(this, "fsx_lustre_config");
+  private _fsxLustreConfig = new SagemakerClusterRestrictedInstanceGroupsEnvironmentConfigFsxLustreConfigOutputReference(this, "fsx_lustre_config");
   public get fsxLustreConfig() {
     return this._fsxLustreConfig;
   }
@@ -6772,7 +5224,7 @@ export class SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConf
     this._fsxLustreConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fsxLustreConfigInput() {
+  public get fsxLustreConfigInput(): SagemakerClusterRestrictedInstanceGroupsConfigSharedEnvironmentConfigFsxLustreConfig | cdktn.IResolvable | undefined {
     return this._fsxLustreConfig.internalValue;
   }
 

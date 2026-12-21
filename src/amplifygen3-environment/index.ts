@@ -232,125 +232,11 @@ export interface Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsCon
 }
 
 export function amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToTerraform(struct?: Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sampling_rate: cdktn.numberToTerraform(struct!.samplingRate),
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return amplifygen3EnvironmentWebAccessLogConfigCloudwatchLogsConfigToTerraform(struct);
 }
-
 
 export function amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToHclTerraform(struct?: Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sampling_rate: {
-      value: cdktn.numberToHclTerraform(struct!.samplingRate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._samplingRate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.samplingRate = this._samplingRate;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._samplingRate = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._samplingRate = value.samplingRate;
-      this._status = value.status;
-    }
-  }
-
-  // log_group_arn - computed: true, optional: false, required: false
-  public get logGroupArn() {
-    return this.getStringAttribute('log_group_arn');
-  }
-
-  // sampling_rate - computed: true, optional: true, required: false
-  private _samplingRate?: number; 
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-  public set samplingRate(value: number) {
-    this._samplingRate = value;
-  }
-  public resetSamplingRate() {
-    this._samplingRate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get samplingRateInput() {
-    return this._samplingRate;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return amplifygen3EnvironmentWebAccessLogConfigCloudwatchLogsConfigToHclTerraform(struct);
 }
 export interface Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config {
   /**
@@ -374,149 +260,11 @@ export interface Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config {
 }
 
 export function amplifygen3EnvironmentBackendDatabaseLogConfigS3ConfigToTerraform(struct?: Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    sampling_rate: cdktn.numberToTerraform(struct!.samplingRate),
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return amplifygen3EnvironmentWebAccessLogConfigS3ConfigToTerraform(struct);
 }
-
 
 export function amplifygen3EnvironmentBackendDatabaseLogConfigS3ConfigToHclTerraform(struct?: Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sampling_rate: {
-      value: cdktn.numberToHclTerraform(struct!.samplingRate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Amplifygen3EnvironmentBackendDatabaseLogConfigS3ConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._samplingRate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.samplingRate = this._samplingRate;
-    }
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._samplingRate = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._samplingRate = value.samplingRate;
-      this._status = value.status;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // sampling_rate - computed: true, optional: true, required: false
-  private _samplingRate?: number; 
-  public get samplingRate() {
-    return this.getNumberAttribute('sampling_rate');
-  }
-  public set samplingRate(value: number) {
-    this._samplingRate = value;
-  }
-  public resetSamplingRate() {
-    this._samplingRate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get samplingRateInput() {
-    return this._samplingRate;
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return amplifygen3EnvironmentWebAccessLogConfigS3ConfigToHclTerraform(struct);
 }
 export interface Amplifygen3EnvironmentBackendDatabaseLogConfig {
   /**
@@ -534,120 +282,11 @@ export interface Amplifygen3EnvironmentBackendDatabaseLogConfig {
 }
 
 export function amplifygen3EnvironmentBackendDatabaseLogConfigToTerraform(struct?: Amplifygen3EnvironmentBackendDatabaseLogConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cloudwatch_logs_config: amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToTerraform(struct!.cloudwatchLogsConfig),
-    s3_config: amplifygen3EnvironmentBackendDatabaseLogConfigS3ConfigToTerraform(struct!.s3Config),
-  }
+  return amplifygen3EnvironmentWebAccessLogConfigToTerraform(struct);
 }
-
 
 export function amplifygen3EnvironmentBackendDatabaseLogConfigToHclTerraform(struct?: Amplifygen3EnvironmentBackendDatabaseLogConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cloudwatch_logs_config: {
-      value: amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigToHclTerraform(struct!.cloudwatchLogsConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig",
-    },
-    s3_config: {
-      value: amplifygen3EnvironmentBackendDatabaseLogConfigS3ConfigToHclTerraform(struct!.s3Config),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Amplifygen3EnvironmentBackendDatabaseLogConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Amplifygen3EnvironmentBackendDatabaseLogConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cloudwatchLogsConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLogsConfig = this._cloudwatchLogsConfig?.internalValue;
-    }
-    if (this._s3Config?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Config = this._s3Config?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Amplifygen3EnvironmentBackendDatabaseLogConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cloudwatchLogsConfig.internalValue = undefined;
-      this._s3Config.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cloudwatchLogsConfig.internalValue = value.cloudwatchLogsConfig;
-      this._s3Config.internalValue = value.s3Config;
-    }
-  }
-
-  // cloudwatch_logs_config - computed: true, optional: true, required: false
-  private _cloudwatchLogsConfig = new Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfigOutputReference(this, "cloudwatch_logs_config");
-  public get cloudwatchLogsConfig() {
-    return this._cloudwatchLogsConfig;
-  }
-  public putCloudwatchLogsConfig(value: Amplifygen3EnvironmentBackendDatabaseLogConfigCloudwatchLogsConfig) {
-    this._cloudwatchLogsConfig.internalValue = value;
-  }
-  public resetCloudwatchLogsConfig() {
-    this._cloudwatchLogsConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLogsConfigInput() {
-    return this._cloudwatchLogsConfig.internalValue;
-  }
-
-  // s3_config - computed: true, optional: true, required: false
-  private _s3Config = new Amplifygen3EnvironmentBackendDatabaseLogConfigS3ConfigOutputReference(this, "s3_config");
-  public get s3Config() {
-    return this._s3Config;
-  }
-  public putS3Config(value: Amplifygen3EnvironmentBackendDatabaseLogConfigS3Config) {
-    this._s3Config.internalValue = value;
-  }
-  public resetS3Config() {
-    this._s3Config.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3ConfigInput() {
-    return this._s3Config.internalValue;
-  }
+  return amplifygen3EnvironmentWebAccessLogConfigToHclTerraform(struct);
 }
 export interface Amplifygen3EnvironmentBackend {
   /**
@@ -678,7 +317,7 @@ export function amplifygen3EnvironmentBackendToTerraform(struct?: Amplifygen3Env
   return {
     auth: cdktn.stringToTerraform(struct!.auth),
     database: amplifygen3EnvironmentBackendDatabaseToTerraform(struct!.database),
-    database_log_config: amplifygen3EnvironmentBackendDatabaseLogConfigToTerraform(struct!.databaseLogConfig),
+    database_log_config: amplifygen3EnvironmentWebAccessLogConfigToTerraform(struct!.databaseLogConfig),
   }
 }
 
@@ -702,10 +341,10 @@ export function amplifygen3EnvironmentBackendToHclTerraform(struct?: Amplifygen3
       storageClassType: "Amplifygen3EnvironmentBackendDatabase",
     },
     database_log_config: {
-      value: amplifygen3EnvironmentBackendDatabaseLogConfigToHclTerraform(struct!.databaseLogConfig),
+      value: amplifygen3EnvironmentWebAccessLogConfigToHclTerraform(struct!.databaseLogConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "Amplifygen3EnvironmentBackendDatabaseLogConfig",
+      storageClassType: "Amplifygen3EnvironmentWebAccessLogConfig",
     },
   };
 
@@ -800,7 +439,7 @@ export class Amplifygen3EnvironmentBackendOutputReference extends cdktn.ComplexO
   }
 
   // database_log_config - computed: true, optional: true, required: false
-  private _databaseLogConfig = new Amplifygen3EnvironmentBackendDatabaseLogConfigOutputReference(this, "database_log_config");
+  private _databaseLogConfig = new Amplifygen3EnvironmentWebAccessLogConfigOutputReference(this, "database_log_config");
   public get databaseLogConfig() {
     return this._databaseLogConfig;
   }
@@ -811,7 +450,7 @@ export class Amplifygen3EnvironmentBackendOutputReference extends cdktn.ComplexO
     this._databaseLogConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get databaseLogConfigInput() {
+  public get databaseLogConfigInput(): Amplifygen3EnvironmentBackendDatabaseLogConfig | cdktn.IResolvable | undefined {
     return this._databaseLogConfig.internalValue;
   }
 }

@@ -26,129 +26,21 @@ export interface DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogs {
 }
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogsToTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToTerraform(struct);
 }
-
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogsToHclTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_log_group_arn - computed: true, optional: false, required: false
-  public get cloudwatchLogGroupArn() {
-    return this.getStringAttribute('cloudwatch_log_group_arn');
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-
-  // log_level - computed: true, optional: false, required: false
-  public get logLevel() {
-    return this.getStringAttribute('log_level');
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToHclTerraform(struct);
 }
 export interface DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogs {
 }
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogsToTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToTerraform(struct);
 }
-
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogsToHclTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_log_group_arn - computed: true, optional: false, required: false
-  public get cloudwatchLogGroupArn() {
-    return this.getStringAttribute('cloudwatch_log_group_arn');
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-
-  // log_level - computed: true, optional: false, required: false
-  public get logLevel() {
-    return this.getStringAttribute('log_level');
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToHclTerraform(struct);
 }
 export interface DataAwsccMwaaEnvironmentLoggingConfigurationTaskLogs {
 }
@@ -218,129 +110,21 @@ export interface DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogs {
 }
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogsToTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToTerraform(struct);
 }
-
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogsToHclTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_log_group_arn - computed: true, optional: false, required: false
-  public get cloudwatchLogGroupArn() {
-    return this.getStringAttribute('cloudwatch_log_group_arn');
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-
-  // log_level - computed: true, optional: false, required: false
-  public get logLevel() {
-    return this.getStringAttribute('log_level');
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToHclTerraform(struct);
 }
 export interface DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogs {
 }
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogsToTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToTerraform(struct);
 }
-
 
 export function dataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogsToHclTerraform(struct?: DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cloudwatch_log_group_arn - computed: true, optional: false, required: false
-  public get cloudwatchLogGroupArn() {
-    return this.getStringAttribute('cloudwatch_log_group_arn');
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-
-  // log_level - computed: true, optional: false, required: false
-  public get logLevel() {
-    return this.getStringAttribute('log_level');
-  }
+  return dataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsToHclTerraform(struct);
 }
 export interface DataAwsccMwaaEnvironmentLoggingConfiguration {
 }
@@ -392,13 +176,13 @@ export class DataAwsccMwaaEnvironmentLoggingConfigurationOutputReference extends
   }
 
   // dag_processing_logs - computed: true, optional: false, required: false
-  private _dagProcessingLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationDagProcessingLogsOutputReference(this, "dag_processing_logs");
+  private _dagProcessingLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsOutputReference(this, "dag_processing_logs");
   public get dagProcessingLogs() {
     return this._dagProcessingLogs;
   }
 
   // scheduler_logs - computed: true, optional: false, required: false
-  private _schedulerLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationSchedulerLogsOutputReference(this, "scheduler_logs");
+  private _schedulerLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsOutputReference(this, "scheduler_logs");
   public get schedulerLogs() {
     return this._schedulerLogs;
   }
@@ -410,13 +194,13 @@ export class DataAwsccMwaaEnvironmentLoggingConfigurationOutputReference extends
   }
 
   // webserver_logs - computed: true, optional: false, required: false
-  private _webserverLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationWebserverLogsOutputReference(this, "webserver_logs");
+  private _webserverLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsOutputReference(this, "webserver_logs");
   public get webserverLogs() {
     return this._webserverLogs;
   }
 
   // worker_logs - computed: true, optional: false, required: false
-  private _workerLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationWorkerLogsOutputReference(this, "worker_logs");
+  private _workerLogs = new DataAwsccMwaaEnvironmentLoggingConfigurationTaskLogsOutputReference(this, "worker_logs");
   public get workerLogs() {
     return this._workerLogs;
   }

@@ -85,178 +85,31 @@ export interface DataAwsccResiliencehubResiliencyPolicyPolicyHardware {
 }
 
 export function dataAwsccResiliencehubResiliencyPolicyPolicyHardwareToTerraform(struct?: DataAwsccResiliencehubResiliencyPolicyPolicyHardware): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubResiliencyPolicyPolicyHardwareToHclTerraform(struct?: DataAwsccResiliencehubResiliencyPolicyPolicyHardware): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubResiliencyPolicyPolicyHardwareOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubResiliencyPolicyPolicyHardware | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubResiliencyPolicyPolicyHardware | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // rpo_in_secs - computed: true, optional: false, required: false
-  public get rpoInSecs() {
-    return this.getNumberAttribute('rpo_in_secs');
-  }
-
-  // rto_in_secs - computed: true, optional: false, required: false
-  public get rtoInSecs() {
-    return this.getNumberAttribute('rto_in_secs');
-  }
+  return dataAwsccResiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubResiliencyPolicyPolicyRegion {
 }
 
 export function dataAwsccResiliencehubResiliencyPolicyPolicyRegionToTerraform(struct?: DataAwsccResiliencehubResiliencyPolicyPolicyRegion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubResiliencyPolicyPolicyRegionToHclTerraform(struct?: DataAwsccResiliencehubResiliencyPolicyPolicyRegion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubResiliencyPolicyPolicyRegionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubResiliencyPolicyPolicyRegion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubResiliencyPolicyPolicyRegion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // rpo_in_secs - computed: true, optional: false, required: false
-  public get rpoInSecs() {
-    return this.getNumberAttribute('rpo_in_secs');
-  }
-
-  // rto_in_secs - computed: true, optional: false, required: false
-  public get rtoInSecs() {
-    return this.getNumberAttribute('rto_in_secs');
-  }
+  return dataAwsccResiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubResiliencyPolicyPolicySoftware {
 }
 
 export function dataAwsccResiliencehubResiliencyPolicyPolicySoftwareToTerraform(struct?: DataAwsccResiliencehubResiliencyPolicyPolicySoftware): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubResiliencyPolicyPolicySoftwareToHclTerraform(struct?: DataAwsccResiliencehubResiliencyPolicyPolicySoftware): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubResiliencyPolicyPolicySoftwareOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubResiliencyPolicyPolicySoftware | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubResiliencyPolicyPolicySoftware | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // rpo_in_secs - computed: true, optional: false, required: false
-  public get rpoInSecs() {
-    return this.getNumberAttribute('rpo_in_secs');
-  }
-
-  // rto_in_secs - computed: true, optional: false, required: false
-  public get rtoInSecs() {
-    return this.getNumberAttribute('rto_in_secs');
-  }
+  return dataAwsccResiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubResiliencyPolicyPolicy {
 }
@@ -314,19 +167,19 @@ export class DataAwsccResiliencehubResiliencyPolicyPolicyOutputReference extends
   }
 
   // hardware - computed: true, optional: false, required: false
-  private _hardware = new DataAwsccResiliencehubResiliencyPolicyPolicyHardwareOutputReference(this, "hardware");
+  private _hardware = new DataAwsccResiliencehubResiliencyPolicyPolicyAzOutputReference(this, "hardware");
   public get hardware() {
     return this._hardware;
   }
 
   // region - computed: true, optional: false, required: false
-  private _region = new DataAwsccResiliencehubResiliencyPolicyPolicyRegionOutputReference(this, "region");
+  private _region = new DataAwsccResiliencehubResiliencyPolicyPolicyAzOutputReference(this, "region");
   public get region() {
     return this._region;
   }
 
   // software - computed: true, optional: false, required: false
-  private _software = new DataAwsccResiliencehubResiliencyPolicyPolicySoftwareOutputReference(this, "software");
+  private _software = new DataAwsccResiliencehubResiliencyPolicyPolicyAzOutputReference(this, "software");
   public get softwareAttribute() {
     return this._software;
   }

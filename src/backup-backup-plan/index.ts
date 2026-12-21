@@ -186,149 +186,11 @@ export interface BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle {
 }
 
 export function backupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleToTerraform(struct?: BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    delete_after_days: cdktn.numberToTerraform(struct!.deleteAfterDays),
-    move_to_cold_storage_after_days: cdktn.numberToTerraform(struct!.moveToColdStorageAfterDays),
-    opt_in_to_archive_for_supported_resources: cdktn.booleanToTerraform(struct!.optInToArchiveForSupportedResources),
-  }
+  return backupBackupPlanBackupPlanBackupPlanRuleLifecycleToTerraform(struct);
 }
-
 
 export function backupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleToHclTerraform(struct?: BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    delete_after_days: {
-      value: cdktn.numberToHclTerraform(struct!.deleteAfterDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    move_to_cold_storage_after_days: {
-      value: cdktn.numberToHclTerraform(struct!.moveToColdStorageAfterDays),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    opt_in_to_archive_for_supported_resources: {
-      value: cdktn.booleanToHclTerraform(struct!.optInToArchiveForSupportedResources),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._deleteAfterDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deleteAfterDays = this._deleteAfterDays;
-    }
-    if (this._moveToColdStorageAfterDays !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.moveToColdStorageAfterDays = this._moveToColdStorageAfterDays;
-    }
-    if (this._optInToArchiveForSupportedResources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.optInToArchiveForSupportedResources = this._optInToArchiveForSupportedResources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._deleteAfterDays = undefined;
-      this._moveToColdStorageAfterDays = undefined;
-      this._optInToArchiveForSupportedResources = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._deleteAfterDays = value.deleteAfterDays;
-      this._moveToColdStorageAfterDays = value.moveToColdStorageAfterDays;
-      this._optInToArchiveForSupportedResources = value.optInToArchiveForSupportedResources;
-    }
-  }
-
-  // delete_after_days - computed: true, optional: true, required: false
-  private _deleteAfterDays?: number; 
-  public get deleteAfterDays() {
-    return this.getNumberAttribute('delete_after_days');
-  }
-  public set deleteAfterDays(value: number) {
-    this._deleteAfterDays = value;
-  }
-  public resetDeleteAfterDays() {
-    this._deleteAfterDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deleteAfterDaysInput() {
-    return this._deleteAfterDays;
-  }
-
-  // move_to_cold_storage_after_days - computed: true, optional: true, required: false
-  private _moveToColdStorageAfterDays?: number; 
-  public get moveToColdStorageAfterDays() {
-    return this.getNumberAttribute('move_to_cold_storage_after_days');
-  }
-  public set moveToColdStorageAfterDays(value: number) {
-    this._moveToColdStorageAfterDays = value;
-  }
-  public resetMoveToColdStorageAfterDays() {
-    this._moveToColdStorageAfterDays = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get moveToColdStorageAfterDaysInput() {
-    return this._moveToColdStorageAfterDays;
-  }
-
-  // opt_in_to_archive_for_supported_resources - computed: true, optional: true, required: false
-  private _optInToArchiveForSupportedResources?: boolean | cdktn.IResolvable; 
-  public get optInToArchiveForSupportedResources() {
-    return this.getBooleanAttribute('opt_in_to_archive_for_supported_resources');
-  }
-  public set optInToArchiveForSupportedResources(value: boolean | cdktn.IResolvable) {
-    this._optInToArchiveForSupportedResources = value;
-  }
-  public resetOptInToArchiveForSupportedResources() {
-    this._optInToArchiveForSupportedResources = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get optInToArchiveForSupportedResourcesInput() {
-    return this._optInToArchiveForSupportedResources;
-  }
+  return backupBackupPlanBackupPlanBackupPlanRuleLifecycleToHclTerraform(struct);
 }
 export interface BackupBackupPlanBackupPlanBackupPlanRuleCopyActions {
   /**
@@ -348,7 +210,7 @@ export function backupBackupPlanBackupPlanBackupPlanRuleCopyActionsToTerraform(s
   }
   return {
     destination_backup_vault_arn: cdktn.stringToTerraform(struct!.destinationBackupVaultArn),
-    lifecycle: backupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleToTerraform(struct!.lifecycle),
+    lifecycle: backupBackupPlanBackupPlanBackupPlanRuleLifecycleToTerraform(struct!.lifecycle),
   }
 }
 
@@ -366,10 +228,10 @@ export function backupBackupPlanBackupPlanBackupPlanRuleCopyActionsToHclTerrafor
       storageClassType: "string",
     },
     lifecycle: {
-      value: backupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleToHclTerraform(struct!.lifecycle),
+      value: backupBackupPlanBackupPlanBackupPlanRuleLifecycleToHclTerraform(struct!.lifecycle),
       isBlock: true,
       type: "struct",
-      storageClassType: "BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle",
+      storageClassType: "BackupBackupPlanBackupPlanBackupPlanRuleLifecycle",
     },
   };
 
@@ -444,7 +306,7 @@ export class BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsOutputReference 
   }
 
   // lifecycle - computed: true, optional: true, required: false
-  private _lifecycle = new BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleOutputReference(this, "lifecycle");
+  private _lifecycle = new BackupBackupPlanBackupPlanBackupPlanRuleLifecycleOutputReference(this, "lifecycle");
   public get lifecycle() {
     return this._lifecycle;
   }
@@ -455,7 +317,7 @@ export class BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsOutputReference 
     this._lifecycle.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lifecycleInput() {
+  public get lifecycleInput(): BackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | cdktn.IResolvable | undefined {
     return this._lifecycle.internalValue;
   }
 }

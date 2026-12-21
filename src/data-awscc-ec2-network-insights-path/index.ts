@@ -26,249 +26,41 @@ export interface DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPo
 }
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRangeToTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct);
 }
-
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRangeToHclTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct);
 }
 export interface DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRange {
 }
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRangeToTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct);
 }
-
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRangeToHclTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct);
 }
 export interface DataAwsccEc2NetworkInsightsPathFilterAtDestination {
 }
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtDestinationToTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtDestination): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceToTerraform(struct);
 }
-
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtDestinationToHclTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtDestination): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2NetworkInsightsPathFilterAtDestinationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2NetworkInsightsPathFilterAtDestination | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2NetworkInsightsPathFilterAtDestination | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // destination_address - computed: true, optional: false, required: false
-  public get destinationAddress() {
-    return this.getStringAttribute('destination_address');
-  }
-
-  // destination_port_range - computed: true, optional: false, required: false
-  private _destinationPortRange = new DataAwsccEc2NetworkInsightsPathFilterAtDestinationDestinationPortRangeOutputReference(this, "destination_port_range");
-  public get destinationPortRange() {
-    return this._destinationPortRange;
-  }
-
-  // source_address - computed: true, optional: false, required: false
-  public get sourceAddress() {
-    return this.getStringAttribute('source_address');
-  }
-
-  // source_port_range - computed: true, optional: false, required: false
-  private _sourcePortRange = new DataAwsccEc2NetworkInsightsPathFilterAtDestinationSourcePortRangeOutputReference(this, "source_port_range");
-  public get sourcePortRange() {
-    return this._sourcePortRange;
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceToHclTerraform(struct);
 }
 export interface DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRange {
 }
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRangeToTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct);
 }
-
 
 export function dataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRangeToHclTerraform(struct?: DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
+  return dataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct);
 }
 export interface DataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRange {
 }
@@ -384,7 +176,7 @@ export class DataAwsccEc2NetworkInsightsPathFilterAtSourceOutputReference extend
   }
 
   // destination_port_range - computed: true, optional: false, required: false
-  private _destinationPortRange = new DataAwsccEc2NetworkInsightsPathFilterAtSourceDestinationPortRangeOutputReference(this, "destination_port_range");
+  private _destinationPortRange = new DataAwsccEc2NetworkInsightsPathFilterAtSourceSourcePortRangeOutputReference(this, "destination_port_range");
   public get destinationPortRange() {
     return this._destinationPortRange;
   }
@@ -565,7 +357,7 @@ export class DataAwsccEc2NetworkInsightsPath extends cdktn.TerraformDataSource {
   }
 
   // filter_at_destination - computed: true, optional: false, required: false
-  private _filterAtDestination = new DataAwsccEc2NetworkInsightsPathFilterAtDestinationOutputReference(this, "filter_at_destination");
+  private _filterAtDestination = new DataAwsccEc2NetworkInsightsPathFilterAtSourceOutputReference(this, "filter_at_destination");
   public get filterAtDestination() {
     return this._filterAtDestination;
   }

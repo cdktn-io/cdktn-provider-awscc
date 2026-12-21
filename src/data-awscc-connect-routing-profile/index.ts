@@ -26,60 +26,11 @@ export interface DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueue
 }
 
 export function dataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReferenceToTerraform(struct?: DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectRoutingProfileQueueConfigsQueueReferenceToTerraform(struct);
 }
-
 
 export function dataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReferenceToHclTerraform(struct?: DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReference): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReferenceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReference | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // channel - computed: true, optional: false, required: false
-  public get channel() {
-    return this.getStringAttribute('channel');
-  }
-
-  // queue_arn - computed: true, optional: false, required: false
-  public get queueArn() {
-    return this.getStringAttribute('queue_arn');
-  }
+  return dataAwsccConnectRoutingProfileQueueConfigsQueueReferenceToHclTerraform(struct);
 }
 export interface DataAwsccConnectRoutingProfileManualAssignmentQueueConfigs {
 }
@@ -133,7 +84,7 @@ export class DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsOutputRef
   }
 
   // queue_reference - computed: true, optional: false, required: false
-  private _queueReference = new DataAwsccConnectRoutingProfileManualAssignmentQueueConfigsQueueReferenceOutputReference(this, "queue_reference");
+  private _queueReference = new DataAwsccConnectRoutingProfileQueueConfigsQueueReferenceOutputReference(this, "queue_reference");
   public get queueReference() {
     return this._queueReference;
   }

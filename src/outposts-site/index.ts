@@ -89,381 +89,11 @@ export interface OutpostsSiteOperatingAddress {
 }
 
 export function outpostsSiteOperatingAddressToTerraform(struct?: OutpostsSiteOperatingAddress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_line_1: cdktn.stringToTerraform(struct!.addressLine1),
-    address_line_2: cdktn.stringToTerraform(struct!.addressLine2),
-    address_line_3: cdktn.stringToTerraform(struct!.addressLine3),
-    city: cdktn.stringToTerraform(struct!.city),
-    contact_name: cdktn.stringToTerraform(struct!.contactName),
-    contact_phone_number: cdktn.stringToTerraform(struct!.contactPhoneNumber),
-    country_code: cdktn.stringToTerraform(struct!.countryCode),
-    district_or_county: cdktn.stringToTerraform(struct!.districtOrCounty),
-    municipality: cdktn.stringToTerraform(struct!.municipality),
-    postal_code: cdktn.stringToTerraform(struct!.postalCode),
-    state_or_region: cdktn.stringToTerraform(struct!.stateOrRegion),
-  }
+  return outpostsSiteShippingAddressToTerraform(struct);
 }
-
 
 export function outpostsSiteOperatingAddressToHclTerraform(struct?: OutpostsSiteOperatingAddress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_line_1: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine1),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_line_2: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine2),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_line_3: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine3),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    city: {
-      value: cdktn.stringToHclTerraform(struct!.city),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    contact_name: {
-      value: cdktn.stringToHclTerraform(struct!.contactName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    contact_phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.contactPhoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    country_code: {
-      value: cdktn.stringToHclTerraform(struct!.countryCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    district_or_county: {
-      value: cdktn.stringToHclTerraform(struct!.districtOrCounty),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    municipality: {
-      value: cdktn.stringToHclTerraform(struct!.municipality),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_code: {
-      value: cdktn.stringToHclTerraform(struct!.postalCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state_or_region: {
-      value: cdktn.stringToHclTerraform(struct!.stateOrRegion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OutpostsSiteOperatingAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): OutpostsSiteOperatingAddress | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLine1 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine1 = this._addressLine1;
-    }
-    if (this._addressLine2 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine2 = this._addressLine2;
-    }
-    if (this._addressLine3 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine3 = this._addressLine3;
-    }
-    if (this._city !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.city = this._city;
-    }
-    if (this._contactName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contactName = this._contactName;
-    }
-    if (this._contactPhoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contactPhoneNumber = this._contactPhoneNumber;
-    }
-    if (this._countryCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.countryCode = this._countryCode;
-    }
-    if (this._districtOrCounty !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.districtOrCounty = this._districtOrCounty;
-    }
-    if (this._municipality !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.municipality = this._municipality;
-    }
-    if (this._postalCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalCode = this._postalCode;
-    }
-    if (this._stateOrRegion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stateOrRegion = this._stateOrRegion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OutpostsSiteOperatingAddress | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressLine1 = undefined;
-      this._addressLine2 = undefined;
-      this._addressLine3 = undefined;
-      this._city = undefined;
-      this._contactName = undefined;
-      this._contactPhoneNumber = undefined;
-      this._countryCode = undefined;
-      this._districtOrCounty = undefined;
-      this._municipality = undefined;
-      this._postalCode = undefined;
-      this._stateOrRegion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressLine1 = value.addressLine1;
-      this._addressLine2 = value.addressLine2;
-      this._addressLine3 = value.addressLine3;
-      this._city = value.city;
-      this._contactName = value.contactName;
-      this._contactPhoneNumber = value.contactPhoneNumber;
-      this._countryCode = value.countryCode;
-      this._districtOrCounty = value.districtOrCounty;
-      this._municipality = value.municipality;
-      this._postalCode = value.postalCode;
-      this._stateOrRegion = value.stateOrRegion;
-    }
-  }
-
-  // address_line_1 - computed: true, optional: true, required: false
-  private _addressLine1?: string; 
-  public get addressLine1() {
-    return this.getStringAttribute('address_line_1');
-  }
-  public set addressLine1(value: string) {
-    this._addressLine1 = value;
-  }
-  public resetAddressLine1() {
-    this._addressLine1 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine1Input() {
-    return this._addressLine1;
-  }
-
-  // address_line_2 - computed: true, optional: true, required: false
-  private _addressLine2?: string; 
-  public get addressLine2() {
-    return this.getStringAttribute('address_line_2');
-  }
-  public set addressLine2(value: string) {
-    this._addressLine2 = value;
-  }
-  public resetAddressLine2() {
-    this._addressLine2 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine2Input() {
-    return this._addressLine2;
-  }
-
-  // address_line_3 - computed: true, optional: true, required: false
-  private _addressLine3?: string; 
-  public get addressLine3() {
-    return this.getStringAttribute('address_line_3');
-  }
-  public set addressLine3(value: string) {
-    this._addressLine3 = value;
-  }
-  public resetAddressLine3() {
-    this._addressLine3 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine3Input() {
-    return this._addressLine3;
-  }
-
-  // city - computed: true, optional: true, required: false
-  private _city?: string; 
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-  public set city(value: string) {
-    this._city = value;
-  }
-  public resetCity() {
-    this._city = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cityInput() {
-    return this._city;
-  }
-
-  // contact_name - computed: true, optional: true, required: false
-  private _contactName?: string; 
-  public get contactName() {
-    return this.getStringAttribute('contact_name');
-  }
-  public set contactName(value: string) {
-    this._contactName = value;
-  }
-  public resetContactName() {
-    this._contactName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contactNameInput() {
-    return this._contactName;
-  }
-
-  // contact_phone_number - computed: true, optional: true, required: false
-  private _contactPhoneNumber?: string; 
-  public get contactPhoneNumber() {
-    return this.getStringAttribute('contact_phone_number');
-  }
-  public set contactPhoneNumber(value: string) {
-    this._contactPhoneNumber = value;
-  }
-  public resetContactPhoneNumber() {
-    this._contactPhoneNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contactPhoneNumberInput() {
-    return this._contactPhoneNumber;
-  }
-
-  // country_code - computed: true, optional: true, required: false
-  private _countryCode?: string; 
-  public get countryCode() {
-    return this.getStringAttribute('country_code');
-  }
-  public set countryCode(value: string) {
-    this._countryCode = value;
-  }
-  public resetCountryCode() {
-    this._countryCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryCodeInput() {
-    return this._countryCode;
-  }
-
-  // district_or_county - computed: true, optional: true, required: false
-  private _districtOrCounty?: string; 
-  public get districtOrCounty() {
-    return this.getStringAttribute('district_or_county');
-  }
-  public set districtOrCounty(value: string) {
-    this._districtOrCounty = value;
-  }
-  public resetDistrictOrCounty() {
-    this._districtOrCounty = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get districtOrCountyInput() {
-    return this._districtOrCounty;
-  }
-
-  // municipality - computed: true, optional: true, required: false
-  private _municipality?: string; 
-  public get municipality() {
-    return this.getStringAttribute('municipality');
-  }
-  public set municipality(value: string) {
-    this._municipality = value;
-  }
-  public resetMunicipality() {
-    this._municipality = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get municipalityInput() {
-    return this._municipality;
-  }
-
-  // postal_code - computed: true, optional: true, required: false
-  private _postalCode?: string; 
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-  public set postalCode(value: string) {
-    this._postalCode = value;
-  }
-  public resetPostalCode() {
-    this._postalCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalCodeInput() {
-    return this._postalCode;
-  }
-
-  // state_or_region - computed: true, optional: true, required: false
-  private _stateOrRegion?: string; 
-  public get stateOrRegion() {
-    return this.getStringAttribute('state_or_region');
-  }
-  public set stateOrRegion(value: string) {
-    this._stateOrRegion = value;
-  }
-  public resetStateOrRegion() {
-    this._stateOrRegion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateOrRegionInput() {
-    return this._stateOrRegion;
-  }
+  return outpostsSiteShippingAddressToHclTerraform(struct);
 }
 export interface OutpostsSiteRackPhysicalProperties {
   /**
@@ -1512,7 +1142,7 @@ export class OutpostsSite extends cdktn.TerraformResource {
   }
 
   // operating_address - computed: true, optional: true, required: false
-  private _operatingAddress = new OutpostsSiteOperatingAddressOutputReference(this, "operating_address");
+  private _operatingAddress = new OutpostsSiteShippingAddressOutputReference(this, "operating_address");
   public get operatingAddress() {
     return this._operatingAddress;
   }
@@ -1523,7 +1153,7 @@ export class OutpostsSite extends cdktn.TerraformResource {
     this._operatingAddress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get operatingAddressInput() {
+  public get operatingAddressInput(): OutpostsSiteOperatingAddress | cdktn.IResolvable | undefined {
     return this._operatingAddress.internalValue;
   }
 
@@ -1594,7 +1224,7 @@ export class OutpostsSite extends cdktn.TerraformResource {
       description: cdktn.stringToTerraform(this._description),
       name: cdktn.stringToTerraform(this._name),
       notes: cdktn.stringToTerraform(this._notes),
-      operating_address: outpostsSiteOperatingAddressToTerraform(this._operatingAddress.internalValue),
+      operating_address: outpostsSiteShippingAddressToTerraform(this._operatingAddress.internalValue),
       rack_physical_properties: outpostsSiteRackPhysicalPropertiesToTerraform(this._rackPhysicalProperties.internalValue),
       shipping_address: outpostsSiteShippingAddressToTerraform(this._shippingAddress.internalValue),
       tags: cdktn.listMapper(outpostsSiteTagsToTerraform, false)(this._tags.internalValue),
@@ -1622,10 +1252,10 @@ export class OutpostsSite extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       operating_address: {
-        value: outpostsSiteOperatingAddressToHclTerraform(this._operatingAddress.internalValue),
+        value: outpostsSiteShippingAddressToHclTerraform(this._operatingAddress.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "OutpostsSiteOperatingAddress",
+        storageClassType: "OutpostsSiteShippingAddress",
       },
       rack_physical_properties: {
         value: outpostsSiteRackPhysicalPropertiesToHclTerraform(this._rackPhysicalProperties.internalValue),

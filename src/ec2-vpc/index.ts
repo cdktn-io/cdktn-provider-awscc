@@ -226,178 +226,31 @@ export interface Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetG
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGatewayToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGatewayToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGatewayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGateway | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGateway | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystem {
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystemToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystem): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystemToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystem): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystemOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystem | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystem | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusionsInternetGateway {
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsInternetGatewayToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsInternetGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsInternetGatewayToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsInternetGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsInternetGatewayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsInternetGateway | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsInternetGateway | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusionsLambda {
 }
@@ -462,237 +315,41 @@ export interface Ec2VpcVpcEncryptionControlResourceExclusionsNatGateway {
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsNatGatewayToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsNatGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsNatGatewayToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsNatGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsNatGatewayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsNatGateway | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsNatGateway | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGateway {
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGatewayToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGatewayToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGateway): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGatewayOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGateway | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGateway | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusionsVpcLattice {
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsVpcLatticeToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsVpcLattice): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsVpcLatticeToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsVpcLattice): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsVpcLatticeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsVpcLattice | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsVpcLattice | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeering {
 }
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsVpcPeeringToTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeering): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToTerraform(struct);
 }
-
 
 export function ec2VpcVpcEncryptionControlResourceExclusionsVpcPeeringToHclTerraform(struct?: Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeering): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeeringOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeering | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeering | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_message - computed: true, optional: false, required: false
-  public get stateMessage() {
-    return this.getStringAttribute('state_message');
-  }
+  return ec2VpcVpcEncryptionControlResourceExclusionsLambdaToHclTerraform(struct);
 }
 export interface Ec2VpcVpcEncryptionControlResourceExclusions {
 }
@@ -744,19 +401,19 @@ export class Ec2VpcVpcEncryptionControlResourceExclusionsOutputReference extends
   }
 
   // egress_only_internet_gateway - computed: true, optional: false, required: false
-  private _egressOnlyInternetGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsEgressOnlyInternetGatewayOutputReference(this, "egress_only_internet_gateway");
+  private _egressOnlyInternetGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "egress_only_internet_gateway");
   public get egressOnlyInternetGateway() {
     return this._egressOnlyInternetGateway;
   }
 
   // elastic_file_system - computed: true, optional: false, required: false
-  private _elasticFileSystem = new Ec2VpcVpcEncryptionControlResourceExclusionsElasticFileSystemOutputReference(this, "elastic_file_system");
+  private _elasticFileSystem = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "elastic_file_system");
   public get elasticFileSystem() {
     return this._elasticFileSystem;
   }
 
   // internet_gateway - computed: true, optional: false, required: false
-  private _internetGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsInternetGatewayOutputReference(this, "internet_gateway");
+  private _internetGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "internet_gateway");
   public get internetGateway() {
     return this._internetGateway;
   }
@@ -768,25 +425,25 @@ export class Ec2VpcVpcEncryptionControlResourceExclusionsOutputReference extends
   }
 
   // nat_gateway - computed: true, optional: false, required: false
-  private _natGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsNatGatewayOutputReference(this, "nat_gateway");
+  private _natGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "nat_gateway");
   public get natGateway() {
     return this._natGateway;
   }
 
   // virtual_private_gateway - computed: true, optional: false, required: false
-  private _virtualPrivateGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsVirtualPrivateGatewayOutputReference(this, "virtual_private_gateway");
+  private _virtualPrivateGateway = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "virtual_private_gateway");
   public get virtualPrivateGateway() {
     return this._virtualPrivateGateway;
   }
 
   // vpc_lattice - computed: true, optional: false, required: false
-  private _vpcLattice = new Ec2VpcVpcEncryptionControlResourceExclusionsVpcLatticeOutputReference(this, "vpc_lattice");
+  private _vpcLattice = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "vpc_lattice");
   public get vpcLattice() {
     return this._vpcLattice;
   }
 
   // vpc_peering - computed: true, optional: false, required: false
-  private _vpcPeering = new Ec2VpcVpcEncryptionControlResourceExclusionsVpcPeeringOutputReference(this, "vpc_peering");
+  private _vpcPeering = new Ec2VpcVpcEncryptionControlResourceExclusionsLambdaOutputReference(this, "vpc_peering");
   public get vpcPeering() {
     return this._vpcPeering;
   }

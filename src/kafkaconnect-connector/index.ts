@@ -203,91 +203,11 @@ export interface KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy {
 }
 
 export function kafkaconnectConnectorCapacityAutoScalingScaleOutPolicyToTerraform(struct?: KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cpu_utilization_percentage: cdktn.numberToTerraform(struct!.cpuUtilizationPercentage),
-  }
+  return kafkaconnectConnectorCapacityAutoScalingScaleInPolicyToTerraform(struct);
 }
-
 
 export function kafkaconnectConnectorCapacityAutoScalingScaleOutPolicyToHclTerraform(struct?: KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cpu_utilization_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.cpuUtilizationPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cpuUtilizationPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cpuUtilizationPercentage = this._cpuUtilizationPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cpuUtilizationPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cpuUtilizationPercentage = value.cpuUtilizationPercentage;
-    }
-  }
-
-  // cpu_utilization_percentage - computed: true, optional: true, required: false
-  private _cpuUtilizationPercentage?: number; 
-  public get cpuUtilizationPercentage() {
-    return this.getNumberAttribute('cpu_utilization_percentage');
-  }
-  public set cpuUtilizationPercentage(value: number) {
-    this._cpuUtilizationPercentage = value;
-  }
-  public resetCpuUtilizationPercentage() {
-    this._cpuUtilizationPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cpuUtilizationPercentageInput() {
-    return this._cpuUtilizationPercentage;
-  }
+  return kafkaconnectConnectorCapacityAutoScalingScaleInPolicyToHclTerraform(struct);
 }
 export interface KafkaconnectConnectorCapacityAutoScaling {
   /**
@@ -339,7 +259,7 @@ export function kafkaconnectConnectorCapacityAutoScalingToTerraform(struct?: Kaf
     mcu_count: cdktn.numberToTerraform(struct!.mcuCount),
     min_worker_count: cdktn.numberToTerraform(struct!.minWorkerCount),
     scale_in_policy: kafkaconnectConnectorCapacityAutoScalingScaleInPolicyToTerraform(struct!.scaleInPolicy),
-    scale_out_policy: kafkaconnectConnectorCapacityAutoScalingScaleOutPolicyToTerraform(struct!.scaleOutPolicy),
+    scale_out_policy: kafkaconnectConnectorCapacityAutoScalingScaleInPolicyToTerraform(struct!.scaleOutPolicy),
   }
 }
 
@@ -381,10 +301,10 @@ export function kafkaconnectConnectorCapacityAutoScalingToHclTerraform(struct?: 
       storageClassType: "KafkaconnectConnectorCapacityAutoScalingScaleInPolicy",
     },
     scale_out_policy: {
-      value: kafkaconnectConnectorCapacityAutoScalingScaleOutPolicyToHclTerraform(struct!.scaleOutPolicy),
+      value: kafkaconnectConnectorCapacityAutoScalingScaleInPolicyToHclTerraform(struct!.scaleOutPolicy),
       isBlock: true,
       type: "struct",
-      storageClassType: "KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy",
+      storageClassType: "KafkaconnectConnectorCapacityAutoScalingScaleInPolicy",
     },
   };
 
@@ -545,7 +465,7 @@ export class KafkaconnectConnectorCapacityAutoScalingOutputReference extends cdk
   }
 
   // scale_out_policy - computed: true, optional: true, required: false
-  private _scaleOutPolicy = new KafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference(this, "scale_out_policy");
+  private _scaleOutPolicy = new KafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference(this, "scale_out_policy");
   public get scaleOutPolicy() {
     return this._scaleOutPolicy;
   }
@@ -556,7 +476,7 @@ export class KafkaconnectConnectorCapacityAutoScalingOutputReference extends cdk
     this._scaleOutPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scaleOutPolicyInput() {
+  public get scaleOutPolicyInput(): KafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | cdktn.IResolvable | undefined {
     return this._scaleOutPolicy.internalValue;
   }
 }

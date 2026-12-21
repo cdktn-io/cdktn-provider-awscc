@@ -195,60 +195,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamo
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2PayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2Payload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2PayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2Payload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2PayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2Payload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2Payload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2 {
 }
@@ -300,7 +251,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDBv2PayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }
@@ -314,60 +265,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamo
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDb {
 }
@@ -439,7 +341,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbOu
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsDynamoDbPayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }
@@ -473,60 +375,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFireho
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehose {
 }
@@ -583,7 +436,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehoseOu
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsFirehosePayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }
@@ -597,60 +450,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEve
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEvents {
 }
@@ -707,7 +511,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsO
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotEventsPayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }
@@ -985,60 +789,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTop
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublish {
 }
@@ -1095,7 +850,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPu
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsIotTopicPublishPayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }
@@ -1104,60 +859,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambda
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambda {
 }
@@ -1214,7 +920,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaOutp
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsLambdaPayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }
@@ -1342,60 +1048,11 @@ export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPay
 }
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayloadToTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToTerraform(struct);
 }
-
 
 export function dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayloadToHclTerraform(struct?: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayloadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_expression - computed: true, optional: false, required: false
-  public get contentExpression() {
-    return this.getStringAttribute('content_expression');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadToHclTerraform(struct);
 }
 export interface DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqs {
 }
@@ -1447,7 +1104,7 @@ export class DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsOutputR
   }
 
   // payload - computed: true, optional: false, required: false
-  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSqsPayloadOutputReference(this, "payload");
+  private _payload = new DataAwsccIoteventsAlarmModelAlarmEventActionsAlarmActionsSnsPayloadOutputReference(this, "payload");
   public get payload() {
     return this._payload;
   }

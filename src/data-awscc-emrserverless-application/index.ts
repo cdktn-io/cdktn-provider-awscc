@@ -193,65 +193,11 @@ export interface DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConf
 }
 
 export function dataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfigurationToTerraform(struct?: DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEmrserverlessApplicationMaximumCapacityToTerraform(struct);
 }
-
 
 export function dataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfigurationToHclTerraform(struct?: DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cpu - computed: true, optional: false, required: false
-  public get cpu() {
-    return this.getStringAttribute('cpu');
-  }
-
-  // disk - computed: true, optional: false, required: false
-  public get disk() {
-    return this.getStringAttribute('disk');
-  }
-
-  // memory - computed: true, optional: false, required: false
-  public get memory() {
-    return this.getStringAttribute('memory');
-  }
+  return dataAwsccEmrserverlessApplicationMaximumCapacityToHclTerraform(struct);
 }
 export interface DataAwsccEmrserverlessApplicationInitialCapacityValue {
 }
@@ -303,7 +249,7 @@ export class DataAwsccEmrserverlessApplicationInitialCapacityValueOutputReferenc
   }
 
   // worker_configuration - computed: true, optional: false, required: false
-  private _workerConfiguration = new DataAwsccEmrserverlessApplicationInitialCapacityValueWorkerConfigurationOutputReference(this, "worker_configuration");
+  private _workerConfiguration = new DataAwsccEmrserverlessApplicationMaximumCapacityOutputReference(this, "worker_configuration");
   public get workerConfiguration() {
     return this._workerConfiguration;
   }
@@ -601,55 +547,11 @@ export interface DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageC
 }
 
 export function dataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfigurationToTerraform(struct?: DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEmrserverlessApplicationImageConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfigurationToHclTerraform(struct?: DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // image_uri - computed: true, optional: false, required: false
-  public get imageUri() {
-    return this.getStringAttribute('image_uri');
-  }
+  return dataAwsccEmrserverlessApplicationImageConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccEmrserverlessApplicationWorkerTypeSpecifications {
 }
@@ -702,7 +604,7 @@ export class DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsOutputRefe
   }
 
   // image_configuration - computed: true, optional: false, required: false
-  private _imageConfiguration = new DataAwsccEmrserverlessApplicationWorkerTypeSpecificationsImageConfigurationOutputReference(this, "image_configuration");
+  private _imageConfiguration = new DataAwsccEmrserverlessApplicationImageConfigurationOutputReference(this, "image_configuration");
   public get imageConfiguration() {
     return this._imageConfiguration;
   }

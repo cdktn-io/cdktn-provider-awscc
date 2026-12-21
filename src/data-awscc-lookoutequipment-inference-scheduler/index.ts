@@ -210,60 +210,11 @@ export interface DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurat
 }
 
 export function dataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationToTerraform(struct?: DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccLookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationToHclTerraform(struct?: DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // prefix - computed: true, optional: false, required: false
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
+  return dataAwsccLookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfiguration {
 }
@@ -320,7 +271,7 @@ export class DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationO
   }
 
   // s3_output_configuration - computed: true, optional: false, required: false
-  private _s3OutputConfiguration = new DataAwsccLookoutequipmentInferenceSchedulerDataOutputConfigurationS3OutputConfigurationOutputReference(this, "s3_output_configuration");
+  private _s3OutputConfiguration = new DataAwsccLookoutequipmentInferenceSchedulerDataInputConfigurationS3InputConfigurationOutputReference(this, "s3_output_configuration");
   public get s3OutputConfiguration() {
     return this._s3OutputConfiguration;
   }

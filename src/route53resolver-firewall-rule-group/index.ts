@@ -41,91 +41,11 @@ export interface Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFi
 }
 
 export function route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategoryToTerraform(struct?: Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    category: cdktn.stringToTerraform(struct!.category),
-  }
+  return route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryToTerraform(struct);
 }
-
 
 export function route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategoryToHclTerraform(struct?: Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    category: {
-      value: cdktn.stringToHclTerraform(struct!.category),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._category !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._category = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._category = value.category;
-    }
-  }
-
-  // category - computed: true, optional: true, required: false
-  private _category?: string; 
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-  public set category(value: string) {
-    this._category = value;
-  }
-  public resetCategory() {
-    this._category = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category;
-  }
+  return route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryToHclTerraform(struct);
 }
 export interface Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategory {
   /**
@@ -346,7 +266,7 @@ export function route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    firewall_advanced_content_category: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategoryToTerraform(struct!.firewallAdvancedContentCategory),
+    firewall_advanced_content_category: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryToTerraform(struct!.firewallAdvancedContentCategory),
     firewall_advanced_threat_category: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryToTerraform(struct!.firewallAdvancedThreatCategory),
     partner_threat_protection: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypePartnerThreatProtectionToTerraform(struct!.partnerThreatProtection),
   }
@@ -360,10 +280,10 @@ export function route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeToH
   }
   const attrs = {
     firewall_advanced_content_category: {
-      value: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategoryToHclTerraform(struct!.firewallAdvancedContentCategory),
+      value: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryToHclTerraform(struct!.firewallAdvancedContentCategory),
       isBlock: true,
       type: "struct",
-      storageClassType: "Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategory",
+      storageClassType: "Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategory",
     },
     firewall_advanced_threat_category: {
       value: route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryToHclTerraform(struct!.firewallAdvancedThreatCategory),
@@ -438,7 +358,7 @@ export class Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeOutput
   }
 
   // firewall_advanced_content_category - computed: true, optional: true, required: false
-  private _firewallAdvancedContentCategory = new Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategoryOutputReference(this, "firewall_advanced_content_category");
+  private _firewallAdvancedContentCategory = new Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedThreatCategoryOutputReference(this, "firewall_advanced_content_category");
   public get firewallAdvancedContentCategory() {
     return this._firewallAdvancedContentCategory;
   }
@@ -449,7 +369,7 @@ export class Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeOutput
     this._firewallAdvancedContentCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get firewallAdvancedContentCategoryInput() {
+  public get firewallAdvancedContentCategoryInput(): Route53ResolverFirewallRuleGroupFirewallRulesFirewallRuleTypeFirewallAdvancedContentCategory | cdktn.IResolvable | undefined {
     return this._firewallAdvancedContentCategory.internalValue;
   }
 

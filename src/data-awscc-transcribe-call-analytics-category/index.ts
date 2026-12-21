@@ -26,139 +26,21 @@ export interface DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilter
 }
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeToTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct);
 }
-
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeToHclTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // end_time - computed: true, optional: false, required: false
-  public get endTime() {
-    return this.getNumberAttribute('end_time');
-  }
-
-  // first - computed: true, optional: false, required: false
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-
-  // last - computed: true, optional: false, required: false
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-
-  // start_time - computed: true, optional: false, required: false
-  public get startTime() {
-    return this.getNumberAttribute('start_time');
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct);
 }
 export interface DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange {
 }
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeToTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct);
 }
-
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeToHclTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // end_percentage - computed: true, optional: false, required: false
-  public get endPercentage() {
-    return this.getNumberAttribute('end_percentage');
-  }
-
-  // first - computed: true, optional: false, required: false
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-
-  // last - computed: true, optional: false, required: false
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-
-  // start_percentage - computed: true, optional: false, required: false
-  public get startPercentage() {
-    return this.getNumberAttribute('start_percentage');
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct);
 }
 export interface DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilter {
 }
@@ -210,7 +92,7 @@ export class DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterOutp
   }
 
   // absolute_time_range - computed: true, optional: false, required: false
-  private _absoluteTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
+  private _absoluteTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
   public get absoluteTimeRange() {
     return this._absoluteTimeRange;
   }
@@ -226,7 +108,7 @@ export class DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterOutp
   }
 
   // relative_time_range - computed: true, optional: false, required: false
-  private _relativeTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesInterruptionFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
+  private _relativeTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
   public get relativeTimeRange() {
     return this._relativeTimeRange;
   }
@@ -240,139 +122,21 @@ export interface DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterA
 }
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeToTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct);
 }
-
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeToHclTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // end_time - computed: true, optional: false, required: false
-  public get endTime() {
-    return this.getNumberAttribute('end_time');
-  }
-
-  // first - computed: true, optional: false, required: false
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-
-  // last - computed: true, optional: false, required: false
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-
-  // start_time - computed: true, optional: false, required: false
-  public get startTime() {
-    return this.getNumberAttribute('start_time');
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct);
 }
 export interface DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange {
 }
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeToTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct);
 }
-
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeToHclTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // end_percentage - computed: true, optional: false, required: false
-  public get endPercentage() {
-    return this.getNumberAttribute('end_percentage');
-  }
-
-  // first - computed: true, optional: false, required: false
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-
-  // last - computed: true, optional: false, required: false
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-
-  // start_percentage - computed: true, optional: false, required: false
-  public get startPercentage() {
-    return this.getNumberAttribute('start_percentage');
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct);
 }
 export interface DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilter {
 }
@@ -424,7 +188,7 @@ export class DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterOutpu
   }
 
   // absolute_time_range - computed: true, optional: false, required: false
-  private _absoluteTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
+  private _absoluteTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
   public get absoluteTimeRange() {
     return this._absoluteTimeRange;
   }
@@ -435,7 +199,7 @@ export class DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterOutpu
   }
 
   // relative_time_range - computed: true, optional: false, required: false
-  private _relativeTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesNonTalkTimeFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
+  private _relativeTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
   public get relativeTimeRange() {
     return this._relativeTimeRange;
   }
@@ -663,139 +427,21 @@ export interface DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAb
 }
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeToTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToTerraform(struct);
 }
-
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeToHclTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // end_time - computed: true, optional: false, required: false
-  public get endTime() {
-    return this.getNumberAttribute('end_time');
-  }
-
-  // first - computed: true, optional: false, required: false
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-
-  // last - computed: true, optional: false, required: false
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-
-  // start_time - computed: true, optional: false, required: false
-  public get startTime() {
-    return this.getNumberAttribute('start_time');
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeToHclTerraform(struct);
 }
 export interface DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange {
 }
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeToTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToTerraform(struct);
 }
-
 
 export function dataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeToHclTerraform(struct?: DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // end_percentage - computed: true, optional: false, required: false
-  public get endPercentage() {
-    return this.getNumberAttribute('end_percentage');
-  }
-
-  // first - computed: true, optional: false, required: false
-  public get first() {
-    return this.getNumberAttribute('first');
-  }
-
-  // last - computed: true, optional: false, required: false
-  public get last() {
-    return this.getNumberAttribute('last');
-  }
-
-  // start_percentage - computed: true, optional: false, required: false
-  public get startPercentage() {
-    return this.getNumberAttribute('start_percentage');
-  }
+  return dataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeToHclTerraform(struct);
 }
 export interface DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilter {
 }
@@ -847,7 +493,7 @@ export class DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterOutput
   }
 
   // absolute_time_range - computed: true, optional: false, required: false
-  private _absoluteTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
+  private _absoluteTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterAbsoluteTimeRangeOutputReference(this, "absolute_time_range");
   public get absoluteTimeRange() {
     return this._absoluteTimeRange;
   }
@@ -863,7 +509,7 @@ export class DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterOutput
   }
 
   // relative_time_range - computed: true, optional: false, required: false
-  private _relativeTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesTranscriptFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
+  private _relativeTimeRange = new DataAwsccTranscribeCallAnalyticsCategoryRulesSentimentFilterRelativeTimeRangeOutputReference(this, "relative_time_range");
   public get relativeTimeRange() {
     return this._relativeTimeRange;
   }

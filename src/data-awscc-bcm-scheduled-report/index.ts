@@ -353,60 +353,11 @@ export interface DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTime {
 }
 
 export function dataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTimeToTerraform(struct?: DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBcmScheduledReportWidgetDateRangeOverrideEndTimeToTerraform(struct);
 }
-
 
 export function dataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTimeToHclTerraform(struct?: DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
+  return dataAwsccBcmScheduledReportWidgetDateRangeOverrideEndTimeToHclTerraform(struct);
 }
 export interface DataAwsccBcmScheduledReportWidgetDateRangeOverride {
 }
@@ -464,7 +415,7 @@ export class DataAwsccBcmScheduledReportWidgetDateRangeOverrideOutputReference e
   }
 
   // start_time - computed: true, optional: false, required: false
-  private _startTime = new DataAwsccBcmScheduledReportWidgetDateRangeOverrideStartTimeOutputReference(this, "start_time");
+  private _startTime = new DataAwsccBcmScheduledReportWidgetDateRangeOverrideEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }

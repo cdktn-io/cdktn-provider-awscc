@@ -286,120 +286,11 @@ export interface ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig {
 }
 
 export function connectcampaignsCampaignDialerConfigProgressiveDialerConfigToTerraform(struct?: ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bandwidth_allocation: cdktn.numberToTerraform(struct!.bandwidthAllocation),
-    dialing_capacity: cdktn.numberToTerraform(struct!.dialingCapacity),
-  }
+  return connectcampaignsCampaignDialerConfigPredictiveDialerConfigToTerraform(struct);
 }
-
 
 export function connectcampaignsCampaignDialerConfigProgressiveDialerConfigToHclTerraform(struct?: ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bandwidth_allocation: {
-      value: cdktn.numberToHclTerraform(struct!.bandwidthAllocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    dialing_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.dialingCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectcampaignsCampaignDialerConfigProgressiveDialerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bandwidthAllocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bandwidthAllocation = this._bandwidthAllocation;
-    }
-    if (this._dialingCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dialingCapacity = this._dialingCapacity;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bandwidthAllocation = undefined;
-      this._dialingCapacity = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bandwidthAllocation = value.bandwidthAllocation;
-      this._dialingCapacity = value.dialingCapacity;
-    }
-  }
-
-  // bandwidth_allocation - computed: true, optional: true, required: false
-  private _bandwidthAllocation?: number; 
-  public get bandwidthAllocation() {
-    return this.getNumberAttribute('bandwidth_allocation');
-  }
-  public set bandwidthAllocation(value: number) {
-    this._bandwidthAllocation = value;
-  }
-  public resetBandwidthAllocation() {
-    this._bandwidthAllocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bandwidthAllocationInput() {
-    return this._bandwidthAllocation;
-  }
-
-  // dialing_capacity - computed: true, optional: true, required: false
-  private _dialingCapacity?: number; 
-  public get dialingCapacity() {
-    return this.getNumberAttribute('dialing_capacity');
-  }
-  public set dialingCapacity(value: number) {
-    this._dialingCapacity = value;
-  }
-  public resetDialingCapacity() {
-    this._dialingCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dialingCapacityInput() {
-    return this._dialingCapacity;
-  }
+  return connectcampaignsCampaignDialerConfigPredictiveDialerConfigToHclTerraform(struct);
 }
 export interface ConnectcampaignsCampaignDialerConfig {
   /**
@@ -430,7 +321,7 @@ export function connectcampaignsCampaignDialerConfigToTerraform(struct?: Connect
   return {
     agentless_dialer_config: connectcampaignsCampaignDialerConfigAgentlessDialerConfigToTerraform(struct!.agentlessDialerConfig),
     predictive_dialer_config: connectcampaignsCampaignDialerConfigPredictiveDialerConfigToTerraform(struct!.predictiveDialerConfig),
-    progressive_dialer_config: connectcampaignsCampaignDialerConfigProgressiveDialerConfigToTerraform(struct!.progressiveDialerConfig),
+    progressive_dialer_config: connectcampaignsCampaignDialerConfigPredictiveDialerConfigToTerraform(struct!.progressiveDialerConfig),
   }
 }
 
@@ -454,10 +345,10 @@ export function connectcampaignsCampaignDialerConfigToHclTerraform(struct?: Conn
       storageClassType: "ConnectcampaignsCampaignDialerConfigPredictiveDialerConfig",
     },
     progressive_dialer_config: {
-      value: connectcampaignsCampaignDialerConfigProgressiveDialerConfigToHclTerraform(struct!.progressiveDialerConfig),
+      value: connectcampaignsCampaignDialerConfigPredictiveDialerConfigToHclTerraform(struct!.progressiveDialerConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig",
+      storageClassType: "ConnectcampaignsCampaignDialerConfigPredictiveDialerConfig",
     },
   };
 
@@ -552,7 +443,7 @@ export class ConnectcampaignsCampaignDialerConfigOutputReference extends cdktn.C
   }
 
   // progressive_dialer_config - computed: true, optional: true, required: false
-  private _progressiveDialerConfig = new ConnectcampaignsCampaignDialerConfigProgressiveDialerConfigOutputReference(this, "progressive_dialer_config");
+  private _progressiveDialerConfig = new ConnectcampaignsCampaignDialerConfigPredictiveDialerConfigOutputReference(this, "progressive_dialer_config");
   public get progressiveDialerConfig() {
     return this._progressiveDialerConfig;
   }
@@ -563,7 +454,7 @@ export class ConnectcampaignsCampaignDialerConfigOutputReference extends cdktn.C
     this._progressiveDialerConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get progressiveDialerConfigInput() {
+  public get progressiveDialerConfigInput(): ConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | cdktn.IResolvable | undefined {
     return this._progressiveDialerConfig.internalValue;
   }
 }

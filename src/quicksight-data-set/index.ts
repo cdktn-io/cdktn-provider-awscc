@@ -2474,91 +2474,11 @@ export interface QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinK
 }
 
 export function quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToTerraform(struct?: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unique_key: cdktn.booleanToTerraform(struct!.uniqueKey),
-  }
+  return quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct);
 }
-
 
 export function quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToHclTerraform(struct?: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unique_key: {
-      value: cdktn.booleanToHclTerraform(struct!.uniqueKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uniqueKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uniqueKey = this._uniqueKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._uniqueKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._uniqueKey = value.uniqueKey;
-    }
-  }
-
-  // unique_key - computed: true, optional: true, required: false
-  private _uniqueKey?: boolean | cdktn.IResolvable; 
-  public get uniqueKey() {
-    return this.getBooleanAttribute('unique_key');
-  }
-  public set uniqueKey(value: boolean | cdktn.IResolvable) {
-    this._uniqueKey = value;
-  }
-  public resetUniqueKey() {
-    this._uniqueKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uniqueKeyInput() {
-    return this._uniqueKey;
-  }
+  return quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSetLogicalTableMapSourceJoinInstruction {
   /**
@@ -2602,7 +2522,7 @@ export function quicksightDataSetLogicalTableMapSourceJoinInstructionToTerraform
     left_join_key_properties: quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct!.leftJoinKeyProperties),
     left_operand: cdktn.stringToTerraform(struct!.leftOperand),
     on_clause: cdktn.stringToTerraform(struct!.onClause),
-    right_join_key_properties: quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToTerraform(struct!.rightJoinKeyProperties),
+    right_join_key_properties: quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct!.rightJoinKeyProperties),
     right_operand: cdktn.stringToTerraform(struct!.rightOperand),
     type: cdktn.stringToTerraform(struct!.type),
   }
@@ -2634,10 +2554,10 @@ export function quicksightDataSetLogicalTableMapSourceJoinInstructionToHclTerraf
       storageClassType: "string",
     },
     right_join_key_properties: {
-      value: quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToHclTerraform(struct!.rightJoinKeyProperties),
+      value: quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToHclTerraform(struct!.rightJoinKeyProperties),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties",
+      storageClassType: "QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyProperties",
     },
     right_operand: {
       value: cdktn.stringToHclTerraform(struct!.rightOperand),
@@ -2778,7 +2698,7 @@ export class QuicksightDataSetLogicalTableMapSourceJoinInstructionOutputReferenc
   }
 
   // right_join_key_properties - computed: true, optional: true, required: false
-  private _rightJoinKeyProperties = new QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference(this, "right_join_key_properties");
+  private _rightJoinKeyProperties = new QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesOutputReference(this, "right_join_key_properties");
   public get rightJoinKeyProperties() {
     return this._rightJoinKeyProperties;
   }
@@ -2789,7 +2709,7 @@ export class QuicksightDataSetLogicalTableMapSourceJoinInstructionOutputReferenc
     this._rightJoinKeyProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rightJoinKeyPropertiesInput() {
+  public get rightJoinKeyPropertiesInput(): QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | cdktn.IResolvable | undefined {
     return this._rightJoinKeyProperties.internalValue;
   }
 
@@ -3796,142 +3716,11 @@ export interface QuicksightDataSetPhysicalTableMapRelationalTableInputColumns {
 }
 
 export function quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToTerraform(struct?: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform(struct);
 }
-
 
 export function quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToHclTerraform(struct?: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDataSetPhysicalTableMapRelationalTableInputColumns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference {
-    return new QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform(struct);
 }
 export interface QuicksightDataSetPhysicalTableMapRelationalTable {
   /**
@@ -3974,7 +3763,7 @@ export function quicksightDataSetPhysicalTableMapRelationalTableToTerraform(stru
   return {
     catalog: cdktn.stringToTerraform(struct!.catalog),
     data_source_arn: cdktn.stringToTerraform(struct!.dataSourceArn),
-    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToTerraform, false)(struct!.inputColumns),
+    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform, false)(struct!.inputColumns),
     name: cdktn.stringToTerraform(struct!.name),
     schema: cdktn.stringToTerraform(struct!.schema),
   }
@@ -4000,10 +3789,10 @@ export function quicksightDataSetPhysicalTableMapRelationalTableToHclTerraform(s
       storageClassType: "string",
     },
     input_columns: {
-      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToHclTerraform, false)(struct!.inputColumns),
+      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform, false)(struct!.inputColumns),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList",
+      storageClassType: "QuicksightDataSetPhysicalTableMapCustomSqlColumnsList",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -4122,7 +3911,7 @@ export class QuicksightDataSetPhysicalTableMapRelationalTableOutputReference ext
   }
 
   // input_columns - computed: true, optional: true, required: false
-  private _inputColumns = new QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList(this, "input_columns", false);
+  private _inputColumns = new QuicksightDataSetPhysicalTableMapCustomSqlColumnsList(this, "input_columns", false);
   public get inputColumns() {
     return this._inputColumns;
   }
@@ -4133,7 +3922,7 @@ export class QuicksightDataSetPhysicalTableMapRelationalTableOutputReference ext
     this._inputColumns.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputColumnsInput() {
+  public get inputColumnsInput(): QuicksightDataSetPhysicalTableMapRelationalTableInputColumns[] | cdktn.IResolvable | undefined {
     return this._inputColumns.internalValue;
   }
 
@@ -4183,142 +3972,11 @@ export interface QuicksightDataSetPhysicalTableMapS3SourceInputColumns {
 }
 
 export function quicksightDataSetPhysicalTableMapS3SourceInputColumnsToTerraform(struct?: QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform(struct);
 }
-
 
 export function quicksightDataSetPhysicalTableMapS3SourceInputColumnsToHclTerraform(struct?: QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class QuicksightDataSetPhysicalTableMapS3SourceInputColumnsList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDataSetPhysicalTableMapS3SourceInputColumns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference {
-    return new QuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform(struct);
 }
 export interface QuicksightDataSetPhysicalTableMapS3SourceUploadSettings {
   /**
@@ -4580,7 +4238,7 @@ export function quicksightDataSetPhysicalTableMapS3SourceToTerraform(struct?: Qu
   }
   return {
     data_source_arn: cdktn.stringToTerraform(struct!.dataSourceArn),
-    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapS3SourceInputColumnsToTerraform, false)(struct!.inputColumns),
+    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform, false)(struct!.inputColumns),
     upload_settings: quicksightDataSetPhysicalTableMapS3SourceUploadSettingsToTerraform(struct!.uploadSettings),
   }
 }
@@ -4599,10 +4257,10 @@ export function quicksightDataSetPhysicalTableMapS3SourceToHclTerraform(struct?:
       storageClassType: "string",
     },
     input_columns: {
-      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapS3SourceInputColumnsToHclTerraform, false)(struct!.inputColumns),
+      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform, false)(struct!.inputColumns),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSetPhysicalTableMapS3SourceInputColumnsList",
+      storageClassType: "QuicksightDataSetPhysicalTableMapCustomSqlColumnsList",
     },
     upload_settings: {
       value: quicksightDataSetPhysicalTableMapS3SourceUploadSettingsToHclTerraform(struct!.uploadSettings),
@@ -4687,7 +4345,7 @@ export class QuicksightDataSetPhysicalTableMapS3SourceOutputReference extends cd
   }
 
   // input_columns - computed: true, optional: true, required: false
-  private _inputColumns = new QuicksightDataSetPhysicalTableMapS3SourceInputColumnsList(this, "input_columns", false);
+  private _inputColumns = new QuicksightDataSetPhysicalTableMapCustomSqlColumnsList(this, "input_columns", false);
   public get inputColumns() {
     return this._inputColumns;
   }
@@ -4698,7 +4356,7 @@ export class QuicksightDataSetPhysicalTableMapS3SourceOutputReference extends cd
     this._inputColumns.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputColumnsInput() {
+  public get inputColumnsInput(): QuicksightDataSetPhysicalTableMapS3SourceInputColumns[] | cdktn.IResolvable | undefined {
     return this._inputColumns.internalValue;
   }
 

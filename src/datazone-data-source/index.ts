@@ -1287,142 +1287,11 @@ export interface DatazoneDataSourceConfigurationRedshiftRunConfigurationRelation
 }
 
 export function datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsToTerraform(struct?: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    expression: cdktn.stringToTerraform(struct!.expression),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return datazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsToTerraform(struct);
 }
-
 
 export function datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsToHclTerraform(struct?: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    expression: {
-      value: cdktn.stringToHclTerraform(struct!.expression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._expression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expression = this._expression;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._expression = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._expression = value.expression;
-      this._type = value.type;
-    }
-  }
-
-  // expression - computed: true, optional: true, required: false
-  private _expression?: string; 
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-  public set expression(value: string) {
-    this._expression = value;
-  }
-  public resetExpression() {
-    this._expression = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expressionInput() {
-    return this._expression;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsList extends cdktn.ComplexList {
-  public internalValue? : DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference {
-    return new DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsFilterExpressionsToHclTerraform(struct);
 }
 export interface DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations {
   /**
@@ -1446,171 +1315,11 @@ export interface DatazoneDataSourceConfigurationRedshiftRunConfigurationRelation
 }
 
 export function datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsToTerraform(struct?: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database_name: cdktn.stringToTerraform(struct!.databaseName),
-    filter_expressions: cdktn.listMapper(datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsToTerraform, false)(struct!.filterExpressions),
-    schema_name: cdktn.stringToTerraform(struct!.schemaName),
-  }
+  return datazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsToTerraform(struct);
 }
-
 
 export function datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsToHclTerraform(struct?: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database_name: {
-      value: cdktn.stringToHclTerraform(struct!.databaseName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter_expressions: {
-      value: cdktn.listMapperHcl(datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsToHclTerraform, false)(struct!.filterExpressions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsList",
-    },
-    schema_name: {
-      value: cdktn.stringToHclTerraform(struct!.schemaName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._databaseName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseName = this._databaseName;
-    }
-    if (this._filterExpressions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterExpressions = this._filterExpressions?.internalValue;
-    }
-    if (this._schemaName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaName = this._schemaName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._databaseName = undefined;
-      this._filterExpressions.internalValue = undefined;
-      this._schemaName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._databaseName = value.databaseName;
-      this._filterExpressions.internalValue = value.filterExpressions;
-      this._schemaName = value.schemaName;
-    }
-  }
-
-  // database_name - computed: true, optional: true, required: false
-  private _databaseName?: string; 
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-  public set databaseName(value: string) {
-    this._databaseName = value;
-  }
-  public resetDatabaseName() {
-    this._databaseName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseNameInput() {
-    return this._databaseName;
-  }
-
-  // filter_expressions - computed: true, optional: true, required: false
-  private _filterExpressions = new DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressionsList(this, "filter_expressions", false);
-  public get filterExpressions() {
-    return this._filterExpressions;
-  }
-  public putFilterExpressions(value: DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsFilterExpressions[] | cdktn.IResolvable) {
-    this._filterExpressions.internalValue = value;
-  }
-  public resetFilterExpressions() {
-    this._filterExpressions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterExpressionsInput() {
-    return this._filterExpressions.internalValue;
-  }
-
-  // schema_name - computed: true, optional: true, required: false
-  private _schemaName?: string; 
-  public get schemaName() {
-    return this.getStringAttribute('schema_name');
-  }
-  public set schemaName(value: string) {
-    this._schemaName = value;
-  }
-  public resetSchemaName() {
-    this._schemaName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaNameInput() {
-    return this._schemaName;
-  }
-}
-
-export class DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsList extends cdktn.ComplexList {
-  public internalValue? : DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsOutputReference {
-    return new DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsToHclTerraform(struct);
 }
 export interface DatazoneDataSourceConfigurationRedshiftRunConfiguration {
   /**
@@ -1648,7 +1357,7 @@ export function datazoneDataSourceConfigurationRedshiftRunConfigurationToTerrafo
     data_access_role: cdktn.stringToTerraform(struct!.dataAccessRole),
     redshift_credential_configuration: datazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftCredentialConfigurationToTerraform(struct!.redshiftCredentialConfiguration),
     redshift_storage: datazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorageToTerraform(struct!.redshiftStorage),
-    relational_filter_configurations: cdktn.listMapper(datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsToTerraform, false)(struct!.relationalFilterConfigurations),
+    relational_filter_configurations: cdktn.listMapper(datazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsToTerraform, false)(struct!.relationalFilterConfigurations),
   }
 }
 
@@ -1678,10 +1387,10 @@ export function datazoneDataSourceConfigurationRedshiftRunConfigurationToHclTerr
       storageClassType: "DatazoneDataSourceConfigurationRedshiftRunConfigurationRedshiftStorage",
     },
     relational_filter_configurations: {
-      value: cdktn.listMapperHcl(datazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsToHclTerraform, false)(struct!.relationalFilterConfigurations),
+      value: cdktn.listMapperHcl(datazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsToHclTerraform, false)(struct!.relationalFilterConfigurations),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsList",
+      storageClassType: "DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsList",
     },
   };
 
@@ -1798,7 +1507,7 @@ export class DatazoneDataSourceConfigurationRedshiftRunConfigurationOutputRefere
   }
 
   // relational_filter_configurations - computed: true, optional: true, required: false
-  private _relationalFilterConfigurations = new DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurationsList(this, "relational_filter_configurations", false);
+  private _relationalFilterConfigurations = new DatazoneDataSourceConfigurationGlueRunConfigurationRelationalFilterConfigurationsList(this, "relational_filter_configurations", false);
   public get relationalFilterConfigurations() {
     return this._relationalFilterConfigurations;
   }
@@ -1809,7 +1518,7 @@ export class DatazoneDataSourceConfigurationRedshiftRunConfigurationOutputRefere
     this._relationalFilterConfigurations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relationalFilterConfigurationsInput() {
+  public get relationalFilterConfigurationsInput(): DatazoneDataSourceConfigurationRedshiftRunConfigurationRelationalFilterConfigurations[] | cdktn.IResolvable | undefined {
     return this._relationalFilterConfigurations.internalValue;
   }
 }

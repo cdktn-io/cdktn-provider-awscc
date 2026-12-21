@@ -733,120 +733,11 @@ export interface XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost
 }
 
 export function xraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostToTerraform(struct?: XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cooldown_window_minutes: cdktn.numberToTerraform(struct!.cooldownWindowMinutes),
-    max_rate: cdktn.numberToTerraform(struct!.maxRate),
-  }
+  return xraySamplingRuleSamplingRuleSamplingRateBoostToTerraform(struct);
 }
-
 
 export function xraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostToHclTerraform(struct?: XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cooldown_window_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.cooldownWindowMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    max_rate: {
-      value: cdktn.numberToHclTerraform(struct!.maxRate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cooldownWindowMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cooldownWindowMinutes = this._cooldownWindowMinutes;
-    }
-    if (this._maxRate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxRate = this._maxRate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cooldownWindowMinutes = undefined;
-      this._maxRate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cooldownWindowMinutes = value.cooldownWindowMinutes;
-      this._maxRate = value.maxRate;
-    }
-  }
-
-  // cooldown_window_minutes - computed: true, optional: true, required: false
-  private _cooldownWindowMinutes?: number; 
-  public get cooldownWindowMinutes() {
-    return this.getNumberAttribute('cooldown_window_minutes');
-  }
-  public set cooldownWindowMinutes(value: number) {
-    this._cooldownWindowMinutes = value;
-  }
-  public resetCooldownWindowMinutes() {
-    this._cooldownWindowMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cooldownWindowMinutesInput() {
-    return this._cooldownWindowMinutes;
-  }
-
-  // max_rate - computed: true, optional: true, required: false
-  private _maxRate?: number; 
-  public get maxRate() {
-    return this.getNumberAttribute('max_rate');
-  }
-  public set maxRate(value: number) {
-    this._maxRate = value;
-  }
-  public resetMaxRate() {
-    this._maxRate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxRateInput() {
-    return this._maxRate;
-  }
+  return xraySamplingRuleSamplingRuleSamplingRateBoostToHclTerraform(struct);
 }
 export interface XraySamplingRuleSamplingRuleRecordSamplingRule {
   /**
@@ -934,468 +825,11 @@ export interface XraySamplingRuleSamplingRuleRecordSamplingRule {
 }
 
 export function xraySamplingRuleSamplingRuleRecordSamplingRuleToTerraform(struct?: XraySamplingRuleSamplingRuleRecordSamplingRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attributes: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.attributes),
-    fixed_rate: cdktn.numberToTerraform(struct!.fixedRate),
-    host: cdktn.stringToTerraform(struct!.host),
-    http_method: cdktn.stringToTerraform(struct!.httpMethod),
-    priority: cdktn.numberToTerraform(struct!.priority),
-    reservoir_size: cdktn.numberToTerraform(struct!.reservoirSize),
-    resource_arn: cdktn.stringToTerraform(struct!.resourceArn),
-    rule_arn: cdktn.stringToTerraform(struct!.ruleArn),
-    rule_name: cdktn.stringToTerraform(struct!.ruleName),
-    sampling_rate_boost: xraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostToTerraform(struct!.samplingRateBoost),
-    service_name: cdktn.stringToTerraform(struct!.serviceName),
-    service_type: cdktn.stringToTerraform(struct!.serviceType),
-    url_path: cdktn.stringToTerraform(struct!.urlPath),
-    version: cdktn.numberToTerraform(struct!.version),
-  }
+  return xraySamplingRuleSamplingRuleToTerraform(struct);
 }
-
 
 export function xraySamplingRuleSamplingRuleRecordSamplingRuleToHclTerraform(struct?: XraySamplingRuleSamplingRuleRecordSamplingRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attributes: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.attributes),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    fixed_rate: {
-      value: cdktn.numberToHclTerraform(struct!.fixedRate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    http_method: {
-      value: cdktn.stringToHclTerraform(struct!.httpMethod),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    priority: {
-      value: cdktn.numberToHclTerraform(struct!.priority),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    reservoir_size: {
-      value: cdktn.numberToHclTerraform(struct!.reservoirSize),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    resource_arn: {
-      value: cdktn.stringToHclTerraform(struct!.resourceArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule_arn: {
-      value: cdktn.stringToHclTerraform(struct!.ruleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule_name: {
-      value: cdktn.stringToHclTerraform(struct!.ruleName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sampling_rate_boost: {
-      value: xraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostToHclTerraform(struct!.samplingRateBoost),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost",
-    },
-    service_name: {
-      value: cdktn.stringToHclTerraform(struct!.serviceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service_type: {
-      value: cdktn.stringToHclTerraform(struct!.serviceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    url_path: {
-      value: cdktn.stringToHclTerraform(struct!.urlPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.numberToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class XraySamplingRuleSamplingRuleRecordSamplingRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): XraySamplingRuleSamplingRuleRecordSamplingRule | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributes = this._attributes;
-    }
-    if (this._fixedRate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fixedRate = this._fixedRate;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._httpMethod !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpMethod = this._httpMethod;
-    }
-    if (this._priority !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.priority = this._priority;
-    }
-    if (this._reservoirSize !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reservoirSize = this._reservoirSize;
-    }
-    if (this._resourceArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceArn = this._resourceArn;
-    }
-    if (this._ruleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleArn = this._ruleArn;
-    }
-    if (this._ruleName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleName = this._ruleName;
-    }
-    if (this._samplingRateBoost?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.samplingRateBoost = this._samplingRateBoost?.internalValue;
-    }
-    if (this._serviceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceName = this._serviceName;
-    }
-    if (this._serviceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceType = this._serviceType;
-    }
-    if (this._urlPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.urlPath = this._urlPath;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: XraySamplingRuleSamplingRuleRecordSamplingRule | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributes = undefined;
-      this._fixedRate = undefined;
-      this._host = undefined;
-      this._httpMethod = undefined;
-      this._priority = undefined;
-      this._reservoirSize = undefined;
-      this._resourceArn = undefined;
-      this._ruleArn = undefined;
-      this._ruleName = undefined;
-      this._samplingRateBoost.internalValue = undefined;
-      this._serviceName = undefined;
-      this._serviceType = undefined;
-      this._urlPath = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributes = value.attributes;
-      this._fixedRate = value.fixedRate;
-      this._host = value.host;
-      this._httpMethod = value.httpMethod;
-      this._priority = value.priority;
-      this._reservoirSize = value.reservoirSize;
-      this._resourceArn = value.resourceArn;
-      this._ruleArn = value.ruleArn;
-      this._ruleName = value.ruleName;
-      this._samplingRateBoost.internalValue = value.samplingRateBoost;
-      this._serviceName = value.serviceName;
-      this._serviceType = value.serviceType;
-      this._urlPath = value.urlPath;
-      this._version = value.version;
-    }
-  }
-
-  // attributes - computed: true, optional: true, required: false
-  private _attributes?: { [key: string]: string }; 
-  public get attributes() {
-    return this.getStringMapAttribute('attributes');
-  }
-  public set attributes(value: { [key: string]: string }) {
-    this._attributes = value;
-  }
-  public resetAttributes() {
-    this._attributes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributesInput() {
-    return this._attributes;
-  }
-
-  // fixed_rate - computed: true, optional: true, required: false
-  private _fixedRate?: number; 
-  public get fixedRate() {
-    return this.getNumberAttribute('fixed_rate');
-  }
-  public set fixedRate(value: number) {
-    this._fixedRate = value;
-  }
-  public resetFixedRate() {
-    this._fixedRate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fixedRateInput() {
-    return this._fixedRate;
-  }
-
-  // host - computed: true, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // http_method - computed: true, optional: true, required: false
-  private _httpMethod?: string; 
-  public get httpMethod() {
-    return this.getStringAttribute('http_method');
-  }
-  public set httpMethod(value: string) {
-    this._httpMethod = value;
-  }
-  public resetHttpMethod() {
-    this._httpMethod = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpMethodInput() {
-    return this._httpMethod;
-  }
-
-  // priority - computed: true, optional: true, required: false
-  private _priority?: number; 
-  public get priority() {
-    return this.getNumberAttribute('priority');
-  }
-  public set priority(value: number) {
-    this._priority = value;
-  }
-  public resetPriority() {
-    this._priority = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get priorityInput() {
-    return this._priority;
-  }
-
-  // reservoir_size - computed: true, optional: true, required: false
-  private _reservoirSize?: number; 
-  public get reservoirSize() {
-    return this.getNumberAttribute('reservoir_size');
-  }
-  public set reservoirSize(value: number) {
-    this._reservoirSize = value;
-  }
-  public resetReservoirSize() {
-    this._reservoirSize = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reservoirSizeInput() {
-    return this._reservoirSize;
-  }
-
-  // resource_arn - computed: true, optional: true, required: false
-  private _resourceArn?: string; 
-  public get resourceArn() {
-    return this.getStringAttribute('resource_arn');
-  }
-  public set resourceArn(value: string) {
-    this._resourceArn = value;
-  }
-  public resetResourceArn() {
-    this._resourceArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceArnInput() {
-    return this._resourceArn;
-  }
-
-  // rule_arn - computed: true, optional: true, required: false
-  private _ruleArn?: string; 
-  public get ruleArn() {
-    return this.getStringAttribute('rule_arn');
-  }
-  public set ruleArn(value: string) {
-    this._ruleArn = value;
-  }
-  public resetRuleArn() {
-    this._ruleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleArnInput() {
-    return this._ruleArn;
-  }
-
-  // rule_name - computed: true, optional: true, required: false
-  private _ruleName?: string; 
-  public get ruleName() {
-    return this.getStringAttribute('rule_name');
-  }
-  public set ruleName(value: string) {
-    this._ruleName = value;
-  }
-  public resetRuleName() {
-    this._ruleName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleNameInput() {
-    return this._ruleName;
-  }
-
-  // sampling_rate_boost - computed: true, optional: true, required: false
-  private _samplingRateBoost = new XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoostOutputReference(this, "sampling_rate_boost");
-  public get samplingRateBoost() {
-    return this._samplingRateBoost;
-  }
-  public putSamplingRateBoost(value: XraySamplingRuleSamplingRuleRecordSamplingRuleSamplingRateBoost) {
-    this._samplingRateBoost.internalValue = value;
-  }
-  public resetSamplingRateBoost() {
-    this._samplingRateBoost.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get samplingRateBoostInput() {
-    return this._samplingRateBoost.internalValue;
-  }
-
-  // service_name - computed: true, optional: true, required: false
-  private _serviceName?: string; 
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-  public set serviceName(value: string) {
-    this._serviceName = value;
-  }
-  public resetServiceName() {
-    this._serviceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceNameInput() {
-    return this._serviceName;
-  }
-
-  // service_type - computed: true, optional: true, required: false
-  private _serviceType?: string; 
-  public get serviceType() {
-    return this.getStringAttribute('service_type');
-  }
-  public set serviceType(value: string) {
-    this._serviceType = value;
-  }
-  public resetServiceType() {
-    this._serviceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceTypeInput() {
-    return this._serviceType;
-  }
-
-  // url_path - computed: true, optional: true, required: false
-  private _urlPath?: string; 
-  public get urlPath() {
-    return this.getStringAttribute('url_path');
-  }
-  public set urlPath(value: string) {
-    this._urlPath = value;
-  }
-  public resetUrlPath() {
-    this._urlPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get urlPathInput() {
-    return this._urlPath;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: number; 
-  public get version() {
-    return this.getNumberAttribute('version');
-  }
-  public set version(value: number) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return xraySamplingRuleSamplingRuleToHclTerraform(struct);
 }
 export interface XraySamplingRuleSamplingRuleRecord {
   /**
@@ -1424,7 +858,7 @@ export function xraySamplingRuleSamplingRuleRecordToTerraform(struct?: XraySampl
   return {
     created_at: cdktn.stringToTerraform(struct!.createdAt),
     modified_at: cdktn.stringToTerraform(struct!.modifiedAt),
-    sampling_rule: xraySamplingRuleSamplingRuleRecordSamplingRuleToTerraform(struct!.samplingRule),
+    sampling_rule: xraySamplingRuleSamplingRuleToTerraform(struct!.samplingRule),
   }
 }
 
@@ -1448,10 +882,10 @@ export function xraySamplingRuleSamplingRuleRecordToHclTerraform(struct?: XraySa
       storageClassType: "string",
     },
     sampling_rule: {
-      value: xraySamplingRuleSamplingRuleRecordSamplingRuleToHclTerraform(struct!.samplingRule),
+      value: xraySamplingRuleSamplingRuleToHclTerraform(struct!.samplingRule),
       isBlock: true,
       type: "struct",
-      storageClassType: "XraySamplingRuleSamplingRuleRecordSamplingRule",
+      storageClassType: "XraySamplingRuleSamplingRule",
     },
   };
 
@@ -1546,7 +980,7 @@ export class XraySamplingRuleSamplingRuleRecordOutputReference extends cdktn.Com
   }
 
   // sampling_rule - computed: true, optional: true, required: false
-  private _samplingRule = new XraySamplingRuleSamplingRuleRecordSamplingRuleOutputReference(this, "sampling_rule");
+  private _samplingRule = new XraySamplingRuleSamplingRuleOutputReference(this, "sampling_rule");
   public get samplingRule() {
     return this._samplingRule;
   }
@@ -1557,7 +991,7 @@ export class XraySamplingRuleSamplingRuleRecordOutputReference extends cdktn.Com
     this._samplingRule.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get samplingRuleInput() {
+  public get samplingRuleInput(): XraySamplingRuleSamplingRuleRecordSamplingRule | cdktn.IResolvable | undefined {
     return this._samplingRule.internalValue;
   }
 }
@@ -1577,120 +1011,11 @@ export interface XraySamplingRuleSamplingRuleUpdateSamplingRateBoost {
 }
 
 export function xraySamplingRuleSamplingRuleUpdateSamplingRateBoostToTerraform(struct?: XraySamplingRuleSamplingRuleUpdateSamplingRateBoost | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cooldown_window_minutes: cdktn.numberToTerraform(struct!.cooldownWindowMinutes),
-    max_rate: cdktn.numberToTerraform(struct!.maxRate),
-  }
+  return xraySamplingRuleSamplingRuleSamplingRateBoostToTerraform(struct);
 }
-
 
 export function xraySamplingRuleSamplingRuleUpdateSamplingRateBoostToHclTerraform(struct?: XraySamplingRuleSamplingRuleUpdateSamplingRateBoost | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cooldown_window_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.cooldownWindowMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    max_rate: {
-      value: cdktn.numberToHclTerraform(struct!.maxRate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class XraySamplingRuleSamplingRuleUpdateSamplingRateBoostOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): XraySamplingRuleSamplingRuleUpdateSamplingRateBoost | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cooldownWindowMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cooldownWindowMinutes = this._cooldownWindowMinutes;
-    }
-    if (this._maxRate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxRate = this._maxRate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: XraySamplingRuleSamplingRuleUpdateSamplingRateBoost | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cooldownWindowMinutes = undefined;
-      this._maxRate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cooldownWindowMinutes = value.cooldownWindowMinutes;
-      this._maxRate = value.maxRate;
-    }
-  }
-
-  // cooldown_window_minutes - computed: true, optional: true, required: false
-  private _cooldownWindowMinutes?: number; 
-  public get cooldownWindowMinutes() {
-    return this.getNumberAttribute('cooldown_window_minutes');
-  }
-  public set cooldownWindowMinutes(value: number) {
-    this._cooldownWindowMinutes = value;
-  }
-  public resetCooldownWindowMinutes() {
-    this._cooldownWindowMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cooldownWindowMinutesInput() {
-    return this._cooldownWindowMinutes;
-  }
-
-  // max_rate - computed: true, optional: true, required: false
-  private _maxRate?: number; 
-  public get maxRate() {
-    return this.getNumberAttribute('max_rate');
-  }
-  public set maxRate(value: number) {
-    this._maxRate = value;
-  }
-  public resetMaxRate() {
-    this._maxRate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxRateInput() {
-    return this._maxRate;
-  }
+  return xraySamplingRuleSamplingRuleSamplingRateBoostToHclTerraform(struct);
 }
 export interface XraySamplingRuleSamplingRuleUpdate {
   /**
@@ -1786,7 +1111,7 @@ export function xraySamplingRuleSamplingRuleUpdateToTerraform(struct?: XraySampl
     resource_arn: cdktn.stringToTerraform(struct!.resourceArn),
     rule_arn: cdktn.stringToTerraform(struct!.ruleArn),
     rule_name: cdktn.stringToTerraform(struct!.ruleName),
-    sampling_rate_boost: xraySamplingRuleSamplingRuleUpdateSamplingRateBoostToTerraform(struct!.samplingRateBoost),
+    sampling_rate_boost: xraySamplingRuleSamplingRuleSamplingRateBoostToTerraform(struct!.samplingRateBoost),
     service_name: cdktn.stringToTerraform(struct!.serviceName),
     service_type: cdktn.stringToTerraform(struct!.serviceType),
     url_path: cdktn.stringToTerraform(struct!.urlPath),
@@ -1855,10 +1180,10 @@ export function xraySamplingRuleSamplingRuleUpdateToHclTerraform(struct?: XraySa
       storageClassType: "string",
     },
     sampling_rate_boost: {
-      value: xraySamplingRuleSamplingRuleUpdateSamplingRateBoostToHclTerraform(struct!.samplingRateBoost),
+      value: xraySamplingRuleSamplingRuleSamplingRateBoostToHclTerraform(struct!.samplingRateBoost),
       isBlock: true,
       type: "struct",
-      storageClassType: "XraySamplingRuleSamplingRuleUpdateSamplingRateBoost",
+      storageClassType: "XraySamplingRuleSamplingRuleSamplingRateBoost",
     },
     service_name: {
       value: cdktn.stringToHclTerraform(struct!.serviceName),
@@ -2143,7 +1468,7 @@ export class XraySamplingRuleSamplingRuleUpdateOutputReference extends cdktn.Com
   }
 
   // sampling_rate_boost - computed: true, optional: true, required: false
-  private _samplingRateBoost = new XraySamplingRuleSamplingRuleUpdateSamplingRateBoostOutputReference(this, "sampling_rate_boost");
+  private _samplingRateBoost = new XraySamplingRuleSamplingRuleSamplingRateBoostOutputReference(this, "sampling_rate_boost");
   public get samplingRateBoost() {
     return this._samplingRateBoost;
   }
@@ -2154,7 +1479,7 @@ export class XraySamplingRuleSamplingRuleUpdateOutputReference extends cdktn.Com
     this._samplingRateBoost.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get samplingRateBoostInput() {
+  public get samplingRateBoostInput(): XraySamplingRuleSamplingRuleUpdateSamplingRateBoost | cdktn.IResolvable | undefined {
     return this._samplingRateBoost.internalValue;
   }
 

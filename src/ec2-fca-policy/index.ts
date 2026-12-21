@@ -71,142 +71,11 @@ export interface Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPre
 }
 
 export function ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct?: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr_label: cdktn.stringToTerraform(struct!.cidrLabel),
-    cidr_range: cdktn.stringToTerraform(struct!.cidrRange),
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct);
 }
-
 
 export function ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct?: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr_label: {
-      value: cdktn.stringToHclTerraform(struct!.cidrLabel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cidr_range: {
-      value: cdktn.stringToHclTerraform(struct!.cidrRange),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrLabel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrLabel = this._cidrLabel;
-    }
-    if (this._cidrRange !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrRange = this._cidrRange;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrLabel = undefined;
-      this._cidrRange = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrLabel = value.cidrLabel;
-      this._cidrRange = value.cidrRange;
-    }
-  }
-
-  // cidr_label - computed: true, optional: true, required: false
-  private _cidrLabel?: string; 
-  public get cidrLabel() {
-    return this.getStringAttribute('cidr_label');
-  }
-  public set cidrLabel(value: string) {
-    this._cidrLabel = value;
-  }
-  public resetCidrLabel() {
-    this._cidrLabel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrLabelInput() {
-    return this._cidrLabel;
-  }
-
-  // cidr_range - computed: true, optional: true, required: false
-  private _cidrRange?: string; 
-  public get cidrRange() {
-    return this.getStringAttribute('cidr_range');
-  }
-  public set cidrRange(value: string) {
-    this._cidrRange = value;
-  }
-  public resetCidrRange() {
-    this._cidrRange = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrRangeInput() {
-    return this._cidrRange;
-  }
-}
-
-export class Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesList extends cdktn.ComplexList {
-  public internalValue? : Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference {
-    return new Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct);
 }
 export interface Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications {
   /**
@@ -224,120 +93,11 @@ export interface Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications {
 }
 
 export function ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct?: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    prefixes: cdktn.listMapper(ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform, false)(struct!.prefixes),
-    prefixes_type: cdktn.stringToTerraform(struct!.prefixesType),
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct);
 }
-
 
 export function ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct?: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    prefixes: {
-      value: cdktn.listMapperHcl(ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform, false)(struct!.prefixes),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesList",
-    },
-    prefixes_type: {
-      value: cdktn.stringToHclTerraform(struct!.prefixesType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._prefixes?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixes = this._prefixes?.internalValue;
-    }
-    if (this._prefixesType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixesType = this._prefixesType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._prefixes.internalValue = undefined;
-      this._prefixesType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._prefixes.internalValue = value.prefixes;
-      this._prefixesType = value.prefixesType;
-    }
-  }
-
-  // prefixes - computed: true, optional: true, required: false
-  private _prefixes = new Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesList(this, "prefixes", false);
-  public get prefixes() {
-    return this._prefixes;
-  }
-  public putPrefixes(value: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes[] | cdktn.IResolvable) {
-    this._prefixes.internalValue = value;
-  }
-  public resetPrefixes() {
-    this._prefixes.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixesInput() {
-    return this._prefixes.internalValue;
-  }
-
-  // prefixes_type - computed: true, optional: true, required: false
-  private _prefixesType?: string; 
-  public get prefixesType() {
-    return this.getStringAttribute('prefixes_type');
-  }
-  public set prefixesType(value: string) {
-    this._prefixesType = value;
-  }
-  public resetPrefixesType() {
-    this._prefixesType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixesTypeInput() {
-    return this._prefixesType;
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct);
 }
 export interface Ec2FcaPolicyInstanceFcaPolicyDocument {
   /**
@@ -361,149 +121,11 @@ export interface Ec2FcaPolicyInstanceFcaPolicyDocument {
 }
 
 export function ec2FcaPolicyInstanceFcaPolicyDocumentToTerraform(struct?: Ec2FcaPolicyInstanceFcaPolicyDocument | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr_range_specifications: ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct!.cidrRangeSpecifications),
-    dimensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.dimensions),
-    reporting_granularity: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.reportingGranularity),
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentToTerraform(struct);
 }
-
 
 export function ec2FcaPolicyInstanceFcaPolicyDocumentToHclTerraform(struct?: Ec2FcaPolicyInstanceFcaPolicyDocument | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr_range_specifications: {
-      value: ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct!.cidrRangeSpecifications),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications",
-    },
-    dimensions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.dimensions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    reporting_granularity: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.reportingGranularity),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2FcaPolicyInstanceFcaPolicyDocumentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2FcaPolicyInstanceFcaPolicyDocument | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrRangeSpecifications?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrRangeSpecifications = this._cidrRangeSpecifications?.internalValue;
-    }
-    if (this._dimensions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimensions = this._dimensions;
-    }
-    if (this._reportingGranularity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reportingGranularity = this._reportingGranularity;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2FcaPolicyInstanceFcaPolicyDocument | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrRangeSpecifications.internalValue = undefined;
-      this._dimensions = undefined;
-      this._reportingGranularity = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrRangeSpecifications.internalValue = value.cidrRangeSpecifications;
-      this._dimensions = value.dimensions;
-      this._reportingGranularity = value.reportingGranularity;
-    }
-  }
-
-  // cidr_range_specifications - computed: true, optional: true, required: false
-  private _cidrRangeSpecifications = new Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsOutputReference(this, "cidr_range_specifications");
-  public get cidrRangeSpecifications() {
-    return this._cidrRangeSpecifications;
-  }
-  public putCidrRangeSpecifications(value: Ec2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications) {
-    this._cidrRangeSpecifications.internalValue = value;
-  }
-  public resetCidrRangeSpecifications() {
-    this._cidrRangeSpecifications.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrRangeSpecificationsInput() {
-    return this._cidrRangeSpecifications.internalValue;
-  }
-
-  // dimensions - computed: true, optional: true, required: false
-  private _dimensions?: string[]; 
-  public get dimensions() {
-    return this.getListAttribute('dimensions');
-  }
-  public set dimensions(value: string[]) {
-    this._dimensions = value;
-  }
-  public resetDimensions() {
-    this._dimensions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionsInput() {
-    return this._dimensions;
-  }
-
-  // reporting_granularity - computed: true, optional: true, required: false
-  private _reportingGranularity?: string[]; 
-  public get reportingGranularity() {
-    return this.getListAttribute('reporting_granularity');
-  }
-  public set reportingGranularity(value: string[]) {
-    this._reportingGranularity = value;
-  }
-  public resetReportingGranularity() {
-    this._reportingGranularity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reportingGranularityInput() {
-    return this._reportingGranularity;
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentToHclTerraform(struct);
 }
 export interface Ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixes {
   /**
@@ -971,142 +593,11 @@ export interface Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes
 }
 
 export function ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct?: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr_label: cdktn.stringToTerraform(struct!.cidrLabel),
-    cidr_range: cdktn.stringToTerraform(struct!.cidrRange),
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct);
 }
-
 
 export function ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct?: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr_label: {
-      value: cdktn.stringToHclTerraform(struct!.cidrLabel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cidr_range: {
-      value: cdktn.stringToHclTerraform(struct!.cidrRange),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrLabel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrLabel = this._cidrLabel;
-    }
-    if (this._cidrRange !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrRange = this._cidrRange;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrLabel = undefined;
-      this._cidrRange = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrLabel = value.cidrLabel;
-      this._cidrRange = value.cidrRange;
-    }
-  }
-
-  // cidr_label - computed: true, optional: true, required: false
-  private _cidrLabel?: string; 
-  public get cidrLabel() {
-    return this.getStringAttribute('cidr_label');
-  }
-  public set cidrLabel(value: string) {
-    this._cidrLabel = value;
-  }
-  public resetCidrLabel() {
-    this._cidrLabel = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrLabelInput() {
-    return this._cidrLabel;
-  }
-
-  // cidr_range - computed: true, optional: true, required: false
-  private _cidrRange?: string; 
-  public get cidrRange() {
-    return this.getStringAttribute('cidr_range');
-  }
-  public set cidrRange(value: string) {
-    this._cidrRange = value;
-  }
-  public resetCidrRange() {
-    this._cidrRange = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrRangeInput() {
-    return this._cidrRange;
-  }
-}
-
-export class Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesList extends cdktn.ComplexList {
-  public internalValue? : Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference {
-    return new Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct);
 }
 export interface Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications {
   /**
@@ -1124,120 +615,11 @@ export interface Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications {
 }
 
 export function ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct?: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    prefixes: cdktn.listMapper(ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform, false)(struct!.prefixes),
-    prefixes_type: cdktn.stringToTerraform(struct!.prefixesType),
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct);
 }
-
 
 export function ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct?: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    prefixes: {
-      value: cdktn.listMapperHcl(ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform, false)(struct!.prefixes),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesList",
-    },
-    prefixes_type: {
-      value: cdktn.stringToHclTerraform(struct!.prefixesType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._prefixes?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixes = this._prefixes?.internalValue;
-    }
-    if (this._prefixesType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixesType = this._prefixesType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._prefixes.internalValue = undefined;
-      this._prefixesType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._prefixes.internalValue = value.prefixes;
-      this._prefixesType = value.prefixesType;
-    }
-  }
-
-  // prefixes - computed: true, optional: true, required: false
-  private _prefixes = new Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesList(this, "prefixes", false);
-  public get prefixes() {
-    return this._prefixes;
-  }
-  public putPrefixes(value: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes[] | cdktn.IResolvable) {
-    this._prefixes.internalValue = value;
-  }
-  public resetPrefixes() {
-    this._prefixes.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixesInput() {
-    return this._prefixes.internalValue;
-  }
-
-  // prefixes_type - computed: true, optional: true, required: false
-  private _prefixesType?: string; 
-  public get prefixesType() {
-    return this.getStringAttribute('prefixes_type');
-  }
-  public set prefixesType(value: string) {
-    this._prefixesType = value;
-  }
-  public resetPrefixesType() {
-    this._prefixesType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixesTypeInput() {
-    return this._prefixesType;
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct);
 }
 export interface Ec2FcaPolicyPcxFcaPolicyDocument {
   /**
@@ -1261,149 +643,11 @@ export interface Ec2FcaPolicyPcxFcaPolicyDocument {
 }
 
 export function ec2FcaPolicyPcxFcaPolicyDocumentToTerraform(struct?: Ec2FcaPolicyPcxFcaPolicyDocument | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr_range_specifications: ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct!.cidrRangeSpecifications),
-    dimensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.dimensions),
-    reporting_granularity: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.reportingGranularity),
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentToTerraform(struct);
 }
-
 
 export function ec2FcaPolicyPcxFcaPolicyDocumentToHclTerraform(struct?: Ec2FcaPolicyPcxFcaPolicyDocument | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr_range_specifications: {
-      value: ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct!.cidrRangeSpecifications),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications",
-    },
-    dimensions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.dimensions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    reporting_granularity: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.reportingGranularity),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2FcaPolicyPcxFcaPolicyDocumentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2FcaPolicyPcxFcaPolicyDocument | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrRangeSpecifications?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrRangeSpecifications = this._cidrRangeSpecifications?.internalValue;
-    }
-    if (this._dimensions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimensions = this._dimensions;
-    }
-    if (this._reportingGranularity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reportingGranularity = this._reportingGranularity;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2FcaPolicyPcxFcaPolicyDocument | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrRangeSpecifications.internalValue = undefined;
-      this._dimensions = undefined;
-      this._reportingGranularity = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrRangeSpecifications.internalValue = value.cidrRangeSpecifications;
-      this._dimensions = value.dimensions;
-      this._reportingGranularity = value.reportingGranularity;
-    }
-  }
-
-  // cidr_range_specifications - computed: true, optional: true, required: false
-  private _cidrRangeSpecifications = new Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsOutputReference(this, "cidr_range_specifications");
-  public get cidrRangeSpecifications() {
-    return this._cidrRangeSpecifications;
-  }
-  public putCidrRangeSpecifications(value: Ec2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications) {
-    this._cidrRangeSpecifications.internalValue = value;
-  }
-  public resetCidrRangeSpecifications() {
-    this._cidrRangeSpecifications.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrRangeSpecificationsInput() {
-    return this._cidrRangeSpecifications.internalValue;
-  }
-
-  // dimensions - computed: true, optional: true, required: false
-  private _dimensions?: string[]; 
-  public get dimensions() {
-    return this.getListAttribute('dimensions');
-  }
-  public set dimensions(value: string[]) {
-    this._dimensions = value;
-  }
-  public resetDimensions() {
-    this._dimensions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionsInput() {
-    return this._dimensions;
-  }
-
-  // reporting_granularity - computed: true, optional: true, required: false
-  private _reportingGranularity?: string[]; 
-  public get reportingGranularity() {
-    return this.getListAttribute('reporting_granularity');
-  }
-  public set reportingGranularity(value: string[]) {
-    this._reportingGranularity = value;
-  }
-  public resetReportingGranularity() {
-    this._reportingGranularity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reportingGranularityInput() {
-    return this._reportingGranularity;
-  }
+  return ec2FcaPolicyNatFcaPolicyDocumentToHclTerraform(struct);
 }
 export interface Ec2FcaPolicyTags {
   /**
@@ -1651,7 +895,7 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
   }
 
   // instance_fca_policy_document - computed: true, optional: true, required: false
-  private _instanceFcaPolicyDocument = new Ec2FcaPolicyInstanceFcaPolicyDocumentOutputReference(this, "instance_fca_policy_document");
+  private _instanceFcaPolicyDocument = new Ec2FcaPolicyNatFcaPolicyDocumentOutputReference(this, "instance_fca_policy_document");
   public get instanceFcaPolicyDocument() {
     return this._instanceFcaPolicyDocument;
   }
@@ -1662,7 +906,7 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
     this._instanceFcaPolicyDocument.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get instanceFcaPolicyDocumentInput() {
+  public get instanceFcaPolicyDocumentInput(): Ec2FcaPolicyInstanceFcaPolicyDocument | cdktn.IResolvable | undefined {
     return this._instanceFcaPolicyDocument.internalValue;
   }
 
@@ -1706,7 +950,7 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
   }
 
   // pcx_fca_policy_document - computed: true, optional: true, required: false
-  private _pcxFcaPolicyDocument = new Ec2FcaPolicyPcxFcaPolicyDocumentOutputReference(this, "pcx_fca_policy_document");
+  private _pcxFcaPolicyDocument = new Ec2FcaPolicyNatFcaPolicyDocumentOutputReference(this, "pcx_fca_policy_document");
   public get pcxFcaPolicyDocument() {
     return this._pcxFcaPolicyDocument;
   }
@@ -1717,7 +961,7 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
     this._pcxFcaPolicyDocument.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pcxFcaPolicyDocumentInput() {
+  public get pcxFcaPolicyDocumentInput(): Ec2FcaPolicyPcxFcaPolicyDocument | cdktn.IResolvable | undefined {
     return this._pcxFcaPolicyDocument.internalValue;
   }
 
@@ -1770,10 +1014,10 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
       description: cdktn.stringToTerraform(this._description),
-      instance_fca_policy_document: ec2FcaPolicyInstanceFcaPolicyDocumentToTerraform(this._instanceFcaPolicyDocument.internalValue),
+      instance_fca_policy_document: ec2FcaPolicyNatFcaPolicyDocumentToTerraform(this._instanceFcaPolicyDocument.internalValue),
       nat_fca_policy_document: ec2FcaPolicyNatFcaPolicyDocumentToTerraform(this._natFcaPolicyDocument.internalValue),
       network_resource_type: cdktn.stringToTerraform(this._networkResourceType),
-      pcx_fca_policy_document: ec2FcaPolicyPcxFcaPolicyDocumentToTerraform(this._pcxFcaPolicyDocument.internalValue),
+      pcx_fca_policy_document: ec2FcaPolicyNatFcaPolicyDocumentToTerraform(this._pcxFcaPolicyDocument.internalValue),
       show_back_enabled: cdktn.booleanToTerraform(this._showBackEnabled),
       tags: cdktn.listMapper(ec2FcaPolicyTagsToTerraform, false)(this._tags.internalValue),
     };
@@ -1788,10 +1032,10 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       instance_fca_policy_document: {
-        value: ec2FcaPolicyInstanceFcaPolicyDocumentToHclTerraform(this._instanceFcaPolicyDocument.internalValue),
+        value: ec2FcaPolicyNatFcaPolicyDocumentToHclTerraform(this._instanceFcaPolicyDocument.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "Ec2FcaPolicyInstanceFcaPolicyDocument",
+        storageClassType: "Ec2FcaPolicyNatFcaPolicyDocument",
       },
       nat_fca_policy_document: {
         value: ec2FcaPolicyNatFcaPolicyDocumentToHclTerraform(this._natFcaPolicyDocument.internalValue),
@@ -1806,10 +1050,10 @@ export class Ec2FcaPolicy extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       pcx_fca_policy_document: {
-        value: ec2FcaPolicyPcxFcaPolicyDocumentToHclTerraform(this._pcxFcaPolicyDocument.internalValue),
+        value: ec2FcaPolicyNatFcaPolicyDocumentToHclTerraform(this._pcxFcaPolicyDocument.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "Ec2FcaPolicyPcxFcaPolicyDocument",
+        storageClassType: "Ec2FcaPolicyNatFcaPolicyDocument",
       },
       show_back_enabled: {
         value: cdktn.booleanToHclTerraform(this._showBackEnabled),

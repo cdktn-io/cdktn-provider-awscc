@@ -37,142 +37,11 @@ export interface ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfiguratio
 }
 
 export function arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsToTerraform(struct?: ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    alarm_identifier: cdktn.stringToTerraform(struct!.alarmIdentifier),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsToTerraform(struct);
 }
-
 
 export function arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsToHclTerraform(struct?: ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    alarm_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.alarmIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._alarmIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.alarmIdentifier = this._alarmIdentifier;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._alarmIdentifier = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._alarmIdentifier = value.alarmIdentifier;
-      this._type = value.type;
-    }
-  }
-
-  // alarm_identifier - computed: true, optional: true, required: false
-  private _alarmIdentifier?: string; 
-  public get alarmIdentifier() {
-    return this.getStringAttribute('alarm_identifier');
-  }
-  public set alarmIdentifier(value: string) {
-    this._alarmIdentifier = value;
-  }
-  public resetAlarmIdentifier() {
-    this._alarmIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get alarmIdentifierInput() {
-    return this._alarmIdentifier;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsList extends cdktn.ComplexList {
-  public internalValue? : ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsOutputReference {
-    return new ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsToHclTerraform(struct);
 }
 export interface ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarms {
   /**
@@ -350,7 +219,7 @@ export function arczonalshiftZonalAutoshiftConfigurationPracticeRunConfiguration
   return {
     blocked_dates: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.blockedDates),
     blocked_windows: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.blockedWindows),
-    blocking_alarms: cdktn.listMapper(arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsToTerraform, false)(struct!.blockingAlarms),
+    blocking_alarms: cdktn.listMapper(arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsToTerraform, false)(struct!.blockingAlarms),
     outcome_alarms: cdktn.listMapper(arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsToTerraform, false)(struct!.outcomeAlarms),
   }
 }
@@ -375,10 +244,10 @@ export function arczonalshiftZonalAutoshiftConfigurationPracticeRunConfiguration
       storageClassType: "stringList",
     },
     blocking_alarms: {
-      value: cdktn.listMapperHcl(arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsToHclTerraform, false)(struct!.blockingAlarms),
+      value: cdktn.listMapperHcl(arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsToHclTerraform, false)(struct!.blockingAlarms),
       isBlock: true,
       type: "list",
-      storageClassType: "ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsList",
+      storageClassType: "ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsList",
     },
     outcome_alarms: {
       value: cdktn.listMapperHcl(arczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsToHclTerraform, false)(struct!.outcomeAlarms),
@@ -485,7 +354,7 @@ export class ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOut
   }
 
   // blocking_alarms - computed: true, optional: true, required: false
-  private _blockingAlarms = new ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarmsList(this, "blocking_alarms", false);
+  private _blockingAlarms = new ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOutcomeAlarmsList(this, "blocking_alarms", false);
   public get blockingAlarms() {
     return this._blockingAlarms;
   }
@@ -496,7 +365,7 @@ export class ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationOut
     this._blockingAlarms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blockingAlarmsInput() {
+  public get blockingAlarmsInput(): ArczonalshiftZonalAutoshiftConfigurationPracticeRunConfigurationBlockingAlarms[] | cdktn.IResolvable | undefined {
     return this._blockingAlarms.internalValue;
   }
 

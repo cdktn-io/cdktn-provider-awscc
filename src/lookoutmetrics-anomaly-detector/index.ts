@@ -1001,120 +1001,11 @@ export interface LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftS
 }
 
 export function lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfigurationToTerraform(struct?: LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    security_group_id_list: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroupIdList),
-    subnet_id_list: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.subnetIdList),
-  }
+  return lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRdsSourceConfigVpcConfigurationToTerraform(struct);
 }
-
 
 export function lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfigurationToHclTerraform(struct?: LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    security_group_id_list: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroupIdList),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    subnet_id_list: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.subnetIdList),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._securityGroupIdList !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroupIdList = this._securityGroupIdList;
-    }
-    if (this._subnetIdList !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetIdList = this._subnetIdList;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._securityGroupIdList = undefined;
-      this._subnetIdList = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._securityGroupIdList = value.securityGroupIdList;
-      this._subnetIdList = value.subnetIdList;
-    }
-  }
-
-  // security_group_id_list - computed: true, optional: true, required: false
-  private _securityGroupIdList?: string[]; 
-  public get securityGroupIdList() {
-    return this.getListAttribute('security_group_id_list');
-  }
-  public set securityGroupIdList(value: string[]) {
-    this._securityGroupIdList = value;
-  }
-  public resetSecurityGroupIdList() {
-    this._securityGroupIdList = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupIdListInput() {
-    return this._securityGroupIdList;
-  }
-
-  // subnet_id_list - computed: true, optional: true, required: false
-  private _subnetIdList?: string[]; 
-  public get subnetIdList() {
-    return this.getListAttribute('subnet_id_list');
-  }
-  public set subnetIdList(value: string[]) {
-    this._subnetIdList = value;
-  }
-  public resetSubnetIdList() {
-    this._subnetIdList = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetIdListInput() {
-    return this._subnetIdList;
-  }
+  return lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRdsSourceConfigVpcConfigurationToHclTerraform(struct);
 }
 export interface LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfig {
   /**
@@ -1164,7 +1055,7 @@ export function lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSo
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     secret_manager_arn: cdktn.stringToTerraform(struct!.secretManagerArn),
     table_name: cdktn.stringToTerraform(struct!.tableName),
-    vpc_configuration: lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfigurationToTerraform(struct!.vpcConfiguration),
+    vpc_configuration: lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRdsSourceConfigVpcConfigurationToTerraform(struct!.vpcConfiguration),
   }
 }
 
@@ -1218,10 +1109,10 @@ export function lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSo
       storageClassType: "string",
     },
     vpc_configuration: {
-      value: lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
+      value: lookoutmetricsAnomalyDetectorMetricSetListMetricSourceRdsSourceConfigVpcConfigurationToHclTerraform(struct!.vpcConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfiguration",
+      storageClassType: "LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRdsSourceConfigVpcConfiguration",
     },
   };
 
@@ -1426,7 +1317,7 @@ export class LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourc
   }
 
   // vpc_configuration - computed: true, optional: true, required: false
-  private _vpcConfiguration = new LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfigurationOutputReference(this, "vpc_configuration");
+  private _vpcConfiguration = new LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRdsSourceConfigVpcConfigurationOutputReference(this, "vpc_configuration");
   public get vpcConfiguration() {
     return this._vpcConfiguration;
   }
@@ -1437,7 +1328,7 @@ export class LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourc
     this._vpcConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vpcConfigurationInput() {
+  public get vpcConfigurationInput(): LookoutmetricsAnomalyDetectorMetricSetListMetricSourceRedshiftSourceConfigVpcConfiguration | cdktn.IResolvable | undefined {
     return this._vpcConfiguration.internalValue;
   }
 }

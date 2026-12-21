@@ -449,120 +449,11 @@ export interface DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcce
 }
 
 export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCountToTerraform(struct?: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCountToHclTerraform(struct?: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB {
   /**
@@ -576,120 +467,11 @@ export interface DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcce
 }
 
 export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiBToTerraform(struct?: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiBToHclTerraform(struct?: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiBOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmounts {
   /**
@@ -1161,120 +943,11 @@ export interface DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpu
 }
 
 export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCountToTerraform(struct?: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCountToHclTerraform(struct?: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationCustomerManagedWorkerCapabilities {
   /**
@@ -1321,15 +994,15 @@ export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesToTer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    accelerator_count: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCountToTerraform(struct!.acceleratorCount),
-    accelerator_total_memory_mi_b: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiBToTerraform(struct!.acceleratorTotalMemoryMiB),
+    accelerator_count: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.acceleratorCount),
+    accelerator_total_memory_mi_b: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.acceleratorTotalMemoryMiB),
     accelerator_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.acceleratorTypes),
     cpu_architecture_type: cdktn.stringToTerraform(struct!.cpuArchitectureType),
     custom_amounts: cdktn.listMapper(deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsToTerraform, false)(struct!.customAmounts),
     custom_attributes: cdktn.listMapper(deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesToTerraform, false)(struct!.customAttributes),
     memory_mi_b: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.memoryMiB),
     os_family: cdktn.stringToTerraform(struct!.osFamily),
-    v_cpu_count: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCountToTerraform(struct!.vCpuCount),
+    v_cpu_count: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.vCpuCount),
   }
 }
 
@@ -1341,16 +1014,16 @@ export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesToHcl
   }
   const attrs = {
     accelerator_count: {
-      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCountToHclTerraform(struct!.acceleratorCount),
+      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct!.acceleratorCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCount",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiB",
     },
     accelerator_total_memory_mi_b: {
-      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiBToHclTerraform(struct!.acceleratorTotalMemoryMiB),
+      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct!.acceleratorTotalMemoryMiB),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiB",
     },
     accelerator_types: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.acceleratorTypes),
@@ -1389,10 +1062,10 @@ export function deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesToHcl
       storageClassType: "string",
     },
     v_cpu_count: {
-      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCountToHclTerraform(struct!.vCpuCount),
+      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct!.vCpuCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCount",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiB",
     },
   };
 
@@ -1491,7 +1164,7 @@ export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesOutputRe
   }
 
   // accelerator_count - computed: true, optional: true, required: false
-  private _acceleratorCount = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCountOutputReference(this, "accelerator_count");
+  private _acceleratorCount = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBOutputReference(this, "accelerator_count");
   public get acceleratorCount() {
     return this._acceleratorCount;
   }
@@ -1502,12 +1175,12 @@ export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesOutputRe
     this._acceleratorCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
+  public get acceleratorCountInput(): DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorCount | cdktn.IResolvable | undefined {
     return this._acceleratorCount.internalValue;
   }
 
   // accelerator_total_memory_mi_b - computed: true, optional: true, required: false
-  private _acceleratorTotalMemoryMiB = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
+  private _acceleratorTotalMemoryMiB = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBOutputReference(this, "accelerator_total_memory_mi_b");
   public get acceleratorTotalMemoryMiB() {
     return this._acceleratorTotalMemoryMiB;
   }
@@ -1518,7 +1191,7 @@ export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesOutputRe
     this._acceleratorTotalMemoryMiB.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorTotalMemoryMiBInput() {
+  public get acceleratorTotalMemoryMiBInput(): DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesAcceleratorTotalMemoryMiB | cdktn.IResolvable | undefined {
     return this._acceleratorTotalMemoryMiB.internalValue;
   }
 
@@ -1619,7 +1292,7 @@ export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesOutputRe
   }
 
   // v_cpu_count - computed: true, optional: true, required: false
-  private _vCpuCount = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCountOutputReference(this, "v_cpu_count");
+  private _vCpuCount = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBOutputReference(this, "v_cpu_count");
   public get vCpuCount() {
     return this._vCpuCount;
   }
@@ -1630,7 +1303,7 @@ export class DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesOutputRe
     this._vCpuCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vCpuCountInput() {
+  public get vCpuCountInput(): DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesVCpuCount | cdktn.IResolvable | undefined {
     return this._vCpuCount.internalValue;
   }
 }
@@ -1876,149 +1549,11 @@ export interface DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfigura
 }
 
 export function deadlineFleetConfigurationServiceManagedEc2AutoScalingConfigurationToTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scale_out_workers_per_minute: cdktn.numberToTerraform(struct!.scaleOutWorkersPerMinute),
-    standby_worker_count: cdktn.numberToTerraform(struct!.standbyWorkerCount),
-    worker_idle_duration_seconds: cdktn.numberToTerraform(struct!.workerIdleDurationSeconds),
-  }
+  return deadlineFleetConfigurationCustomerManagedAutoScalingConfigurationToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationServiceManagedEc2AutoScalingConfigurationToHclTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scale_out_workers_per_minute: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOutWorkersPerMinute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    standby_worker_count: {
-      value: cdktn.numberToHclTerraform(struct!.standbyWorkerCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    worker_idle_duration_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.workerIdleDurationSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scaleOutWorkersPerMinute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOutWorkersPerMinute = this._scaleOutWorkersPerMinute;
-    }
-    if (this._standbyWorkerCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.standbyWorkerCount = this._standbyWorkerCount;
-    }
-    if (this._workerIdleDurationSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workerIdleDurationSeconds = this._workerIdleDurationSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._scaleOutWorkersPerMinute = undefined;
-      this._standbyWorkerCount = undefined;
-      this._workerIdleDurationSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._scaleOutWorkersPerMinute = value.scaleOutWorkersPerMinute;
-      this._standbyWorkerCount = value.standbyWorkerCount;
-      this._workerIdleDurationSeconds = value.workerIdleDurationSeconds;
-    }
-  }
-
-  // scale_out_workers_per_minute - computed: true, optional: true, required: false
-  private _scaleOutWorkersPerMinute?: number; 
-  public get scaleOutWorkersPerMinute() {
-    return this.getNumberAttribute('scale_out_workers_per_minute');
-  }
-  public set scaleOutWorkersPerMinute(value: number) {
-    this._scaleOutWorkersPerMinute = value;
-  }
-  public resetScaleOutWorkersPerMinute() {
-    this._scaleOutWorkersPerMinute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutWorkersPerMinuteInput() {
-    return this._scaleOutWorkersPerMinute;
-  }
-
-  // standby_worker_count - computed: true, optional: true, required: false
-  private _standbyWorkerCount?: number; 
-  public get standbyWorkerCount() {
-    return this.getNumberAttribute('standby_worker_count');
-  }
-  public set standbyWorkerCount(value: number) {
-    this._standbyWorkerCount = value;
-  }
-  public resetStandbyWorkerCount() {
-    this._standbyWorkerCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get standbyWorkerCountInput() {
-    return this._standbyWorkerCount;
-  }
-
-  // worker_idle_duration_seconds - computed: true, optional: true, required: false
-  private _workerIdleDurationSeconds?: number; 
-  public get workerIdleDurationSeconds() {
-    return this.getNumberAttribute('worker_idle_duration_seconds');
-  }
-  public set workerIdleDurationSeconds(value: number) {
-    this._workerIdleDurationSeconds = value;
-  }
-  public resetWorkerIdleDurationSeconds() {
-    this._workerIdleDurationSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workerIdleDurationSecondsInput() {
-    return this._workerIdleDurationSeconds;
-  }
+  return deadlineFleetConfigurationCustomerManagedAutoScalingConfigurationToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount {
   /**
@@ -2032,120 +1567,11 @@ export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilities
 }
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCountToTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCountToHclTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesSelections {
   /**
@@ -2313,7 +1739,7 @@ export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesA
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    count: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCountToTerraform(struct!.count),
+    count: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.count),
     selections: cdktn.listMapper(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesSelectionsToTerraform, false)(struct!.selections),
   }
 }
@@ -2326,10 +1752,10 @@ export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesA
   }
   const attrs = {
     count: {
-      value: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCountToHclTerraform(struct!.count),
+      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct!.count),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiB",
     },
     selections: {
       value: cdktn.listMapperHcl(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesSelectionsToHclTerraform, false)(struct!.selections),
@@ -2392,7 +1818,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcce
   }
 
   // count - computed: true, optional: true, required: false
-  private _count = new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCountOutputReference(this, "count");
+  private _count = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBOutputReference(this, "count");
   public get count() {
     return this._count;
   }
@@ -2403,7 +1829,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcce
     this._count.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get countInput() {
+  public get countInput(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesCount | cdktn.IResolvable | undefined {
     return this._count.internalValue;
   }
 
@@ -2439,171 +1865,11 @@ export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilities
 }
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsToTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmounts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsToHclTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmounts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmounts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmounts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-      this._name = value.name;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsList extends cdktn.ComplexList {
-  public internalValue? : DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmounts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsOutputReference {
-    return new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes {
   /**
@@ -2617,142 +1883,11 @@ export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilities
 }
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesToTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesToHclTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesList extends cdktn.ComplexList {
-  public internalValue? : DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesOutputReference {
-    return new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB {
   /**
@@ -2766,120 +1901,11 @@ export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilities
 }
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiBToTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiBToHclTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiBOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesRootEbsVolume {
   /**
@@ -3169,120 +2195,11 @@ export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilities
 }
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCountToTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct);
 }
-
 
 export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCountToHclTerraform(struct?: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: true, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: true, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+  return deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct);
 }
 export interface DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilities {
   /**
@@ -3340,14 +2257,14 @@ export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesT
     accelerator_capabilities: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesAcceleratorCapabilitiesToTerraform(struct!.acceleratorCapabilities),
     allowed_instance_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedInstanceTypes),
     cpu_architecture_type: cdktn.stringToTerraform(struct!.cpuArchitectureType),
-    custom_amounts: cdktn.listMapper(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsToTerraform, false)(struct!.customAmounts),
-    custom_attributes: cdktn.listMapper(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesToTerraform, false)(struct!.customAttributes),
+    custom_amounts: cdktn.listMapper(deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsToTerraform, false)(struct!.customAmounts),
+    custom_attributes: cdktn.listMapper(deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesToTerraform, false)(struct!.customAttributes),
     excluded_instance_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludedInstanceTypes),
-    memory_mi_b: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiBToTerraform(struct!.memoryMiB),
+    memory_mi_b: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.memoryMiB),
     os_family: cdktn.stringToTerraform(struct!.osFamily),
     root_ebs_volume: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesRootEbsVolumeToTerraform(struct!.rootEbsVolume),
     software_add_ons: cdktn.listMapper(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesSoftwareAddOnsToTerraform, false)(struct!.softwareAddOns),
-    v_cpu_count: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCountToTerraform(struct!.vCpuCount),
+    v_cpu_count: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToTerraform(struct!.vCpuCount),
   }
 }
 
@@ -3377,16 +2294,16 @@ export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesT
       storageClassType: "string",
     },
     custom_amounts: {
-      value: cdktn.listMapperHcl(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsToHclTerraform, false)(struct!.customAmounts),
+      value: cdktn.listMapperHcl(deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsToHclTerraform, false)(struct!.customAmounts),
       isBlock: true,
       type: "list",
-      storageClassType: "DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsList",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsList",
     },
     custom_attributes: {
-      value: cdktn.listMapperHcl(deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesToHclTerraform, false)(struct!.customAttributes),
+      value: cdktn.listMapperHcl(deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesToHclTerraform, false)(struct!.customAttributes),
       isBlock: true,
       type: "list",
-      storageClassType: "DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesList",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesList",
     },
     excluded_instance_types: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludedInstanceTypes),
@@ -3395,10 +2312,10 @@ export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesT
       storageClassType: "stringList",
     },
     memory_mi_b: {
-      value: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiBToHclTerraform(struct!.memoryMiB),
+      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct!.memoryMiB),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiB",
     },
     os_family: {
       value: cdktn.stringToHclTerraform(struct!.osFamily),
@@ -3419,10 +2336,10 @@ export function deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesT
       storageClassType: "DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesSoftwareAddOnsList",
     },
     v_cpu_count: {
-      value: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCountToHclTerraform(struct!.vCpuCount),
+      value: deadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBToHclTerraform(struct!.vCpuCount),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCount",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiB",
     },
   };
 
@@ -3581,7 +2498,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
   }
 
   // custom_amounts - computed: true, optional: true, required: false
-  private _customAmounts = new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmountsList(this, "custom_amounts", false);
+  private _customAmounts = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAmountsList(this, "custom_amounts", false);
   public get customAmounts() {
     return this._customAmounts;
   }
@@ -3592,12 +2509,12 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
     this._customAmounts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customAmountsInput() {
+  public get customAmountsInput(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAmounts[] | cdktn.IResolvable | undefined {
     return this._customAmounts.internalValue;
   }
 
   // custom_attributes - computed: true, optional: true, required: false
-  private _customAttributes = new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributesList(this, "custom_attributes", false);
+  private _customAttributes = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesCustomAttributesList(this, "custom_attributes", false);
   public get customAttributes() {
     return this._customAttributes;
   }
@@ -3608,7 +2525,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
     this._customAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customAttributesInput() {
+  public get customAttributesInput(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesCustomAttributes[] | cdktn.IResolvable | undefined {
     return this._customAttributes.internalValue;
   }
 
@@ -3629,7 +2546,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
   }
 
   // memory_mi_b - computed: true, optional: true, required: false
-  private _memoryMiB = new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiBOutputReference(this, "memory_mi_b");
+  private _memoryMiB = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBOutputReference(this, "memory_mi_b");
   public get memoryMiB() {
     return this._memoryMiB;
   }
@@ -3640,7 +2557,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
     this._memoryMiB.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get memoryMiBInput() {
+  public get memoryMiBInput(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesMemoryMiB | cdktn.IResolvable | undefined {
     return this._memoryMiB.internalValue;
   }
 
@@ -3693,7 +2610,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
   }
 
   // v_cpu_count - computed: true, optional: true, required: false
-  private _vCpuCount = new DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCountOutputReference(this, "v_cpu_count");
+  private _vCpuCount = new DeadlineFleetConfigurationCustomerManagedWorkerCapabilitiesMemoryMiBOutputReference(this, "v_cpu_count");
   public get vCpuCount() {
     return this._vCpuCount;
   }
@@ -3704,7 +2621,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesOutp
     this._vCpuCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vCpuCountInput() {
+  public get vCpuCountInput(): DeadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesVCpuCount | cdktn.IResolvable | undefined {
     return this._vCpuCount.internalValue;
   }
 }
@@ -4155,7 +3072,7 @@ export function deadlineFleetConfigurationServiceManagedEc2ToTerraform(struct?: 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    auto_scaling_configuration: deadlineFleetConfigurationServiceManagedEc2AutoScalingConfigurationToTerraform(struct!.autoScalingConfiguration),
+    auto_scaling_configuration: deadlineFleetConfigurationCustomerManagedAutoScalingConfigurationToTerraform(struct!.autoScalingConfiguration),
     instance_capabilities: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesToTerraform(struct!.instanceCapabilities),
     instance_market_options: deadlineFleetConfigurationServiceManagedEc2InstanceMarketOptionsToTerraform(struct!.instanceMarketOptions),
     persistent_volume_configuration: deadlineFleetConfigurationServiceManagedEc2PersistentVolumeConfigurationToTerraform(struct!.persistentVolumeConfiguration),
@@ -4172,10 +3089,10 @@ export function deadlineFleetConfigurationServiceManagedEc2ToHclTerraform(struct
   }
   const attrs = {
     auto_scaling_configuration: {
-      value: deadlineFleetConfigurationServiceManagedEc2AutoScalingConfigurationToHclTerraform(struct!.autoScalingConfiguration),
+      value: deadlineFleetConfigurationCustomerManagedAutoScalingConfigurationToHclTerraform(struct!.autoScalingConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfiguration",
+      storageClassType: "DeadlineFleetConfigurationCustomerManagedAutoScalingConfiguration",
     },
     instance_capabilities: {
       value: deadlineFleetConfigurationServiceManagedEc2InstanceCapabilitiesToHclTerraform(struct!.instanceCapabilities),
@@ -4286,7 +3203,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2OutputReference extends 
   }
 
   // auto_scaling_configuration - computed: true, optional: true, required: false
-  private _autoScalingConfiguration = new DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfigurationOutputReference(this, "auto_scaling_configuration");
+  private _autoScalingConfiguration = new DeadlineFleetConfigurationCustomerManagedAutoScalingConfigurationOutputReference(this, "auto_scaling_configuration");
   public get autoScalingConfiguration() {
     return this._autoScalingConfiguration;
   }
@@ -4297,7 +3214,7 @@ export class DeadlineFleetConfigurationServiceManagedEc2OutputReference extends 
     this._autoScalingConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoScalingConfigurationInput() {
+  public get autoScalingConfigurationInput(): DeadlineFleetConfigurationServiceManagedEc2AutoScalingConfiguration | cdktn.IResolvable | undefined {
     return this._autoScalingConfiguration.internalValue;
   }
 

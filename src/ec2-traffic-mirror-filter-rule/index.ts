@@ -95,120 +95,11 @@ export interface Ec2TrafficMirrorFilterRuleDestinationPortRange {
 }
 
 export function ec2TrafficMirrorFilterRuleDestinationPortRangeToTerraform(struct?: Ec2TrafficMirrorFilterRuleDestinationPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return ec2TrafficMirrorFilterRuleSourcePortRangeToTerraform(struct);
 }
-
 
 export function ec2TrafficMirrorFilterRuleDestinationPortRangeToHclTerraform(struct?: Ec2TrafficMirrorFilterRuleDestinationPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2TrafficMirrorFilterRuleDestinationPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2TrafficMirrorFilterRuleDestinationPortRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2TrafficMirrorFilterRuleDestinationPortRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
+  return ec2TrafficMirrorFilterRuleSourcePortRangeToHclTerraform(struct);
 }
 export interface Ec2TrafficMirrorFilterRuleSourcePortRange {
   /**
@@ -589,7 +480,7 @@ export class Ec2TrafficMirrorFilterRule extends cdktn.TerraformResource {
   }
 
   // destination_port_range - computed: true, optional: true, required: false
-  private _destinationPortRange = new Ec2TrafficMirrorFilterRuleDestinationPortRangeOutputReference(this, "destination_port_range");
+  private _destinationPortRange = new Ec2TrafficMirrorFilterRuleSourcePortRangeOutputReference(this, "destination_port_range");
   public get destinationPortRange() {
     return this._destinationPortRange;
   }
@@ -600,7 +491,7 @@ export class Ec2TrafficMirrorFilterRule extends cdktn.TerraformResource {
     this._destinationPortRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationPortRangeInput() {
+  public get destinationPortRangeInput(): Ec2TrafficMirrorFilterRuleDestinationPortRange | cdktn.IResolvable | undefined {
     return this._destinationPortRange.internalValue;
   }
 
@@ -735,7 +626,7 @@ export class Ec2TrafficMirrorFilterRule extends cdktn.TerraformResource {
     return {
       description: cdktn.stringToTerraform(this._description),
       destination_cidr_block: cdktn.stringToTerraform(this._destinationCidrBlock),
-      destination_port_range: ec2TrafficMirrorFilterRuleDestinationPortRangeToTerraform(this._destinationPortRange.internalValue),
+      destination_port_range: ec2TrafficMirrorFilterRuleSourcePortRangeToTerraform(this._destinationPortRange.internalValue),
       protocol: cdktn.numberToTerraform(this._protocol),
       rule_action: cdktn.stringToTerraform(this._ruleAction),
       rule_number: cdktn.numberToTerraform(this._ruleNumber),
@@ -762,10 +653,10 @@ export class Ec2TrafficMirrorFilterRule extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       destination_port_range: {
-        value: ec2TrafficMirrorFilterRuleDestinationPortRangeToHclTerraform(this._destinationPortRange.internalValue),
+        value: ec2TrafficMirrorFilterRuleSourcePortRangeToHclTerraform(this._destinationPortRange.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "Ec2TrafficMirrorFilterRuleDestinationPortRange",
+        storageClassType: "Ec2TrafficMirrorFilterRuleSourcePortRange",
       },
       protocol: {
         value: cdktn.numberToHclTerraform(this._protocol),

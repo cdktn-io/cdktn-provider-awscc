@@ -475,120 +475,11 @@ export interface ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDat
 }
 
 export function apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataToTerraform(struct?: ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    capture_tool: cdktn.stringToTerraform(struct!.captureTool),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToTerraform(struct);
 }
-
 
 export function apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataToHclTerraform(struct?: ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    capture_tool: {
-      value: cdktn.stringToHclTerraform(struct!.captureTool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._captureTool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.captureTool = this._captureTool;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._captureTool = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._captureTool = value.captureTool;
-      this._type = value.type;
-    }
-  }
-
-  // capture_tool - computed: true, optional: true, required: false
-  private _captureTool?: string; 
-  public get captureTool() {
-    return this.getStringAttribute('capture_tool');
-  }
-  public set captureTool(value: string) {
-    this._captureTool = value;
-  }
-  public resetCaptureTool() {
-    this._captureTool = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get captureToolInput() {
-    return this._captureTool;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToHclTerraform(struct);
 }
 export interface ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdc {
   /**
@@ -608,7 +499,7 @@ export function apptestTestCaseStepsActionCompareActionInputFileFileMetadataData
   }
   return {
     source_metadata: apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToTerraform(struct!.sourceMetadata),
-    target_metadata: apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataToTerraform(struct!.targetMetadata),
+    target_metadata: apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToTerraform(struct!.targetMetadata),
   }
 }
 
@@ -626,10 +517,10 @@ export function apptestTestCaseStepsActionCompareActionInputFileFileMetadataData
       storageClassType: "ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadata",
     },
     target_metadata: {
-      value: apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataToHclTerraform(struct!.targetMetadata),
+      value: apptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataToHclTerraform(struct!.targetMetadata),
       isBlock: true,
       type: "struct",
-      storageClassType: "ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata",
+      storageClassType: "ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadata",
     },
   };
 
@@ -702,7 +593,7 @@ export class ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabas
   }
 
   // target_metadata - computed: true, optional: true, required: false
-  private _targetMetadata = new ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadataOutputReference(this, "target_metadata");
+  private _targetMetadata = new ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcSourceMetadataOutputReference(this, "target_metadata");
   public get targetMetadata() {
     return this._targetMetadata;
   }
@@ -713,7 +604,7 @@ export class ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabas
     this._targetMetadata.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetMetadataInput() {
+  public get targetMetadataInput(): ApptestTestCaseStepsActionCompareActionInputFileFileMetadataDatabaseCdcTargetMetadata | cdktn.IResolvable | undefined {
     return this._targetMetadata.internalValue;
   }
 }
@@ -2634,120 +2525,11 @@ export interface ApptestTestCaseStepsActionResourceActionM2NonManagedApplication
 }
 
 export function apptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionToTerraform(struct?: ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action_type: cdktn.stringToTerraform(struct!.actionType),
-    resource: cdktn.stringToTerraform(struct!.resource),
-  }
+  return apptestTestCaseStepsActionResourceActionCloudformationActionToTerraform(struct);
 }
-
 
 export function apptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionToHclTerraform(struct?: ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action_type: {
-      value: cdktn.stringToHclTerraform(struct!.actionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource: {
-      value: cdktn.stringToHclTerraform(struct!.resource),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._actionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.actionType = this._actionType;
-    }
-    if (this._resource !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resource = this._resource;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._actionType = undefined;
-      this._resource = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._actionType = value.actionType;
-      this._resource = value.resource;
-    }
-  }
-
-  // action_type - computed: true, optional: true, required: false
-  private _actionType?: string; 
-  public get actionType() {
-    return this.getStringAttribute('action_type');
-  }
-  public set actionType(value: string) {
-    this._actionType = value;
-  }
-  public resetActionType() {
-    this._actionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionTypeInput() {
-    return this._actionType;
-  }
-
-  // resource - computed: true, optional: true, required: false
-  private _resource?: string; 
-  public get resource() {
-    return this.getStringAttribute('resource');
-  }
-  public set resource(value: string) {
-    this._resource = value;
-  }
-  public resetResource() {
-    this._resource = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceInput() {
-    return this._resource;
-  }
+  return apptestTestCaseStepsActionResourceActionCloudformationActionToHclTerraform(struct);
 }
 export interface ApptestTestCaseStepsActionResourceAction {
   /**
@@ -2772,7 +2554,7 @@ export function apptestTestCaseStepsActionResourceActionToTerraform(struct?: App
   return {
     cloudformation_action: apptestTestCaseStepsActionResourceActionCloudformationActionToTerraform(struct!.cloudformationAction),
     m2_managed_application_action: apptestTestCaseStepsActionResourceActionM2ManagedApplicationActionToTerraform(struct!.m2ManagedApplicationAction),
-    m2_non_managed_application_action: apptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionToTerraform(struct!.m2NonManagedApplicationAction),
+    m2_non_managed_application_action: apptestTestCaseStepsActionResourceActionCloudformationActionToTerraform(struct!.m2NonManagedApplicationAction),
   }
 }
 
@@ -2796,10 +2578,10 @@ export function apptestTestCaseStepsActionResourceActionToHclTerraform(struct?: 
       storageClassType: "ApptestTestCaseStepsActionResourceActionM2ManagedApplicationAction",
     },
     m2_non_managed_application_action: {
-      value: apptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionToHclTerraform(struct!.m2NonManagedApplicationAction),
+      value: apptestTestCaseStepsActionResourceActionCloudformationActionToHclTerraform(struct!.m2NonManagedApplicationAction),
       isBlock: true,
       type: "struct",
-      storageClassType: "ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction",
+      storageClassType: "ApptestTestCaseStepsActionResourceActionCloudformationAction",
     },
   };
 
@@ -2894,7 +2676,7 @@ export class ApptestTestCaseStepsActionResourceActionOutputReference extends cdk
   }
 
   // m2_non_managed_application_action - computed: true, optional: true, required: false
-  private _m2NonManagedApplicationAction = new ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationActionOutputReference(this, "m2_non_managed_application_action");
+  private _m2NonManagedApplicationAction = new ApptestTestCaseStepsActionResourceActionCloudformationActionOutputReference(this, "m2_non_managed_application_action");
   public get m2NonManagedApplicationAction() {
     return this._m2NonManagedApplicationAction;
   }
@@ -2905,7 +2687,7 @@ export class ApptestTestCaseStepsActionResourceActionOutputReference extends cdk
     this._m2NonManagedApplicationAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get m2NonManagedApplicationActionInput() {
+  public get m2NonManagedApplicationActionInput(): ApptestTestCaseStepsActionResourceActionM2NonManagedApplicationAction | cdktn.IResolvable | undefined {
     return this._m2NonManagedApplicationAction.internalValue;
   }
 }

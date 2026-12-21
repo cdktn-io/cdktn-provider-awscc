@@ -47,60 +47,11 @@ export interface Ec2InstanceConnectEndpointPublicDnsNamesDualstack {
 }
 
 export function ec2InstanceConnectEndpointPublicDnsNamesDualstackToTerraform(struct?: Ec2InstanceConnectEndpointPublicDnsNamesDualstack): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return ec2InstanceConnectEndpointPublicDnsNamesIpv4ToTerraform(struct);
 }
-
 
 export function ec2InstanceConnectEndpointPublicDnsNamesDualstackToHclTerraform(struct?: Ec2InstanceConnectEndpointPublicDnsNamesDualstack): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Ec2InstanceConnectEndpointPublicDnsNamesDualstackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2InstanceConnectEndpointPublicDnsNamesDualstack | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2InstanceConnectEndpointPublicDnsNamesDualstack | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // dns_name - computed: true, optional: false, required: false
-  public get dnsName() {
-    return this.getStringAttribute('dns_name');
-  }
-
-  // fips_dns_name - computed: true, optional: false, required: false
-  public get fipsDnsName() {
-    return this.getStringAttribute('fips_dns_name');
-  }
+  return ec2InstanceConnectEndpointPublicDnsNamesIpv4ToHclTerraform(struct);
 }
 export interface Ec2InstanceConnectEndpointPublicDnsNamesIpv4 {
 }
@@ -211,7 +162,7 @@ export class Ec2InstanceConnectEndpointPublicDnsNamesOutputReference extends cdk
   }
 
   // dualstack - computed: true, optional: false, required: false
-  private _dualstack = new Ec2InstanceConnectEndpointPublicDnsNamesDualstackOutputReference(this, "dualstack");
+  private _dualstack = new Ec2InstanceConnectEndpointPublicDnsNamesIpv4OutputReference(this, "dualstack");
   public get dualstack() {
     return this._dualstack;
   }

@@ -45,120 +45,11 @@ export interface GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStati
 }
 
 export function groundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddressToTerraform(struct?: GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+  return groundstationDataflowEndpointGroupEndpointDetailsEndpointAddressToTerraform(struct);
 }
-
 
 export function groundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddressToHclTerraform(struct?: GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddress | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddress | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._port = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._port = value.port;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+  return groundstationDataflowEndpointGroupEndpointDetailsEndpointAddressToHclTerraform(struct);
 }
 export interface GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddress {
   /**
@@ -180,7 +71,7 @@ export function groundstationDataflowEndpointGroupEndpointDetailsAwsGroundStatio
   }
   return {
     mtu: cdktn.numberToTerraform(struct!.mtu),
-    socket_address: groundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddressToTerraform(struct!.socketAddress),
+    socket_address: groundstationDataflowEndpointGroupEndpointDetailsEndpointAddressToTerraform(struct!.socketAddress),
   }
 }
 
@@ -198,10 +89,10 @@ export function groundstationDataflowEndpointGroupEndpointDetailsAwsGroundStatio
       storageClassType: "number",
     },
     socket_address: {
-      value: groundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddressToHclTerraform(struct!.socketAddress),
+      value: groundstationDataflowEndpointGroupEndpointDetailsEndpointAddressToHclTerraform(struct!.socketAddress),
       isBlock: true,
       type: "struct",
-      storageClassType: "GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddress",
+      storageClassType: "GroundstationDataflowEndpointGroupEndpointDetailsEndpointAddress",
     },
   };
 
@@ -274,7 +165,7 @@ export class GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAg
   }
 
   // socket_address - computed: true, optional: true, required: false
-  private _socketAddress = new GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddressOutputReference(this, "socket_address");
+  private _socketAddress = new GroundstationDataflowEndpointGroupEndpointDetailsEndpointAddressOutputReference(this, "socket_address");
   public get socketAddress() {
     return this._socketAddress;
   }
@@ -285,7 +176,7 @@ export class GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAg
     this._socketAddress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get socketAddressInput() {
+  public get socketAddressInput(): GroundstationDataflowEndpointGroupEndpointDetailsAwsGroundStationAgentEndpointEgressAddressSocketAddress | cdktn.IResolvable | undefined {
     return this._socketAddress.internalValue;
   }
 }

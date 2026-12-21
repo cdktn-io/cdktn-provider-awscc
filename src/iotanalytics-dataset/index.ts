@@ -180,91 +180,11 @@ export interface IotanalyticsDatasetActionsContainerActionVariablesDatasetConten
 }
 
 export function iotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueToTerraform(struct?: IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dataset_name: cdktn.stringToTerraform(struct!.datasetName),
-  }
+  return iotanalyticsDatasetTriggersTriggeringDatasetToTerraform(struct);
 }
-
 
 export function iotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueToHclTerraform(struct?: IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dataset_name: {
-      value: cdktn.stringToHclTerraform(struct!.datasetName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._datasetName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetName = this._datasetName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._datasetName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._datasetName = value.datasetName;
-    }
-  }
-
-  // dataset_name - computed: true, optional: true, required: false
-  private _datasetName?: string; 
-  public get datasetName() {
-    return this.getStringAttribute('dataset_name');
-  }
-  public set datasetName(value: string) {
-    this._datasetName = value;
-  }
-  public resetDatasetName() {
-    this._datasetName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetNameInput() {
-    return this._datasetName;
-  }
+  return iotanalyticsDatasetTriggersTriggeringDatasetToHclTerraform(struct);
 }
 export interface IotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValue {
   /**
@@ -389,7 +309,7 @@ export function iotanalyticsDatasetActionsContainerActionVariablesToTerraform(st
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    dataset_content_version_value: iotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueToTerraform(struct!.datasetContentVersionValue),
+    dataset_content_version_value: iotanalyticsDatasetTriggersTriggeringDatasetToTerraform(struct!.datasetContentVersionValue),
     double_value: cdktn.numberToTerraform(struct!.doubleValue),
     output_file_uri_value: iotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValueToTerraform(struct!.outputFileUriValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
@@ -405,10 +325,10 @@ export function iotanalyticsDatasetActionsContainerActionVariablesToHclTerraform
   }
   const attrs = {
     dataset_content_version_value: {
-      value: iotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueToHclTerraform(struct!.datasetContentVersionValue),
+      value: iotanalyticsDatasetTriggersTriggeringDatasetToHclTerraform(struct!.datasetContentVersionValue),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue",
+      storageClassType: "IotanalyticsDatasetTriggersTriggeringDataset",
     },
     double_value: {
       value: cdktn.numberToHclTerraform(struct!.doubleValue),
@@ -509,7 +429,7 @@ export class IotanalyticsDatasetActionsContainerActionVariablesOutputReference e
   }
 
   // dataset_content_version_value - computed: true, optional: true, required: false
-  private _datasetContentVersionValue = new IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference(this, "dataset_content_version_value");
+  private _datasetContentVersionValue = new IotanalyticsDatasetTriggersTriggeringDatasetOutputReference(this, "dataset_content_version_value");
   public get datasetContentVersionValue() {
     return this._datasetContentVersionValue;
   }
@@ -520,7 +440,7 @@ export class IotanalyticsDatasetActionsContainerActionVariablesOutputReference e
     this._datasetContentVersionValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datasetContentVersionValueInput() {
+  public get datasetContentVersionValueInput(): IotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | cdktn.IResolvable | undefined {
     return this._datasetContentVersionValue.internalValue;
   }
 

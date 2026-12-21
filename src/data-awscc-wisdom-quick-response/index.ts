@@ -80,109 +80,21 @@ export interface DataAwsccWisdomQuickResponseContentsMarkdown {
 }
 
 export function dataAwsccWisdomQuickResponseContentsMarkdownToTerraform(struct?: DataAwsccWisdomQuickResponseContentsMarkdown): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWisdomQuickResponseContentToTerraform(struct);
 }
-
 
 export function dataAwsccWisdomQuickResponseContentsMarkdownToHclTerraform(struct?: DataAwsccWisdomQuickResponseContentsMarkdown): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWisdomQuickResponseContentsMarkdownOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWisdomQuickResponseContentsMarkdown | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWisdomQuickResponseContentsMarkdown | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content - computed: true, optional: false, required: false
-  public get content() {
-    return this.getStringAttribute('content');
-  }
+  return dataAwsccWisdomQuickResponseContentToHclTerraform(struct);
 }
 export interface DataAwsccWisdomQuickResponseContentsPlainText {
 }
 
 export function dataAwsccWisdomQuickResponseContentsPlainTextToTerraform(struct?: DataAwsccWisdomQuickResponseContentsPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccWisdomQuickResponseContentToTerraform(struct);
 }
-
 
 export function dataAwsccWisdomQuickResponseContentsPlainTextToHclTerraform(struct?: DataAwsccWisdomQuickResponseContentsPlainText): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccWisdomQuickResponseContentsPlainTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccWisdomQuickResponseContentsPlainText | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccWisdomQuickResponseContentsPlainText | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content - computed: true, optional: false, required: false
-  public get content() {
-    return this.getStringAttribute('content');
-  }
+  return dataAwsccWisdomQuickResponseContentToHclTerraform(struct);
 }
 export interface DataAwsccWisdomQuickResponseContents {
 }
@@ -234,13 +146,13 @@ export class DataAwsccWisdomQuickResponseContentsOutputReference extends cdktn.C
   }
 
   // markdown - computed: true, optional: false, required: false
-  private _markdown = new DataAwsccWisdomQuickResponseContentsMarkdownOutputReference(this, "markdown");
+  private _markdown = new DataAwsccWisdomQuickResponseContentOutputReference(this, "markdown");
   public get markdown() {
     return this._markdown;
   }
 
   // plain_text - computed: true, optional: false, required: false
-  private _plainText = new DataAwsccWisdomQuickResponseContentsPlainTextOutputReference(this, "plain_text");
+  private _plainText = new DataAwsccWisdomQuickResponseContentOutputReference(this, "plain_text");
   public get plainText() {
     return this._plainText;
   }

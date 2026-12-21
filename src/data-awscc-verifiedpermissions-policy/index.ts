@@ -85,60 +85,11 @@ export interface DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrinc
 }
 
 export function dataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToTerraform(struct?: DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform(struct);
 }
-
 
 export function dataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToHclTerraform(struct?: DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // entity_id - computed: true, optional: false, required: false
-  public get entityId() {
-    return this.getStringAttribute('entity_id');
-  }
-
-  // entity_type - computed: true, optional: false, required: false
-  public get entityType() {
-    return this.getStringAttribute('entity_type');
-  }
+  return dataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform(struct);
 }
 export interface DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedResource {
 }
@@ -254,7 +205,7 @@ export class DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedOutputRef
   }
 
   // principal - computed: true, optional: false, required: false
-  private _principal = new DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference(this, "principal");
+  private _principal = new DataAwsccVerifiedpermissionsPolicyDefinitionTemplateLinkedResourceOutputReference(this, "principal");
   public get principal() {
     return this._principal;
   }

@@ -317,91 +317,11 @@ export interface IotwirelessPartnerAccountSidewalkUpdate {
 }
 
 export function iotwirelessPartnerAccountSidewalkUpdateToTerraform(struct?: IotwirelessPartnerAccountSidewalkUpdate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    app_server_private_key: cdktn.stringToTerraform(struct!.appServerPrivateKey),
-  }
+  return iotwirelessPartnerAccountSidewalkToTerraform(struct);
 }
-
 
 export function iotwirelessPartnerAccountSidewalkUpdateToHclTerraform(struct?: IotwirelessPartnerAccountSidewalkUpdate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    app_server_private_key: {
-      value: cdktn.stringToHclTerraform(struct!.appServerPrivateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotwirelessPartnerAccountSidewalkUpdateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotwirelessPartnerAccountSidewalkUpdate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._appServerPrivateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.appServerPrivateKey = this._appServerPrivateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotwirelessPartnerAccountSidewalkUpdate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._appServerPrivateKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._appServerPrivateKey = value.appServerPrivateKey;
-    }
-  }
-
-  // app_server_private_key - computed: true, optional: true, required: false
-  private _appServerPrivateKey?: string; 
-  public get appServerPrivateKey() {
-    return this.getStringAttribute('app_server_private_key');
-  }
-  public set appServerPrivateKey(value: string) {
-    this._appServerPrivateKey = value;
-  }
-  public resetAppServerPrivateKey() {
-    this._appServerPrivateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get appServerPrivateKeyInput() {
-    return this._appServerPrivateKey;
-  }
+  return iotwirelessPartnerAccountSidewalkToHclTerraform(struct);
 }
 export interface IotwirelessPartnerAccountTags {
   /**
@@ -713,7 +633,7 @@ export class IotwirelessPartnerAccount extends cdktn.TerraformResource {
   }
 
   // sidewalk_update - computed: true, optional: true, required: false
-  private _sidewalkUpdate = new IotwirelessPartnerAccountSidewalkUpdateOutputReference(this, "sidewalk_update");
+  private _sidewalkUpdate = new IotwirelessPartnerAccountSidewalkOutputReference(this, "sidewalk_update");
   public get sidewalkUpdate() {
     return this._sidewalkUpdate;
   }
@@ -724,7 +644,7 @@ export class IotwirelessPartnerAccount extends cdktn.TerraformResource {
     this._sidewalkUpdate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sidewalkUpdateInput() {
+  public get sidewalkUpdateInput(): IotwirelessPartnerAccountSidewalkUpdate | cdktn.IResolvable | undefined {
     return this._sidewalkUpdate.internalValue;
   }
 
@@ -755,7 +675,7 @@ export class IotwirelessPartnerAccount extends cdktn.TerraformResource {
       partner_type: cdktn.stringToTerraform(this._partnerType),
       sidewalk: iotwirelessPartnerAccountSidewalkToTerraform(this._sidewalk.internalValue),
       sidewalk_response: iotwirelessPartnerAccountSidewalkResponseToTerraform(this._sidewalkResponse.internalValue),
-      sidewalk_update: iotwirelessPartnerAccountSidewalkUpdateToTerraform(this._sidewalkUpdate.internalValue),
+      sidewalk_update: iotwirelessPartnerAccountSidewalkToTerraform(this._sidewalkUpdate.internalValue),
       tags: cdktn.listMapper(iotwirelessPartnerAccountTagsToTerraform, false)(this._tags.internalValue),
     };
   }
@@ -793,10 +713,10 @@ export class IotwirelessPartnerAccount extends cdktn.TerraformResource {
         storageClassType: "IotwirelessPartnerAccountSidewalkResponse",
       },
       sidewalk_update: {
-        value: iotwirelessPartnerAccountSidewalkUpdateToHclTerraform(this._sidewalkUpdate.internalValue),
+        value: iotwirelessPartnerAccountSidewalkToHclTerraform(this._sidewalkUpdate.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "IotwirelessPartnerAccountSidewalkUpdate",
+        storageClassType: "IotwirelessPartnerAccountSidewalk",
       },
       tags: {
         value: cdktn.listMapperHcl(iotwirelessPartnerAccountTagsToHclTerraform, false)(this._tags.internalValue),

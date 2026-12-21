@@ -75,91 +75,11 @@ export interface HealthlakeFhirDatastoreAnalyticsConfiguration {
 }
 
 export function healthlakeFhirDatastoreAnalyticsConfigurationToTerraform(struct?: HealthlakeFhirDatastoreAnalyticsConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    status: cdktn.stringToTerraform(struct!.status),
-  }
+  return healthlakeFhirDatastoreNlpConfigurationToTerraform(struct);
 }
-
 
 export function healthlakeFhirDatastoreAnalyticsConfigurationToHclTerraform(struct?: HealthlakeFhirDatastoreAnalyticsConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    status: {
-      value: cdktn.stringToHclTerraform(struct!.status),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class HealthlakeFhirDatastoreAnalyticsConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): HealthlakeFhirDatastoreAnalyticsConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._status !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.status = this._status;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: HealthlakeFhirDatastoreAnalyticsConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._status = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._status = value.status;
-    }
-  }
-
-  // status - computed: true, optional: true, required: false
-  private _status?: string; 
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-  public set status(value: string) {
-    this._status = value;
-  }
-  public resetStatus() {
-    this._status = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusInput() {
-    return this._status;
-  }
+  return healthlakeFhirDatastoreNlpConfigurationToHclTerraform(struct);
 }
 export interface HealthlakeFhirDatastoreCreatedAt {
 }
@@ -1157,7 +1077,7 @@ export class HealthlakeFhirDatastore extends cdktn.TerraformResource {
   // ==========
 
   // analytics_configuration - computed: true, optional: true, required: false
-  private _analyticsConfiguration = new HealthlakeFhirDatastoreAnalyticsConfigurationOutputReference(this, "analytics_configuration");
+  private _analyticsConfiguration = new HealthlakeFhirDatastoreNlpConfigurationOutputReference(this, "analytics_configuration");
   public get analyticsConfiguration() {
     return this._analyticsConfiguration;
   }
@@ -1168,7 +1088,7 @@ export class HealthlakeFhirDatastore extends cdktn.TerraformResource {
     this._analyticsConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get analyticsConfigurationInput() {
+  public get analyticsConfigurationInput(): HealthlakeFhirDatastoreAnalyticsConfiguration | cdktn.IResolvable | undefined {
     return this._analyticsConfiguration.internalValue;
   }
 
@@ -1334,7 +1254,7 @@ export class HealthlakeFhirDatastore extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
-      analytics_configuration: healthlakeFhirDatastoreAnalyticsConfigurationToTerraform(this._analyticsConfiguration.internalValue),
+      analytics_configuration: healthlakeFhirDatastoreNlpConfigurationToTerraform(this._analyticsConfiguration.internalValue),
       datastore_name: cdktn.stringToTerraform(this._datastoreName),
       datastore_type_version: cdktn.stringToTerraform(this._datastoreTypeVersion),
       identity_provider_configuration: healthlakeFhirDatastoreIdentityProviderConfigurationToTerraform(this._identityProviderConfiguration.internalValue),
@@ -1349,10 +1269,10 @@ export class HealthlakeFhirDatastore extends cdktn.TerraformResource {
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
       analytics_configuration: {
-        value: healthlakeFhirDatastoreAnalyticsConfigurationToHclTerraform(this._analyticsConfiguration.internalValue),
+        value: healthlakeFhirDatastoreNlpConfigurationToHclTerraform(this._analyticsConfiguration.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "HealthlakeFhirDatastoreAnalyticsConfiguration",
+        storageClassType: "HealthlakeFhirDatastoreNlpConfiguration",
       },
       datastore_name: {
         value: cdktn.stringToHclTerraform(this._datastoreName),

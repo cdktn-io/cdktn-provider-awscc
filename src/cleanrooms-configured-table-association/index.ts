@@ -55,120 +55,11 @@ export interface CleanroomsConfiguredTableAssociationConfiguredTableAssociationA
 }
 
 export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1AggregationToTerraform(struct?: CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Aggregation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_additional_analyses: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedAdditionalAnalyses),
-    allowed_result_receivers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedResultReceivers),
-  }
+  return cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToTerraform(struct);
 }
-
 
 export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1AggregationToHclTerraform(struct?: CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Aggregation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_additional_analyses: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedAdditionalAnalyses),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allowed_result_receivers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedResultReceivers),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1AggregationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Aggregation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedAdditionalAnalyses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedAdditionalAnalyses = this._allowedAdditionalAnalyses;
-    }
-    if (this._allowedResultReceivers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedResultReceivers = this._allowedResultReceivers;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Aggregation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedAdditionalAnalyses = undefined;
-      this._allowedResultReceivers = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedAdditionalAnalyses = value.allowedAdditionalAnalyses;
-      this._allowedResultReceivers = value.allowedResultReceivers;
-    }
-  }
-
-  // allowed_additional_analyses - computed: true, optional: true, required: false
-  private _allowedAdditionalAnalyses?: string[]; 
-  public get allowedAdditionalAnalyses() {
-    return this.getListAttribute('allowed_additional_analyses');
-  }
-  public set allowedAdditionalAnalyses(value: string[]) {
-    this._allowedAdditionalAnalyses = value;
-  }
-  public resetAllowedAdditionalAnalyses() {
-    this._allowedAdditionalAnalyses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedAdditionalAnalysesInput() {
-    return this._allowedAdditionalAnalyses;
-  }
-
-  // allowed_result_receivers - computed: true, optional: true, required: false
-  private _allowedResultReceivers?: string[]; 
-  public get allowedResultReceivers() {
-    return this.getListAttribute('allowed_result_receivers');
-  }
-  public set allowedResultReceivers(value: string[]) {
-    this._allowedResultReceivers = value;
-  }
-  public resetAllowedResultReceivers() {
-    this._allowedResultReceivers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedResultReceiversInput() {
-    return this._allowedResultReceivers;
-  }
+  return cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToHclTerraform(struct);
 }
 export interface CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Custom {
   /**
@@ -309,120 +200,11 @@ export interface CleanroomsConfiguredTableAssociationConfiguredTableAssociationA
 }
 
 export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStructToTerraform(struct?: CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_additional_analyses: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedAdditionalAnalyses),
-    allowed_result_receivers: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedResultReceivers),
-  }
+  return cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToTerraform(struct);
 }
-
 
 export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStructToHclTerraform(struct?: CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_additional_analyses: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedAdditionalAnalyses),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    allowed_result_receivers: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedResultReceivers),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedAdditionalAnalyses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedAdditionalAnalyses = this._allowedAdditionalAnalyses;
-    }
-    if (this._allowedResultReceivers !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedResultReceivers = this._allowedResultReceivers;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedAdditionalAnalyses = undefined;
-      this._allowedResultReceivers = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedAdditionalAnalyses = value.allowedAdditionalAnalyses;
-      this._allowedResultReceivers = value.allowedResultReceivers;
-    }
-  }
-
-  // allowed_additional_analyses - computed: true, optional: true, required: false
-  private _allowedAdditionalAnalyses?: string[]; 
-  public get allowedAdditionalAnalyses() {
-    return this.getListAttribute('allowed_additional_analyses');
-  }
-  public set allowedAdditionalAnalyses(value: string[]) {
-    this._allowedAdditionalAnalyses = value;
-  }
-  public resetAllowedAdditionalAnalyses() {
-    this._allowedAdditionalAnalyses = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedAdditionalAnalysesInput() {
-    return this._allowedAdditionalAnalyses;
-  }
-
-  // allowed_result_receivers - computed: true, optional: true, required: false
-  private _allowedResultReceivers?: string[]; 
-  public get allowedResultReceivers() {
-    return this.getListAttribute('allowed_result_receivers');
-  }
-  public set allowedResultReceivers(value: string[]) {
-    this._allowedResultReceivers = value;
-  }
-  public resetAllowedResultReceivers() {
-    this._allowedResultReceivers = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedResultReceiversInput() {
-    return this._allowedResultReceivers;
-  }
+  return cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToHclTerraform(struct);
 }
 export interface CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1 {
   /**
@@ -445,9 +227,9 @@ export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAn
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    aggregation: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1AggregationToTerraform(struct!.aggregation),
+    aggregation: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToTerraform(struct!.aggregation),
     custom: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToTerraform(struct!.custom),
-    list: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStructToTerraform(struct!.list),
+    list: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToTerraform(struct!.list),
   }
 }
 
@@ -459,10 +241,10 @@ export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAn
   }
   const attrs = {
     aggregation: {
-      value: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1AggregationToHclTerraform(struct!.aggregation),
+      value: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToHclTerraform(struct!.aggregation),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Aggregation",
+      storageClassType: "CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Custom",
     },
     custom: {
       value: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToHclTerraform(struct!.custom),
@@ -471,10 +253,10 @@ export function cleanroomsConfiguredTableAssociationConfiguredTableAssociationAn
       storageClassType: "CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Custom",
     },
     list: {
-      value: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStructToHclTerraform(struct!.list),
+      value: cleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomToHclTerraform(struct!.list),
       isBlock: true,
       type: "struct",
-      storageClassType: "CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStruct",
+      storageClassType: "CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Custom",
     },
   };
 
@@ -537,7 +319,7 @@ export class CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnaly
   }
 
   // aggregation - computed: true, optional: true, required: false
-  private _aggregation = new CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1AggregationOutputReference(this, "aggregation");
+  private _aggregation = new CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomOutputReference(this, "aggregation");
   public get aggregation() {
     return this._aggregation;
   }
@@ -548,7 +330,7 @@ export class CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnaly
     this._aggregation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get aggregationInput() {
+  public get aggregationInput(): CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1Aggregation | cdktn.IResolvable | undefined {
     return this._aggregation.internalValue;
   }
 
@@ -569,7 +351,7 @@ export class CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnaly
   }
 
   // list - computed: true, optional: true, required: false
-  private _list = new CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStructOutputReference(this, "list");
+  private _list = new CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1CustomOutputReference(this, "list");
   public get list() {
     return this._list;
   }
@@ -580,7 +362,7 @@ export class CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnaly
     this._list.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get listInput() {
+  public get listInput(): CleanroomsConfiguredTableAssociationConfiguredTableAssociationAnalysisRulesPolicyV1ListStruct | cdktn.IResolvable | undefined {
     return this._list.internalValue;
   }
 }

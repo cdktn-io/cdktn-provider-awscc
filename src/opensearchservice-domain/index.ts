@@ -1462,91 +1462,11 @@ export interface OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration 
 }
 
 export function opensearchserviceDomainAimlOptionsServerlessVectorAccelerationToTerraform(struct?: OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct);
 }
-
 
 export function opensearchserviceDomainAimlOptionsServerlessVectorAccelerationToHclTerraform(struct?: OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OpensearchserviceDomainAimlOptionsServerlessVectorAccelerationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return opensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct);
 }
 export interface OpensearchserviceDomainAimlOptions {
   /**
@@ -1566,7 +1486,7 @@ export function opensearchserviceDomainAimlOptionsToTerraform(struct?: Opensearc
   }
   return {
     s3_vectors_engine: opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct!.s3VectorsEngine),
-    serverless_vector_acceleration: opensearchserviceDomainAimlOptionsServerlessVectorAccelerationToTerraform(struct!.serverlessVectorAcceleration),
+    serverless_vector_acceleration: opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct!.serverlessVectorAcceleration),
   }
 }
 
@@ -1584,10 +1504,10 @@ export function opensearchserviceDomainAimlOptionsToHclTerraform(struct?: Opense
       storageClassType: "OpensearchserviceDomainAimlOptionsS3VectorsEngine",
     },
     serverless_vector_acceleration: {
-      value: opensearchserviceDomainAimlOptionsServerlessVectorAccelerationToHclTerraform(struct!.serverlessVectorAcceleration),
+      value: opensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct!.serverlessVectorAcceleration),
       isBlock: true,
       type: "struct",
-      storageClassType: "OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration",
+      storageClassType: "OpensearchserviceDomainAimlOptionsS3VectorsEngine",
     },
   };
 
@@ -1660,7 +1580,7 @@ export class OpensearchserviceDomainAimlOptionsOutputReference extends cdktn.Com
   }
 
   // serverless_vector_acceleration - computed: true, optional: true, required: false
-  private _serverlessVectorAcceleration = new OpensearchserviceDomainAimlOptionsServerlessVectorAccelerationOutputReference(this, "serverless_vector_acceleration");
+  private _serverlessVectorAcceleration = new OpensearchserviceDomainAimlOptionsS3VectorsEngineOutputReference(this, "serverless_vector_acceleration");
   public get serverlessVectorAcceleration() {
     return this._serverlessVectorAcceleration;
   }
@@ -1671,7 +1591,7 @@ export class OpensearchserviceDomainAimlOptionsOutputReference extends cdktn.Com
     this._serverlessVectorAcceleration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serverlessVectorAccelerationInput() {
+  public get serverlessVectorAccelerationInput(): OpensearchserviceDomainAimlOptionsServerlessVectorAcceleration | cdktn.IResolvable | undefined {
     return this._serverlessVectorAcceleration.internalValue;
   }
 }
@@ -1843,91 +1763,11 @@ export interface OpensearchserviceDomainClusterConfigColdStorageOptions {
 }
 
 export function opensearchserviceDomainClusterConfigColdStorageOptionsToTerraform(struct?: OpensearchserviceDomainClusterConfigColdStorageOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct);
 }
-
 
 export function opensearchserviceDomainClusterConfigColdStorageOptionsToHclTerraform(struct?: OpensearchserviceDomainClusterConfigColdStorageOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OpensearchserviceDomainClusterConfigColdStorageOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): OpensearchserviceDomainClusterConfigColdStorageOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OpensearchserviceDomainClusterConfigColdStorageOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return opensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct);
 }
 export interface OpensearchserviceDomainClusterConfigNodeOptionsNodeConfig {
   /**
@@ -2393,7 +2233,7 @@ export function opensearchserviceDomainClusterConfigToTerraform(struct?: Opensea
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cold_storage_options: opensearchserviceDomainClusterConfigColdStorageOptionsToTerraform(struct!.coldStorageOptions),
+    cold_storage_options: opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct!.coldStorageOptions),
     dedicated_master_count: cdktn.numberToTerraform(struct!.dedicatedMasterCount),
     dedicated_master_enabled: cdktn.booleanToTerraform(struct!.dedicatedMasterEnabled),
     dedicated_master_type: cdktn.stringToTerraform(struct!.dedicatedMasterType),
@@ -2417,10 +2257,10 @@ export function opensearchserviceDomainClusterConfigToHclTerraform(struct?: Open
   }
   const attrs = {
     cold_storage_options: {
-      value: opensearchserviceDomainClusterConfigColdStorageOptionsToHclTerraform(struct!.coldStorageOptions),
+      value: opensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct!.coldStorageOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "OpensearchserviceDomainClusterConfigColdStorageOptions",
+      storageClassType: "OpensearchserviceDomainAimlOptionsS3VectorsEngine",
     },
     dedicated_master_count: {
       value: cdktn.numberToHclTerraform(struct!.dedicatedMasterCount),
@@ -2615,7 +2455,7 @@ export class OpensearchserviceDomainClusterConfigOutputReference extends cdktn.C
   }
 
   // cold_storage_options - computed: true, optional: true, required: false
-  private _coldStorageOptions = new OpensearchserviceDomainClusterConfigColdStorageOptionsOutputReference(this, "cold_storage_options");
+  private _coldStorageOptions = new OpensearchserviceDomainAimlOptionsS3VectorsEngineOutputReference(this, "cold_storage_options");
   public get coldStorageOptions() {
     return this._coldStorageOptions;
   }
@@ -2626,7 +2466,7 @@ export class OpensearchserviceDomainClusterConfigOutputReference extends cdktn.C
     this._coldStorageOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get coldStorageOptionsInput() {
+  public get coldStorageOptionsInput(): OpensearchserviceDomainClusterConfigColdStorageOptions | cdktn.IResolvable | undefined {
     return this._coldStorageOptions.internalValue;
   }
 
@@ -4089,91 +3929,11 @@ export interface OpensearchserviceDomainNodeToNodeEncryptionOptions {
 }
 
 export function opensearchserviceDomainNodeToNodeEncryptionOptionsToTerraform(struct?: OpensearchserviceDomainNodeToNodeEncryptionOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(struct);
 }
-
 
 export function opensearchserviceDomainNodeToNodeEncryptionOptionsToHclTerraform(struct?: OpensearchserviceDomainNodeToNodeEncryptionOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OpensearchserviceDomainNodeToNodeEncryptionOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): OpensearchserviceDomainNodeToNodeEncryptionOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OpensearchserviceDomainNodeToNodeEncryptionOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return opensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(struct);
 }
 export interface OpensearchserviceDomainOffPeakWindowOptionsOffPeakWindowWindowStartTime {
   /**
@@ -5557,7 +5317,7 @@ export class OpensearchserviceDomain extends cdktn.TerraformResource {
   }
 
   // node_to_node_encryption_options - computed: true, optional: true, required: false
-  private _nodeToNodeEncryptionOptions = new OpensearchserviceDomainNodeToNodeEncryptionOptionsOutputReference(this, "node_to_node_encryption_options");
+  private _nodeToNodeEncryptionOptions = new OpensearchserviceDomainAimlOptionsS3VectorsEngineOutputReference(this, "node_to_node_encryption_options");
   public get nodeToNodeEncryptionOptions() {
     return this._nodeToNodeEncryptionOptions;
   }
@@ -5568,7 +5328,7 @@ export class OpensearchserviceDomain extends cdktn.TerraformResource {
     this._nodeToNodeEncryptionOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nodeToNodeEncryptionOptionsInput() {
+  public get nodeToNodeEncryptionOptionsInput(): OpensearchserviceDomainNodeToNodeEncryptionOptions | cdktn.IResolvable | undefined {
     return this._nodeToNodeEncryptionOptions.internalValue;
   }
 
@@ -5714,7 +5474,7 @@ export class OpensearchserviceDomain extends cdktn.TerraformResource {
       identity_center_options: opensearchserviceDomainIdentityCenterOptionsToTerraform(this._identityCenterOptions.internalValue),
       ip_address_type: cdktn.stringToTerraform(this._ipAddressType),
       log_publishing_options: cdktn.hashMapper(opensearchserviceDomainLogPublishingOptionsToTerraform)(this._logPublishingOptions.internalValue),
-      node_to_node_encryption_options: opensearchserviceDomainNodeToNodeEncryptionOptionsToTerraform(this._nodeToNodeEncryptionOptions.internalValue),
+      node_to_node_encryption_options: opensearchserviceDomainAimlOptionsS3VectorsEngineToTerraform(this._nodeToNodeEncryptionOptions.internalValue),
       off_peak_window_options: opensearchserviceDomainOffPeakWindowOptionsToTerraform(this._offPeakWindowOptions.internalValue),
       skip_shard_migration_wait: cdktn.booleanToTerraform(this._skipShardMigrationWait),
       snapshot_options: opensearchserviceDomainSnapshotOptionsToTerraform(this._snapshotOptions.internalValue),
@@ -5836,10 +5596,10 @@ export class OpensearchserviceDomain extends cdktn.TerraformResource {
         storageClassType: "OpensearchserviceDomainLogPublishingOptionsMap",
       },
       node_to_node_encryption_options: {
-        value: opensearchserviceDomainNodeToNodeEncryptionOptionsToHclTerraform(this._nodeToNodeEncryptionOptions.internalValue),
+        value: opensearchserviceDomainAimlOptionsS3VectorsEngineToHclTerraform(this._nodeToNodeEncryptionOptions.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "OpensearchserviceDomainNodeToNodeEncryptionOptions",
+        storageClassType: "OpensearchserviceDomainAimlOptionsS3VectorsEngine",
       },
       off_peak_window_options: {
         value: opensearchserviceDomainOffPeakWindowOptionsToHclTerraform(this._offPeakWindowOptions.internalValue),

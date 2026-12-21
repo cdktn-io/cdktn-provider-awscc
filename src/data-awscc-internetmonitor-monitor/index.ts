@@ -26,65 +26,11 @@ export interface DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLo
 }
 
 export function dataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigToTerraform(struct?: DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToTerraform(struct);
 }
-
 
 export function dataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigToHclTerraform(struct?: DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // health_score_threshold - computed: true, optional: false, required: false
-  public get healthScoreThreshold() {
-    return this.getNumberAttribute('health_score_threshold');
-  }
-
-  // min_traffic_impact - computed: true, optional: false, required: false
-  public get minTrafficImpact() {
-    return this.getNumberAttribute('min_traffic_impact');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccInternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigToHclTerraform(struct);
 }
 export interface DataAwsccInternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfig {
 }
@@ -200,7 +146,7 @@ export class DataAwsccInternetmonitorMonitorHealthEventsConfigOutputReference ex
   }
 
   // availability_local_health_events_config - computed: true, optional: false, required: false
-  private _availabilityLocalHealthEventsConfig = new DataAwsccInternetmonitorMonitorHealthEventsConfigAvailabilityLocalHealthEventsConfigOutputReference(this, "availability_local_health_events_config");
+  private _availabilityLocalHealthEventsConfig = new DataAwsccInternetmonitorMonitorHealthEventsConfigPerformanceLocalHealthEventsConfigOutputReference(this, "availability_local_health_events_config");
   public get availabilityLocalHealthEventsConfig() {
     return this._availabilityLocalHealthEventsConfig;
   }

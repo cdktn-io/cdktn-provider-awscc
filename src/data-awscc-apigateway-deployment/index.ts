@@ -150,66 +150,11 @@ export interface DataAwsccApigatewayDeploymentStageDescriptionCanarySetting {
 }
 
 export function dataAwsccApigatewayDeploymentStageDescriptionCanarySettingToTerraform(struct?: DataAwsccApigatewayDeploymentStageDescriptionCanarySetting): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccApigatewayDeploymentDeploymentCanarySettingsToTerraform(struct);
 }
-
 
 export function dataAwsccApigatewayDeploymentStageDescriptionCanarySettingToHclTerraform(struct?: DataAwsccApigatewayDeploymentStageDescriptionCanarySetting): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccApigatewayDeploymentStageDescriptionCanarySettingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccApigatewayDeploymentStageDescriptionCanarySetting | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccApigatewayDeploymentStageDescriptionCanarySetting | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // percent_traffic - computed: true, optional: false, required: false
-  public get percentTraffic() {
-    return this.getNumberAttribute('percent_traffic');
-  }
-
-  // stage_variable_overrides - computed: true, optional: false, required: false
-  private _stageVariableOverrides = new cdktn.StringMap(this, "stage_variable_overrides");
-  public get stageVariableOverrides() {
-    return this._stageVariableOverrides;
-  }
-
-  // use_stage_cache - computed: true, optional: false, required: false
-  public get useStageCache() {
-    return this.getBooleanAttribute('use_stage_cache');
-  }
+  return dataAwsccApigatewayDeploymentDeploymentCanarySettingsToHclTerraform(struct);
 }
 export interface DataAwsccApigatewayDeploymentStageDescriptionMethodSettings {
 }
@@ -492,7 +437,7 @@ export class DataAwsccApigatewayDeploymentStageDescriptionOutputReference extend
   }
 
   // canary_setting - computed: true, optional: false, required: false
-  private _canarySetting = new DataAwsccApigatewayDeploymentStageDescriptionCanarySettingOutputReference(this, "canary_setting");
+  private _canarySetting = new DataAwsccApigatewayDeploymentDeploymentCanarySettingsOutputReference(this, "canary_setting");
   public get canarySetting() {
     return this._canarySetting;
   }

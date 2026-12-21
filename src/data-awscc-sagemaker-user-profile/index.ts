@@ -525,60 +525,11 @@ export interface DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfig
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // file_system_id - computed: true, optional: false, required: false
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-
-  // file_system_path - computed: true, optional: false, required: false
-  public get fileSystemPath() {
-    return this.getStringAttribute('file_system_path');
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsEfsFileSystemConfigToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsS3FileSystemConfig {
 }
@@ -697,7 +648,7 @@ export class DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsOut
   }
 
   // fsx_lustre_file_system_config - computed: true, optional: false, required: false
-  private _fsxLustreFileSystemConfig = new DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsFsxLustreFileSystemConfigOutputReference(this, "fsx_lustre_file_system_config");
+  private _fsxLustreFileSystemConfig = new DataAwsccSagemakerUserProfileUserSettingsCustomFileSystemConfigsEfsFileSystemConfigOutputReference(this, "fsx_lustre_file_system_config");
   public get fsxLustreFileSystemConfig() {
     return this._fsxLustreFileSystemConfig;
   }
@@ -790,125 +741,21 @@ export interface DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsA
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // idle_timeout_in_minutes - computed: true, optional: false, required: false
-  public get idleTimeoutInMinutes() {
-    return this.getNumberAttribute('idle_timeout_in_minutes');
-  }
-
-  // lifecycle_management - computed: true, optional: false, required: false
-  public get lifecycleManagement() {
-    return this.getStringAttribute('lifecycle_management');
-  }
-
-  // max_idle_timeout_in_minutes - computed: true, optional: false, required: false
-  public get maxIdleTimeoutInMinutes() {
-    return this.getNumberAttribute('max_idle_timeout_in_minutes');
-  }
-
-  // min_idle_timeout_in_minutes - computed: true, optional: false, required: false
-  public get minIdleTimeoutInMinutes() {
-    return this.getNumberAttribute('min_idle_timeout_in_minutes');
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagement {
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagement | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagement | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // idle_settings - computed: true, optional: false, required: false
-  private _idleSettings = new DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference(this, "idle_settings");
-  public get idleSettings() {
-    return this._idleSettings;
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsAppLifecycleManagementToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCodeRepositories {
 }
@@ -989,160 +836,21 @@ export interface DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsC
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImages): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImages): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImages | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImages | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: false, required: false
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-
-  // image_name - computed: true, optional: false, required: false
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-
-  // image_version_number - computed: true, optional: false, required: false
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesOutputReference {
-    return new DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpec {
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance_type - computed: true, optional: false, required: false
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-
-  // lifecycle_config_arn - computed: true, optional: false, required: false
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-
-  // sage_maker_image_arn - computed: true, optional: false, required: false
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: false, required: false
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-
-  // training_plan_arn - computed: true, optional: false, required: false
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsEmrSettings {
 }
@@ -1253,7 +961,7 @@ export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsOutpu
   }
 
   // app_lifecycle_management - computed: true, optional: false, required: false
-  private _appLifecycleManagement = new DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
+  private _appLifecycleManagement = new DataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
   public get appLifecycleManagement() {
     return this._appLifecycleManagement;
   }
@@ -1270,13 +978,13 @@ export class DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsOutpu
   }
 
   // custom_images - computed: true, optional: false, required: false
-  private _customImages = new DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsCustomImagesList(this, "custom_images", false);
+  private _customImages = new DataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsCustomImagesList(this, "custom_images", false);
   public get customImages() {
     return this._customImages;
   }
 
   // default_resource_spec - computed: true, optional: false, required: false
-  private _defaultResourceSpec = new DataAwsccSagemakerUserProfileUserSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new DataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -1296,75 +1004,11 @@ export interface DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettin
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance_type - computed: true, optional: false, required: false
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-
-  // lifecycle_config_arn - computed: true, optional: false, required: false
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-
-  // sage_maker_image_arn - computed: true, optional: false, required: false
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: false, required: false
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-
-  // training_plan_arn - computed: true, optional: false, required: false
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettings {
 }
@@ -1416,7 +1060,7 @@ export class DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsOu
   }
 
   // default_resource_spec - computed: true, optional: false, required: false
-  private _defaultResourceSpec = new DataAwsccSagemakerUserProfileUserSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new DataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -1430,160 +1074,21 @@ export interface DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettin
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImages): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsCustomImagesToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImages): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImages | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImages | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // app_image_config_name - computed: true, optional: false, required: false
-  public get appImageConfigName() {
-    return this.getStringAttribute('app_image_config_name');
-  }
-
-  // image_name - computed: true, optional: false, required: false
-  public get imageName() {
-    return this.getStringAttribute('image_name');
-  }
-
-  // image_version_number - computed: true, optional: false, required: false
-  public get imageVersionNumber() {
-    return this.getNumberAttribute('image_version_number');
-  }
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesOutputReference {
-    return new DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsCustomImagesToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpec {
 }
 
 export function dataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct);
 }
-
 
 export function dataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct?: DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // instance_type - computed: true, optional: false, required: false
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-
-  // lifecycle_config_arn - computed: true, optional: false, required: false
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-
-  // sage_maker_image_arn - computed: true, optional: false, required: false
-  public get sageMakerImageArn() {
-    return this.getStringAttribute('sage_maker_image_arn');
-  }
-
-  // sage_maker_image_version_arn - computed: true, optional: false, required: false
-  public get sageMakerImageVersionArn() {
-    return this.getStringAttribute('sage_maker_image_version_arn');
-  }
-
-  // training_plan_arn - computed: true, optional: false, required: false
-  public get trainingPlanArn() {
-    return this.getStringAttribute('training_plan_arn');
-  }
+  return dataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettings {
 }
@@ -1635,13 +1140,13 @@ export class DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsOu
   }
 
   // custom_images - computed: true, optional: false, required: false
-  private _customImages = new DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsCustomImagesList(this, "custom_images", false);
+  private _customImages = new DataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsCustomImagesList(this, "custom_images", false);
   public get customImages() {
     return this._customImages;
   }
 
   // default_resource_spec - computed: true, optional: false, required: false
-  private _defaultResourceSpec = new DataAwsccSagemakerUserProfileUserSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new DataAwsccSagemakerUserProfileUserSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }

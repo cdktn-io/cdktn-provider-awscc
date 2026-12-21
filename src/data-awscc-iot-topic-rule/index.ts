@@ -526,75 +526,11 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearch {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearchToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearchToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // index - computed: true, optional: false, required: false
-  public get index() {
-    return this.getStringAttribute('index');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadActionsFirehose {
 }
@@ -857,81 +793,11 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeaders {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTagsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTagsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadActionsHttp {
 }
@@ -1005,7 +871,7 @@ export class DataAwsccIotTopicRuleTopicRulePayloadActionsHttpOutputReference ext
   }
 
   // headers - computed: true, optional: false, required: false
-  private _headers = new DataAwsccIotTopicRuleTopicRulePayloadActionsHttpHeadersList(this, "headers", false);
+  private _headers = new DataAwsccIotTopicRuleTagsList(this, "headers", false);
   public get headers() {
     return this._headers;
   }
@@ -1019,70 +885,11 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfig
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfigToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfigToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_across_topics - computed: true, optional: false, required: false
-  public get batchAcrossTopics() {
-    return this.getBooleanAttribute('batch_across_topics');
-  }
-
-  // max_batch_open_ms - computed: true, optional: false, required: false
-  public get maxBatchOpenMs() {
-    return this.getNumberAttribute('max_batch_open_ms');
-  }
-
-  // max_batch_size - computed: true, optional: false, required: false
-  public get maxBatchSize() {
-    return this.getNumberAttribute('max_batch_size');
-  }
-
-  // max_batch_size_bytes - computed: true, optional: false, required: false
-  public get maxBatchSizeBytes() {
-    return this.getNumberAttribute('max_batch_size_bytes');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDb {
 }
@@ -1134,7 +941,7 @@ export class DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbOutputReference
   }
 
   // batch_config - computed: true, optional: false, required: false
-  private _batchConfig = new DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbBatchConfigOutputReference(this, "batch_config");
+  private _batchConfig = new DataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigOutputReference(this, "batch_config");
   public get batchConfig() {
     return this._batchConfig;
   }
@@ -1683,81 +1490,11 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeaders {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTagsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTagsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadActionsKafka {
 }
@@ -1820,7 +1557,7 @@ export class DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaOutputReference ex
   }
 
   // headers - computed: true, optional: false, required: false
-  private _headers = new DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaHeadersList(this, "headers", false);
+  private _headers = new DataAwsccIotTopicRuleTagsList(this, "headers", false);
   public get headers() {
     return this._headers;
   }
@@ -2175,81 +1912,11 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUse
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTagsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTagsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeaders {
 }
@@ -2326,7 +1993,7 @@ export class DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersOutputR
   }
 
   // user_properties - computed: true, optional: false, required: false
-  private _userProperties = new DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersUserPropertiesList(this, "user_properties", false);
+  private _userProperties = new DataAwsccIotTopicRuleTagsList(this, "user_properties", false);
   public get userProperties() {
     return this._userProperties;
   }
@@ -2746,60 +2413,11 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestamp
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestampToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestampToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestampOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestamp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestamp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // unit - computed: true, optional: false, required: false
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadActionsTimestream {
 }
@@ -2872,7 +2490,7 @@ export class DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamOutputReferen
   }
 
   // timestamp - computed: true, optional: false, required: false
-  private _timestamp = new DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamTimestampOutputReference(this, "timestamp");
+  private _timestamp = new DataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampOutputReference(this, "timestamp");
   public get timestamp() {
     return this._timestamp;
   }
@@ -2959,7 +2577,7 @@ export class DataAwsccIotTopicRuleTopicRulePayloadActionsOutputReference extends
   }
 
   // elasticsearch - computed: true, optional: false, required: false
-  private _elasticsearch = new DataAwsccIotTopicRuleTopicRulePayloadActionsElasticsearchOutputReference(this, "elasticsearch");
+  private _elasticsearch = new DataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchOutputReference(this, "elasticsearch");
   public get elasticsearch() {
     return this._elasticsearch;
   }
@@ -3089,2776 +2707,391 @@ export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarm
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarmToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarm): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchAlarmToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarmToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarm): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarmOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarm | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarm | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // alarm_name - computed: true, optional: false, required: false
-  public get alarmName() {
-    return this.getStringAttribute('alarm_name');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
-
-  // state_value - computed: true, optional: false, required: false
-  public get stateValue() {
-    return this.getStringAttribute('state_value');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchAlarmToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogs {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchLogsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_mode - computed: true, optional: false, required: false
-  public get batchMode() {
-    return this.getBooleanAttribute('batch_mode');
-  }
-
-  // log_group_name - computed: true, optional: false, required: false
-  public get logGroupName() {
-    return this.getStringAttribute('log_group_name');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchLogsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetric {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetricToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetric): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchMetricToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetricToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetric): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetricOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetric | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetric | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // metric_name - computed: true, optional: false, required: false
-  public get metricName() {
-    return this.getStringAttribute('metric_name');
-  }
-
-  // metric_namespace - computed: true, optional: false, required: false
-  public get metricNamespace() {
-    return this.getStringAttribute('metric_namespace');
-  }
-
-  // metric_timestamp - computed: true, optional: false, required: false
-  public get metricTimestamp() {
-    return this.getStringAttribute('metric_timestamp');
-  }
-
-  // metric_unit - computed: true, optional: false, required: false
-  public get metricUnit() {
-    return this.getStringAttribute('metric_unit');
-  }
-
-  // metric_value - computed: true, optional: false, required: false
-  public get metricValue() {
-    return this.getStringAttribute('metric_value');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchMetricToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItem {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItemToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItem): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDBv2PutItemToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItemToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItem): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItemOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItem | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItem | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // table_name - computed: true, optional: false, required: false
-  public get tableName() {
-    return this.getStringAttribute('table_name');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDBv2PutItemToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2 {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2ToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDBv2ToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2ToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // put_item - computed: true, optional: false, required: false
-  private _putItem = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2PutItemOutputReference(this, "put_item");
-  public get putItem() {
-    return this._putItem;
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDBv2ToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDb {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDbToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDbToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDbToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // hash_key_field - computed: true, optional: false, required: false
-  public get hashKeyField() {
-    return this.getStringAttribute('hash_key_field');
-  }
-
-  // hash_key_type - computed: true, optional: false, required: false
-  public get hashKeyType() {
-    return this.getStringAttribute('hash_key_type');
-  }
-
-  // hash_key_value - computed: true, optional: false, required: false
-  public get hashKeyValue() {
-    return this.getStringAttribute('hash_key_value');
-  }
-
-  // payload_field - computed: true, optional: false, required: false
-  public get payloadField() {
-    return this.getStringAttribute('payload_field');
-  }
-
-  // range_key_field - computed: true, optional: false, required: false
-  public get rangeKeyField() {
-    return this.getStringAttribute('range_key_field');
-  }
-
-  // range_key_type - computed: true, optional: false, required: false
-  public get rangeKeyType() {
-    return this.getStringAttribute('range_key_type');
-  }
-
-  // range_key_value - computed: true, optional: false, required: false
-  public get rangeKeyValue() {
-    return this.getStringAttribute('range_key_value');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // table_name - computed: true, optional: false, required: false
-  public get tableName() {
-    return this.getStringAttribute('table_name');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDbToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearch {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearchToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearchToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // index - computed: true, optional: false, required: false
-  public get index() {
-    return this.getStringAttribute('index');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehose {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehoseToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehose): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsFirehoseToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehoseToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehose): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehoseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehose | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehose | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_mode - computed: true, optional: false, required: false
-  public get batchMode() {
-    return this.getBooleanAttribute('batch_mode');
-  }
-
-  // delivery_stream_name - computed: true, optional: false, required: false
-  public get deliveryStreamName() {
-    return this.getStringAttribute('delivery_stream_name');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // separator - computed: true, optional: false, required: false
-  public get separator() {
-    return this.getStringAttribute('separator');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsFirehoseToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4 {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4ToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpAuthSigv4ToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4ToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // service_name - computed: true, optional: false, required: false
-  public get serviceName() {
-    return this.getStringAttribute('service_name');
-  }
-
-  // signing_region - computed: true, optional: false, required: false
-  public get signingRegion() {
-    return this.getStringAttribute('signing_region');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpAuthSigv4ToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuth {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuth): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpAuthToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuth): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuth | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuth | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // sigv_4 - computed: true, optional: false, required: false
-  private _sigv4 = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthSigv4OutputReference(this, "sigv_4");
-  public get sigv4() {
-    return this._sigv4;
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpAuthToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfig {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfigToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfigToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_across_topics - computed: true, optional: false, required: false
-  public get batchAcrossTopics() {
-    return this.getBooleanAttribute('batch_across_topics');
-  }
-
-  // max_batch_open_ms - computed: true, optional: false, required: false
-  public get maxBatchOpenMs() {
-    return this.getNumberAttribute('max_batch_open_ms');
-  }
-
-  // max_batch_size - computed: true, optional: false, required: false
-  public get maxBatchSize() {
-    return this.getNumberAttribute('max_batch_size');
-  }
-
-  // max_batch_size_bytes - computed: true, optional: false, required: false
-  public get maxBatchSizeBytes() {
-    return this.getNumberAttribute('max_batch_size_bytes');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeaders {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTagsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTagsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttp {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auth - computed: true, optional: false, required: false
-  private _auth = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpAuthOutputReference(this, "auth");
-  public get auth() {
-    return this._auth;
-  }
-
-  // batch_config - computed: true, optional: false, required: false
-  private _batchConfig = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpBatchConfigOutputReference(this, "batch_config");
-  public get batchConfig() {
-    return this._batchConfig;
-  }
-
-  // confirmation_url - computed: true, optional: false, required: false
-  public get confirmationUrl() {
-    return this.getStringAttribute('confirmation_url');
-  }
-
-  // enable_batching - computed: true, optional: false, required: false
-  public get enableBatching() {
-    return this.getBooleanAttribute('enable_batching');
-  }
-
-  // headers - computed: true, optional: false, required: false
-  private _headers = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpHeadersList(this, "headers", false);
-  public get headers() {
-    return this._headers;
-  }
-
-  // url - computed: true, optional: false, required: false
-  public get url() {
-    return this.getStringAttribute('url');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfig {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfigToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfigToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_across_topics - computed: true, optional: false, required: false
-  public get batchAcrossTopics() {
-    return this.getBooleanAttribute('batch_across_topics');
-  }
-
-  // max_batch_open_ms - computed: true, optional: false, required: false
-  public get maxBatchOpenMs() {
-    return this.getNumberAttribute('max_batch_open_ms');
-  }
-
-  // max_batch_size - computed: true, optional: false, required: false
-  public get maxBatchSize() {
-    return this.getNumberAttribute('max_batch_size');
-  }
-
-  // max_batch_size_bytes - computed: true, optional: false, required: false
-  public get maxBatchSizeBytes() {
-    return this.getNumberAttribute('max_batch_size_bytes');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsHttpBatchConfigToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDb {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_config - computed: true, optional: false, required: false
-  private _batchConfig = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbBatchConfigOutputReference(this, "batch_config");
-  public get batchConfig() {
-    return this._batchConfig;
-  }
-
-  // database_name - computed: true, optional: false, required: false
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-
-  // destination_arn - computed: true, optional: false, required: false
-  public get destinationArn() {
-    return this.getStringAttribute('destination_arn');
-  }
-
-  // organization - computed: true, optional: false, required: false
-  public get organization() {
-    return this.getStringAttribute('organization');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // table_name - computed: true, optional: false, required: false
-  public get tableName() {
-    return this.getStringAttribute('table_name');
-  }
-
-  // tags - computed: true, optional: false, required: false
-  private _tags = new cdktn.StringMap(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-
-  // timestamp_unit - computed: true, optional: false, required: false
-  public get timestampUnit() {
-    return this.getStringAttribute('timestamp_unit');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalytics {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalyticsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotAnalyticsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalyticsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalyticsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalytics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalytics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_mode - computed: true, optional: false, required: false
-  public get batchMode() {
-    return this.getBooleanAttribute('batch_mode');
-  }
-
-  // channel_name - computed: true, optional: false, required: false
-  public get channelName() {
-    return this.getStringAttribute('channel_name');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotAnalyticsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEvents {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEventsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEvents): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotEventsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEventsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEvents): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEventsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEvents | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEvents | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // batch_mode - computed: true, optional: false, required: false
-  public get batchMode() {
-    return this.getBooleanAttribute('batch_mode');
-  }
-
-  // input_name - computed: true, optional: false, required: false
-  public get inputName() {
-    return this.getStringAttribute('input_name');
-  }
-
-  // message_id - computed: true, optional: false, required: false
-  public get messageId() {
-    return this.getStringAttribute('message_id');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotEventsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestamp {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestampToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestampToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestampToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestampOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestamp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestamp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // offset_in_nanos - computed: true, optional: false, required: false
-  public get offsetInNanos() {
-    return this.getStringAttribute('offset_in_nanos');
-  }
-
-  // time_in_seconds - computed: true, optional: false, required: false
-  public get timeInSeconds() {
-    return this.getStringAttribute('time_in_seconds');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestampToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValue {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValueToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValueToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValueToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // boolean_value - computed: true, optional: false, required: false
-  public get booleanValue() {
-    return this.getStringAttribute('boolean_value');
-  }
-
-  // double_value - computed: true, optional: false, required: false
-  public get doubleValue() {
-    return this.getStringAttribute('double_value');
-  }
-
-  // integer_value - computed: true, optional: false, required: false
-  public get integerValue() {
-    return this.getStringAttribute('integer_value');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValueToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValues {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesPropertyValuesToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValues | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValues | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // quality - computed: true, optional: false, required: false
-  public get quality() {
-    return this.getStringAttribute('quality');
-  }
-
-  // timestamp - computed: true, optional: false, required: false
-  private _timestamp = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesTimestampOutputReference(this, "timestamp");
-  public get timestamp() {
-    return this._timestamp;
-  }
-
-  // value - computed: true, optional: false, required: false
-  private _value = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesPropertyValuesToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntries {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntries): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntries): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntries | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntries | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // asset_id - computed: true, optional: false, required: false
-  public get assetId() {
-    return this.getStringAttribute('asset_id');
-  }
-
-  // entry_id - computed: true, optional: false, required: false
-  public get entryId() {
-    return this.getStringAttribute('entry_id');
-  }
-
-  // property_alias - computed: true, optional: false, required: false
-  public get propertyAlias() {
-    return this.getStringAttribute('property_alias');
-  }
-
-  // property_id - computed: true, optional: false, required: false
-  public get propertyId() {
-    return this.getStringAttribute('property_id');
-  }
-
-  // property_values - computed: true, optional: false, required: false
-  private _propertyValues = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesPropertyValuesList(this, "property_values", false);
-  public get propertyValues() {
-    return this._propertyValues;
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWisePutAssetPropertyValueEntriesToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWise {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWiseToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWise): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWiseToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWiseToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWise): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWiseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWise | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWise | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // put_asset_property_value_entries - computed: true, optional: false, required: false
-  private _putAssetPropertyValueEntries = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWisePutAssetPropertyValueEntriesList(this, "put_asset_property_value_entries", false);
-  public get putAssetPropertyValueEntries() {
-    return this._putAssetPropertyValueEntries;
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWiseToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeaders {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTagsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTagsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafka {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafka): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsKafkaToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafka): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafka | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafka | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // client_properties - computed: true, optional: false, required: false
-  private _clientProperties = new cdktn.StringMap(this, "client_properties");
-  public get clientProperties() {
-    return this._clientProperties;
-  }
-
-  // destination_arn - computed: true, optional: false, required: false
-  public get destinationArn() {
-    return this.getStringAttribute('destination_arn');
-  }
-
-  // headers - computed: true, optional: false, required: false
-  private _headers = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaHeadersList(this, "headers", false);
-  public get headers() {
-    return this._headers;
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // partition - computed: true, optional: false, required: false
-  public get partition() {
-    return this.getStringAttribute('partition');
-  }
-
-  // topic - computed: true, optional: false, required: false
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsKafkaToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesis {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesisToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsKinesisToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesisToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesis): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesis | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesis | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // partition_key - computed: true, optional: false, required: false
-  public get partitionKey() {
-    return this.getStringAttribute('partition_key');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // stream_name - computed: true, optional: false, required: false
-  public get streamName() {
-    return this.getStringAttribute('stream_name');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsKinesisToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambda {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionLambdaToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambda): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLambdaToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionLambdaToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambda): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambdaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambda | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambda | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // function_arn - computed: true, optional: false, required: false
-  public get functionArn() {
-    return this.getStringAttribute('function_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLambdaToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestamp {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestampToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestampToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestampOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestamp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestamp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // unit - computed: true, optional: false, required: false
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocation {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // device_id - computed: true, optional: false, required: false
-  public get deviceId() {
-    return this.getStringAttribute('device_id');
-  }
-
-  // latitude - computed: true, optional: false, required: false
-  public get latitude() {
-    return this.getStringAttribute('latitude');
-  }
-
-  // longitude - computed: true, optional: false, required: false
-  public get longitude() {
-    return this.getStringAttribute('longitude');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // timestamp - computed: true, optional: false, required: false
-  private _timestamp = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationTimestampOutputReference(this, "timestamp");
-  public get timestamp() {
-    return this._timestamp;
-  }
-
-  // tracker_name - computed: true, optional: false, required: false
-  public get trackerName() {
-    return this.getStringAttribute('tracker_name');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearch {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearchToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearchToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // index - computed: true, optional: false, required: false
-  public get index() {
-    return this.getStringAttribute('index');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserProperties {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTagsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTagsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeaders {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // content_type - computed: true, optional: false, required: false
-  public get contentType() {
-    return this.getStringAttribute('content_type');
-  }
-
-  // correlation_data - computed: true, optional: false, required: false
-  public get correlationData() {
-    return this.getStringAttribute('correlation_data');
-  }
-
-  // message_expiry - computed: true, optional: false, required: false
-  public get messageExpiry() {
-    return this.getStringAttribute('message_expiry');
-  }
-
-  // payload_format_indicator - computed: true, optional: false, required: false
-  public get payloadFormatIndicator() {
-    return this.getStringAttribute('payload_format_indicator');
-  }
-
-  // response_topic - computed: true, optional: false, required: false
-  public get responseTopic() {
-    return this.getStringAttribute('response_topic');
-  }
-
-  // user_properties - computed: true, optional: false, required: false
-  private _userProperties = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersUserPropertiesList(this, "user_properties", false);
-  public get userProperties() {
-    return this._userProperties;
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsRepublishHeadersToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublish {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublish): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsRepublishToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublish): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublish | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublish | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // headers - computed: true, optional: false, required: false
-  private _headers = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishHeadersOutputReference(this, "headers");
-  public get headers() {
-    return this._headers;
-  }
-
-  // qos - computed: true, optional: false, required: false
-  public get qos() {
-    return this.getNumberAttribute('qos');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // topic - computed: true, optional: false, required: false
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsRepublishToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3 {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionS3ToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsS3ToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionS3ToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // canned_acl - computed: true, optional: false, required: false
-  public get cannedAcl() {
-    return this.getStringAttribute('canned_acl');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsS3ToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionSns {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionSnsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionSns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsSnsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionSnsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionSns): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionSnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionSns | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionSns | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // message_format - computed: true, optional: false, required: false
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // target_arn - computed: true, optional: false, required: false
-  public get targetArn() {
-    return this.getStringAttribute('target_arn');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsSnsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqs {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionSqsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsSqsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionSqsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // queue_url - computed: true, optional: false, required: false
-  public get queueUrl() {
-    return this.getStringAttribute('queue_url');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // use_base_64 - computed: true, optional: false, required: false
-  public get useBase64() {
-    return this.getBooleanAttribute('use_base_64');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsSqsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctions {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctionsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsStepFunctionsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctionsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // execution_name_prefix - computed: true, optional: false, required: false
-  public get executionNamePrefix() {
-    return this.getStringAttribute('execution_name_prefix');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // state_machine_name - computed: true, optional: false, required: false
-  public get stateMachineName() {
-    return this.getStringAttribute('state_machine_name');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsStepFunctionsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensions {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamDimensionsToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsOutputReference {
-    return new DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamDimensionsToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestamp {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestampToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestampToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestamp): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestampOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestamp | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestamp | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // unit - computed: true, optional: false, required: false
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsLocationTimestampToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestream {
 }
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamToTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestream): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamToTerraform(struct);
 }
-
 
 export function dataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamToHclTerraform(struct?: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestream): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestream | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestream | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // database_name - computed: true, optional: false, required: false
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-
-  // dimensions - computed: true, optional: false, required: false
-  private _dimensions = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamDimensionsList(this, "dimensions", false);
-  public get dimensions() {
-    return this._dimensions;
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // table_name - computed: true, optional: false, required: false
-  public get tableName() {
-    return this.getStringAttribute('table_name');
-  }
-
-  // timestamp - computed: true, optional: false, required: false
-  private _timestamp = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamTimestampOutputReference(this, "timestamp");
-  public get timestamp() {
-    return this._timestamp;
-  }
+  return dataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamToHclTerraform(struct);
 }
 export interface DataAwsccIotTopicRuleTopicRulePayloadErrorAction {
 }
@@ -5910,139 +3143,139 @@ export class DataAwsccIotTopicRuleTopicRulePayloadErrorActionOutputReference ext
   }
 
   // cloudwatch_alarm - computed: true, optional: false, required: false
-  private _cloudwatchAlarm = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchAlarmOutputReference(this, "cloudwatch_alarm");
+  private _cloudwatchAlarm = new DataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchAlarmOutputReference(this, "cloudwatch_alarm");
   public get cloudwatchAlarm() {
     return this._cloudwatchAlarm;
   }
 
   // cloudwatch_logs - computed: true, optional: false, required: false
-  private _cloudwatchLogs = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchLogsOutputReference(this, "cloudwatch_logs");
+  private _cloudwatchLogs = new DataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchLogsOutputReference(this, "cloudwatch_logs");
   public get cloudwatchLogs() {
     return this._cloudwatchLogs;
   }
 
   // cloudwatch_metric - computed: true, optional: false, required: false
-  private _cloudwatchMetric = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionCloudwatchMetricOutputReference(this, "cloudwatch_metric");
+  private _cloudwatchMetric = new DataAwsccIotTopicRuleTopicRulePayloadActionsCloudwatchMetricOutputReference(this, "cloudwatch_metric");
   public get cloudwatchMetric() {
     return this._cloudwatchMetric;
   }
 
   // dynamo_d_bv_2 - computed: true, optional: false, required: false
-  private _dynamoDBv2 = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDBv2OutputReference(this, "dynamo_d_bv_2");
+  private _dynamoDBv2 = new DataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDBv2OutputReference(this, "dynamo_d_bv_2");
   public get dynamoDBv2() {
     return this._dynamoDBv2;
   }
 
   // dynamo_db - computed: true, optional: false, required: false
-  private _dynamoDb = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionDynamoDbOutputReference(this, "dynamo_db");
+  private _dynamoDb = new DataAwsccIotTopicRuleTopicRulePayloadActionsDynamoDbOutputReference(this, "dynamo_db");
   public get dynamoDb() {
     return this._dynamoDb;
   }
 
   // elasticsearch - computed: true, optional: false, required: false
-  private _elasticsearch = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionElasticsearchOutputReference(this, "elasticsearch");
+  private _elasticsearch = new DataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchOutputReference(this, "elasticsearch");
   public get elasticsearch() {
     return this._elasticsearch;
   }
 
   // firehose - computed: true, optional: false, required: false
-  private _firehose = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionFirehoseOutputReference(this, "firehose");
+  private _firehose = new DataAwsccIotTopicRuleTopicRulePayloadActionsFirehoseOutputReference(this, "firehose");
   public get firehose() {
     return this._firehose;
   }
 
   // http - computed: true, optional: false, required: false
-  private _http = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionHttpOutputReference(this, "http");
+  private _http = new DataAwsccIotTopicRuleTopicRulePayloadActionsHttpOutputReference(this, "http");
   public get http() {
     return this._http;
   }
 
   // influx_db - computed: true, optional: false, required: false
-  private _influxDb = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionInfluxDbOutputReference(this, "influx_db");
+  private _influxDb = new DataAwsccIotTopicRuleTopicRulePayloadActionsInfluxDbOutputReference(this, "influx_db");
   public get influxDb() {
     return this._influxDb;
   }
 
   // iot_analytics - computed: true, optional: false, required: false
-  private _iotAnalytics = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotAnalyticsOutputReference(this, "iot_analytics");
+  private _iotAnalytics = new DataAwsccIotTopicRuleTopicRulePayloadActionsIotAnalyticsOutputReference(this, "iot_analytics");
   public get iotAnalytics() {
     return this._iotAnalytics;
   }
 
   // iot_events - computed: true, optional: false, required: false
-  private _iotEvents = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotEventsOutputReference(this, "iot_events");
+  private _iotEvents = new DataAwsccIotTopicRuleTopicRulePayloadActionsIotEventsOutputReference(this, "iot_events");
   public get iotEvents() {
     return this._iotEvents;
   }
 
   // iot_site_wise - computed: true, optional: false, required: false
-  private _iotSiteWise = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionIotSiteWiseOutputReference(this, "iot_site_wise");
+  private _iotSiteWise = new DataAwsccIotTopicRuleTopicRulePayloadActionsIotSiteWiseOutputReference(this, "iot_site_wise");
   public get iotSiteWise() {
     return this._iotSiteWise;
   }
 
   // kafka - computed: true, optional: false, required: false
-  private _kafka = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionKafkaOutputReference(this, "kafka");
+  private _kafka = new DataAwsccIotTopicRuleTopicRulePayloadActionsKafkaOutputReference(this, "kafka");
   public get kafka() {
     return this._kafka;
   }
 
   // kinesis - computed: true, optional: false, required: false
-  private _kinesis = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionKinesisOutputReference(this, "kinesis");
+  private _kinesis = new DataAwsccIotTopicRuleTopicRulePayloadActionsKinesisOutputReference(this, "kinesis");
   public get kinesis() {
     return this._kinesis;
   }
 
   // lambda - computed: true, optional: false, required: false
-  private _lambda = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionLambdaOutputReference(this, "lambda");
+  private _lambda = new DataAwsccIotTopicRuleTopicRulePayloadActionsLambdaOutputReference(this, "lambda");
   public get lambda() {
     return this._lambda;
   }
 
   // location - computed: true, optional: false, required: false
-  private _location = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionLocationOutputReference(this, "location");
+  private _location = new DataAwsccIotTopicRuleTopicRulePayloadActionsLocationOutputReference(this, "location");
   public get location() {
     return this._location;
   }
 
   // open_search - computed: true, optional: false, required: false
-  private _openSearch = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionOpenSearchOutputReference(this, "open_search");
+  private _openSearch = new DataAwsccIotTopicRuleTopicRulePayloadActionsOpenSearchOutputReference(this, "open_search");
   public get openSearch() {
     return this._openSearch;
   }
 
   // republish - computed: true, optional: false, required: false
-  private _republish = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionRepublishOutputReference(this, "republish");
+  private _republish = new DataAwsccIotTopicRuleTopicRulePayloadActionsRepublishOutputReference(this, "republish");
   public get republish() {
     return this._republish;
   }
 
   // s3 - computed: true, optional: false, required: false
-  private _s3 = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionS3OutputReference(this, "s3");
+  private _s3 = new DataAwsccIotTopicRuleTopicRulePayloadActionsS3OutputReference(this, "s3");
   public get s3() {
     return this._s3;
   }
 
   // sns - computed: true, optional: false, required: false
-  private _sns = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionSnsOutputReference(this, "sns");
+  private _sns = new DataAwsccIotTopicRuleTopicRulePayloadActionsSnsOutputReference(this, "sns");
   public get sns() {
     return this._sns;
   }
 
   // sqs - computed: true, optional: false, required: false
-  private _sqs = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionSqsOutputReference(this, "sqs");
+  private _sqs = new DataAwsccIotTopicRuleTopicRulePayloadActionsSqsOutputReference(this, "sqs");
   public get sqs() {
     return this._sqs;
   }
 
   // step_functions - computed: true, optional: false, required: false
-  private _stepFunctions = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionStepFunctionsOutputReference(this, "step_functions");
+  private _stepFunctions = new DataAwsccIotTopicRuleTopicRulePayloadActionsStepFunctionsOutputReference(this, "step_functions");
   public get stepFunctions() {
     return this._stepFunctions;
   }
 
   // timestream - computed: true, optional: false, required: false
-  private _timestream = new DataAwsccIotTopicRuleTopicRulePayloadErrorActionTimestreamOutputReference(this, "timestream");
+  private _timestream = new DataAwsccIotTopicRuleTopicRulePayloadActionsTimestreamOutputReference(this, "timestream");
   public get timestream() {
     return this._timestream;
   }

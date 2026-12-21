@@ -603,207 +603,11 @@ export interface DmsDataProviderSettingsIbmDb2ZOsSettings {
 }
 
 export function dmsDataProviderSettingsIbmDb2ZOsSettingsToTerraform(struct?: DmsDataProviderSettingsIbmDb2ZOsSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    certificate_arn: cdktn.stringToTerraform(struct!.certificateArn),
-    database_name: cdktn.stringToTerraform(struct!.databaseName),
-    port: cdktn.numberToTerraform(struct!.port),
-    server_name: cdktn.stringToTerraform(struct!.serverName),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-  }
+  return dmsDataProviderSettingsDocDbSettingsToTerraform(struct);
 }
-
 
 export function dmsDataProviderSettingsIbmDb2ZOsSettingsToHclTerraform(struct?: DmsDataProviderSettingsIbmDb2ZOsSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    certificate_arn: {
-      value: cdktn.stringToHclTerraform(struct!.certificateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_name: {
-      value: cdktn.stringToHclTerraform(struct!.databaseName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    server_name: {
-      value: cdktn.stringToHclTerraform(struct!.serverName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsDataProviderSettingsIbmDb2ZOsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DmsDataProviderSettingsIbmDb2ZOsSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._certificateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.certificateArn = this._certificateArn;
-    }
-    if (this._databaseName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseName = this._databaseName;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._serverName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverName = this._serverName;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsDataProviderSettingsIbmDb2ZOsSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._certificateArn = undefined;
-      this._databaseName = undefined;
-      this._port = undefined;
-      this._serverName = undefined;
-      this._sslMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._certificateArn = value.certificateArn;
-      this._databaseName = value.databaseName;
-      this._port = value.port;
-      this._serverName = value.serverName;
-      this._sslMode = value.sslMode;
-    }
-  }
-
-  // certificate_arn - computed: true, optional: true, required: false
-  private _certificateArn?: string; 
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-  public set certificateArn(value: string) {
-    this._certificateArn = value;
-  }
-  public resetCertificateArn() {
-    this._certificateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certificateArnInput() {
-    return this._certificateArn;
-  }
-
-  // database_name - computed: true, optional: true, required: false
-  private _databaseName?: string; 
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-  public set databaseName(value: string) {
-    this._databaseName = value;
-  }
-  public resetDatabaseName() {
-    this._databaseName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseNameInput() {
-    return this._databaseName;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // server_name - computed: true, optional: true, required: false
-  private _serverName?: string; 
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-  public set serverName(value: string) {
-    this._serverName = value;
-  }
-  public resetServerName() {
-    this._serverName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverNameInput() {
-    return this._serverName;
-  }
-
-  // ssl_mode - computed: true, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
+  return dmsDataProviderSettingsDocDbSettingsToHclTerraform(struct);
 }
 export interface DmsDataProviderSettingsMariaDbSettings {
   /**
@@ -825,178 +629,11 @@ export interface DmsDataProviderSettingsMariaDbSettings {
 }
 
 export function dmsDataProviderSettingsMariaDbSettingsToTerraform(struct?: DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    certificate_arn: cdktn.stringToTerraform(struct!.certificateArn),
-    port: cdktn.numberToTerraform(struct!.port),
-    server_name: cdktn.stringToTerraform(struct!.serverName),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-  }
+  return dmsDataProviderSettingsMySqlSettingsToTerraform(struct);
 }
-
 
 export function dmsDataProviderSettingsMariaDbSettingsToHclTerraform(struct?: DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    certificate_arn: {
-      value: cdktn.stringToHclTerraform(struct!.certificateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    server_name: {
-      value: cdktn.stringToHclTerraform(struct!.serverName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsDataProviderSettingsMariaDbSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._certificateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.certificateArn = this._certificateArn;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._serverName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverName = this._serverName;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._certificateArn = undefined;
-      this._port = undefined;
-      this._serverName = undefined;
-      this._sslMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._certificateArn = value.certificateArn;
-      this._port = value.port;
-      this._serverName = value.serverName;
-      this._sslMode = value.sslMode;
-    }
-  }
-
-  // certificate_arn - computed: true, optional: true, required: false
-  private _certificateArn?: string; 
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-  public set certificateArn(value: string) {
-    this._certificateArn = value;
-  }
-  public resetCertificateArn() {
-    this._certificateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certificateArnInput() {
-    return this._certificateArn;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // server_name - computed: true, optional: true, required: false
-  private _serverName?: string; 
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-  public set serverName(value: string) {
-    this._serverName = value;
-  }
-  public resetServerName() {
-    this._serverName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverNameInput() {
-    return this._serverName;
-  }
-
-  // ssl_mode - computed: true, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
+  return dmsDataProviderSettingsMySqlSettingsToHclTerraform(struct);
 }
 export interface DmsDataProviderSettingsMicrosoftSqlServerSettings {
   /**
@@ -2297,207 +1934,11 @@ export interface DmsDataProviderSettingsPostgreSqlSettings {
 }
 
 export function dmsDataProviderSettingsPostgreSqlSettingsToTerraform(struct?: DmsDataProviderSettingsPostgreSqlSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    certificate_arn: cdktn.stringToTerraform(struct!.certificateArn),
-    database_name: cdktn.stringToTerraform(struct!.databaseName),
-    port: cdktn.numberToTerraform(struct!.port),
-    server_name: cdktn.stringToTerraform(struct!.serverName),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-  }
+  return dmsDataProviderSettingsDocDbSettingsToTerraform(struct);
 }
-
 
 export function dmsDataProviderSettingsPostgreSqlSettingsToHclTerraform(struct?: DmsDataProviderSettingsPostgreSqlSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    certificate_arn: {
-      value: cdktn.stringToHclTerraform(struct!.certificateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_name: {
-      value: cdktn.stringToHclTerraform(struct!.databaseName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    server_name: {
-      value: cdktn.stringToHclTerraform(struct!.serverName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsDataProviderSettingsPostgreSqlSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DmsDataProviderSettingsPostgreSqlSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._certificateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.certificateArn = this._certificateArn;
-    }
-    if (this._databaseName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseName = this._databaseName;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._serverName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverName = this._serverName;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsDataProviderSettingsPostgreSqlSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._certificateArn = undefined;
-      this._databaseName = undefined;
-      this._port = undefined;
-      this._serverName = undefined;
-      this._sslMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._certificateArn = value.certificateArn;
-      this._databaseName = value.databaseName;
-      this._port = value.port;
-      this._serverName = value.serverName;
-      this._sslMode = value.sslMode;
-    }
-  }
-
-  // certificate_arn - computed: true, optional: true, required: false
-  private _certificateArn?: string; 
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-  public set certificateArn(value: string) {
-    this._certificateArn = value;
-  }
-  public resetCertificateArn() {
-    this._certificateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certificateArnInput() {
-    return this._certificateArn;
-  }
-
-  // database_name - computed: true, optional: true, required: false
-  private _databaseName?: string; 
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-  public set databaseName(value: string) {
-    this._databaseName = value;
-  }
-  public resetDatabaseName() {
-    this._databaseName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseNameInput() {
-    return this._databaseName;
-  }
-
-  // port - computed: true, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // server_name - computed: true, optional: true, required: false
-  private _serverName?: string; 
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-  public set serverName(value: string) {
-    this._serverName = value;
-  }
-  public resetServerName() {
-    this._serverName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverNameInput() {
-    return this._serverName;
-  }
-
-  // ssl_mode - computed: true, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
+  return dmsDataProviderSettingsDocDbSettingsToHclTerraform(struct);
 }
 export interface DmsDataProviderSettingsRedshiftSettings {
   /**
@@ -2995,13 +2436,13 @@ export function dmsDataProviderSettingsToTerraform(struct?: DmsDataProviderSetti
   return {
     doc_db_settings: dmsDataProviderSettingsDocDbSettingsToTerraform(struct!.docDbSettings),
     ibm_db_2_luw_settings: dmsDataProviderSettingsIbmDb2LuwSettingsToTerraform(struct!.ibmDb2LuwSettings),
-    ibm_db_2_z_os_settings: dmsDataProviderSettingsIbmDb2ZOsSettingsToTerraform(struct!.ibmDb2ZOsSettings),
-    maria_db_settings: dmsDataProviderSettingsMariaDbSettingsToTerraform(struct!.mariaDbSettings),
+    ibm_db_2_z_os_settings: dmsDataProviderSettingsDocDbSettingsToTerraform(struct!.ibmDb2ZOsSettings),
+    maria_db_settings: dmsDataProviderSettingsMySqlSettingsToTerraform(struct!.mariaDbSettings),
     microsoft_sql_server_settings: dmsDataProviderSettingsMicrosoftSqlServerSettingsToTerraform(struct!.microsoftSqlServerSettings),
     mongo_db_settings: dmsDataProviderSettingsMongoDbSettingsToTerraform(struct!.mongoDbSettings),
     my_sql_settings: dmsDataProviderSettingsMySqlSettingsToTerraform(struct!.mySqlSettings),
     oracle_settings: dmsDataProviderSettingsOracleSettingsToTerraform(struct!.oracleSettings),
-    postgre_sql_settings: dmsDataProviderSettingsPostgreSqlSettingsToTerraform(struct!.postgreSqlSettings),
+    postgre_sql_settings: dmsDataProviderSettingsDocDbSettingsToTerraform(struct!.postgreSqlSettings),
     redshift_settings: dmsDataProviderSettingsRedshiftSettingsToTerraform(struct!.redshiftSettings),
     sybase_ase_settings: dmsDataProviderSettingsSybaseAseSettingsToTerraform(struct!.sybaseAseSettings),
   }
@@ -3027,16 +2468,16 @@ export function dmsDataProviderSettingsToHclTerraform(struct?: DmsDataProviderSe
       storageClassType: "DmsDataProviderSettingsIbmDb2LuwSettings",
     },
     ibm_db_2_z_os_settings: {
-      value: dmsDataProviderSettingsIbmDb2ZOsSettingsToHclTerraform(struct!.ibmDb2ZOsSettings),
+      value: dmsDataProviderSettingsDocDbSettingsToHclTerraform(struct!.ibmDb2ZOsSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DmsDataProviderSettingsIbmDb2ZOsSettings",
+      storageClassType: "DmsDataProviderSettingsDocDbSettings",
     },
     maria_db_settings: {
-      value: dmsDataProviderSettingsMariaDbSettingsToHclTerraform(struct!.mariaDbSettings),
+      value: dmsDataProviderSettingsMySqlSettingsToHclTerraform(struct!.mariaDbSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DmsDataProviderSettingsMariaDbSettings",
+      storageClassType: "DmsDataProviderSettingsMySqlSettings",
     },
     microsoft_sql_server_settings: {
       value: dmsDataProviderSettingsMicrosoftSqlServerSettingsToHclTerraform(struct!.microsoftSqlServerSettings),
@@ -3063,10 +2504,10 @@ export function dmsDataProviderSettingsToHclTerraform(struct?: DmsDataProviderSe
       storageClassType: "DmsDataProviderSettingsOracleSettings",
     },
     postgre_sql_settings: {
-      value: dmsDataProviderSettingsPostgreSqlSettingsToHclTerraform(struct!.postgreSqlSettings),
+      value: dmsDataProviderSettingsDocDbSettingsToHclTerraform(struct!.postgreSqlSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DmsDataProviderSettingsPostgreSqlSettings",
+      storageClassType: "DmsDataProviderSettingsDocDbSettings",
     },
     redshift_settings: {
       value: dmsDataProviderSettingsRedshiftSettingsToHclTerraform(struct!.redshiftSettings),
@@ -3221,7 +2662,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
   }
 
   // ibm_db_2_z_os_settings - computed: true, optional: true, required: false
-  private _ibmDb2ZOsSettings = new DmsDataProviderSettingsIbmDb2ZOsSettingsOutputReference(this, "ibm_db_2_z_os_settings");
+  private _ibmDb2ZOsSettings = new DmsDataProviderSettingsDocDbSettingsOutputReference(this, "ibm_db_2_z_os_settings");
   public get ibmDb2ZOsSettings() {
     return this._ibmDb2ZOsSettings;
   }
@@ -3232,12 +2673,12 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
     this._ibmDb2ZOsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ibmDb2ZOsSettingsInput() {
+  public get ibmDb2ZOsSettingsInput(): DmsDataProviderSettingsIbmDb2ZOsSettings | cdktn.IResolvable | undefined {
     return this._ibmDb2ZOsSettings.internalValue;
   }
 
   // maria_db_settings - computed: true, optional: true, required: false
-  private _mariaDbSettings = new DmsDataProviderSettingsMariaDbSettingsOutputReference(this, "maria_db_settings");
+  private _mariaDbSettings = new DmsDataProviderSettingsMySqlSettingsOutputReference(this, "maria_db_settings");
   public get mariaDbSettings() {
     return this._mariaDbSettings;
   }
@@ -3248,7 +2689,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
     this._mariaDbSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mariaDbSettingsInput() {
+  public get mariaDbSettingsInput(): DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable | undefined {
     return this._mariaDbSettings.internalValue;
   }
 
@@ -3317,7 +2758,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
   }
 
   // postgre_sql_settings - computed: true, optional: true, required: false
-  private _postgreSqlSettings = new DmsDataProviderSettingsPostgreSqlSettingsOutputReference(this, "postgre_sql_settings");
+  private _postgreSqlSettings = new DmsDataProviderSettingsDocDbSettingsOutputReference(this, "postgre_sql_settings");
   public get postgreSqlSettings() {
     return this._postgreSqlSettings;
   }
@@ -3328,7 +2769,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
     this._postgreSqlSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postgreSqlSettingsInput() {
+  public get postgreSqlSettingsInput(): DmsDataProviderSettingsPostgreSqlSettings | cdktn.IResolvable | undefined {
     return this._postgreSqlSettings.internalValue;
   }
 

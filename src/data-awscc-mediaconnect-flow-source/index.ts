@@ -293,60 +293,11 @@ export interface DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurat
 }
 
 export function dataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualToTerraform(struct?: DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMediaconnectFlowSourceRtmpPushDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualToHclTerraform(struct?: DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManual | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // application_name - computed: true, optional: false, required: false
-  public get applicationName() {
-    return this.getStringAttribute('application_name');
-  }
-
-  // stream_name - computed: true, optional: false, required: false
-  public get streamName() {
-    return this.getStringAttribute('stream_name');
-  }
+  return dataAwsccMediaconnectFlowSourceRtmpPushDetailsToHclTerraform(struct);
 }
 export interface DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfiguration {
 }
@@ -403,7 +354,7 @@ export class DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationO
   }
 
   // manual - computed: true, optional: false, required: false
-  private _manual = new DataAwsccMediaconnectFlowSourceRtmpPushSettingsNamingConfigurationManualOutputReference(this, "manual");
+  private _manual = new DataAwsccMediaconnectFlowSourceRtmpPushDetailsOutputReference(this, "manual");
   public get manual() {
     return this._manual;
   }

@@ -796,81 +796,11 @@ export interface DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationS
 }
 
 export function dataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsToTerraform(struct?: DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsTaskDefinitionContainerDefinitionsSecretsToTerraform(struct);
 }
-
 
 export function dataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsToHclTerraform(struct?: DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value_from - computed: true, optional: false, required: false
-  public get valueFrom() {
-    return this.getStringAttribute('value_from');
-  }
-}
-
-export class DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsOutputReference {
-    return new DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEcsTaskDefinitionContainerDefinitionsSecretsToHclTerraform(struct);
 }
 export interface DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfiguration {
 }
@@ -933,7 +863,7 @@ export class DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationOutpu
   }
 
   // secret_options - computed: true, optional: false, required: false
-  private _secretOptions = new DataAwsccEcsTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsList(this, "secret_options", false);
+  private _secretOptions = new DataAwsccEcsTaskDefinitionContainerDefinitionsSecretsList(this, "secret_options", false);
   public get secretOptions() {
     return this._secretOptions;
   }
@@ -2282,81 +2212,11 @@ export interface DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationP
 }
 
 export function dataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesToTerraform(struct?: DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEcsTaskDefinitionContainerDefinitionsEnvironmentToTerraform(struct);
 }
-
 
 export function dataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesToHclTerraform(struct?: DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesOutputReference {
-    return new DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEcsTaskDefinitionContainerDefinitionsEnvironmentToHclTerraform(struct);
 }
 export interface DataAwsccEcsTaskDefinitionProxyConfiguration {
 }
@@ -2413,7 +2273,7 @@ export class DataAwsccEcsTaskDefinitionProxyConfigurationOutputReference extends
   }
 
   // proxy_configuration_properties - computed: true, optional: false, required: false
-  private _proxyConfigurationProperties = new DataAwsccEcsTaskDefinitionProxyConfigurationProxyConfigurationPropertiesList(this, "proxy_configuration_properties", true);
+  private _proxyConfigurationProperties = new DataAwsccEcsTaskDefinitionContainerDefinitionsEnvironmentList(this, "proxy_configuration_properties", true);
   public get proxyConfigurationProperties() {
     return this._proxyConfigurationProperties;
   }

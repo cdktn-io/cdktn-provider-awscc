@@ -442,140 +442,21 @@ export interface DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettings {
 }
 
 export function dataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsToTerraform(struct?: DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform(struct);
 }
-
 
 export function dataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsToHclTerraform(struct?: DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // parameter_name - computed: true, optional: false, required: false
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-
-  // parameter_value - computed: true, optional: false, required: false
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-}
-
-export class DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsOutputReference {
-    return new DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccPcsClusterSlurmConfigurationSlurmCustomSettingsToHclTerraform(struct);
 }
 export interface DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKey {
 }
 
 export function dataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKeyToTerraform(struct?: DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcsClusterSlurmConfigurationAuthKeyToTerraform(struct);
 }
-
 
 export function dataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKeyToHclTerraform(struct?: DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // secret_arn - computed: true, optional: false, required: false
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-
-  // secret_version - computed: true, optional: false, required: false
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
+  return dataAwsccPcsClusterSlurmConfigurationAuthKeyToHclTerraform(struct);
 }
 export interface DataAwsccPcsClusterSlurmConfigurationJwtAuth {
 }
@@ -627,7 +508,7 @@ export class DataAwsccPcsClusterSlurmConfigurationJwtAuthOutputReference extends
   }
 
   // jwt_key - computed: true, optional: false, required: false
-  private _jwtKey = new DataAwsccPcsClusterSlurmConfigurationJwtAuthJwtKeyOutputReference(this, "jwt_key");
+  private _jwtKey = new DataAwsccPcsClusterSlurmConfigurationAuthKeyOutputReference(this, "jwt_key");
   public get jwtKey() {
     return this._jwtKey;
   }
@@ -770,81 +651,11 @@ export interface DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettings {
 }
 
 export function dataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsToTerraform(struct?: DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcsClusterSlurmConfigurationSlurmCustomSettingsToTerraform(struct);
 }
-
 
 export function dataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsToHclTerraform(struct?: DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // parameter_name - computed: true, optional: false, required: false
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-
-  // parameter_value - computed: true, optional: false, required: false
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-}
-
-export class DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsOutputReference {
-    return new DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccPcsClusterSlurmConfigurationSlurmCustomSettingsToHclTerraform(struct);
 }
 export interface DataAwsccPcsClusterSlurmConfiguration {
 }
@@ -908,7 +719,7 @@ export class DataAwsccPcsClusterSlurmConfigurationOutputReference extends cdktn.
   }
 
   // cgroup_custom_settings - computed: true, optional: false, required: false
-  private _cgroupCustomSettings = new DataAwsccPcsClusterSlurmConfigurationCgroupCustomSettingsList(this, "cgroup_custom_settings", false);
+  private _cgroupCustomSettings = new DataAwsccPcsClusterSlurmConfigurationSlurmCustomSettingsList(this, "cgroup_custom_settings", false);
   public get cgroupCustomSettings() {
     return this._cgroupCustomSettings;
   }
@@ -937,7 +748,7 @@ export class DataAwsccPcsClusterSlurmConfigurationOutputReference extends cdktn.
   }
 
   // slurmdbd_custom_settings - computed: true, optional: false, required: false
-  private _slurmdbdCustomSettings = new DataAwsccPcsClusterSlurmConfigurationSlurmdbdCustomSettingsList(this, "slurmdbd_custom_settings", false);
+  private _slurmdbdCustomSettings = new DataAwsccPcsClusterSlurmConfigurationSlurmCustomSettingsList(this, "slurmdbd_custom_settings", false);
   public get slurmdbdCustomSettings() {
     return this._slurmdbdCustomSettings;
   }

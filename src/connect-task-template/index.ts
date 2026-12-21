@@ -93,91 +93,11 @@ export interface ConnectTaskTemplateConstraintsInvisibleFieldsId {
 }
 
 export function connectTaskTemplateConstraintsInvisibleFieldsIdToTerraform(struct?: ConnectTaskTemplateConstraintsInvisibleFieldsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function connectTaskTemplateConstraintsInvisibleFieldsIdToHclTerraform(struct?: ConnectTaskTemplateConstraintsInvisibleFieldsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectTaskTemplateConstraintsInvisibleFieldsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectTaskTemplateConstraintsInvisibleFieldsId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectTaskTemplateConstraintsInvisibleFieldsId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface ConnectTaskTemplateConstraintsInvisibleFields {
   /**
@@ -192,113 +112,11 @@ export interface ConnectTaskTemplateConstraintsInvisibleFields {
 }
 
 export function connectTaskTemplateConstraintsInvisibleFieldsToTerraform(struct?: ConnectTaskTemplateConstraintsInvisibleFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: connectTaskTemplateConstraintsInvisibleFieldsIdToTerraform(struct!.id),
-  }
+  return connectTaskTemplateConstraintsReadOnlyFieldsToTerraform(struct);
 }
-
 
 export function connectTaskTemplateConstraintsInvisibleFieldsToHclTerraform(struct?: ConnectTaskTemplateConstraintsInvisibleFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: connectTaskTemplateConstraintsInvisibleFieldsIdToHclTerraform(struct!.id),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectTaskTemplateConstraintsInvisibleFieldsId",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectTaskTemplateConstraintsInvisibleFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ConnectTaskTemplateConstraintsInvisibleFields | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectTaskTemplateConstraintsInvisibleFields | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id.internalValue = value.id;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id = new ConnectTaskTemplateConstraintsInvisibleFieldsIdOutputReference(this, "id");
-  public get id() {
-    return this._id;
-  }
-  public putId(value: ConnectTaskTemplateConstraintsInvisibleFieldsId) {
-    this._id.internalValue = value;
-  }
-  public resetId() {
-    this._id.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id.internalValue;
-  }
-}
-
-export class ConnectTaskTemplateConstraintsInvisibleFieldsList extends cdktn.ComplexList {
-  public internalValue? : ConnectTaskTemplateConstraintsInvisibleFields[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ConnectTaskTemplateConstraintsInvisibleFieldsOutputReference {
-    return new ConnectTaskTemplateConstraintsInvisibleFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform(struct);
 }
 export interface ConnectTaskTemplateConstraintsReadOnlyFieldsId {
   /**
@@ -310,91 +128,11 @@ export interface ConnectTaskTemplateConstraintsReadOnlyFieldsId {
 }
 
 export function connectTaskTemplateConstraintsReadOnlyFieldsIdToTerraform(struct?: ConnectTaskTemplateConstraintsReadOnlyFieldsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function connectTaskTemplateConstraintsReadOnlyFieldsIdToHclTerraform(struct?: ConnectTaskTemplateConstraintsReadOnlyFieldsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectTaskTemplateConstraintsReadOnlyFieldsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectTaskTemplateConstraintsReadOnlyFieldsId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectTaskTemplateConstraintsReadOnlyFieldsId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface ConnectTaskTemplateConstraintsReadOnlyFields {
   /**
@@ -414,7 +152,7 @@ export function connectTaskTemplateConstraintsReadOnlyFieldsToTerraform(struct?:
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    id: connectTaskTemplateConstraintsReadOnlyFieldsIdToTerraform(struct!.id),
+    id: connectTaskTemplateFieldsIdToTerraform(struct!.id),
   }
 }
 
@@ -426,10 +164,10 @@ export function connectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform(struc
   }
   const attrs = {
     id: {
-      value: connectTaskTemplateConstraintsReadOnlyFieldsIdToHclTerraform(struct!.id),
+      value: connectTaskTemplateFieldsIdToHclTerraform(struct!.id),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectTaskTemplateConstraintsReadOnlyFieldsId",
+      storageClassType: "ConnectTaskTemplateFieldsId",
     },
   };
 
@@ -482,7 +220,7 @@ export class ConnectTaskTemplateConstraintsReadOnlyFieldsOutputReference extends
   }
 
   // id - computed: true, optional: true, required: false
-  private _id = new ConnectTaskTemplateConstraintsReadOnlyFieldsIdOutputReference(this, "id");
+  private _id = new ConnectTaskTemplateFieldsIdOutputReference(this, "id");
   public get id() {
     return this._id;
   }
@@ -493,7 +231,7 @@ export class ConnectTaskTemplateConstraintsReadOnlyFieldsOutputReference extends
     this._id.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get idInput() {
+  public get idInput(): ConnectTaskTemplateConstraintsReadOnlyFieldsId | cdktn.IResolvable | undefined {
     return this._id.internalValue;
   }
 }
@@ -527,91 +265,11 @@ export interface ConnectTaskTemplateConstraintsRequiredFieldsId {
 }
 
 export function connectTaskTemplateConstraintsRequiredFieldsIdToTerraform(struct?: ConnectTaskTemplateConstraintsRequiredFieldsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function connectTaskTemplateConstraintsRequiredFieldsIdToHclTerraform(struct?: ConnectTaskTemplateConstraintsRequiredFieldsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectTaskTemplateConstraintsRequiredFieldsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectTaskTemplateConstraintsRequiredFieldsId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectTaskTemplateConstraintsRequiredFieldsId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface ConnectTaskTemplateConstraintsRequiredFields {
   /**
@@ -626,113 +284,11 @@ export interface ConnectTaskTemplateConstraintsRequiredFields {
 }
 
 export function connectTaskTemplateConstraintsRequiredFieldsToTerraform(struct?: ConnectTaskTemplateConstraintsRequiredFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: connectTaskTemplateConstraintsRequiredFieldsIdToTerraform(struct!.id),
-  }
+  return connectTaskTemplateConstraintsReadOnlyFieldsToTerraform(struct);
 }
-
 
 export function connectTaskTemplateConstraintsRequiredFieldsToHclTerraform(struct?: ConnectTaskTemplateConstraintsRequiredFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: connectTaskTemplateConstraintsRequiredFieldsIdToHclTerraform(struct!.id),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectTaskTemplateConstraintsRequiredFieldsId",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectTaskTemplateConstraintsRequiredFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ConnectTaskTemplateConstraintsRequiredFields | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectTaskTemplateConstraintsRequiredFields | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id.internalValue = value.id;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id = new ConnectTaskTemplateConstraintsRequiredFieldsIdOutputReference(this, "id");
-  public get id() {
-    return this._id;
-  }
-  public putId(value: ConnectTaskTemplateConstraintsRequiredFieldsId) {
-    this._id.internalValue = value;
-  }
-  public resetId() {
-    this._id.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id.internalValue;
-  }
-}
-
-export class ConnectTaskTemplateConstraintsRequiredFieldsList extends cdktn.ComplexList {
-  public internalValue? : ConnectTaskTemplateConstraintsRequiredFields[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ConnectTaskTemplateConstraintsRequiredFieldsOutputReference {
-    return new ConnectTaskTemplateConstraintsRequiredFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform(struct);
 }
 export interface ConnectTaskTemplateConstraints {
   /**
@@ -761,9 +317,9 @@ export function connectTaskTemplateConstraintsToTerraform(struct?: ConnectTaskTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    invisible_fields: cdktn.listMapper(connectTaskTemplateConstraintsInvisibleFieldsToTerraform, false)(struct!.invisibleFields),
+    invisible_fields: cdktn.listMapper(connectTaskTemplateConstraintsReadOnlyFieldsToTerraform, false)(struct!.invisibleFields),
     read_only_fields: cdktn.listMapper(connectTaskTemplateConstraintsReadOnlyFieldsToTerraform, false)(struct!.readOnlyFields),
-    required_fields: cdktn.listMapper(connectTaskTemplateConstraintsRequiredFieldsToTerraform, false)(struct!.requiredFields),
+    required_fields: cdktn.listMapper(connectTaskTemplateConstraintsReadOnlyFieldsToTerraform, false)(struct!.requiredFields),
   }
 }
 
@@ -775,10 +331,10 @@ export function connectTaskTemplateConstraintsToHclTerraform(struct?: ConnectTas
   }
   const attrs = {
     invisible_fields: {
-      value: cdktn.listMapperHcl(connectTaskTemplateConstraintsInvisibleFieldsToHclTerraform, false)(struct!.invisibleFields),
+      value: cdktn.listMapperHcl(connectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform, false)(struct!.invisibleFields),
       isBlock: true,
       type: "list",
-      storageClassType: "ConnectTaskTemplateConstraintsInvisibleFieldsList",
+      storageClassType: "ConnectTaskTemplateConstraintsReadOnlyFieldsList",
     },
     read_only_fields: {
       value: cdktn.listMapperHcl(connectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform, false)(struct!.readOnlyFields),
@@ -787,10 +343,10 @@ export function connectTaskTemplateConstraintsToHclTerraform(struct?: ConnectTas
       storageClassType: "ConnectTaskTemplateConstraintsReadOnlyFieldsList",
     },
     required_fields: {
-      value: cdktn.listMapperHcl(connectTaskTemplateConstraintsRequiredFieldsToHclTerraform, false)(struct!.requiredFields),
+      value: cdktn.listMapperHcl(connectTaskTemplateConstraintsReadOnlyFieldsToHclTerraform, false)(struct!.requiredFields),
       isBlock: true,
       type: "list",
-      storageClassType: "ConnectTaskTemplateConstraintsRequiredFieldsList",
+      storageClassType: "ConnectTaskTemplateConstraintsReadOnlyFieldsList",
     },
   };
 
@@ -853,7 +409,7 @@ export class ConnectTaskTemplateConstraintsOutputReference extends cdktn.Complex
   }
 
   // invisible_fields - computed: true, optional: true, required: false
-  private _invisibleFields = new ConnectTaskTemplateConstraintsInvisibleFieldsList(this, "invisible_fields", false);
+  private _invisibleFields = new ConnectTaskTemplateConstraintsReadOnlyFieldsList(this, "invisible_fields", false);
   public get invisibleFields() {
     return this._invisibleFields;
   }
@@ -864,7 +420,7 @@ export class ConnectTaskTemplateConstraintsOutputReference extends cdktn.Complex
     this._invisibleFields.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get invisibleFieldsInput() {
+  public get invisibleFieldsInput(): ConnectTaskTemplateConstraintsInvisibleFields[] | cdktn.IResolvable | undefined {
     return this._invisibleFields.internalValue;
   }
 
@@ -885,7 +441,7 @@ export class ConnectTaskTemplateConstraintsOutputReference extends cdktn.Complex
   }
 
   // required_fields - computed: true, optional: true, required: false
-  private _requiredFields = new ConnectTaskTemplateConstraintsRequiredFieldsList(this, "required_fields", false);
+  private _requiredFields = new ConnectTaskTemplateConstraintsReadOnlyFieldsList(this, "required_fields", false);
   public get requiredFields() {
     return this._requiredFields;
   }
@@ -896,7 +452,7 @@ export class ConnectTaskTemplateConstraintsOutputReference extends cdktn.Complex
     this._requiredFields.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requiredFieldsInput() {
+  public get requiredFieldsInput(): ConnectTaskTemplateConstraintsRequiredFields[] | cdktn.IResolvable | undefined {
     return this._requiredFields.internalValue;
   }
 }
@@ -1006,91 +562,11 @@ export interface ConnectTaskTemplateDefaultsId {
 }
 
 export function connectTaskTemplateDefaultsIdToTerraform(struct?: ConnectTaskTemplateDefaultsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectTaskTemplateFieldsIdToTerraform(struct);
 }
-
 
 export function connectTaskTemplateDefaultsIdToHclTerraform(struct?: ConnectTaskTemplateDefaultsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectTaskTemplateDefaultsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectTaskTemplateDefaultsId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectTaskTemplateDefaultsId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectTaskTemplateFieldsIdToHclTerraform(struct);
 }
 export interface ConnectTaskTemplateDefaults {
   /**
@@ -1117,7 +593,7 @@ export function connectTaskTemplateDefaultsToTerraform(struct?: ConnectTaskTempl
   }
   return {
     default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    id: connectTaskTemplateDefaultsIdToTerraform(struct!.id),
+    id: connectTaskTemplateFieldsIdToTerraform(struct!.id),
   }
 }
 
@@ -1135,10 +611,10 @@ export function connectTaskTemplateDefaultsToHclTerraform(struct?: ConnectTaskTe
       storageClassType: "string",
     },
     id: {
-      value: connectTaskTemplateDefaultsIdToHclTerraform(struct!.id),
+      value: connectTaskTemplateFieldsIdToHclTerraform(struct!.id),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectTaskTemplateDefaultsId",
+      storageClassType: "ConnectTaskTemplateFieldsId",
     },
   };
 
@@ -1213,7 +689,7 @@ export class ConnectTaskTemplateDefaultsOutputReference extends cdktn.ComplexObj
   }
 
   // id - computed: true, optional: true, required: false
-  private _id = new ConnectTaskTemplateDefaultsIdOutputReference(this, "id");
+  private _id = new ConnectTaskTemplateFieldsIdOutputReference(this, "id");
   public get id() {
     return this._id;
   }
@@ -1224,7 +700,7 @@ export class ConnectTaskTemplateDefaultsOutputReference extends cdktn.ComplexObj
     this._id.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get idInput() {
+  public get idInput(): ConnectTaskTemplateDefaultsId | cdktn.IResolvable | undefined {
     return this._id.internalValue;
   }
 }

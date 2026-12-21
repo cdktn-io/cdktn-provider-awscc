@@ -307,55 +307,11 @@ export interface DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptions {
 }
 
 export function dataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptionsToTerraform(struct?: DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDatasyncLocationFsxOntapProtocolNfsMountOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptionsToHclTerraform(struct?: DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccDatasyncLocationFsxOntapProtocolNfsMountOptionsToHclTerraform(struct);
 }
 export interface DataAwsccDatasyncLocationFsxOntapProtocolSmb {
 }
@@ -430,7 +386,7 @@ export class DataAwsccDatasyncLocationFsxOntapProtocolSmbOutputReference extends
   }
 
   // mount_options - computed: true, optional: false, required: false
-  private _mountOptions = new DataAwsccDatasyncLocationFsxOntapProtocolSmbMountOptionsOutputReference(this, "mount_options");
+  private _mountOptions = new DataAwsccDatasyncLocationFsxOntapProtocolNfsMountOptionsOutputReference(this, "mount_options");
   public get mountOptions() {
     return this._mountOptions;
   }

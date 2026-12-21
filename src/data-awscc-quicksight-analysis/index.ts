@@ -106,81 +106,11 @@ export interface DataAwsccQuicksightAnalysisParametersDateTimeParameters {
 }
 
 export function dataAwsccQuicksightAnalysisParametersDateTimeParametersToTerraform(struct?: DataAwsccQuicksightAnalysisParametersDateTimeParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightAnalysisParametersStringParametersToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightAnalysisParametersDateTimeParametersToHclTerraform(struct?: DataAwsccQuicksightAnalysisParametersDateTimeParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightAnalysisParametersDateTimeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightAnalysisParametersDateTimeParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightAnalysisParametersDateTimeParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataAwsccQuicksightAnalysisParametersDateTimeParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightAnalysisParametersDateTimeParametersOutputReference {
-    return new DataAwsccQuicksightAnalysisParametersDateTimeParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightAnalysisParametersStringParametersToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightAnalysisParametersDecimalParameters {
 }
@@ -266,81 +196,11 @@ export interface DataAwsccQuicksightAnalysisParametersIntegerParameters {
 }
 
 export function dataAwsccQuicksightAnalysisParametersIntegerParametersToTerraform(struct?: DataAwsccQuicksightAnalysisParametersIntegerParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightAnalysisParametersDecimalParametersToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightAnalysisParametersIntegerParametersToHclTerraform(struct?: DataAwsccQuicksightAnalysisParametersIntegerParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightAnalysisParametersIntegerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightAnalysisParametersIntegerParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightAnalysisParametersIntegerParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-}
-
-export class DataAwsccQuicksightAnalysisParametersIntegerParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightAnalysisParametersIntegerParametersOutputReference {
-    return new DataAwsccQuicksightAnalysisParametersIntegerParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightAnalysisParametersDecimalParametersToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightAnalysisParametersStringParameters {
 }
@@ -472,7 +332,7 @@ export class DataAwsccQuicksightAnalysisParametersOutputReference extends cdktn.
   }
 
   // date_time_parameters - computed: true, optional: false, required: false
-  private _dateTimeParameters = new DataAwsccQuicksightAnalysisParametersDateTimeParametersList(this, "date_time_parameters", false);
+  private _dateTimeParameters = new DataAwsccQuicksightAnalysisParametersStringParametersList(this, "date_time_parameters", false);
   public get dateTimeParameters() {
     return this._dateTimeParameters;
   }
@@ -484,7 +344,7 @@ export class DataAwsccQuicksightAnalysisParametersOutputReference extends cdktn.
   }
 
   // integer_parameters - computed: true, optional: false, required: false
-  private _integerParameters = new DataAwsccQuicksightAnalysisParametersIntegerParametersList(this, "integer_parameters", false);
+  private _integerParameters = new DataAwsccQuicksightAnalysisParametersDecimalParametersList(this, "integer_parameters", false);
   public get integerParameters() {
     return this._integerParameters;
   }

@@ -149,91 +149,11 @@ export interface LambdaEventInvokeConfigDestinationConfigOnSuccess {
 }
 
 export function lambdaEventInvokeConfigDestinationConfigOnSuccessToTerraform(struct?: LambdaEventInvokeConfigDestinationConfigOnSuccess | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    destination: cdktn.stringToTerraform(struct!.destination),
-  }
+  return lambdaEventInvokeConfigDestinationConfigOnFailureToTerraform(struct);
 }
-
 
 export function lambdaEventInvokeConfigDestinationConfigOnSuccessToHclTerraform(struct?: LambdaEventInvokeConfigDestinationConfigOnSuccess | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    destination: {
-      value: cdktn.stringToHclTerraform(struct!.destination),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LambdaEventInvokeConfigDestinationConfigOnSuccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): LambdaEventInvokeConfigDestinationConfigOnSuccess | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._destination !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.destination = this._destination;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LambdaEventInvokeConfigDestinationConfigOnSuccess | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._destination = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._destination = value.destination;
-    }
-  }
-
-  // destination - computed: true, optional: true, required: false
-  private _destination?: string; 
-  public get destination() {
-    return this.getStringAttribute('destination');
-  }
-  public set destination(value: string) {
-    this._destination = value;
-  }
-  public resetDestination() {
-    this._destination = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get destinationInput() {
-    return this._destination;
-  }
+  return lambdaEventInvokeConfigDestinationConfigOnFailureToHclTerraform(struct);
 }
 export interface LambdaEventInvokeConfigDestinationConfig {
   /**
@@ -257,7 +177,7 @@ export function lambdaEventInvokeConfigDestinationConfigToTerraform(struct?: Lam
   }
   return {
     on_failure: lambdaEventInvokeConfigDestinationConfigOnFailureToTerraform(struct!.onFailure),
-    on_success: lambdaEventInvokeConfigDestinationConfigOnSuccessToTerraform(struct!.onSuccess),
+    on_success: lambdaEventInvokeConfigDestinationConfigOnFailureToTerraform(struct!.onSuccess),
   }
 }
 
@@ -275,10 +195,10 @@ export function lambdaEventInvokeConfigDestinationConfigToHclTerraform(struct?: 
       storageClassType: "LambdaEventInvokeConfigDestinationConfigOnFailure",
     },
     on_success: {
-      value: lambdaEventInvokeConfigDestinationConfigOnSuccessToHclTerraform(struct!.onSuccess),
+      value: lambdaEventInvokeConfigDestinationConfigOnFailureToHclTerraform(struct!.onSuccess),
       isBlock: true,
       type: "struct",
-      storageClassType: "LambdaEventInvokeConfigDestinationConfigOnSuccess",
+      storageClassType: "LambdaEventInvokeConfigDestinationConfigOnFailure",
     },
   };
 
@@ -351,7 +271,7 @@ export class LambdaEventInvokeConfigDestinationConfigOutputReference extends cdk
   }
 
   // on_success - computed: true, optional: true, required: false
-  private _onSuccess = new LambdaEventInvokeConfigDestinationConfigOnSuccessOutputReference(this, "on_success");
+  private _onSuccess = new LambdaEventInvokeConfigDestinationConfigOnFailureOutputReference(this, "on_success");
   public get onSuccess() {
     return this._onSuccess;
   }
@@ -362,7 +282,7 @@ export class LambdaEventInvokeConfigDestinationConfigOutputReference extends cdk
     this._onSuccess.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onSuccessInput() {
+  public get onSuccessInput(): LambdaEventInvokeConfigDestinationConfigOnSuccess | cdktn.IResolvable | undefined {
     return this._onSuccess.internalValue;
   }
 }

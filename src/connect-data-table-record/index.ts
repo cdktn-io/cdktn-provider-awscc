@@ -37,142 +37,11 @@ export interface ConnectDataTableRecordDataTableRecordPrimaryValues {
 }
 
 export function connectDataTableRecordDataTableRecordPrimaryValuesToTerraform(struct?: ConnectDataTableRecordDataTableRecordPrimaryValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute_id: cdktn.stringToTerraform(struct!.attributeId),
-    attribute_value: cdktn.stringToTerraform(struct!.attributeValue),
-  }
+  return connectDataTableRecordDataTableRecordValuesToTerraform(struct);
 }
-
 
 export function connectDataTableRecordDataTableRecordPrimaryValuesToHclTerraform(struct?: ConnectDataTableRecordDataTableRecordPrimaryValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute_id: {
-      value: cdktn.stringToHclTerraform(struct!.attributeId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    attribute_value: {
-      value: cdktn.stringToHclTerraform(struct!.attributeValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectDataTableRecordDataTableRecordPrimaryValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ConnectDataTableRecordDataTableRecordPrimaryValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributeId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeId = this._attributeId;
-    }
-    if (this._attributeValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeValue = this._attributeValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectDataTableRecordDataTableRecordPrimaryValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributeId = undefined;
-      this._attributeValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributeId = value.attributeId;
-      this._attributeValue = value.attributeValue;
-    }
-  }
-
-  // attribute_id - computed: true, optional: true, required: false
-  private _attributeId?: string; 
-  public get attributeId() {
-    return this.getStringAttribute('attribute_id');
-  }
-  public set attributeId(value: string) {
-    this._attributeId = value;
-  }
-  public resetAttributeId() {
-    this._attributeId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeIdInput() {
-    return this._attributeId;
-  }
-
-  // attribute_value - computed: true, optional: true, required: false
-  private _attributeValue?: string; 
-  public get attributeValue() {
-    return this.getStringAttribute('attribute_value');
-  }
-  public set attributeValue(value: string) {
-    this._attributeValue = value;
-  }
-  public resetAttributeValue() {
-    this._attributeValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeValueInput() {
-    return this._attributeValue;
-  }
-}
-
-export class ConnectDataTableRecordDataTableRecordPrimaryValuesList extends cdktn.ComplexList {
-  public internalValue? : ConnectDataTableRecordDataTableRecordPrimaryValues[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ConnectDataTableRecordDataTableRecordPrimaryValuesOutputReference {
-    return new ConnectDataTableRecordDataTableRecordPrimaryValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectDataTableRecordDataTableRecordValuesToHclTerraform(struct);
 }
 export interface ConnectDataTableRecordDataTableRecordValues {
   /**
@@ -340,7 +209,7 @@ export function connectDataTableRecordDataTableRecordToTerraform(struct?: Connec
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    primary_values: cdktn.listMapper(connectDataTableRecordDataTableRecordPrimaryValuesToTerraform, false)(struct!.primaryValues),
+    primary_values: cdktn.listMapper(connectDataTableRecordDataTableRecordValuesToTerraform, false)(struct!.primaryValues),
     values: cdktn.listMapper(connectDataTableRecordDataTableRecordValuesToTerraform, false)(struct!.values),
   }
 }
@@ -353,10 +222,10 @@ export function connectDataTableRecordDataTableRecordToHclTerraform(struct?: Con
   }
   const attrs = {
     primary_values: {
-      value: cdktn.listMapperHcl(connectDataTableRecordDataTableRecordPrimaryValuesToHclTerraform, false)(struct!.primaryValues),
+      value: cdktn.listMapperHcl(connectDataTableRecordDataTableRecordValuesToHclTerraform, false)(struct!.primaryValues),
       isBlock: true,
       type: "list",
-      storageClassType: "ConnectDataTableRecordDataTableRecordPrimaryValuesList",
+      storageClassType: "ConnectDataTableRecordDataTableRecordValuesList",
     },
     values: {
       value: cdktn.listMapperHcl(connectDataTableRecordDataTableRecordValuesToHclTerraform, false)(struct!.values),
@@ -419,7 +288,7 @@ export class ConnectDataTableRecordDataTableRecordOutputReference extends cdktn.
   }
 
   // primary_values - computed: true, optional: true, required: false
-  private _primaryValues = new ConnectDataTableRecordDataTableRecordPrimaryValuesList(this, "primary_values", false);
+  private _primaryValues = new ConnectDataTableRecordDataTableRecordValuesList(this, "primary_values", false);
   public get primaryValues() {
     return this._primaryValues;
   }
@@ -430,7 +299,7 @@ export class ConnectDataTableRecordDataTableRecordOutputReference extends cdktn.
     this._primaryValues.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get primaryValuesInput() {
+  public get primaryValuesInput(): ConnectDataTableRecordDataTableRecordPrimaryValues[] | cdktn.IResolvable | undefined {
     return this._primaryValues.internalValue;
   }
 

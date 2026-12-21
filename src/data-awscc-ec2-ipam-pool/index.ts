@@ -26,81 +26,11 @@ export interface DataAwsccEc2IpamPoolAllocationResourceTags {
 }
 
 export function dataAwsccEc2IpamPoolAllocationResourceTagsToTerraform(struct?: DataAwsccEc2IpamPoolAllocationResourceTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2IpamPoolTagsToTerraform(struct);
 }
-
 
 export function dataAwsccEc2IpamPoolAllocationResourceTagsToHclTerraform(struct?: DataAwsccEc2IpamPoolAllocationResourceTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2IpamPoolAllocationResourceTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2IpamPoolAllocationResourceTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2IpamPoolAllocationResourceTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsccEc2IpamPoolAllocationResourceTagsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2IpamPoolAllocationResourceTagsOutputReference {
-    return new DataAwsccEc2IpamPoolAllocationResourceTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2IpamPoolTagsToHclTerraform(struct);
 }
 export interface DataAwsccEc2IpamPoolProvisionedCidrs {
 }
@@ -406,7 +336,7 @@ export class DataAwsccEc2IpamPool extends cdktn.TerraformDataSource {
   }
 
   // allocation_resource_tags - computed: true, optional: false, required: false
-  private _allocationResourceTags = new DataAwsccEc2IpamPoolAllocationResourceTagsList(this, "allocation_resource_tags", true);
+  private _allocationResourceTags = new DataAwsccEc2IpamPoolTagsList(this, "allocation_resource_tags", true);
   public get allocationResourceTags() {
     return this._allocationResourceTags;
   }

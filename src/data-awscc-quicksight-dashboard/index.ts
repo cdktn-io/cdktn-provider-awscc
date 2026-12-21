@@ -26,55 +26,11 @@ export interface DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteri
 }
 
 export function dataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToTerraform(struct?: DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToHclTerraform(struct?: DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // availability_status - computed: true, optional: false, required: false
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
+  return dataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOption {
 }
@@ -234,7 +190,7 @@ export class DataAwsccQuicksightDashboardDashboardPublishOptionsOutputReference 
   }
 
   // ad_hoc_filtering_option - computed: true, optional: false, required: false
-  private _adHocFilteringOption = new DataAwsccQuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference(this, "ad_hoc_filtering_option");
+  private _adHocFilteringOption = new DataAwsccQuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference(this, "ad_hoc_filtering_option");
   public get adHocFilteringOption() {
     return this._adHocFilteringOption;
   }
@@ -255,81 +211,11 @@ export interface DataAwsccQuicksightDashboardParametersDateTimeParameters {
 }
 
 export function dataAwsccQuicksightDashboardParametersDateTimeParametersToTerraform(struct?: DataAwsccQuicksightDashboardParametersDateTimeParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightDashboardParametersStringParametersToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightDashboardParametersDateTimeParametersToHclTerraform(struct?: DataAwsccQuicksightDashboardParametersDateTimeParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightDashboardParametersDateTimeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightDashboardParametersDateTimeParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightDashboardParametersDateTimeParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataAwsccQuicksightDashboardParametersDateTimeParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightDashboardParametersDateTimeParametersOutputReference {
-    return new DataAwsccQuicksightDashboardParametersDateTimeParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightDashboardParametersStringParametersToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightDashboardParametersDecimalParameters {
 }
@@ -415,81 +301,11 @@ export interface DataAwsccQuicksightDashboardParametersIntegerParameters {
 }
 
 export function dataAwsccQuicksightDashboardParametersIntegerParametersToTerraform(struct?: DataAwsccQuicksightDashboardParametersIntegerParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccQuicksightDashboardParametersDecimalParametersToTerraform(struct);
 }
-
 
 export function dataAwsccQuicksightDashboardParametersIntegerParametersToHclTerraform(struct?: DataAwsccQuicksightDashboardParametersIntegerParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccQuicksightDashboardParametersIntegerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccQuicksightDashboardParametersIntegerParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccQuicksightDashboardParametersIntegerParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-}
-
-export class DataAwsccQuicksightDashboardParametersIntegerParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccQuicksightDashboardParametersIntegerParametersOutputReference {
-    return new DataAwsccQuicksightDashboardParametersIntegerParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccQuicksightDashboardParametersDecimalParametersToHclTerraform(struct);
 }
 export interface DataAwsccQuicksightDashboardParametersStringParameters {
 }
@@ -621,7 +437,7 @@ export class DataAwsccQuicksightDashboardParametersOutputReference extends cdktn
   }
 
   // date_time_parameters - computed: true, optional: false, required: false
-  private _dateTimeParameters = new DataAwsccQuicksightDashboardParametersDateTimeParametersList(this, "date_time_parameters", false);
+  private _dateTimeParameters = new DataAwsccQuicksightDashboardParametersStringParametersList(this, "date_time_parameters", false);
   public get dateTimeParameters() {
     return this._dateTimeParameters;
   }
@@ -633,7 +449,7 @@ export class DataAwsccQuicksightDashboardParametersOutputReference extends cdktn
   }
 
   // integer_parameters - computed: true, optional: false, required: false
-  private _integerParameters = new DataAwsccQuicksightDashboardParametersIntegerParametersList(this, "integer_parameters", false);
+  private _integerParameters = new DataAwsccQuicksightDashboardParametersDecimalParametersList(this, "integer_parameters", false);
   public get integerParameters() {
     return this._integerParameters;
   }

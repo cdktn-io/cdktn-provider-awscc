@@ -37,120 +37,11 @@ export interface GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfi
 }
 
 export function groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidthToTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidth | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    units: cdktn.stringToTerraform(struct!.units),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidthToHclTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidth | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    units: {
-      value: cdktn.stringToHclTerraform(struct!.units),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidthOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidth | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._units !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.units = this._units;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidth | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._units = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._units = value.units;
-      this._value = value.value;
-    }
-  }
-
-  // units - computed: true, optional: true, required: false
-  private _units?: string; 
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-  public set units(value: string) {
-    this._units = value;
-  }
-  public resetUnits() {
-    this._units = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitsInput() {
-    return this._units;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency {
   /**
@@ -164,120 +55,11 @@ export interface GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfi
 }
 
 export function groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequencyToTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    units: cdktn.stringToTerraform(struct!.units),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequencyToHclTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    units: {
-      value: cdktn.stringToHclTerraform(struct!.units),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequencyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._units !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.units = this._units;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._units = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._units = value.units;
-      this._value = value.value;
-    }
-  }
-
-  // units - computed: true, optional: true, required: false
-  private _units?: string; 
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-  public set units(value: string) {
-    this._units = value;
-  }
-  public resetUnits() {
-    this._units = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitsInput() {
-    return this._units;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfig {
   /**
@@ -300,8 +82,8 @@ export function groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfig
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bandwidth: groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidthToTerraform(struct!.bandwidth),
-    center_frequency: groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequencyToTerraform(struct!.centerFrequency),
+    bandwidth: groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct!.bandwidth),
+    center_frequency: groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct!.centerFrequency),
     polarization: cdktn.stringToTerraform(struct!.polarization),
   }
 }
@@ -314,16 +96,16 @@ export function groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfig
   }
   const attrs = {
     bandwidth: {
-      value: groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidthToHclTerraform(struct!.bandwidth),
+      value: groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct!.bandwidth),
       isBlock: true,
       type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidth",
+      storageClassType: "GroundstationConfigConfigDataAntennaUplinkConfigTargetEirp",
     },
     center_frequency: {
-      value: groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequencyToHclTerraform(struct!.centerFrequency),
+      value: groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct!.centerFrequency),
       isBlock: true,
       type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency",
+      storageClassType: "GroundstationConfigConfigDataAntennaUplinkConfigTargetEirp",
     },
     polarization: {
       value: cdktn.stringToHclTerraform(struct!.polarization),
@@ -392,7 +174,7 @@ export class GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigOut
   }
 
   // bandwidth - computed: true, optional: true, required: false
-  private _bandwidth = new GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidthOutputReference(this, "bandwidth");
+  private _bandwidth = new GroundstationConfigConfigDataAntennaUplinkConfigTargetEirpOutputReference(this, "bandwidth");
   public get bandwidth() {
     return this._bandwidth;
   }
@@ -403,12 +185,12 @@ export class GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigOut
     this._bandwidth.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bandwidthInput() {
+  public get bandwidthInput(): GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigBandwidth | cdktn.IResolvable | undefined {
     return this._bandwidth.internalValue;
   }
 
   // center_frequency - computed: true, optional: true, required: false
-  private _centerFrequency = new GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequencyOutputReference(this, "center_frequency");
+  private _centerFrequency = new GroundstationConfigConfigDataAntennaUplinkConfigTargetEirpOutputReference(this, "center_frequency");
   public get centerFrequency() {
     return this._centerFrequency;
   }
@@ -419,7 +201,7 @@ export class GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigOut
     this._centerFrequency.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get centerFrequencyInput() {
+  public get centerFrequencyInput(): GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined {
     return this._centerFrequency.internalValue;
   }
 
@@ -635,91 +417,11 @@ export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDe
 }
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfigToTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unvalidated_json: cdktn.stringToTerraform(struct!.unvalidatedJson),
-  }
+  return groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfigToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfigToHclTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unvalidated_json: {
-      value: cdktn.stringToHclTerraform(struct!.unvalidatedJson),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unvalidatedJson !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unvalidatedJson = this._unvalidatedJson;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unvalidatedJson = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unvalidatedJson = value.unvalidatedJson;
-    }
-  }
-
-  // unvalidated_json - computed: true, optional: true, required: false
-  private _unvalidatedJson?: string; 
-  public get unvalidatedJson() {
-    return this.getStringAttribute('unvalidated_json');
-  }
-  public set unvalidatedJson(value: string) {
-    this._unvalidatedJson = value;
-  }
-  public resetUnvalidatedJson() {
-    this._unvalidatedJson = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unvalidatedJsonInput() {
-    return this._unvalidatedJson;
-  }
+  return groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfigToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth {
   /**
@@ -733,120 +435,11 @@ export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSp
 }
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidthToTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    units: cdktn.stringToTerraform(struct!.units),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidthToHclTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    units: {
-      value: cdktn.stringToHclTerraform(struct!.units),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidthOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._units !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.units = this._units;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._units = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._units = value.units;
-      this._value = value.value;
-    }
-  }
-
-  // units - computed: true, optional: true, required: false
-  private _units?: string; 
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-  public set units(value: string) {
-    this._units = value;
-  }
-  public resetUnits() {
-    this._units = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitsInput() {
-    return this._units;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency {
   /**
@@ -860,120 +453,11 @@ export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSp
 }
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequencyToTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    units: cdktn.stringToTerraform(struct!.units),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequencyToHclTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    units: {
-      value: cdktn.stringToHclTerraform(struct!.units),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequencyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._units !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.units = this._units;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._units = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._units = value.units;
-      this._value = value.value;
-    }
-  }
-
-  // units - computed: true, optional: true, required: false
-  private _units?: string; 
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-  public set units(value: string) {
-    this._units = value;
-  }
-  public resetUnits() {
-    this._units = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitsInput() {
-    return this._units;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig {
   /**
@@ -991,149 +475,11 @@ export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSp
 }
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigToTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bandwidth: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidthToTerraform(struct!.bandwidth),
-    center_frequency: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequencyToTerraform(struct!.centerFrequency),
-    polarization: cdktn.stringToTerraform(struct!.polarization),
-  }
+  return groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigToHclTerraform(struct?: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bandwidth: {
-      value: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidthToHclTerraform(struct!.bandwidth),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth",
-    },
-    center_frequency: {
-      value: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequencyToHclTerraform(struct!.centerFrequency),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency",
-    },
-    polarization: {
-      value: cdktn.stringToHclTerraform(struct!.polarization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bandwidth?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bandwidth = this._bandwidth?.internalValue;
-    }
-    if (this._centerFrequency?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.centerFrequency = this._centerFrequency?.internalValue;
-    }
-    if (this._polarization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.polarization = this._polarization;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bandwidth.internalValue = undefined;
-      this._centerFrequency.internalValue = undefined;
-      this._polarization = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bandwidth.internalValue = value.bandwidth;
-      this._centerFrequency.internalValue = value.centerFrequency;
-      this._polarization = value.polarization;
-    }
-  }
-
-  // bandwidth - computed: true, optional: true, required: false
-  private _bandwidth = new GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidthOutputReference(this, "bandwidth");
-  public get bandwidth() {
-    return this._bandwidth;
-  }
-  public putBandwidth(value: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigBandwidth) {
-    this._bandwidth.internalValue = value;
-  }
-  public resetBandwidth() {
-    this._bandwidth.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bandwidthInput() {
-    return this._bandwidth.internalValue;
-  }
-
-  // center_frequency - computed: true, optional: true, required: false
-  private _centerFrequency = new GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequencyOutputReference(this, "center_frequency");
-  public get centerFrequency() {
-    return this._centerFrequency;
-  }
-  public putCenterFrequency(value: GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigCenterFrequency) {
-    this._centerFrequency.internalValue = value;
-  }
-  public resetCenterFrequency() {
-    this._centerFrequency.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get centerFrequencyInput() {
-    return this._centerFrequency.internalValue;
-  }
-
-  // polarization - computed: true, optional: true, required: false
-  private _polarization?: string; 
-  public get polarization() {
-    return this.getStringAttribute('polarization');
-  }
-  public set polarization(value: string) {
-    this._polarization = value;
-  }
-  public resetPolarization() {
-    this._polarization = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get polarizationInput() {
-    return this._polarization;
-  }
+  return groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfig {
   /**
@@ -1157,8 +503,8 @@ export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigToT
   }
   return {
     decode_config: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfigToTerraform(struct!.decodeConfig),
-    demodulation_config: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfigToTerraform(struct!.demodulationConfig),
-    spectrum_config: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigToTerraform(struct!.spectrumConfig),
+    demodulation_config: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfigToTerraform(struct!.demodulationConfig),
+    spectrum_config: groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigToTerraform(struct!.spectrumConfig),
   }
 }
 
@@ -1176,16 +522,16 @@ export function groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigToH
       storageClassType: "GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfig",
     },
     demodulation_config: {
-      value: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfigToHclTerraform(struct!.demodulationConfig),
+      value: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfigToHclTerraform(struct!.demodulationConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfig",
+      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfig",
     },
     spectrum_config: {
-      value: groundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigToHclTerraform(struct!.spectrumConfig),
+      value: groundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigToHclTerraform(struct!.spectrumConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig",
+      storageClassType: "GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfig",
     },
   };
 
@@ -1264,7 +610,7 @@ export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigOutput
   }
 
   // demodulation_config - computed: true, optional: true, required: false
-  private _demodulationConfig = new GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfigOutputReference(this, "demodulation_config");
+  private _demodulationConfig = new GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDecodeConfigOutputReference(this, "demodulation_config");
   public get demodulationConfig() {
     return this._demodulationConfig;
   }
@@ -1275,12 +621,12 @@ export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigOutput
     this._demodulationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get demodulationConfigInput() {
+  public get demodulationConfigInput(): GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigDemodulationConfig | cdktn.IResolvable | undefined {
     return this._demodulationConfig.internalValue;
   }
 
   // spectrum_config - computed: true, optional: true, required: false
-  private _spectrumConfig = new GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfigOutputReference(this, "spectrum_config");
+  private _spectrumConfig = new GroundstationConfigConfigDataAntennaDownlinkConfigSpectrumConfigOutputReference(this, "spectrum_config");
   public get spectrumConfig() {
     return this._spectrumConfig;
   }
@@ -1291,7 +637,7 @@ export class GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigOutput
     this._spectrumConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get spectrumConfigInput() {
+  public get spectrumConfigInput(): GroundstationConfigConfigDataAntennaDownlinkDemodDecodeConfigSpectrumConfig | cdktn.IResolvable | undefined {
     return this._spectrumConfig.internalValue;
   }
 }
@@ -1307,120 +653,11 @@ export interface GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigC
 }
 
 export function groundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequencyToTerraform(struct?: GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    units: cdktn.stringToTerraform(struct!.units),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct);
 }
-
 
 export function groundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequencyToHclTerraform(struct?: GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    units: {
-      value: cdktn.stringToHclTerraform(struct!.units),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequencyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._units !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.units = this._units;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._units = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._units = value.units;
-      this._value = value.value;
-    }
-  }
-
-  // units - computed: true, optional: true, required: false
-  private _units?: string; 
-  public get units() {
-    return this.getStringAttribute('units');
-  }
-  public set units(value: string) {
-    this._units = value;
-  }
-  public resetUnits() {
-    this._units = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitsInput() {
-    return this._units;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct);
 }
 export interface GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfig {
   /**
@@ -1439,7 +676,7 @@ export function groundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigTo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    center_frequency: groundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequencyToTerraform(struct!.centerFrequency),
+    center_frequency: groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToTerraform(struct!.centerFrequency),
     polarization: cdktn.stringToTerraform(struct!.polarization),
   }
 }
@@ -1452,10 +689,10 @@ export function groundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigTo
   }
   const attrs = {
     center_frequency: {
-      value: groundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequencyToHclTerraform(struct!.centerFrequency),
+      value: groundstationConfigConfigDataAntennaUplinkConfigTargetEirpToHclTerraform(struct!.centerFrequency),
       isBlock: true,
       type: "struct",
-      storageClassType: "GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequency",
+      storageClassType: "GroundstationConfigConfigDataAntennaUplinkConfigTargetEirp",
     },
     polarization: {
       value: cdktn.stringToHclTerraform(struct!.polarization),
@@ -1518,7 +755,7 @@ export class GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigOutpu
   }
 
   // center_frequency - computed: true, optional: true, required: false
-  private _centerFrequency = new GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequencyOutputReference(this, "center_frequency");
+  private _centerFrequency = new GroundstationConfigConfigDataAntennaUplinkConfigTargetEirpOutputReference(this, "center_frequency");
   public get centerFrequency() {
     return this._centerFrequency;
   }
@@ -1529,7 +766,7 @@ export class GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigOutpu
     this._centerFrequency.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get centerFrequencyInput() {
+  public get centerFrequencyInput(): GroundstationConfigConfigDataAntennaUplinkConfigSpectrumConfigCenterFrequency | cdktn.IResolvable | undefined {
     return this._centerFrequency.internalValue;
   }
 

@@ -317,120 +317,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: true, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: true, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustom {
   /**
@@ -578,120 +469,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2 {
   /**
@@ -725,7 +507,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     access_token: cdktn.stringToTerraform(struct!.accessToken),
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequestToTerraform(struct!.oAuthRequest),
+    o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct!.oAuthRequest),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
   }
 }
@@ -756,10 +538,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequestToHclTerraform(struct!.oAuthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct!.oAuthRequest),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequest",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequest",
     },
     refresh_token: {
       value: cdktn.stringToHclTerraform(struct!.refreshToken),
@@ -888,7 +670,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // o_auth_request - computed: true, optional: true, required: false
-  private _oAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequestOutputReference(this, "o_auth_request");
+  private _oAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestOutputReference(this, "o_auth_request");
   public get oAuthRequest() {
     return this._oAuthRequest;
   }
@@ -899,7 +681,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oAuthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oAuthRequestInput() {
+  public get oAuthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OAuthRequest | cdktn.IResolvable | undefined {
     return this._oAuthRequest.internalValue;
   }
 
@@ -950,7 +732,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
   return {
     api_key: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorApiKeyToTerraform(struct!.apiKey),
     authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    basic: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToTerraform(struct!.basic),
+    basic: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.basic),
     custom: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustomToTerraform(struct!.custom),
     oauth_2: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2ToTerraform(struct!.oauth2),
   }
@@ -976,10 +758,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     basic: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToHclTerraform(struct!.basic),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.basic),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva",
     },
     custom: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustomToHclTerraform(struct!.custom),
@@ -1098,7 +880,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // basic - computed: true, optional: true, required: false
-  private _basic = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicOutputReference(this, "basic");
+  private _basic = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "basic");
   public get basic() {
     return this._basic;
   }
@@ -1109,7 +891,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._basic.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basicInput() {
+  public get basicInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | cdktn.IResolvable | undefined {
     return this._basic.internalValue;
   }
 
@@ -1389,120 +1171,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalytics {
   /**
@@ -1546,7 +1219,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     access_token: cdktn.stringToTerraform(struct!.accessToken),
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
+    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
   }
 }
@@ -1577,10 +1250,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     connector_o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequest",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequest",
     },
     refresh_token: {
       value: cdktn.stringToHclTerraform(struct!.refreshToken),
@@ -1709,7 +1382,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // connector_o_auth_request - computed: true, optional: true, required: false
-  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
+  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
   public get connectorOAuthRequest() {
     return this._connectorOAuthRequest;
   }
@@ -1720,7 +1393,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._connectorOAuthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get connectorOAuthRequestInput() {
+  public get connectorOAuthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsConnectorOAuthRequest | cdktn.IResolvable | undefined {
     return this._connectorOAuthRequest.internalValue;
   }
 
@@ -1958,120 +1631,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo {
   /**
@@ -2101,178 +1665,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    connector_o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequest",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._connectorOAuthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.connectorOAuthRequest = this._connectorOAuthRequest?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessToken = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._connectorOAuthRequest.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessToken = value.accessToken;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._connectorOAuthRequest.internalValue = value.connectorOAuthRequest;
-    }
-  }
-
-  // access_token - computed: true, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // connector_o_auth_request - computed: true, optional: true, required: false
-  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
-  public get connectorOAuthRequest() {
-    return this._connectorOAuthRequest;
-  }
-  public putConnectorOAuthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoConnectorOAuthRequest) {
-    this._connectorOAuthRequest.internalValue = value;
-  }
-  public resetConnectorOAuthRequest() {
-    this._connectorOAuthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get connectorOAuthRequestInput() {
-    return this._connectorOAuthRequest.internalValue;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest {
   /**
@@ -2291,120 +1688,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardot {
   /**
@@ -2441,7 +1729,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
   return {
     access_token: cdktn.stringToTerraform(struct!.accessToken),
     client_credentials_arn: cdktn.stringToTerraform(struct!.clientCredentialsArn),
-    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
+    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
   }
 }
@@ -2466,10 +1754,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     connector_o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequest",
     },
     refresh_token: {
       value: cdktn.stringToHclTerraform(struct!.refreshToken),
@@ -2576,7 +1864,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // connector_o_auth_request - computed: true, optional: true, required: false
-  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
+  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
   public get connectorOAuthRequest() {
     return this._connectorOAuthRequest;
   }
@@ -2587,7 +1875,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._connectorOAuthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get connectorOAuthRequestInput() {
+  public get connectorOAuthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotConnectorOAuthRequest | cdktn.IResolvable | undefined {
     return this._connectorOAuthRequest.internalValue;
   }
 
@@ -2623,120 +1911,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: true, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: true, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest {
   /**
@@ -2755,120 +1934,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce {
   /**
@@ -2898,178 +1968,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_credentials_arn: cdktn.stringToTerraform(struct!.clientCredentialsArn),
-    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
-    refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_credentials_arn: {
-      value: cdktn.stringToHclTerraform(struct!.clientCredentialsArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    connector_o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest",
-    },
-    refresh_token: {
-      value: cdktn.stringToHclTerraform(struct!.refreshToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientCredentialsArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientCredentialsArn = this._clientCredentialsArn;
-    }
-    if (this._connectorOAuthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.connectorOAuthRequest = this._connectorOAuthRequest?.internalValue;
-    }
-    if (this._refreshToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshToken = this._refreshToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessToken = undefined;
-      this._clientCredentialsArn = undefined;
-      this._connectorOAuthRequest.internalValue = undefined;
-      this._refreshToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessToken = value.accessToken;
-      this._clientCredentialsArn = value.clientCredentialsArn;
-      this._connectorOAuthRequest.internalValue = value.connectorOAuthRequest;
-      this._refreshToken = value.refreshToken;
-    }
-  }
-
-  // access_token - computed: true, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_credentials_arn - computed: true, optional: true, required: false
-  private _clientCredentialsArn?: string; 
-  public get clientCredentialsArn() {
-    return this.getStringAttribute('client_credentials_arn');
-  }
-  public set clientCredentialsArn(value: string) {
-    this._clientCredentialsArn = value;
-  }
-  public resetClientCredentialsArn() {
-    this._clientCredentialsArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientCredentialsArnInput() {
-    return this._clientCredentialsArn;
-  }
-
-  // connector_o_auth_request - computed: true, optional: true, required: false
-  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
-  public get connectorOAuthRequest() {
-    return this._connectorOAuthRequest;
-  }
-  public putConnectorOAuthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceConnectorOAuthRequest) {
-    this._connectorOAuthRequest.internalValue = value;
-  }
-  public resetConnectorOAuthRequest() {
-    this._connectorOAuthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get connectorOAuthRequestInput() {
-    return this._connectorOAuthRequest.internalValue;
-  }
-
-  // refresh_token - computed: true, optional: true, required: false
-  private _refreshToken?: string; 
-  public get refreshToken() {
-    return this.getStringAttribute('refresh_token');
-  }
-  public set refreshToken(value: string) {
-    this._refreshToken = value;
-  }
-  public resetRefreshToken() {
-    this._refreshToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshTokenInput() {
-    return this._refreshToken;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials {
   /**
@@ -3083,120 +1986,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: true, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: true, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest {
   /**
@@ -3215,120 +2009,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials {
   /**
@@ -3354,207 +2039,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
-    refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    connector_o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest",
-    },
-    refresh_token: {
-      value: cdktn.stringToHclTerraform(struct!.refreshToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._connectorOAuthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.connectorOAuthRequest = this._connectorOAuthRequest?.internalValue;
-    }
-    if (this._refreshToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshToken = this._refreshToken;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessToken = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._connectorOAuthRequest.internalValue = undefined;
-      this._refreshToken = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessToken = value.accessToken;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._connectorOAuthRequest.internalValue = value.connectorOAuthRequest;
-      this._refreshToken = value.refreshToken;
-    }
-  }
-
-  // access_token - computed: true, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // connector_o_auth_request - computed: true, optional: true, required: false
-  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
-  public get connectorOAuthRequest() {
-    return this._connectorOAuthRequest;
-  }
-  public putConnectorOAuthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsConnectorOAuthRequest) {
-    this._connectorOAuthRequest.internalValue = value;
-  }
-  public resetConnectorOAuthRequest() {
-    this._connectorOAuthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get connectorOAuthRequestInput() {
-    return this._connectorOAuthRequest.internalValue;
-  }
-
-  // refresh_token - computed: true, optional: true, required: false
-  private _refreshToken?: string; 
-  public get refreshToken() {
-    return this.getStringAttribute('refresh_token');
-  }
-  public set refreshToken(value: string) {
-    this._refreshToken = value;
-  }
-  public resetRefreshToken() {
-    this._refreshToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshTokenInput() {
-    return this._refreshToken;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoData {
   /**
@@ -3573,8 +2062,8 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    basic_auth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToTerraform(struct!.basicAuthCredentials),
-    o_auth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsToTerraform(struct!.oAuthCredentials),
+    basic_auth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.basicAuthCredentials),
+    o_auth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToTerraform(struct!.oAuthCredentials),
   }
 }
 
@@ -3586,16 +2075,16 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
   }
   const attrs = {
     basic_auth_credentials: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToHclTerraform(struct!.basicAuthCredentials),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.basicAuthCredentials),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva",
     },
     o_auth_credentials: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsToHclTerraform(struct!.oAuthCredentials),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToHclTerraform(struct!.oAuthCredentials),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalytics",
     },
   };
 
@@ -3652,7 +2141,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // basic_auth_credentials - computed: true, optional: true, required: false
-  private _basicAuthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsOutputReference(this, "basic_auth_credentials");
+  private _basicAuthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "basic_auth_credentials");
   public get basicAuthCredentials() {
     return this._basicAuthCredentials;
   }
@@ -3663,12 +2152,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._basicAuthCredentials.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basicAuthCredentialsInput() {
+  public get basicAuthCredentialsInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | cdktn.IResolvable | undefined {
     return this._basicAuthCredentials.internalValue;
   }
 
   // o_auth_credentials - computed: true, optional: true, required: false
-  private _oAuthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentialsOutputReference(this, "o_auth_credentials");
+  private _oAuthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOutputReference(this, "o_auth_credentials");
   public get oAuthCredentials() {
     return this._oAuthCredentials;
   }
@@ -3679,7 +2168,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oAuthCredentials.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oAuthCredentialsInput() {
+  public get oAuthCredentialsInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOAuthCredentials | cdktn.IResolvable | undefined {
     return this._oAuthCredentials.internalValue;
   }
 }
@@ -3699,120 +2188,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: true, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: true, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingular {
   /**
@@ -4259,120 +2639,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: true, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: true, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicro {
   /**
@@ -4618,120 +2889,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequest | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequest | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequest | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: true, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackConnectorOAuthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk {
   /**
@@ -4761,178 +2923,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    connector_o_auth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequestToTerraform(struct!.connectorOAuthRequest),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    connector_o_auth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequestToHclTerraform(struct!.connectorOAuthRequest),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequest",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._connectorOAuthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.connectorOAuthRequest = this._connectorOAuthRequest?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._accessToken = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._connectorOAuthRequest.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._accessToken = value.accessToken;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._connectorOAuthRequest.internalValue = value.connectorOAuthRequest;
-    }
-  }
-
-  // access_token - computed: true, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // connector_o_auth_request - computed: true, optional: true, required: false
-  private _connectorOAuthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequestOutputReference(this, "connector_o_auth_request");
-  public get connectorOAuthRequest() {
-    return this._connectorOAuthRequest;
-  }
-  public putConnectorOAuthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskConnectorOAuthRequest) {
-    this._connectorOAuthRequest.internalValue = value;
-  }
-  public resetConnectorOAuthRequest() {
-    this._connectorOAuthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get connectorOAuthRequestInput() {
-    return this._connectorOAuthRequest.internalValue;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentials {
   /**
@@ -5021,18 +3016,18 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     dynatrace: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsDynatraceToTerraform(struct!.dynatrace),
     google_analytics: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToTerraform(struct!.googleAnalytics),
     infor_nexus: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsInforNexusToTerraform(struct!.inforNexus),
-    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToTerraform(struct!.marketo),
+    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct!.marketo),
     pardot: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotToTerraform(struct!.pardot),
-    redshift: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToTerraform(struct!.redshift),
-    salesforce: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceToTerraform(struct!.salesforce),
+    redshift: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.redshift),
+    salesforce: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotToTerraform(struct!.salesforce),
     sapo_data: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataToTerraform(struct!.sapoData),
-    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToTerraform(struct!.serviceNow),
+    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.serviceNow),
     singular: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingularToTerraform(struct!.singular),
     slack: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct!.slack),
-    snowflake: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToTerraform(struct!.snowflake),
+    snowflake: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.snowflake),
     trendmicro: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicroToTerraform(struct!.trendmicro),
     veeva: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.veeva),
-    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToTerraform(struct!.zendesk),
+    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct!.zendesk),
   }
 }
 
@@ -5080,10 +3075,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsInforNexus",
     },
     marketo: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToHclTerraform(struct!.marketo),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct!.marketo),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlack",
     },
     pardot: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotToHclTerraform(struct!.pardot),
@@ -5092,16 +3087,16 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardot",
     },
     redshift: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToHclTerraform(struct!.redshift),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.redshift),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva",
     },
     salesforce: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceToHclTerraform(struct!.salesforce),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotToHclTerraform(struct!.salesforce),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardot",
     },
     sapo_data: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataToHclTerraform(struct!.sapoData),
@@ -5110,10 +3105,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoData",
     },
     service_now: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToHclTerraform(struct!.serviceNow),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva",
     },
     singular: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingularToHclTerraform(struct!.singular),
@@ -5128,10 +3123,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlack",
     },
     snowflake: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToHclTerraform(struct!.snowflake),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.snowflake),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva",
     },
     trendmicro: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicroToHclTerraform(struct!.trendmicro),
@@ -5146,10 +3141,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva",
     },
     zendesk: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToHclTerraform(struct!.zendesk),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct!.zendesk),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlack",
     },
   };
 
@@ -5398,7 +3393,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // marketo - computed: true, optional: true, required: false
-  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOutputReference(this, "marketo");
+  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference(this, "marketo");
   public get marketo() {
     return this._marketo;
   }
@@ -5409,7 +3404,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._marketo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get marketoInput() {
+  public get marketoInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | cdktn.IResolvable | undefined {
     return this._marketo.internalValue;
   }
 
@@ -5430,7 +3425,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // redshift - computed: true, optional: true, required: false
-  private _redshift = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftOutputReference(this, "redshift");
+  private _redshift = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "redshift");
   public get redshift() {
     return this._redshift;
   }
@@ -5441,12 +3436,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._redshift.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get redshiftInput() {
+  public get redshiftInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | cdktn.IResolvable | undefined {
     return this._redshift.internalValue;
   }
 
   // salesforce - computed: true, optional: true, required: false
-  private _salesforce = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOutputReference(this, "salesforce");
+  private _salesforce = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsPardotOutputReference(this, "salesforce");
   public get salesforce() {
     return this._salesforce;
   }
@@ -5457,7 +3452,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._salesforce.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get salesforceInput() {
+  public get salesforceInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce | cdktn.IResolvable | undefined {
     return this._salesforce.internalValue;
   }
 
@@ -5478,7 +3473,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // service_now - computed: true, optional: true, required: false
-  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -5489,7 +3484,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | cdktn.IResolvable | undefined {
     return this._serviceNow.internalValue;
   }
 
@@ -5526,7 +3521,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // snowflake - computed: true, optional: true, required: false
-  private _snowflake = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeOutputReference(this, "snowflake");
+  private _snowflake = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "snowflake");
   public get snowflake() {
     return this._snowflake;
   }
@@ -5537,7 +3532,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._snowflake.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get snowflakeInput() {
+  public get snowflakeInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | cdktn.IResolvable | undefined {
     return this._snowflake.internalValue;
   }
 
@@ -5574,7 +3569,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // zendesk - computed: true, optional: true, required: false
-  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOutputReference(this, "zendesk");
+  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -5585,7 +3580,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._zendesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zendeskInput() {
+  public get zendeskInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | cdktn.IResolvable | undefined {
     return this._zendesk.internalValue;
   }
 }
@@ -5890,91 +3885,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace {
   /**
@@ -5986,91 +3901,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus {
   /**
@@ -6082,91 +3917,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo {
   /**
@@ -6178,91 +3933,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesPardot {
   /**
@@ -7399,91 +5074,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack {
   /**
@@ -7898,91 +5493,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk {
   /**
@@ -7994,91 +5509,11 @@ export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePr
 }
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
-
 
 export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._instanceUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: true, optional: true, required: false
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  public resetInstanceUrl() {
-    this._instanceUrl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileProperties {
   /**
@@ -8146,19 +5581,19 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
   }
   return {
     custom_connector: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnectorToTerraform(struct!.customConnector),
-    datadog: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToTerraform(struct!.datadog),
-    dynatrace: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToTerraform(struct!.dynatrace),
-    infor_nexus: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToTerraform(struct!.inforNexus),
-    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToTerraform(struct!.marketo),
+    datadog: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.datadog),
+    dynatrace: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.dynatrace),
+    infor_nexus: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.inforNexus),
+    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.marketo),
     pardot: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesPardotToTerraform(struct!.pardot),
     redshift: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesRedshiftToTerraform(struct!.redshift),
     salesforce: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSalesforceToTerraform(struct!.salesforce),
     sapo_data: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoDataToTerraform(struct!.sapoData),
-    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToTerraform(struct!.serviceNow),
+    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.serviceNow),
     slack: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.slack),
     snowflake: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSnowflakeToTerraform(struct!.snowflake),
-    veeva: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToTerraform(struct!.veeva),
-    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToTerraform(struct!.zendesk),
+    veeva: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.veeva),
+    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.zendesk),
   }
 }
 
@@ -8176,28 +5611,28 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnector",
     },
     datadog: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToHclTerraform(struct!.datadog),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.datadog),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
     dynatrace: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToHclTerraform(struct!.dynatrace),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.dynatrace),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
     infor_nexus: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToHclTerraform(struct!.inforNexus),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.inforNexus),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
     marketo: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToHclTerraform(struct!.marketo),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.marketo),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
     pardot: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesPardotToHclTerraform(struct!.pardot),
@@ -8224,10 +5659,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoData",
     },
     service_now: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToHclTerraform(struct!.serviceNow),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
     slack: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.slack),
@@ -8242,16 +5677,16 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSnowflake",
     },
     veeva: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToHclTerraform(struct!.veeva),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.veeva),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
     zendesk: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToHclTerraform(struct!.zendesk),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.zendesk),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack",
     },
   };
 
@@ -8396,7 +5831,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // datadog - computed: true, optional: true, required: false
-  private _datadog = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogOutputReference(this, "datadog");
+  private _datadog = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "datadog");
   public get datadog() {
     return this._datadog;
   }
@@ -8407,12 +5842,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._datadog.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datadogInput() {
+  public get datadogInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | cdktn.IResolvable | undefined {
     return this._datadog.internalValue;
   }
 
   // dynatrace - computed: true, optional: true, required: false
-  private _dynatrace = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceOutputReference(this, "dynatrace");
+  private _dynatrace = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "dynatrace");
   public get dynatrace() {
     return this._dynatrace;
   }
@@ -8423,12 +5858,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._dynatrace.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dynatraceInput() {
+  public get dynatraceInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | cdktn.IResolvable | undefined {
     return this._dynatrace.internalValue;
   }
 
   // infor_nexus - computed: true, optional: true, required: false
-  private _inforNexus = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusOutputReference(this, "infor_nexus");
+  private _inforNexus = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "infor_nexus");
   public get inforNexus() {
     return this._inforNexus;
   }
@@ -8439,12 +5874,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._inforNexus.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inforNexusInput() {
+  public get inforNexusInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | cdktn.IResolvable | undefined {
     return this._inforNexus.internalValue;
   }
 
   // marketo - computed: true, optional: true, required: false
-  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoOutputReference(this, "marketo");
+  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "marketo");
   public get marketo() {
     return this._marketo;
   }
@@ -8455,7 +5890,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._marketo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get marketoInput() {
+  public get marketoInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | cdktn.IResolvable | undefined {
     return this._marketo.internalValue;
   }
 
@@ -8524,7 +5959,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // service_now - computed: true, optional: true, required: false
-  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -8535,7 +5970,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | cdktn.IResolvable | undefined {
     return this._serviceNow.internalValue;
   }
 
@@ -8572,7 +6007,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // veeva - computed: true, optional: true, required: false
-  private _veeva = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaOutputReference(this, "veeva");
+  private _veeva = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "veeva");
   public get veeva() {
     return this._veeva;
   }
@@ -8583,12 +6018,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._veeva.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get veevaInput() {
+  public get veevaInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | cdktn.IResolvable | undefined {
     return this._veeva.internalValue;
   }
 
   // zendesk - computed: true, optional: true, required: false
-  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskOutputReference(this, "zendesk");
+  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -8599,7 +6034,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._zendesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zendeskInput() {
+  public get zendeskInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | cdktn.IResolvable | undefined {
     return this._zendesk.internalValue;
   }
 }

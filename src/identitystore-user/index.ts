@@ -506,171 +506,11 @@ export interface IdentitystoreUserEmails {
 }
 
 export function identitystoreUserEmailsToTerraform(struct?: IdentitystoreUserEmails | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    primary: cdktn.booleanToTerraform(struct!.primary),
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return identitystoreUserRolesToTerraform(struct);
 }
-
 
 export function identitystoreUserEmailsToHclTerraform(struct?: IdentitystoreUserEmails | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    primary: {
-      value: cdktn.booleanToHclTerraform(struct!.primary),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IdentitystoreUserEmailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): IdentitystoreUserEmails | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._primary !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.primary = this._primary;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IdentitystoreUserEmails | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._primary = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._primary = value.primary;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // primary - computed: true, optional: true, required: false
-  private _primary?: boolean | cdktn.IResolvable; 
-  public get primary() {
-    return this.getBooleanAttribute('primary');
-  }
-  public set primary(value: boolean | cdktn.IResolvable) {
-    this._primary = value;
-  }
-  public resetPrimary() {
-    this._primary = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get primaryInput() {
-    return this._primary;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class IdentitystoreUserEmailsList extends cdktn.ComplexList {
-  public internalValue? : IdentitystoreUserEmails[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): IdentitystoreUserEmailsOutputReference {
-    return new IdentitystoreUserEmailsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return identitystoreUserRolesToHclTerraform(struct);
 }
 export interface IdentitystoreUserName {
   /**
@@ -965,171 +805,11 @@ export interface IdentitystoreUserPhoneNumbers {
 }
 
 export function identitystoreUserPhoneNumbersToTerraform(struct?: IdentitystoreUserPhoneNumbers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    primary: cdktn.booleanToTerraform(struct!.primary),
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return identitystoreUserRolesToTerraform(struct);
 }
-
 
 export function identitystoreUserPhoneNumbersToHclTerraform(struct?: IdentitystoreUserPhoneNumbers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    primary: {
-      value: cdktn.booleanToHclTerraform(struct!.primary),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IdentitystoreUserPhoneNumbersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): IdentitystoreUserPhoneNumbers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._primary !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.primary = this._primary;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IdentitystoreUserPhoneNumbers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._primary = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._primary = value.primary;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // primary - computed: true, optional: true, required: false
-  private _primary?: boolean | cdktn.IResolvable; 
-  public get primary() {
-    return this.getBooleanAttribute('primary');
-  }
-  public set primary(value: boolean | cdktn.IResolvable) {
-    this._primary = value;
-  }
-  public resetPrimary() {
-    this._primary = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get primaryInput() {
-    return this._primary;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class IdentitystoreUserPhoneNumbersList extends cdktn.ComplexList {
-  public internalValue? : IdentitystoreUserPhoneNumbers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): IdentitystoreUserPhoneNumbersOutputReference {
-    return new IdentitystoreUserPhoneNumbersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return identitystoreUserRolesToHclTerraform(struct);
 }
 export interface IdentitystoreUserPhotos {
   /**
@@ -1682,7 +1362,7 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
   }
 
   // emails - computed: true, optional: true, required: false
-  private _emails = new IdentitystoreUserEmailsList(this, "emails", false);
+  private _emails = new IdentitystoreUserRolesList(this, "emails", false);
   public get emails() {
     return this._emails;
   }
@@ -1693,7 +1373,7 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
     this._emails.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get emailsInput() {
+  public get emailsInput(): IdentitystoreUserEmails[] | cdktn.IResolvable | undefined {
     return this._emails.internalValue;
   }
 
@@ -1764,7 +1444,7 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
   }
 
   // phone_numbers - computed: true, optional: true, required: false
-  private _phoneNumbers = new IdentitystoreUserPhoneNumbersList(this, "phone_numbers", false);
+  private _phoneNumbers = new IdentitystoreUserRolesList(this, "phone_numbers", false);
   public get phoneNumbers() {
     return this._phoneNumbers;
   }
@@ -1775,7 +1455,7 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
     this._phoneNumbers.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get phoneNumbersInput() {
+  public get phoneNumbersInput(): IdentitystoreUserPhoneNumbers[] | cdktn.IResolvable | undefined {
     return this._phoneNumbers.internalValue;
   }
 
@@ -1952,12 +1632,12 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
       addresses: cdktn.listMapper(identitystoreUserAddressesToTerraform, false)(this._addresses.internalValue),
       birthdate: cdktn.stringToTerraform(this._birthdate),
       display_name: cdktn.stringToTerraform(this._displayName),
-      emails: cdktn.listMapper(identitystoreUserEmailsToTerraform, false)(this._emails.internalValue),
+      emails: cdktn.listMapper(identitystoreUserRolesToTerraform, false)(this._emails.internalValue),
       identity_store_id: cdktn.stringToTerraform(this._identityStoreId),
       locale: cdktn.stringToTerraform(this._locale),
       name: identitystoreUserNameToTerraform(this._name.internalValue),
       nick_name: cdktn.stringToTerraform(this._nickName),
-      phone_numbers: cdktn.listMapper(identitystoreUserPhoneNumbersToTerraform, false)(this._phoneNumbers.internalValue),
+      phone_numbers: cdktn.listMapper(identitystoreUserRolesToTerraform, false)(this._phoneNumbers.internalValue),
       photos: cdktn.listMapper(identitystoreUserPhotosToTerraform, false)(this._photos.internalValue),
       preferred_language: cdktn.stringToTerraform(this._preferredLanguage),
       profile_url: cdktn.stringToTerraform(this._profileUrl),
@@ -1991,10 +1671,10 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       emails: {
-        value: cdktn.listMapperHcl(identitystoreUserEmailsToHclTerraform, false)(this._emails.internalValue),
+        value: cdktn.listMapperHcl(identitystoreUserRolesToHclTerraform, false)(this._emails.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "IdentitystoreUserEmailsList",
+        storageClassType: "IdentitystoreUserRolesList",
       },
       identity_store_id: {
         value: cdktn.stringToHclTerraform(this._identityStoreId),
@@ -2021,10 +1701,10 @@ export class IdentitystoreUser extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       phone_numbers: {
-        value: cdktn.listMapperHcl(identitystoreUserPhoneNumbersToHclTerraform, false)(this._phoneNumbers.internalValue),
+        value: cdktn.listMapperHcl(identitystoreUserRolesToHclTerraform, false)(this._phoneNumbers.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "IdentitystoreUserPhoneNumbersList",
+        storageClassType: "IdentitystoreUserRolesList",
       },
       photos: {
         value: cdktn.listMapperHcl(identitystoreUserPhotosToHclTerraform, false)(this._photos.internalValue),

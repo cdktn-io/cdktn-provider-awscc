@@ -2384,169 +2384,11 @@ export interface Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttrib
 }
 
 export function eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesToTerraform(struct?: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    binary_value: cdktn.stringToTerraform(struct!.binaryValue),
-    data_type: cdktn.stringToTerraform(struct!.dataType),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToTerraform(struct);
 }
-
 
 export function eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesToHclTerraform(struct?: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    binary_value: {
-      value: cdktn.stringToHclTerraform(struct!.binaryValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    data_type: {
-      value: cdktn.stringToHclTerraform(struct!.dataType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._binaryValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.binaryValue = this._binaryValue;
-    }
-    if (this._dataType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataType = this._dataType;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._binaryValue = undefined;
-      this._dataType = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._binaryValue = value.binaryValue;
-      this._dataType = value.dataType;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // binary_value - computed: true, optional: true, required: false
-  private _binaryValue?: string; 
-  public get binaryValue() {
-    return this.getStringAttribute('binary_value');
-  }
-  public set binaryValue(value: string) {
-    this._binaryValue = value;
-  }
-  public resetBinaryValue() {
-    this._binaryValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get binaryValueInput() {
-    return this._binaryValue;
-  }
-
-  // data_type - computed: true, optional: true, required: false
-  private _dataType?: string; 
-  public get dataType() {
-    return this.getStringAttribute('data_type');
-  }
-  public set dataType(value: string) {
-    this._dataType = value;
-  }
-  public resetDataType() {
-    this._dataType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataTypeInput() {
-    return this._dataType;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-}
-
-export class Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesMap extends cdktn.ComplexMap {
-  public internalValue? : { [key: string]: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes } | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesOutputReference {
-    return new Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToHclTerraform(struct);
 }
 export interface Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes {
   /**
@@ -2570,169 +2412,11 @@ export interface Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystem
 }
 
 export function eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesToTerraform(struct?: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    binary_value: cdktn.stringToTerraform(struct!.binaryValue),
-    data_type: cdktn.stringToTerraform(struct!.dataType),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToTerraform(struct);
 }
-
 
 export function eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesToHclTerraform(struct?: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    binary_value: {
-      value: cdktn.stringToHclTerraform(struct!.binaryValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    data_type: {
-      value: cdktn.stringToHclTerraform(struct!.dataType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._binaryValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.binaryValue = this._binaryValue;
-    }
-    if (this._dataType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataType = this._dataType;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._binaryValue = undefined;
-      this._dataType = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._binaryValue = value.binaryValue;
-      this._dataType = value.dataType;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // binary_value - computed: true, optional: true, required: false
-  private _binaryValue?: string; 
-  public get binaryValue() {
-    return this.getStringAttribute('binary_value');
-  }
-  public set binaryValue(value: string) {
-    this._binaryValue = value;
-  }
-  public resetBinaryValue() {
-    this._binaryValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get binaryValueInput() {
-    return this._binaryValue;
-  }
-
-  // data_type - computed: true, optional: true, required: false
-  private _dataType?: string; 
-  public get dataType() {
-    return this.getStringAttribute('data_type');
-  }
-  public set dataType(value: string) {
-    this._dataType = value;
-  }
-  public resetDataType() {
-    this._dataType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataTypeInput() {
-    return this._dataType;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-}
-
-export class Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesMap extends cdktn.ComplexMap {
-  public internalValue? : { [key: string]: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes } | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesOutputReference {
-    return new Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToHclTerraform(struct);
 }
 export interface Eventsv2SubscriberInvokeConfigurationSqsParameters {
   /**
@@ -2774,10 +2458,10 @@ export function eventsv2SubscriberInvokeConfigurationSqsParametersToTerraform(st
   }
   return {
     delay_seconds: cdktn.stringToTerraform(struct!.delaySeconds),
-    message_attributes: cdktn.hashMapper(eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesToTerraform)(struct!.messageAttributes),
+    message_attributes: cdktn.hashMapper(eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToTerraform)(struct!.messageAttributes),
     message_deduplication_id: cdktn.stringToTerraform(struct!.messageDeduplicationId),
     message_group_id: cdktn.stringToTerraform(struct!.messageGroupId),
-    message_system_attributes: cdktn.hashMapper(eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesToTerraform)(struct!.messageSystemAttributes),
+    message_system_attributes: cdktn.hashMapper(eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToTerraform)(struct!.messageSystemAttributes),
   }
 }
 
@@ -2795,10 +2479,10 @@ export function eventsv2SubscriberInvokeConfigurationSqsParametersToHclTerraform
       storageClassType: "string",
     },
     message_attributes: {
-      value: cdktn.hashMapperHcl(eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesToHclTerraform)(struct!.messageAttributes),
+      value: cdktn.hashMapperHcl(eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToHclTerraform)(struct!.messageAttributes),
       isBlock: true,
       type: "map",
-      storageClassType: "Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesMap",
+      storageClassType: "Eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesMap",
     },
     message_deduplication_id: {
       value: cdktn.stringToHclTerraform(struct!.messageDeduplicationId),
@@ -2813,10 +2497,10 @@ export function eventsv2SubscriberInvokeConfigurationSqsParametersToHclTerraform
       storageClassType: "string",
     },
     message_system_attributes: {
-      value: cdktn.hashMapperHcl(eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesToHclTerraform)(struct!.messageSystemAttributes),
+      value: cdktn.hashMapperHcl(eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesToHclTerraform)(struct!.messageSystemAttributes),
       isBlock: true,
       type: "map",
-      storageClassType: "Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesMap",
+      storageClassType: "Eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesMap",
     },
   };
 
@@ -2907,7 +2591,7 @@ export class Eventsv2SubscriberInvokeConfigurationSqsParametersOutputReference e
   }
 
   // message_attributes - computed: true, optional: true, required: false
-  private _messageAttributes = new Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributesMap(this, "message_attributes");
+  private _messageAttributes = new Eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesMap(this, "message_attributes");
   public get messageAttributes() {
     return this._messageAttributes;
   }
@@ -2918,7 +2602,7 @@ export class Eventsv2SubscriberInvokeConfigurationSqsParametersOutputReference e
     this._messageAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get messageAttributesInput() {
+  public get messageAttributesInput(): { [key: string]: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageAttributes } | cdktn.IResolvable | undefined {
     return this._messageAttributes.internalValue;
   }
 
@@ -2955,7 +2639,7 @@ export class Eventsv2SubscriberInvokeConfigurationSqsParametersOutputReference e
   }
 
   // message_system_attributes - computed: true, optional: true, required: false
-  private _messageSystemAttributes = new Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributesMap(this, "message_system_attributes");
+  private _messageSystemAttributes = new Eventsv2SubscriberInvokeConfigurationSnsParametersMessageAttributesMap(this, "message_system_attributes");
   public get messageSystemAttributes() {
     return this._messageSystemAttributes;
   }
@@ -2966,7 +2650,7 @@ export class Eventsv2SubscriberInvokeConfigurationSqsParametersOutputReference e
     this._messageSystemAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get messageSystemAttributesInput() {
+  public get messageSystemAttributesInput(): { [key: string]: Eventsv2SubscriberInvokeConfigurationSqsParametersMessageSystemAttributes } | cdktn.IResolvable | undefined {
     return this._messageSystemAttributes.internalValue;
   }
 }

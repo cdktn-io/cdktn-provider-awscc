@@ -2345,113 +2345,11 @@ export interface Ec2InstanceNetworkInterfacesIpv6Addresses {
 }
 
 export function ec2InstanceNetworkInterfacesIpv6AddressesToTerraform(struct?: Ec2InstanceNetworkInterfacesIpv6Addresses | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ipv_6_address: cdktn.stringToTerraform(struct!.ipv6Address),
-  }
+  return ec2InstanceIpv6AddressesToTerraform(struct);
 }
-
 
 export function ec2InstanceNetworkInterfacesIpv6AddressesToHclTerraform(struct?: Ec2InstanceNetworkInterfacesIpv6Addresses | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ipv_6_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipv6Address),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2InstanceNetworkInterfacesIpv6AddressesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2InstanceNetworkInterfacesIpv6Addresses | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipv6Address !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipv6Address = this._ipv6Address;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2InstanceNetworkInterfacesIpv6Addresses | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipv6Address = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipv6Address = value.ipv6Address;
-    }
-  }
-
-  // ipv_6_address - computed: true, optional: true, required: false
-  private _ipv6Address?: string; 
-  public get ipv6Address() {
-    return this.getStringAttribute('ipv_6_address');
-  }
-  public set ipv6Address(value: string) {
-    this._ipv6Address = value;
-  }
-  public resetIpv6Address() {
-    this._ipv6Address = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipv6AddressInput() {
-    return this._ipv6Address;
-  }
-}
-
-export class Ec2InstanceNetworkInterfacesIpv6AddressesList extends cdktn.ComplexList {
-  public internalValue? : Ec2InstanceNetworkInterfacesIpv6Addresses[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2InstanceNetworkInterfacesIpv6AddressesOutputReference {
-    return new Ec2InstanceNetworkInterfacesIpv6AddressesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2InstanceIpv6AddressesToHclTerraform(struct);
 }
 export interface Ec2InstanceNetworkInterfacesPrivateIpAddresses {
   /**
@@ -2707,7 +2605,7 @@ export function ec2InstanceNetworkInterfacesToTerraform(struct?: Ec2InstanceNetw
     ena_srd_specification: ec2InstanceNetworkInterfacesEnaSrdSpecificationToTerraform(struct!.enaSrdSpecification),
     group_set: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.groupSet),
     ipv_6_address_count: cdktn.numberToTerraform(struct!.ipv6AddressCount),
-    ipv_6_addresses: cdktn.listMapper(ec2InstanceNetworkInterfacesIpv6AddressesToTerraform, false)(struct!.ipv6Addresses),
+    ipv_6_addresses: cdktn.listMapper(ec2InstanceIpv6AddressesToTerraform, false)(struct!.ipv6Addresses),
     network_interface_id: cdktn.stringToTerraform(struct!.networkInterfaceId),
     private_ip_address: cdktn.stringToTerraform(struct!.privateIpAddress),
     private_ip_addresses: cdktn.listMapper(ec2InstanceNetworkInterfacesPrivateIpAddressesToTerraform, false)(struct!.privateIpAddresses),
@@ -2772,10 +2670,10 @@ export function ec2InstanceNetworkInterfacesToHclTerraform(struct?: Ec2InstanceN
       storageClassType: "number",
     },
     ipv_6_addresses: {
-      value: cdktn.listMapperHcl(ec2InstanceNetworkInterfacesIpv6AddressesToHclTerraform, false)(struct!.ipv6Addresses),
+      value: cdktn.listMapperHcl(ec2InstanceIpv6AddressesToHclTerraform, false)(struct!.ipv6Addresses),
       isBlock: true,
       type: "list",
-      storageClassType: "Ec2InstanceNetworkInterfacesIpv6AddressesList",
+      storageClassType: "Ec2InstanceIpv6AddressesList",
     },
     network_interface_id: {
       value: cdktn.stringToHclTerraform(struct!.networkInterfaceId),
@@ -3064,7 +2962,7 @@ export class Ec2InstanceNetworkInterfacesOutputReference extends cdktn.ComplexOb
   }
 
   // ipv_6_addresses - computed: true, optional: true, required: false
-  private _ipv6Addresses = new Ec2InstanceNetworkInterfacesIpv6AddressesList(this, "ipv_6_addresses", false);
+  private _ipv6Addresses = new Ec2InstanceIpv6AddressesList(this, "ipv_6_addresses", false);
   public get ipv6Addresses() {
     return this._ipv6Addresses;
   }
@@ -3075,7 +2973,7 @@ export class Ec2InstanceNetworkInterfacesOutputReference extends cdktn.ComplexOb
     this._ipv6Addresses.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ipv6AddressesInput() {
+  public get ipv6AddressesInput(): Ec2InstanceNetworkInterfacesIpv6Addresses[] | cdktn.IResolvable | undefined {
     return this._ipv6Addresses.internalValue;
   }
 

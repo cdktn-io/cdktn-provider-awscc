@@ -668,120 +668,11 @@ export interface FisExperimentTemplateExperimentReportConfigurationOutputsExperi
 }
 
 export function fisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationToTerraform(struct?: FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return fisExperimentTemplateLogConfigurationS3ConfigurationToTerraform(struct);
 }
-
 
 export function fisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationToHclTerraform(struct?: FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketName = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketName = value.bucketName;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // bucket_name - computed: true, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // prefix - computed: true, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
+  return fisExperimentTemplateLogConfigurationS3ConfigurationToHclTerraform(struct);
 }
 export interface FisExperimentTemplateExperimentReportConfigurationOutputs {
   /**
@@ -796,7 +687,7 @@ export function fisExperimentTemplateExperimentReportConfigurationOutputsToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    experiment_report_s3_configuration: fisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationToTerraform(struct!.experimentReportS3Configuration),
+    experiment_report_s3_configuration: fisExperimentTemplateLogConfigurationS3ConfigurationToTerraform(struct!.experimentReportS3Configuration),
   }
 }
 
@@ -808,10 +699,10 @@ export function fisExperimentTemplateExperimentReportConfigurationOutputsToHclTe
   }
   const attrs = {
     experiment_report_s3_configuration: {
-      value: fisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationToHclTerraform(struct!.experimentReportS3Configuration),
+      value: fisExperimentTemplateLogConfigurationS3ConfigurationToHclTerraform(struct!.experimentReportS3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration",
+      storageClassType: "FisExperimentTemplateLogConfigurationS3Configuration",
     },
   };
 
@@ -862,7 +753,7 @@ export class FisExperimentTemplateExperimentReportConfigurationOutputsOutputRefe
   }
 
   // experiment_report_s3_configuration - computed: true, optional: true, required: false
-  private _experimentReportS3Configuration = new FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationOutputReference(this, "experiment_report_s3_configuration");
+  private _experimentReportS3Configuration = new FisExperimentTemplateLogConfigurationS3ConfigurationOutputReference(this, "experiment_report_s3_configuration");
   public get experimentReportS3Configuration() {
     return this._experimentReportS3Configuration;
   }
@@ -873,7 +764,7 @@ export class FisExperimentTemplateExperimentReportConfigurationOutputsOutputRefe
     this._experimentReportS3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get experimentReportS3ConfigurationInput() {
+  public get experimentReportS3ConfigurationInput(): FisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | cdktn.IResolvable | undefined {
     return this._experimentReportS3Configuration.internalValue;
   }
 }

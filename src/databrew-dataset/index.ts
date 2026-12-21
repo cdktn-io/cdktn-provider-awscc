@@ -616,149 +616,11 @@ export interface DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory {
 }
 
 export function databrewDatasetInputDataCatalogInputDefinitionTempDirectoryToTerraform(struct?: DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    bucket_owner: cdktn.stringToTerraform(struct!.bucketOwner),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return databrewDatasetInputS3InputDefinitionToTerraform(struct);
 }
-
 
 export function databrewDatasetInputDataCatalogInputDefinitionTempDirectoryToHclTerraform(struct?: DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_owner: {
-      value: cdktn.stringToHclTerraform(struct!.bucketOwner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatabrewDatasetInputDataCatalogInputDefinitionTempDirectoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._bucketOwner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketOwner = this._bucketOwner;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._bucketOwner = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._bucketOwner = value.bucketOwner;
-      this._key = value.key;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // bucket_owner - computed: true, optional: true, required: false
-  private _bucketOwner?: string; 
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-  public set bucketOwner(value: string) {
-    this._bucketOwner = value;
-  }
-  public resetBucketOwner() {
-    this._bucketOwner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketOwnerInput() {
-    return this._bucketOwner;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return databrewDatasetInputS3InputDefinitionToHclTerraform(struct);
 }
 export interface DatabrewDatasetInputDataCatalogInputDefinition {
   /**
@@ -796,7 +658,7 @@ export function databrewDatasetInputDataCatalogInputDefinitionToTerraform(struct
     catalog_id: cdktn.stringToTerraform(struct!.catalogId),
     database_name: cdktn.stringToTerraform(struct!.databaseName),
     table_name: cdktn.stringToTerraform(struct!.tableName),
-    temp_directory: databrewDatasetInputDataCatalogInputDefinitionTempDirectoryToTerraform(struct!.tempDirectory),
+    temp_directory: databrewDatasetInputS3InputDefinitionToTerraform(struct!.tempDirectory),
   }
 }
 
@@ -826,10 +688,10 @@ export function databrewDatasetInputDataCatalogInputDefinitionToHclTerraform(str
       storageClassType: "string",
     },
     temp_directory: {
-      value: databrewDatasetInputDataCatalogInputDefinitionTempDirectoryToHclTerraform(struct!.tempDirectory),
+      value: databrewDatasetInputS3InputDefinitionToHclTerraform(struct!.tempDirectory),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory",
+      storageClassType: "DatabrewDatasetInputS3InputDefinition",
     },
   };
 
@@ -946,7 +808,7 @@ export class DatabrewDatasetInputDataCatalogInputDefinitionOutputReference exten
   }
 
   // temp_directory - computed: true, optional: true, required: false
-  private _tempDirectory = new DatabrewDatasetInputDataCatalogInputDefinitionTempDirectoryOutputReference(this, "temp_directory");
+  private _tempDirectory = new DatabrewDatasetInputS3InputDefinitionOutputReference(this, "temp_directory");
   public get tempDirectory() {
     return this._tempDirectory;
   }
@@ -957,7 +819,7 @@ export class DatabrewDatasetInputDataCatalogInputDefinitionOutputReference exten
     this._tempDirectory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tempDirectoryInput() {
+  public get tempDirectoryInput(): DatabrewDatasetInputDataCatalogInputDefinitionTempDirectory | cdktn.IResolvable | undefined {
     return this._tempDirectory.internalValue;
   }
 }
@@ -979,149 +841,11 @@ export interface DatabrewDatasetInputDatabaseInputDefinitionTempDirectory {
 }
 
 export function databrewDatasetInputDatabaseInputDefinitionTempDirectoryToTerraform(struct?: DatabrewDatasetInputDatabaseInputDefinitionTempDirectory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    bucket_owner: cdktn.stringToTerraform(struct!.bucketOwner),
-    key: cdktn.stringToTerraform(struct!.key),
-  }
+  return databrewDatasetInputS3InputDefinitionToTerraform(struct);
 }
-
 
 export function databrewDatasetInputDatabaseInputDefinitionTempDirectoryToHclTerraform(struct?: DatabrewDatasetInputDatabaseInputDefinitionTempDirectory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_owner: {
-      value: cdktn.stringToHclTerraform(struct!.bucketOwner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatabrewDatasetInputDatabaseInputDefinitionTempDirectoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatabrewDatasetInputDatabaseInputDefinitionTempDirectory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._bucketOwner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketOwner = this._bucketOwner;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatabrewDatasetInputDatabaseInputDefinitionTempDirectory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._bucketOwner = undefined;
-      this._key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._bucketOwner = value.bucketOwner;
-      this._key = value.key;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // bucket_owner - computed: true, optional: true, required: false
-  private _bucketOwner?: string; 
-  public get bucketOwner() {
-    return this.getStringAttribute('bucket_owner');
-  }
-  public set bucketOwner(value: string) {
-    this._bucketOwner = value;
-  }
-  public resetBucketOwner() {
-    this._bucketOwner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketOwnerInput() {
-    return this._bucketOwner;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
+  return databrewDatasetInputS3InputDefinitionToHclTerraform(struct);
 }
 export interface DatabrewDatasetInputDatabaseInputDefinition {
   /**
@@ -1159,7 +883,7 @@ export function databrewDatasetInputDatabaseInputDefinitionToTerraform(struct?: 
     database_table_name: cdktn.stringToTerraform(struct!.databaseTableName),
     glue_connection_name: cdktn.stringToTerraform(struct!.glueConnectionName),
     query_string: cdktn.stringToTerraform(struct!.queryString),
-    temp_directory: databrewDatasetInputDatabaseInputDefinitionTempDirectoryToTerraform(struct!.tempDirectory),
+    temp_directory: databrewDatasetInputS3InputDefinitionToTerraform(struct!.tempDirectory),
   }
 }
 
@@ -1189,10 +913,10 @@ export function databrewDatasetInputDatabaseInputDefinitionToHclTerraform(struct
       storageClassType: "string",
     },
     temp_directory: {
-      value: databrewDatasetInputDatabaseInputDefinitionTempDirectoryToHclTerraform(struct!.tempDirectory),
+      value: databrewDatasetInputS3InputDefinitionToHclTerraform(struct!.tempDirectory),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatabrewDatasetInputDatabaseInputDefinitionTempDirectory",
+      storageClassType: "DatabrewDatasetInputS3InputDefinition",
     },
   };
 
@@ -1309,7 +1033,7 @@ export class DatabrewDatasetInputDatabaseInputDefinitionOutputReference extends 
   }
 
   // temp_directory - computed: true, optional: true, required: false
-  private _tempDirectory = new DatabrewDatasetInputDatabaseInputDefinitionTempDirectoryOutputReference(this, "temp_directory");
+  private _tempDirectory = new DatabrewDatasetInputS3InputDefinitionOutputReference(this, "temp_directory");
   public get tempDirectory() {
     return this._tempDirectory;
   }
@@ -1320,7 +1044,7 @@ export class DatabrewDatasetInputDatabaseInputDefinitionOutputReference extends 
     this._tempDirectory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tempDirectoryInput() {
+  public get tempDirectoryInput(): DatabrewDatasetInputDatabaseInputDefinitionTempDirectory | cdktn.IResolvable | undefined {
     return this._tempDirectory.internalValue;
   }
 }
@@ -2403,142 +2127,11 @@ export interface DatabrewDatasetPathOptionsParametersDatasetParameterFilterValue
 }
 
 export function databrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapToTerraform(struct?: DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.stringToTerraform(struct!.value),
-    value_reference: cdktn.stringToTerraform(struct!.valueReference),
-  }
+  return databrewDatasetPathOptionsLastModifiedDateConditionValuesMapToTerraform(struct);
 }
-
 
 export function databrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapToHclTerraform(struct?: DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value_reference: {
-      value: cdktn.stringToHclTerraform(struct!.valueReference),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    if (this._valueReference !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.valueReference = this._valueReference;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._value = undefined;
-      this._valueReference = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._value = value.value;
-      this._valueReference = value.valueReference;
-    }
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-
-  // value_reference - computed: true, optional: true, required: false
-  private _valueReference?: string; 
-  public get valueReference() {
-    return this.getStringAttribute('value_reference');
-  }
-  public set valueReference(value: string) {
-    this._valueReference = value;
-  }
-  public resetValueReference() {
-    this._valueReference = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueReferenceInput() {
-    return this._valueReference;
-  }
-}
-
-export class DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapList extends cdktn.ComplexList {
-  public internalValue? : DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapOutputReference {
-    return new DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return databrewDatasetPathOptionsLastModifiedDateConditionValuesMapToHclTerraform(struct);
 }
 export interface DatabrewDatasetPathOptionsParametersDatasetParameterFilter {
   /**
@@ -2554,120 +2147,11 @@ export interface DatabrewDatasetPathOptionsParametersDatasetParameterFilter {
 }
 
 export function databrewDatasetPathOptionsParametersDatasetParameterFilterToTerraform(struct?: DatabrewDatasetPathOptionsParametersDatasetParameterFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    expression: cdktn.stringToTerraform(struct!.expression),
-    values_map: cdktn.listMapper(databrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapToTerraform, false)(struct!.valuesMap),
-  }
+  return databrewDatasetPathOptionsLastModifiedDateConditionToTerraform(struct);
 }
-
 
 export function databrewDatasetPathOptionsParametersDatasetParameterFilterToHclTerraform(struct?: DatabrewDatasetPathOptionsParametersDatasetParameterFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    expression: {
-      value: cdktn.stringToHclTerraform(struct!.expression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values_map: {
-      value: cdktn.listMapperHcl(databrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapToHclTerraform, false)(struct!.valuesMap),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatabrewDatasetPathOptionsParametersDatasetParameterFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DatabrewDatasetPathOptionsParametersDatasetParameterFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._expression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expression = this._expression;
-    }
-    if (this._valuesMap?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.valuesMap = this._valuesMap?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatabrewDatasetPathOptionsParametersDatasetParameterFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._expression = undefined;
-      this._valuesMap.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._expression = value.expression;
-      this._valuesMap.internalValue = value.valuesMap;
-    }
-  }
-
-  // expression - computed: true, optional: true, required: false
-  private _expression?: string; 
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-  public set expression(value: string) {
-    this._expression = value;
-  }
-  public resetExpression() {
-    this._expression = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expressionInput() {
-    return this._expression;
-  }
-
-  // values_map - computed: true, optional: true, required: false
-  private _valuesMap = new DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMapList(this, "values_map", false);
-  public get valuesMap() {
-    return this._valuesMap;
-  }
-  public putValuesMap(value: DatabrewDatasetPathOptionsParametersDatasetParameterFilterValuesMap[] | cdktn.IResolvable) {
-    this._valuesMap.internalValue = value;
-  }
-  public resetValuesMap() {
-    this._valuesMap.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesMapInput() {
-    return this._valuesMap.internalValue;
-  }
+  return databrewDatasetPathOptionsLastModifiedDateConditionToHclTerraform(struct);
 }
 export interface DatabrewDatasetPathOptionsParametersDatasetParameter {
   /**
@@ -2706,7 +2190,7 @@ export function databrewDatasetPathOptionsParametersDatasetParameterToTerraform(
   return {
     create_column: cdktn.booleanToTerraform(struct!.createColumn),
     datetime_options: databrewDatasetPathOptionsParametersDatasetParameterDatetimeOptionsToTerraform(struct!.datetimeOptions),
-    filter: databrewDatasetPathOptionsParametersDatasetParameterFilterToTerraform(struct!.filter),
+    filter: databrewDatasetPathOptionsLastModifiedDateConditionToTerraform(struct!.filter),
     name: cdktn.stringToTerraform(struct!.name),
     type: cdktn.stringToTerraform(struct!.type),
   }
@@ -2732,10 +2216,10 @@ export function databrewDatasetPathOptionsParametersDatasetParameterToHclTerrafo
       storageClassType: "DatabrewDatasetPathOptionsParametersDatasetParameterDatetimeOptions",
     },
     filter: {
-      value: databrewDatasetPathOptionsParametersDatasetParameterFilterToHclTerraform(struct!.filter),
+      value: databrewDatasetPathOptionsLastModifiedDateConditionToHclTerraform(struct!.filter),
       isBlock: true,
       type: "struct",
-      storageClassType: "DatabrewDatasetPathOptionsParametersDatasetParameterFilter",
+      storageClassType: "DatabrewDatasetPathOptionsLastModifiedDateCondition",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -2854,7 +2338,7 @@ export class DatabrewDatasetPathOptionsParametersDatasetParameterOutputReference
   }
 
   // filter - computed: true, optional: true, required: false
-  private _filter = new DatabrewDatasetPathOptionsParametersDatasetParameterFilterOutputReference(this, "filter");
+  private _filter = new DatabrewDatasetPathOptionsLastModifiedDateConditionOutputReference(this, "filter");
   public get filter() {
     return this._filter;
   }
@@ -2865,7 +2349,7 @@ export class DatabrewDatasetPathOptionsParametersDatasetParameterOutputReference
     this._filter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterInput() {
+  public get filterInput(): DatabrewDatasetPathOptionsParametersDatasetParameterFilter | cdktn.IResolvable | undefined {
     return this._filter.internalValue;
   }
 

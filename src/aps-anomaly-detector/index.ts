@@ -194,120 +194,11 @@ export interface ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpecte
 }
 
 export function apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToTerraform(struct?: ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    amount: cdktn.numberToTerraform(struct!.amount),
-    ratio: cdktn.numberToTerraform(struct!.ratio),
-  }
+  return apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToTerraform(struct);
 }
-
 
 export function apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToHclTerraform(struct?: ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    amount: {
-      value: cdktn.numberToHclTerraform(struct!.amount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ratio: {
-      value: cdktn.numberToHclTerraform(struct!.ratio),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._amount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.amount = this._amount;
-    }
-    if (this._ratio !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ratio = this._ratio;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._amount = undefined;
-      this._ratio = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._amount = value.amount;
-      this._ratio = value.ratio;
-    }
-  }
-
-  // amount - computed: true, optional: true, required: false
-  private _amount?: number; 
-  public get amount() {
-    return this.getNumberAttribute('amount');
-  }
-  public set amount(value: number) {
-    this._amount = value;
-  }
-  public resetAmount() {
-    this._amount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get amountInput() {
-    return this._amount;
-  }
-
-  // ratio - computed: true, optional: true, required: false
-  private _ratio?: number; 
-  public get ratio() {
-    return this.getNumberAttribute('ratio');
-  }
-  public set ratio(value: number) {
-    this._ratio = value;
-  }
-  public resetRatio() {
-    this._ratio = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ratioInput() {
-    return this._ratio;
-  }
+  return apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToHclTerraform(struct);
 }
 export interface ApsAnomalyDetectorConfigurationRandomCutForest {
   /**
@@ -339,7 +230,7 @@ export function apsAnomalyDetectorConfigurationRandomCutForestToTerraform(struct
   }
   return {
     ignore_near_expected_from_above: apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToTerraform(struct!.ignoreNearExpectedFromAbove),
-    ignore_near_expected_from_below: apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToTerraform(struct!.ignoreNearExpectedFromBelow),
+    ignore_near_expected_from_below: apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToTerraform(struct!.ignoreNearExpectedFromBelow),
     query: cdktn.stringToTerraform(struct!.query),
     sample_size: cdktn.numberToTerraform(struct!.sampleSize),
     shingle_size: cdktn.numberToTerraform(struct!.shingleSize),
@@ -360,10 +251,10 @@ export function apsAnomalyDetectorConfigurationRandomCutForestToHclTerraform(str
       storageClassType: "ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAbove",
     },
     ignore_near_expected_from_below: {
-      value: apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToHclTerraform(struct!.ignoreNearExpectedFromBelow),
+      value: apsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToHclTerraform(struct!.ignoreNearExpectedFromBelow),
       isBlock: true,
       type: "struct",
-      storageClassType: "ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow",
+      storageClassType: "ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAbove",
     },
     query: {
       value: cdktn.stringToHclTerraform(struct!.query),
@@ -472,7 +363,7 @@ export class ApsAnomalyDetectorConfigurationRandomCutForestOutputReference exten
   }
 
   // ignore_near_expected_from_below - computed: true, optional: true, required: false
-  private _ignoreNearExpectedFromBelow = new ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowOutputReference(this, "ignore_near_expected_from_below");
+  private _ignoreNearExpectedFromBelow = new ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveOutputReference(this, "ignore_near_expected_from_below");
   public get ignoreNearExpectedFromBelow() {
     return this._ignoreNearExpectedFromBelow;
   }
@@ -483,7 +374,7 @@ export class ApsAnomalyDetectorConfigurationRandomCutForestOutputReference exten
     this._ignoreNearExpectedFromBelow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ignoreNearExpectedFromBelowInput() {
+  public get ignoreNearExpectedFromBelowInput(): ApsAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable | undefined {
     return this._ignoreNearExpectedFromBelow.internalValue;
   }
 
@@ -639,142 +530,11 @@ export interface ApsAnomalyDetectorLabels {
 }
 
 export function apsAnomalyDetectorLabelsToTerraform(struct?: ApsAnomalyDetectorLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return apsAnomalyDetectorTagsToTerraform(struct);
 }
-
 
 export function apsAnomalyDetectorLabelsToHclTerraform(struct?: ApsAnomalyDetectorLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ApsAnomalyDetectorLabelsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ApsAnomalyDetectorLabels | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ApsAnomalyDetectorLabels | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class ApsAnomalyDetectorLabelsList extends cdktn.ComplexList {
-  public internalValue? : ApsAnomalyDetectorLabels[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ApsAnomalyDetectorLabelsOutputReference {
-    return new ApsAnomalyDetectorLabelsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return apsAnomalyDetectorTagsToHclTerraform(struct);
 }
 export interface ApsAnomalyDetectorMissingDataAction {
   /**
@@ -1174,7 +934,7 @@ export class ApsAnomalyDetector extends cdktn.TerraformResource {
   }
 
   // labels - computed: true, optional: true, required: false
-  private _labels = new ApsAnomalyDetectorLabelsList(this, "labels", true);
+  private _labels = new ApsAnomalyDetectorTagsList(this, "labels", true);
   public get labels() {
     return this._labels;
   }
@@ -1185,7 +945,7 @@ export class ApsAnomalyDetector extends cdktn.TerraformResource {
     this._labels.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
+  public get labelsInput(): ApsAnomalyDetectorLabels[] | cdktn.IResolvable | undefined {
     return this._labels.internalValue;
   }
 
@@ -1243,7 +1003,7 @@ export class ApsAnomalyDetector extends cdktn.TerraformResource {
       alias: cdktn.stringToTerraform(this._alias),
       configuration: apsAnomalyDetectorConfigurationToTerraform(this._configuration.internalValue),
       evaluation_interval_in_seconds: cdktn.numberToTerraform(this._evaluationIntervalInSeconds),
-      labels: cdktn.listMapper(apsAnomalyDetectorLabelsToTerraform, false)(this._labels.internalValue),
+      labels: cdktn.listMapper(apsAnomalyDetectorTagsToTerraform, false)(this._labels.internalValue),
       missing_data_action: apsAnomalyDetectorMissingDataActionToTerraform(this._missingDataAction.internalValue),
       tags: cdktn.listMapper(apsAnomalyDetectorTagsToTerraform, false)(this._tags.internalValue),
       workspace: cdktn.stringToTerraform(this._workspace),
@@ -1271,10 +1031,10 @@ export class ApsAnomalyDetector extends cdktn.TerraformResource {
         storageClassType: "number",
       },
       labels: {
-        value: cdktn.listMapperHcl(apsAnomalyDetectorLabelsToHclTerraform, false)(this._labels.internalValue),
+        value: cdktn.listMapperHcl(apsAnomalyDetectorTagsToHclTerraform, false)(this._labels.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "ApsAnomalyDetectorLabelsList",
+        storageClassType: "ApsAnomalyDetectorTagsList",
       },
       missing_data_action: {
         value: apsAnomalyDetectorMissingDataActionToHclTerraform(this._missingDataAction.internalValue),

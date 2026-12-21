@@ -310,60 +310,11 @@ export interface DataAwsccFisExperimentTemplateExperimentReportConfigurationOutp
 }
 
 export function dataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationToTerraform(struct?: DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFisExperimentTemplateLogConfigurationS3ConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationToHclTerraform(struct?: DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3Configuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // prefix - computed: true, optional: false, required: false
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
+  return dataAwsccFisExperimentTemplateLogConfigurationS3ConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputs {
 }
@@ -415,7 +366,7 @@ export class DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsO
   }
 
   // experiment_report_s3_configuration - computed: true, optional: false, required: false
-  private _experimentReportS3Configuration = new DataAwsccFisExperimentTemplateExperimentReportConfigurationOutputsExperimentReportS3ConfigurationOutputReference(this, "experiment_report_s3_configuration");
+  private _experimentReportS3Configuration = new DataAwsccFisExperimentTemplateLogConfigurationS3ConfigurationOutputReference(this, "experiment_report_s3_configuration");
   public get experimentReportS3Configuration() {
     return this._experimentReportS3Configuration;
   }

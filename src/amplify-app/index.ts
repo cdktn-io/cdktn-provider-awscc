@@ -101,149 +101,11 @@ export interface AmplifyAppAutoBranchCreationConfigBasicAuthConfig {
 }
 
 export function amplifyAppAutoBranchCreationConfigBasicAuthConfigToTerraform(struct?: AmplifyAppAutoBranchCreationConfigBasicAuthConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable_basic_auth: cdktn.booleanToTerraform(struct!.enableBasicAuth),
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+  return amplifyAppBasicAuthConfigToTerraform(struct);
 }
-
 
 export function amplifyAppAutoBranchCreationConfigBasicAuthConfigToHclTerraform(struct?: AmplifyAppAutoBranchCreationConfigBasicAuthConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable_basic_auth: {
-      value: cdktn.booleanToHclTerraform(struct!.enableBasicAuth),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AmplifyAppAutoBranchCreationConfigBasicAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AmplifyAppAutoBranchCreationConfigBasicAuthConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enableBasicAuth !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enableBasicAuth = this._enableBasicAuth;
-    }
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AmplifyAppAutoBranchCreationConfigBasicAuthConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enableBasicAuth = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enableBasicAuth = value.enableBasicAuth;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // enable_basic_auth - computed: true, optional: true, required: false
-  private _enableBasicAuth?: boolean | cdktn.IResolvable; 
-  public get enableBasicAuth() {
-    return this.getBooleanAttribute('enable_basic_auth');
-  }
-  public set enableBasicAuth(value: boolean | cdktn.IResolvable) {
-    this._enableBasicAuth = value;
-  }
-  public resetEnableBasicAuth() {
-    this._enableBasicAuth = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableBasicAuthInput() {
-    return this._enableBasicAuth;
-  }
-
-  // password - computed: true, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: true, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+  return amplifyAppBasicAuthConfigToHclTerraform(struct);
 }
 export interface AmplifyAppAutoBranchCreationConfigEnvironmentVariables {
   /**
@@ -257,142 +119,11 @@ export interface AmplifyAppAutoBranchCreationConfigEnvironmentVariables {
 }
 
 export function amplifyAppAutoBranchCreationConfigEnvironmentVariablesToTerraform(struct?: AmplifyAppAutoBranchCreationConfigEnvironmentVariables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return amplifyAppEnvironmentVariablesToTerraform(struct);
 }
-
 
 export function amplifyAppAutoBranchCreationConfigEnvironmentVariablesToHclTerraform(struct?: AmplifyAppAutoBranchCreationConfigEnvironmentVariables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AmplifyAppAutoBranchCreationConfigEnvironmentVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AmplifyAppAutoBranchCreationConfigEnvironmentVariables | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AmplifyAppAutoBranchCreationConfigEnvironmentVariables | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class AmplifyAppAutoBranchCreationConfigEnvironmentVariablesList extends cdktn.ComplexList {
-  public internalValue? : AmplifyAppAutoBranchCreationConfigEnvironmentVariables[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AmplifyAppAutoBranchCreationConfigEnvironmentVariablesOutputReference {
-    return new AmplifyAppAutoBranchCreationConfigEnvironmentVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return amplifyAppEnvironmentVariablesToHclTerraform(struct);
 }
 export interface AmplifyAppAutoBranchCreationConfig {
   /**
@@ -448,13 +179,13 @@ export function amplifyAppAutoBranchCreationConfigToTerraform(struct?: AmplifyAp
   }
   return {
     auto_branch_creation_patterns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.autoBranchCreationPatterns),
-    basic_auth_config: amplifyAppAutoBranchCreationConfigBasicAuthConfigToTerraform(struct!.basicAuthConfig),
+    basic_auth_config: amplifyAppBasicAuthConfigToTerraform(struct!.basicAuthConfig),
     build_spec: cdktn.stringToTerraform(struct!.buildSpec),
     enable_auto_branch_creation: cdktn.booleanToTerraform(struct!.enableAutoBranchCreation),
     enable_auto_build: cdktn.booleanToTerraform(struct!.enableAutoBuild),
     enable_performance_mode: cdktn.booleanToTerraform(struct!.enablePerformanceMode),
     enable_pull_request_preview: cdktn.booleanToTerraform(struct!.enablePullRequestPreview),
-    environment_variables: cdktn.listMapper(amplifyAppAutoBranchCreationConfigEnvironmentVariablesToTerraform, false)(struct!.environmentVariables),
+    environment_variables: cdktn.listMapper(amplifyAppEnvironmentVariablesToTerraform, false)(struct!.environmentVariables),
     framework: cdktn.stringToTerraform(struct!.framework),
     pull_request_environment_name: cdktn.stringToTerraform(struct!.pullRequestEnvironmentName),
     stage: cdktn.stringToTerraform(struct!.stage),
@@ -475,10 +206,10 @@ export function amplifyAppAutoBranchCreationConfigToHclTerraform(struct?: Amplif
       storageClassType: "stringList",
     },
     basic_auth_config: {
-      value: amplifyAppAutoBranchCreationConfigBasicAuthConfigToHclTerraform(struct!.basicAuthConfig),
+      value: amplifyAppBasicAuthConfigToHclTerraform(struct!.basicAuthConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "AmplifyAppAutoBranchCreationConfigBasicAuthConfig",
+      storageClassType: "AmplifyAppBasicAuthConfig",
     },
     build_spec: {
       value: cdktn.stringToHclTerraform(struct!.buildSpec),
@@ -511,10 +242,10 @@ export function amplifyAppAutoBranchCreationConfigToHclTerraform(struct?: Amplif
       storageClassType: "boolean",
     },
     environment_variables: {
-      value: cdktn.listMapperHcl(amplifyAppAutoBranchCreationConfigEnvironmentVariablesToHclTerraform, false)(struct!.environmentVariables),
+      value: cdktn.listMapperHcl(amplifyAppEnvironmentVariablesToHclTerraform, false)(struct!.environmentVariables),
       isBlock: true,
       type: "list",
-      storageClassType: "AmplifyAppAutoBranchCreationConfigEnvironmentVariablesList",
+      storageClassType: "AmplifyAppEnvironmentVariablesList",
     },
     framework: {
       value: cdktn.stringToHclTerraform(struct!.framework),
@@ -659,7 +390,7 @@ export class AmplifyAppAutoBranchCreationConfigOutputReference extends cdktn.Com
   }
 
   // basic_auth_config - computed: true, optional: true, required: false
-  private _basicAuthConfig = new AmplifyAppAutoBranchCreationConfigBasicAuthConfigOutputReference(this, "basic_auth_config");
+  private _basicAuthConfig = new AmplifyAppBasicAuthConfigOutputReference(this, "basic_auth_config");
   public get basicAuthConfig() {
     return this._basicAuthConfig;
   }
@@ -670,7 +401,7 @@ export class AmplifyAppAutoBranchCreationConfigOutputReference extends cdktn.Com
     this._basicAuthConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basicAuthConfigInput() {
+  public get basicAuthConfigInput(): AmplifyAppAutoBranchCreationConfigBasicAuthConfig | cdktn.IResolvable | undefined {
     return this._basicAuthConfig.internalValue;
   }
 
@@ -755,7 +486,7 @@ export class AmplifyAppAutoBranchCreationConfigOutputReference extends cdktn.Com
   }
 
   // environment_variables - computed: true, optional: true, required: false
-  private _environmentVariables = new AmplifyAppAutoBranchCreationConfigEnvironmentVariablesList(this, "environment_variables", false);
+  private _environmentVariables = new AmplifyAppEnvironmentVariablesList(this, "environment_variables", false);
   public get environmentVariables() {
     return this._environmentVariables;
   }
@@ -766,7 +497,7 @@ export class AmplifyAppAutoBranchCreationConfigOutputReference extends cdktn.Com
     this._environmentVariables.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentVariablesInput() {
+  public get environmentVariablesInput(): AmplifyAppAutoBranchCreationConfigEnvironmentVariables[] | cdktn.IResolvable | undefined {
     return this._environmentVariables.internalValue;
   }
 

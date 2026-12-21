@@ -628,75 +628,11 @@ export interface DevopsagentServiceAdditionalServiceDetailsMcpServerSplunk {
 }
 
 export function devopsagentServiceAdditionalServiceDetailsMcpServerSplunkToTerraform(struct?: DevopsagentServiceAdditionalServiceDetailsMcpServerSplunk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return devopsagentServiceAdditionalServiceDetailsMcpServerToTerraform(struct);
 }
-
 
 export function devopsagentServiceAdditionalServiceDetailsMcpServerSplunkToHclTerraform(struct?: DevopsagentServiceAdditionalServiceDetailsMcpServerSplunk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DevopsagentServiceAdditionalServiceDetailsMcpServerSplunkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceAdditionalServiceDetailsMcpServerSplunk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceAdditionalServiceDetailsMcpServerSplunk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // api_key_header - computed: true, optional: false, required: false
-  public get apiKeyHeader() {
-    return this.getStringAttribute('api_key_header');
-  }
-
-  // authorization_method - computed: true, optional: false, required: false
-  public get authorizationMethod() {
-    return this.getStringAttribute('authorization_method');
-  }
-
-  // description - computed: true, optional: false, required: false
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-
-  // endpoint - computed: true, optional: false, required: false
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
+  return devopsagentServiceAdditionalServiceDetailsMcpServerToHclTerraform(struct);
 }
 export interface DevopsagentServiceAdditionalServiceDetailsPagerDuty {
 }
@@ -904,7 +840,7 @@ export class DevopsagentServiceAdditionalServiceDetailsOutputReference extends c
   }
 
   // mcp_server_splunk - computed: true, optional: false, required: false
-  private _mcpServerSplunk = new DevopsagentServiceAdditionalServiceDetailsMcpServerSplunkOutputReference(this, "mcp_server_splunk");
+  private _mcpServerSplunk = new DevopsagentServiceAdditionalServiceDetailsMcpServerOutputReference(this, "mcp_server_splunk");
   public get mcpServerSplunk() {
     return this._mcpServerSplunk;
   }
@@ -3241,149 +3177,11 @@ export interface DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationCo
 }
 
 export function devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenToTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization_header: cdktn.stringToTerraform(struct!.authorizationHeader),
-    token_name: cdktn.stringToTerraform(struct!.tokenName),
-    token_value: cdktn.stringToTerraform(struct!.tokenValue),
-  }
+  return devopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenToHclTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization_header: {
-      value: cdktn.stringToHclTerraform(struct!.authorizationHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_name: {
-      value: cdktn.stringToHclTerraform(struct!.tokenName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_value: {
-      value: cdktn.stringToHclTerraform(struct!.tokenValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorizationHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorizationHeader = this._authorizationHeader;
-    }
-    if (this._tokenName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenName = this._tokenName;
-    }
-    if (this._tokenValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenValue = this._tokenValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorizationHeader = undefined;
-      this._tokenName = undefined;
-      this._tokenValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorizationHeader = value.authorizationHeader;
-      this._tokenName = value.tokenName;
-      this._tokenValue = value.tokenValue;
-    }
-  }
-
-  // authorization_header - computed: true, optional: true, required: false
-  private _authorizationHeader?: string; 
-  public get authorizationHeader() {
-    return this.getStringAttribute('authorization_header');
-  }
-  public set authorizationHeader(value: string) {
-    this._authorizationHeader = value;
-  }
-  public resetAuthorizationHeader() {
-    this._authorizationHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationHeaderInput() {
-    return this._authorizationHeader;
-  }
-
-  // token_name - computed: true, optional: true, required: false
-  private _tokenName?: string; 
-  public get tokenName() {
-    return this.getStringAttribute('token_name');
-  }
-  public set tokenName(value: string) {
-    this._tokenName = value;
-  }
-  public resetTokenName() {
-    this._tokenName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenNameInput() {
-    return this._tokenName;
-  }
-
-  // token_value - computed: true, optional: true, required: false
-  private _tokenValue?: string; 
-  public get tokenValue() {
-    return this.getStringAttribute('token_value');
-  }
-  public set tokenValue(value: string) {
-    this._tokenValue = value;
-  }
-  public resetTokenValue() {
-    this._tokenValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenValueInput() {
-    return this._tokenValue;
-  }
+  return devopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig {
   /**
@@ -3395,91 +3193,11 @@ export interface DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationCo
 }
 
 export function devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigToTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bearer_token: devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenToTerraform(struct!.bearerToken),
-  }
+  return devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigToHclTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bearer_token: {
-      value: devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenToHclTerraform(struct!.bearerToken),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bearerToken?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bearerToken = this._bearerToken?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bearerToken.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bearerToken.internalValue = value.bearerToken;
-    }
-  }
-
-  // bearer_token - computed: true, optional: true, required: false
-  private _bearerToken = new DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerTokenOutputReference(this, "bearer_token");
-  public get bearerToken() {
-    return this._bearerToken;
-  }
-  public putBearerToken(value: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigBearerToken) {
-    this._bearerToken.internalValue = value;
-  }
-  public resetBearerToken() {
-    this._bearerToken.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bearerTokenInput() {
-    return this._bearerToken.internalValue;
-  }
+  return devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsMcpServerGrafana {
   /**
@@ -3509,178 +3227,11 @@ export interface DevopsagentServiceServiceDetailsMcpServerGrafana {
 }
 
 export function devopsagentServiceServiceDetailsMcpServerGrafanaToTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerGrafana | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization_config: devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigToTerraform(struct!.authorizationConfig),
-    description: cdktn.stringToTerraform(struct!.description),
-    endpoint: cdktn.stringToTerraform(struct!.endpoint),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return devopsagentServiceServiceDetailsMcpServerSplunkToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsMcpServerGrafanaToHclTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerGrafana | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization_config: {
-      value: devopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigToHclTerraform(struct!.authorizationConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.endpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsMcpServerGrafanaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsMcpServerGrafana | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorizationConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorizationConfig = this._authorizationConfig?.internalValue;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._endpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpoint = this._endpoint;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsMcpServerGrafana | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorizationConfig.internalValue = undefined;
-      this._description = undefined;
-      this._endpoint = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorizationConfig.internalValue = value.authorizationConfig;
-      this._description = value.description;
-      this._endpoint = value.endpoint;
-      this._name = value.name;
-    }
-  }
-
-  // authorization_config - computed: true, optional: true, required: false
-  private _authorizationConfig = new DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfigOutputReference(this, "authorization_config");
-  public get authorizationConfig() {
-    return this._authorizationConfig;
-  }
-  public putAuthorizationConfig(value: DevopsagentServiceServiceDetailsMcpServerGrafanaAuthorizationConfig) {
-    this._authorizationConfig.internalValue = value;
-  }
-  public resetAuthorizationConfig() {
-    this._authorizationConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationConfigInput() {
-    return this._authorizationConfig.internalValue;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // endpoint - computed: true, optional: true, required: false
-  private _endpoint?: string; 
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-  public set endpoint(value: string) {
-    this._endpoint = value;
-  }
-  public resetEndpoint() {
-    this._endpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointInput() {
-    return this._endpoint;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return devopsagentServiceServiceDetailsMcpServerSplunkToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsMcpServerNewRelicAuthorizationConfigApiKey {
   /**
@@ -4604,149 +4155,11 @@ export interface DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationCon
 }
 
 export function devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenToTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization_header: cdktn.stringToTerraform(struct!.authorizationHeader),
-    token_name: cdktn.stringToTerraform(struct!.tokenName),
-    token_value: cdktn.stringToTerraform(struct!.tokenValue),
-  }
+  return devopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenToHclTerraform(struct?: DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization_header: {
-      value: cdktn.stringToHclTerraform(struct!.authorizationHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_name: {
-      value: cdktn.stringToHclTerraform(struct!.tokenName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_value: {
-      value: cdktn.stringToHclTerraform(struct!.tokenValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorizationHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorizationHeader = this._authorizationHeader;
-    }
-    if (this._tokenName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenName = this._tokenName;
-    }
-    if (this._tokenValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenValue = this._tokenValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorizationHeader = undefined;
-      this._tokenName = undefined;
-      this._tokenValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorizationHeader = value.authorizationHeader;
-      this._tokenName = value.tokenName;
-      this._tokenValue = value.tokenValue;
-    }
-  }
-
-  // authorization_header - computed: true, optional: true, required: false
-  private _authorizationHeader?: string; 
-  public get authorizationHeader() {
-    return this.getStringAttribute('authorization_header');
-  }
-  public set authorizationHeader(value: string) {
-    this._authorizationHeader = value;
-  }
-  public resetAuthorizationHeader() {
-    this._authorizationHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationHeaderInput() {
-    return this._authorizationHeader;
-  }
-
-  // token_name - computed: true, optional: true, required: false
-  private _tokenName?: string; 
-  public get tokenName() {
-    return this.getStringAttribute('token_name');
-  }
-  public set tokenName(value: string) {
-    this._tokenName = value;
-  }
-  public resetTokenName() {
-    this._tokenName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenNameInput() {
-    return this._tokenName;
-  }
-
-  // token_value - computed: true, optional: true, required: false
-  private _tokenValue?: string; 
-  public get tokenValue() {
-    return this.getStringAttribute('token_value');
-  }
-  public set tokenValue(value: string) {
-    this._tokenValue = value;
-  }
-  public resetTokenValue() {
-    this._tokenValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenValueInput() {
-    return this._tokenValue;
-  }
+  return devopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfig {
   /**
@@ -4763,7 +4176,7 @@ export function devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bearer_token: devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenToTerraform(struct!.bearerToken),
+    bearer_token: devopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToTerraform(struct!.bearerToken),
   }
 }
 
@@ -4775,10 +4188,10 @@ export function devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConf
   }
   const attrs = {
     bearer_token: {
-      value: devopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenToHclTerraform(struct!.bearerToken),
+      value: devopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenToHclTerraform(struct!.bearerToken),
       isBlock: true,
       type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken",
+      storageClassType: "DevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerToken",
     },
   };
 
@@ -4829,7 +4242,7 @@ export class DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigO
   }
 
   // bearer_token - computed: true, optional: true, required: false
-  private _bearerToken = new DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerTokenOutputReference(this, "bearer_token");
+  private _bearerToken = new DevopsagentServiceServiceDetailsMcpServerAuthorizationConfigBearerTokenOutputReference(this, "bearer_token");
   public get bearerToken() {
     return this._bearerToken;
   }
@@ -4840,7 +4253,7 @@ export class DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigO
     this._bearerToken.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bearerTokenInput() {
+  public get bearerTokenInput(): DevopsagentServiceServiceDetailsMcpServerSplunkAuthorizationConfigBearerToken | cdktn.IResolvable | undefined {
     return this._bearerToken.internalValue;
   }
 }
@@ -5073,178 +4486,11 @@ export interface DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAu
 }
 
 export function devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsToTerraform(struct?: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_name: cdktn.stringToTerraform(struct!.clientName),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    exchange_parameters: cdktn.stringToTerraform(struct!.exchangeParameters),
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct?: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_name: {
-      value: cdktn.stringToHclTerraform(struct!.clientName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exchange_parameters: {
-      value: cdktn.stringToHclTerraform(struct!.exchangeParameters),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientName = this._clientName;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._exchangeParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exchangeParameters = this._exchangeParameters;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientName = undefined;
-      this._clientSecret = undefined;
-      this._exchangeParameters = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientName = value.clientName;
-      this._clientSecret = value.clientSecret;
-      this._exchangeParameters = value.exchangeParameters;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_name - computed: true, optional: true, required: false
-  private _clientName?: string; 
-  public get clientName() {
-    return this.getStringAttribute('client_name');
-  }
-  public set clientName(value: string) {
-    this._clientName = value;
-  }
-  public resetClientName() {
-    this._clientName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientNameInput() {
-    return this._clientName;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // exchange_parameters - computed: true, optional: true, required: false
-  private _exchangeParameters?: string; 
-  public get exchangeParameters() {
-    return this.getStringAttribute('exchange_parameters');
-  }
-  public set exchangeParameters(value: string) {
-    this._exchangeParameters = value;
-  }
-  public resetExchangeParameters() {
-    this._exchangeParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exchangeParametersInput() {
-    return this._exchangeParameters;
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig {
   /**
@@ -5256,91 +4502,11 @@ export interface DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig {
 }
 
 export function devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigToTerraform(struct?: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    o_auth_client_credentials: devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsToTerraform(struct!.oAuthClientCredentials),
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigToHclTerraform(struct?: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    o_auth_client_credentials: {
-      value: devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct!.oAuthClientCredentials),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._oAuthClientCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthClientCredentials = this._oAuthClientCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._oAuthClientCredentials.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._oAuthClientCredentials.internalValue = value.oAuthClientCredentials;
-    }
-  }
-
-  // o_auth_client_credentials - computed: true, optional: true, required: false
-  private _oAuthClientCredentials = new DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentialsOutputReference(this, "o_auth_client_credentials");
-  public get oAuthClientCredentials() {
-    return this._oAuthClientCredentials;
-  }
-  public putOAuthClientCredentials(value: DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOAuthClientCredentials) {
-    this._oAuthClientCredentials.internalValue = value;
-  }
-  public resetOAuthClientCredentials() {
-    this._oAuthClientCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthClientCredentialsInput() {
-    return this._oAuthClientCredentials.internalValue;
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsPagerDuty {
   /**
@@ -5363,7 +4529,7 @@ export function devopsagentServiceServiceDetailsPagerDutyToTerraform(struct?: De
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    authorization_config: devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigToTerraform(struct!.authorizationConfig),
+    authorization_config: devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToTerraform(struct!.authorizationConfig),
     scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopes),
   }
 }
@@ -5376,10 +4542,10 @@ export function devopsagentServiceServiceDetailsPagerDutyToHclTerraform(struct?:
   }
   const attrs = {
     authorization_config: {
-      value: devopsagentServiceServiceDetailsPagerDutyAuthorizationConfigToHclTerraform(struct!.authorizationConfig),
+      value: devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToHclTerraform(struct!.authorizationConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig",
+      storageClassType: "DevopsagentServiceServiceDetailsDynatraceAuthorizationConfig",
     },
     scopes: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopes),
@@ -5442,7 +4608,7 @@ export class DevopsagentServiceServiceDetailsPagerDutyOutputReference extends cd
   }
 
   // authorization_config - computed: true, optional: true, required: false
-  private _authorizationConfig = new DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfigOutputReference(this, "authorization_config");
+  private _authorizationConfig = new DevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOutputReference(this, "authorization_config");
   public get authorizationConfig() {
     return this._authorizationConfig;
   }
@@ -5453,7 +4619,7 @@ export class DevopsagentServiceServiceDetailsPagerDutyOutputReference extends cd
     this._authorizationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizationConfigInput() {
+  public get authorizationConfigInput(): DevopsagentServiceServiceDetailsPagerDutyAuthorizationConfig | cdktn.IResolvable | undefined {
     return this._authorizationConfig.internalValue;
   }
 
@@ -5501,178 +4667,11 @@ export interface DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOA
 }
 
 export function devopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsToTerraform(struct?: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_name: cdktn.stringToTerraform(struct!.clientName),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    exchange_parameters: cdktn.stringToTerraform(struct!.exchangeParameters),
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct?: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_name: {
-      value: cdktn.stringToHclTerraform(struct!.clientName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exchange_parameters: {
-      value: cdktn.stringToHclTerraform(struct!.exchangeParameters),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientName = this._clientName;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._exchangeParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exchangeParameters = this._exchangeParameters;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clientId = undefined;
-      this._clientName = undefined;
-      this._clientSecret = undefined;
-      this._exchangeParameters = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clientId = value.clientId;
-      this._clientName = value.clientName;
-      this._clientSecret = value.clientSecret;
-      this._exchangeParameters = value.exchangeParameters;
-    }
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_name - computed: true, optional: true, required: false
-  private _clientName?: string; 
-  public get clientName() {
-    return this.getStringAttribute('client_name');
-  }
-  public set clientName(value: string) {
-    this._clientName = value;
-  }
-  public resetClientName() {
-    this._clientName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientNameInput() {
-    return this._clientName;
-  }
-
-  // client_secret - computed: true, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // exchange_parameters - computed: true, optional: true, required: false
-  private _exchangeParameters?: string; 
-  public get exchangeParameters() {
-    return this.getStringAttribute('exchange_parameters');
-  }
-  public set exchangeParameters(value: string) {
-    this._exchangeParameters = value;
-  }
-  public resetExchangeParameters() {
-    this._exchangeParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exchangeParametersInput() {
-    return this._exchangeParameters;
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig {
   /**
@@ -5684,91 +4683,11 @@ export interface DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig {
 }
 
 export function devopsagentServiceServiceDetailsServiceNowAuthorizationConfigToTerraform(struct?: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    o_auth_client_credentials: devopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsToTerraform(struct!.oAuthClientCredentials),
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToTerraform(struct);
 }
-
 
 export function devopsagentServiceServiceDetailsServiceNowAuthorizationConfigToHclTerraform(struct?: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    o_auth_client_credentials: {
-      value: devopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsToHclTerraform(struct!.oAuthClientCredentials),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._oAuthClientCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oAuthClientCredentials = this._oAuthClientCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._oAuthClientCredentials.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._oAuthClientCredentials.internalValue = value.oAuthClientCredentials;
-    }
-  }
-
-  // o_auth_client_credentials - computed: true, optional: true, required: false
-  private _oAuthClientCredentials = new DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentialsOutputReference(this, "o_auth_client_credentials");
-  public get oAuthClientCredentials() {
-    return this._oAuthClientCredentials;
-  }
-  public putOAuthClientCredentials(value: DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOAuthClientCredentials) {
-    this._oAuthClientCredentials.internalValue = value;
-  }
-  public resetOAuthClientCredentials() {
-    this._oAuthClientCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oAuthClientCredentialsInput() {
-    return this._oAuthClientCredentials.internalValue;
-  }
+  return devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToHclTerraform(struct);
 }
 export interface DevopsagentServiceServiceDetailsServiceNow {
   /**
@@ -5791,7 +4710,7 @@ export function devopsagentServiceServiceDetailsServiceNowToTerraform(struct?: D
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    authorization_config: devopsagentServiceServiceDetailsServiceNowAuthorizationConfigToTerraform(struct!.authorizationConfig),
+    authorization_config: devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToTerraform(struct!.authorizationConfig),
     instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
   }
 }
@@ -5804,10 +4723,10 @@ export function devopsagentServiceServiceDetailsServiceNowToHclTerraform(struct?
   }
   const attrs = {
     authorization_config: {
-      value: devopsagentServiceServiceDetailsServiceNowAuthorizationConfigToHclTerraform(struct!.authorizationConfig),
+      value: devopsagentServiceServiceDetailsDynatraceAuthorizationConfigToHclTerraform(struct!.authorizationConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig",
+      storageClassType: "DevopsagentServiceServiceDetailsDynatraceAuthorizationConfig",
     },
     instance_url: {
       value: cdktn.stringToHclTerraform(struct!.instanceUrl),
@@ -5870,7 +4789,7 @@ export class DevopsagentServiceServiceDetailsServiceNowOutputReference extends c
   }
 
   // authorization_config - computed: true, optional: true, required: false
-  private _authorizationConfig = new DevopsagentServiceServiceDetailsServiceNowAuthorizationConfigOutputReference(this, "authorization_config");
+  private _authorizationConfig = new DevopsagentServiceServiceDetailsDynatraceAuthorizationConfigOutputReference(this, "authorization_config");
   public get authorizationConfig() {
     return this._authorizationConfig;
   }
@@ -5881,7 +4800,7 @@ export class DevopsagentServiceServiceDetailsServiceNowOutputReference extends c
     this._authorizationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizationConfigInput() {
+  public get authorizationConfigInput(): DevopsagentServiceServiceDetailsServiceNowAuthorizationConfig | cdktn.IResolvable | undefined {
     return this._authorizationConfig.internalValue;
   }
 
@@ -5981,7 +4900,7 @@ export function devopsagentServiceServiceDetailsToTerraform(struct?: Devopsagent
     git_hub: devopsagentServiceServiceDetailsGitHubToTerraform(struct!.gitHub),
     git_lab: devopsagentServiceServiceDetailsGitLabToTerraform(struct!.gitLab),
     mcp_server: devopsagentServiceServiceDetailsMcpServerToTerraform(struct!.mcpServer),
-    mcp_server_grafana: devopsagentServiceServiceDetailsMcpServerGrafanaToTerraform(struct!.mcpServerGrafana),
+    mcp_server_grafana: devopsagentServiceServiceDetailsMcpServerSplunkToTerraform(struct!.mcpServerGrafana),
     mcp_server_new_relic: devopsagentServiceServiceDetailsMcpServerNewRelicToTerraform(struct!.mcpServerNewRelic),
     mcp_server_sig_v4: devopsagentServiceServiceDetailsMcpServerSigV4ToTerraform(struct!.mcpServerSigV4),
     mcp_server_splunk: devopsagentServiceServiceDetailsMcpServerSplunkToTerraform(struct!.mcpServerSplunk),
@@ -6028,10 +4947,10 @@ export function devopsagentServiceServiceDetailsToHclTerraform(struct?: Devopsag
       storageClassType: "DevopsagentServiceServiceDetailsMcpServer",
     },
     mcp_server_grafana: {
-      value: devopsagentServiceServiceDetailsMcpServerGrafanaToHclTerraform(struct!.mcpServerGrafana),
+      value: devopsagentServiceServiceDetailsMcpServerSplunkToHclTerraform(struct!.mcpServerGrafana),
       isBlock: true,
       type: "struct",
-      storageClassType: "DevopsagentServiceServiceDetailsMcpServerGrafana",
+      storageClassType: "DevopsagentServiceServiceDetailsMcpServerSplunk",
     },
     mcp_server_new_relic: {
       value: devopsagentServiceServiceDetailsMcpServerNewRelicToHclTerraform(struct!.mcpServerNewRelic),
@@ -6252,7 +5171,7 @@ export class DevopsagentServiceServiceDetailsOutputReference extends cdktn.Compl
   }
 
   // mcp_server_grafana - computed: true, optional: true, required: false
-  private _mcpServerGrafana = new DevopsagentServiceServiceDetailsMcpServerGrafanaOutputReference(this, "mcp_server_grafana");
+  private _mcpServerGrafana = new DevopsagentServiceServiceDetailsMcpServerSplunkOutputReference(this, "mcp_server_grafana");
   public get mcpServerGrafana() {
     return this._mcpServerGrafana;
   }
@@ -6263,7 +5182,7 @@ export class DevopsagentServiceServiceDetailsOutputReference extends cdktn.Compl
     this._mcpServerGrafana.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mcpServerGrafanaInput() {
+  public get mcpServerGrafanaInput(): DevopsagentServiceServiceDetailsMcpServerGrafana | cdktn.IResolvable | undefined {
     return this._mcpServerGrafana.internalValue;
   }
 

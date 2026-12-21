@@ -149,149 +149,11 @@ export interface AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthori
 }
 
 export function appsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigToTerraform(struct?: AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorizer_result_ttl_in_seconds: cdktn.numberToTerraform(struct!.authorizerResultTtlInSeconds),
-    authorizer_uri: cdktn.stringToTerraform(struct!.authorizerUri),
-    identity_validation_expression: cdktn.stringToTerraform(struct!.identityValidationExpression),
-  }
+  return appsyncGraphQlApiLambdaAuthorizerConfigToTerraform(struct);
 }
-
 
 export function appsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigToHclTerraform(struct?: AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorizer_result_ttl_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.authorizerResultTtlInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    authorizer_uri: {
-      value: cdktn.stringToHclTerraform(struct!.authorizerUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    identity_validation_expression: {
-      value: cdktn.stringToHclTerraform(struct!.identityValidationExpression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorizerResultTtlInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorizerResultTtlInSeconds = this._authorizerResultTtlInSeconds;
-    }
-    if (this._authorizerUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorizerUri = this._authorizerUri;
-    }
-    if (this._identityValidationExpression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.identityValidationExpression = this._identityValidationExpression;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorizerResultTtlInSeconds = undefined;
-      this._authorizerUri = undefined;
-      this._identityValidationExpression = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorizerResultTtlInSeconds = value.authorizerResultTtlInSeconds;
-      this._authorizerUri = value.authorizerUri;
-      this._identityValidationExpression = value.identityValidationExpression;
-    }
-  }
-
-  // authorizer_result_ttl_in_seconds - computed: true, optional: true, required: false
-  private _authorizerResultTtlInSeconds?: number; 
-  public get authorizerResultTtlInSeconds() {
-    return this.getNumberAttribute('authorizer_result_ttl_in_seconds');
-  }
-  public set authorizerResultTtlInSeconds(value: number) {
-    this._authorizerResultTtlInSeconds = value;
-  }
-  public resetAuthorizerResultTtlInSeconds() {
-    this._authorizerResultTtlInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizerResultTtlInSecondsInput() {
-    return this._authorizerResultTtlInSeconds;
-  }
-
-  // authorizer_uri - computed: true, optional: true, required: false
-  private _authorizerUri?: string; 
-  public get authorizerUri() {
-    return this.getStringAttribute('authorizer_uri');
-  }
-  public set authorizerUri(value: string) {
-    this._authorizerUri = value;
-  }
-  public resetAuthorizerUri() {
-    this._authorizerUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizerUriInput() {
-    return this._authorizerUri;
-  }
-
-  // identity_validation_expression - computed: true, optional: true, required: false
-  private _identityValidationExpression?: string; 
-  public get identityValidationExpression() {
-    return this.getStringAttribute('identity_validation_expression');
-  }
-  public set identityValidationExpression(value: string) {
-    this._identityValidationExpression = value;
-  }
-  public resetIdentityValidationExpression() {
-    this._identityValidationExpression = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get identityValidationExpressionInput() {
-    return this._identityValidationExpression;
-  }
+  return appsyncGraphQlApiLambdaAuthorizerConfigToHclTerraform(struct);
 }
 export interface AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig {
   /**
@@ -323,178 +185,11 @@ export interface AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnect
 }
 
 export function appsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigToTerraform(struct?: AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_ttl: cdktn.numberToTerraform(struct!.authTtl),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    iat_ttl: cdktn.numberToTerraform(struct!.iatTtl),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-  }
+  return appsyncGraphQlApiOpenIdConnectConfigToTerraform(struct);
 }
-
 
 export function appsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigToHclTerraform(struct?: AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_ttl: {
-      value: cdktn.numberToHclTerraform(struct!.authTtl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    iat_ttl: {
-      value: cdktn.numberToHclTerraform(struct!.iatTtl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authTtl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authTtl = this._authTtl;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._iatTtl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iatTtl = this._iatTtl;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authTtl = undefined;
-      this._clientId = undefined;
-      this._iatTtl = undefined;
-      this._issuer = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authTtl = value.authTtl;
-      this._clientId = value.clientId;
-      this._iatTtl = value.iatTtl;
-      this._issuer = value.issuer;
-    }
-  }
-
-  // auth_ttl - computed: true, optional: true, required: false
-  private _authTtl?: number; 
-  public get authTtl() {
-    return this.getNumberAttribute('auth_ttl');
-  }
-  public set authTtl(value: number) {
-    this._authTtl = value;
-  }
-  public resetAuthTtl() {
-    this._authTtl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authTtlInput() {
-    return this._authTtl;
-  }
-
-  // client_id - computed: true, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // iat_ttl - computed: true, optional: true, required: false
-  private _iatTtl?: number; 
-  public get iatTtl() {
-    return this.getNumberAttribute('iat_ttl');
-  }
-  public set iatTtl(value: number) {
-    this._iatTtl = value;
-  }
-  public resetIatTtl() {
-    this._iatTtl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iatTtlInput() {
-    return this._iatTtl;
-  }
-
-  // issuer - computed: true, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
+  return appsyncGraphQlApiOpenIdConnectConfigToHclTerraform(struct);
 }
 export interface AppsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfig {
   /**
@@ -690,8 +385,8 @@ export function appsyncGraphQlApiAdditionalAuthenticationProvidersToTerraform(st
   }
   return {
     authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
-    lambda_authorizer_config: appsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigToTerraform(struct!.lambdaAuthorizerConfig),
-    open_id_connect_config: appsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigToTerraform(struct!.openIdConnectConfig),
+    lambda_authorizer_config: appsyncGraphQlApiLambdaAuthorizerConfigToTerraform(struct!.lambdaAuthorizerConfig),
+    open_id_connect_config: appsyncGraphQlApiOpenIdConnectConfigToTerraform(struct!.openIdConnectConfig),
     user_pool_config: appsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfigToTerraform(struct!.userPoolConfig),
   }
 }
@@ -710,16 +405,16 @@ export function appsyncGraphQlApiAdditionalAuthenticationProvidersToHclTerraform
       storageClassType: "string",
     },
     lambda_authorizer_config: {
-      value: appsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigToHclTerraform(struct!.lambdaAuthorizerConfig),
+      value: appsyncGraphQlApiLambdaAuthorizerConfigToHclTerraform(struct!.lambdaAuthorizerConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig",
+      storageClassType: "AppsyncGraphQlApiLambdaAuthorizerConfig",
     },
     open_id_connect_config: {
-      value: appsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigToHclTerraform(struct!.openIdConnectConfig),
+      value: appsyncGraphQlApiOpenIdConnectConfigToHclTerraform(struct!.openIdConnectConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig",
+      storageClassType: "AppsyncGraphQlApiOpenIdConnectConfig",
     },
     user_pool_config: {
       value: appsyncGraphQlApiAdditionalAuthenticationProvidersUserPoolConfigToHclTerraform(struct!.userPoolConfig),
@@ -812,7 +507,7 @@ export class AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference e
   }
 
   // lambda_authorizer_config - computed: true, optional: true, required: false
-  private _lambdaAuthorizerConfig = new AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfigOutputReference(this, "lambda_authorizer_config");
+  private _lambdaAuthorizerConfig = new AppsyncGraphQlApiLambdaAuthorizerConfigOutputReference(this, "lambda_authorizer_config");
   public get lambdaAuthorizerConfig() {
     return this._lambdaAuthorizerConfig;
   }
@@ -823,12 +518,12 @@ export class AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference e
     this._lambdaAuthorizerConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaAuthorizerConfigInput() {
+  public get lambdaAuthorizerConfigInput(): AppsyncGraphQlApiAdditionalAuthenticationProvidersLambdaAuthorizerConfig | cdktn.IResolvable | undefined {
     return this._lambdaAuthorizerConfig.internalValue;
   }
 
   // open_id_connect_config - computed: true, optional: true, required: false
-  private _openIdConnectConfig = new AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfigOutputReference(this, "open_id_connect_config");
+  private _openIdConnectConfig = new AppsyncGraphQlApiOpenIdConnectConfigOutputReference(this, "open_id_connect_config");
   public get openIdConnectConfig() {
     return this._openIdConnectConfig;
   }
@@ -839,7 +534,7 @@ export class AppsyncGraphQlApiAdditionalAuthenticationProvidersOutputReference e
     this._openIdConnectConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get openIdConnectConfigInput() {
+  public get openIdConnectConfigInput(): AppsyncGraphQlApiAdditionalAuthenticationProvidersOpenIdConnectConfig | cdktn.IResolvable | undefined {
     return this._openIdConnectConfig.internalValue;
   }
 

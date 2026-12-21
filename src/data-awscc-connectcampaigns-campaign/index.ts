@@ -139,60 +139,11 @@ export interface DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerC
 }
 
 export function dataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfigToTerraform(struct?: DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectcampaignsCampaignDialerConfigPredictiveDialerConfigToTerraform(struct);
 }
-
 
 export function dataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfigToHclTerraform(struct?: DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bandwidth_allocation - computed: true, optional: false, required: false
-  public get bandwidthAllocation() {
-    return this.getNumberAttribute('bandwidth_allocation');
-  }
-
-  // dialing_capacity - computed: true, optional: false, required: false
-  public get dialingCapacity() {
-    return this.getNumberAttribute('dialing_capacity');
-  }
+  return dataAwsccConnectcampaignsCampaignDialerConfigPredictiveDialerConfigToHclTerraform(struct);
 }
 export interface DataAwsccConnectcampaignsCampaignDialerConfig {
 }
@@ -256,7 +207,7 @@ export class DataAwsccConnectcampaignsCampaignDialerConfigOutputReference extend
   }
 
   // progressive_dialer_config - computed: true, optional: false, required: false
-  private _progressiveDialerConfig = new DataAwsccConnectcampaignsCampaignDialerConfigProgressiveDialerConfigOutputReference(this, "progressive_dialer_config");
+  private _progressiveDialerConfig = new DataAwsccConnectcampaignsCampaignDialerConfigPredictiveDialerConfigOutputReference(this, "progressive_dialer_config");
   public get progressiveDialerConfig() {
     return this._progressiveDialerConfig;
   }

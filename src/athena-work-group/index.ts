@@ -835,91 +835,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigu
 }
 
 export function athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-  }
+  return athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKey = value.kmsKey;
-    }
-  }
-
-  // kms_key - computed: true, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
+  return athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfiguration {
   /**
@@ -941,7 +861,7 @@ export function athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigur
   }
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
-    encryption_configuration: athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
+    encryption_configuration: athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
   }
 }
 
@@ -959,10 +879,10 @@ export function athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigur
       storageClassType: "boolean",
     },
     encryption_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfiguration",
     },
   };
 
@@ -1035,7 +955,7 @@ export class AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurati
   }
 
   // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
+  private _encryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationOutputReference(this, "encryption_configuration");
   public get encryptionConfiguration() {
     return this._encryptionConfiguration;
   }
@@ -1046,7 +966,7 @@ export class AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurati
     this._encryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
+  public get encryptionConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._encryptionConfiguration.internalValue;
   }
 }
@@ -2634,91 +2554,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncr
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-  }
+  return athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKey = value.kmsKey;
-    }
-  }
-
-  // kms_key - computed: true, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
+  return athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications {
   /**
@@ -2736,142 +2576,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-  }
+  return athenaWorkGroupWorkGroupConfigurationEngineConfigurationClassificationsToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    properties: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.properties),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._properties = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._properties = value.properties;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // properties - computed: true, optional: true, required: false
-  private _properties?: { [key: string]: string }; 
-  public get properties() {
-    return this.getStringMapAttribute('properties');
-  }
-  public set properties(value: { [key: string]: string }) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsList extends cdktn.ComplexList {
-  public internalValue? : AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsOutputReference {
-    return new AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return athenaWorkGroupWorkGroupConfigurationEngineConfigurationClassificationsToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration {
   /**
@@ -2913,236 +2622,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    additional_configs: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.additionalConfigs),
-    classifications: cdktn.listMapper(athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsToTerraform, false)(struct!.classifications),
-    coordinator_dpu_size: cdktn.numberToTerraform(struct!.coordinatorDpuSize),
-    default_executor_dpu_size: cdktn.numberToTerraform(struct!.defaultExecutorDpuSize),
-    max_concurrent_dpus: cdktn.numberToTerraform(struct!.maxConcurrentDpus),
-    spark_properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.sparkProperties),
-  }
+  return athenaWorkGroupWorkGroupConfigurationEngineConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    additional_configs: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.additionalConfigs),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    classifications: {
-      value: cdktn.listMapperHcl(athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsToHclTerraform, false)(struct!.classifications),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsList",
-    },
-    coordinator_dpu_size: {
-      value: cdktn.numberToHclTerraform(struct!.coordinatorDpuSize),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    default_executor_dpu_size: {
-      value: cdktn.numberToHclTerraform(struct!.defaultExecutorDpuSize),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    max_concurrent_dpus: {
-      value: cdktn.numberToHclTerraform(struct!.maxConcurrentDpus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    spark_properties: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.sparkProperties),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._additionalConfigs !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.additionalConfigs = this._additionalConfigs;
-    }
-    if (this._classifications?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.classifications = this._classifications?.internalValue;
-    }
-    if (this._coordinatorDpuSize !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.coordinatorDpuSize = this._coordinatorDpuSize;
-    }
-    if (this._defaultExecutorDpuSize !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultExecutorDpuSize = this._defaultExecutorDpuSize;
-    }
-    if (this._maxConcurrentDpus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxConcurrentDpus = this._maxConcurrentDpus;
-    }
-    if (this._sparkProperties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sparkProperties = this._sparkProperties;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._additionalConfigs = undefined;
-      this._classifications.internalValue = undefined;
-      this._coordinatorDpuSize = undefined;
-      this._defaultExecutorDpuSize = undefined;
-      this._maxConcurrentDpus = undefined;
-      this._sparkProperties = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._additionalConfigs = value.additionalConfigs;
-      this._classifications.internalValue = value.classifications;
-      this._coordinatorDpuSize = value.coordinatorDpuSize;
-      this._defaultExecutorDpuSize = value.defaultExecutorDpuSize;
-      this._maxConcurrentDpus = value.maxConcurrentDpus;
-      this._sparkProperties = value.sparkProperties;
-    }
-  }
-
-  // additional_configs - computed: true, optional: true, required: false
-  private _additionalConfigs?: { [key: string]: string }; 
-  public get additionalConfigs() {
-    return this.getStringMapAttribute('additional_configs');
-  }
-  public set additionalConfigs(value: { [key: string]: string }) {
-    this._additionalConfigs = value;
-  }
-  public resetAdditionalConfigs() {
-    this._additionalConfigs = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get additionalConfigsInput() {
-    return this._additionalConfigs;
-  }
-
-  // classifications - computed: true, optional: true, required: false
-  private _classifications = new AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassificationsList(this, "classifications", false);
-  public get classifications() {
-    return this._classifications;
-  }
-  public putClassifications(value: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationClassifications[] | cdktn.IResolvable) {
-    this._classifications.internalValue = value;
-  }
-  public resetClassifications() {
-    this._classifications.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get classificationsInput() {
-    return this._classifications.internalValue;
-  }
-
-  // coordinator_dpu_size - computed: true, optional: true, required: false
-  private _coordinatorDpuSize?: number; 
-  public get coordinatorDpuSize() {
-    return this.getNumberAttribute('coordinator_dpu_size');
-  }
-  public set coordinatorDpuSize(value: number) {
-    this._coordinatorDpuSize = value;
-  }
-  public resetCoordinatorDpuSize() {
-    this._coordinatorDpuSize = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get coordinatorDpuSizeInput() {
-    return this._coordinatorDpuSize;
-  }
-
-  // default_executor_dpu_size - computed: true, optional: true, required: false
-  private _defaultExecutorDpuSize?: number; 
-  public get defaultExecutorDpuSize() {
-    return this.getNumberAttribute('default_executor_dpu_size');
-  }
-  public set defaultExecutorDpuSize(value: number) {
-    this._defaultExecutorDpuSize = value;
-  }
-  public resetDefaultExecutorDpuSize() {
-    this._defaultExecutorDpuSize = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultExecutorDpuSizeInput() {
-    return this._defaultExecutorDpuSize;
-  }
-
-  // max_concurrent_dpus - computed: true, optional: true, required: false
-  private _maxConcurrentDpus?: number; 
-  public get maxConcurrentDpus() {
-    return this.getNumberAttribute('max_concurrent_dpus');
-  }
-  public set maxConcurrentDpus(value: number) {
-    this._maxConcurrentDpus = value;
-  }
-  public resetMaxConcurrentDpus() {
-    this._maxConcurrentDpus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxConcurrentDpusInput() {
-    return this._maxConcurrentDpus;
-  }
-
-  // spark_properties - computed: true, optional: true, required: false
-  private _sparkProperties?: { [key: string]: string }; 
-  public get sparkProperties() {
-    return this.getStringMapAttribute('spark_properties');
-  }
-  public set sparkProperties(value: { [key: string]: string }) {
-    this._sparkProperties = value;
-  }
-  public resetSparkProperties() {
-    this._sparkProperties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sparkPropertiesInput() {
-    return this._sparkProperties;
-  }
+  return athenaWorkGroupWorkGroupConfigurationEngineConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion {
   /**
@@ -3154,96 +2638,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion {
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesEngineVersionToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    selected_engine_version: cdktn.stringToTerraform(struct!.selectedEngineVersion),
-  }
+  return athenaWorkGroupWorkGroupConfigurationEngineVersionToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesEngineVersionToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    selected_engine_version: {
-      value: cdktn.stringToHclTerraform(struct!.selectedEngineVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._selectedEngineVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.selectedEngineVersion = this._selectedEngineVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._selectedEngineVersion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._selectedEngineVersion = value.selectedEngineVersion;
-    }
-  }
-
-  // effective_engine_version - computed: true, optional: false, required: false
-  public get effectiveEngineVersion() {
-    return this.getStringAttribute('effective_engine_version');
-  }
-
-  // selected_engine_version - computed: true, optional: true, required: false
-  private _selectedEngineVersion?: string; 
-  public get selectedEngineVersion() {
-    return this.getStringAttribute('selected_engine_version');
-  }
-  public set selectedEngineVersion(value: string) {
-    this._selectedEngineVersion = value;
-  }
-  public resetSelectedEngineVersion() {
-    this._selectedEngineVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get selectedEngineVersionInput() {
-    return this._selectedEngineVersion;
-  }
+  return athenaWorkGroupWorkGroupConfigurationEngineVersionToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration {
   /**
@@ -3255,91 +2654,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResults
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-  }
+  return athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKey = value.kmsKey;
-    }
-  }
-
-  // kms_key - computed: true, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
+  return athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration {
   /**
@@ -3355,120 +2674,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResults
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    encryption_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
-  }
+  return athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    encryption_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._encryptionConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionConfiguration = this._encryptionConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._encryptionConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._encryptionConfiguration.internalValue = value.encryptionConfiguration;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
-  public get encryptionConfiguration() {
-    return this._encryptionConfiguration;
-  }
-  public putEncryptionConfiguration(value: AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationEncryptionConfiguration) {
-    this._encryptionConfiguration.internalValue = value;
-  }
-  public resetEncryptionConfiguration() {
-    this._encryptionConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
-    return this._encryptionConfiguration.internalValue;
-  }
+  return athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration {
   /**
@@ -3498,178 +2708,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigura
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    log_group: cdktn.stringToTerraform(struct!.logGroup),
-    log_stream_name_prefix: cdktn.stringToTerraform(struct!.logStreamNamePrefix),
-    log_types: cdktn.hashMapper(cdktn.listMapper(cdktn.stringToTerraform, false))(struct!.logTypes),
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationCloudwatchLoggingConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    log_group: {
-      value: cdktn.stringToHclTerraform(struct!.logGroup),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_stream_name_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.logStreamNamePrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_types: {
-      value: cdktn.hashMapperHcl(cdktn.listMapperHcl(cdktn.stringToHclTerraform, false))(struct!.logTypes),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringListMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._logGroup !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logGroup = this._logGroup;
-    }
-    if (this._logStreamNamePrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logStreamNamePrefix = this._logStreamNamePrefix;
-    }
-    if (this._logTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logTypes = this._logTypes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._logGroup = undefined;
-      this._logStreamNamePrefix = undefined;
-      this._logTypes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._logGroup = value.logGroup;
-      this._logStreamNamePrefix = value.logStreamNamePrefix;
-      this._logTypes = value.logTypes;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // log_group - computed: true, optional: true, required: false
-  private _logGroup?: string; 
-  public get logGroup() {
-    return this.getStringAttribute('log_group');
-  }
-  public set logGroup(value: string) {
-    this._logGroup = value;
-  }
-  public resetLogGroup() {
-    this._logGroup = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logGroupInput() {
-    return this._logGroup;
-  }
-
-  // log_stream_name_prefix - computed: true, optional: true, required: false
-  private _logStreamNamePrefix?: string; 
-  public get logStreamNamePrefix() {
-    return this.getStringAttribute('log_stream_name_prefix');
-  }
-  public set logStreamNamePrefix(value: string) {
-    this._logStreamNamePrefix = value;
-  }
-  public resetLogStreamNamePrefix() {
-    this._logStreamNamePrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logStreamNamePrefixInput() {
-    return this._logStreamNamePrefix;
-  }
-
-  // log_types - computed: true, optional: true, required: false
-  private _logTypes?: { [key: string]: string[] } | cdktn.IResolvable; 
-  public get logTypes() {
-    return this.interpolationForAttribute('log_types');
-  }
-  public set logTypes(value: { [key: string]: string[] } | cdktn.IResolvable) {
-    this._logTypes = value;
-  }
-  public resetLogTypes() {
-    this._logTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logTypesInput() {
-    return this._logTypes;
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationCloudwatchLoggingConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration {
   /**
@@ -3687,120 +2730,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigura
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationManagedLoggingConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._kmsKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._kmsKey = value.kmsKey;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // kms_key - computed: true, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationManagedLoggingConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration {
   /**
@@ -3824,149 +2758,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigura
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-    log_location: cdktn.stringToTerraform(struct!.logLocation),
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationS3LoggingConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    log_location: {
-      value: cdktn.stringToHclTerraform(struct!.logLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    if (this._logLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.logLocation = this._logLocation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._kmsKey = undefined;
-      this._logLocation = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._kmsKey = value.kmsKey;
-      this._logLocation = value.logLocation;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // kms_key - computed: true, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
-
-  // log_location - computed: true, optional: true, required: false
-  private _logLocation?: string; 
-  public get logLocation() {
-    return this.getStringAttribute('log_location');
-  }
-  public set logLocation(value: string) {
-    this._logLocation = value;
-  }
-  public resetLogLocation() {
-    this._logLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get logLocationInput() {
-    return this._logLocation;
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationS3LoggingConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration {
   /**
@@ -3990,149 +2786,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigura
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cloudwatch_logging_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfigurationToTerraform(struct!.cloudwatchLoggingConfiguration),
-    managed_logging_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfigurationToTerraform(struct!.managedLoggingConfiguration),
-    s3_logging_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfigurationToTerraform(struct!.s3LoggingConfiguration),
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cloudwatch_logging_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfigurationToHclTerraform(struct!.cloudwatchLoggingConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration",
-    },
-    managed_logging_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfigurationToHclTerraform(struct!.managedLoggingConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration",
-    },
-    s3_logging_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfigurationToHclTerraform(struct!.s3LoggingConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cloudwatchLoggingConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchLoggingConfiguration = this._cloudwatchLoggingConfiguration?.internalValue;
-    }
-    if (this._managedLoggingConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.managedLoggingConfiguration = this._managedLoggingConfiguration?.internalValue;
-    }
-    if (this._s3LoggingConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3LoggingConfiguration = this._s3LoggingConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cloudwatchLoggingConfiguration.internalValue = undefined;
-      this._managedLoggingConfiguration.internalValue = undefined;
-      this._s3LoggingConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cloudwatchLoggingConfiguration.internalValue = value.cloudwatchLoggingConfiguration;
-      this._managedLoggingConfiguration.internalValue = value.managedLoggingConfiguration;
-      this._s3LoggingConfiguration.internalValue = value.s3LoggingConfiguration;
-    }
-  }
-
-  // cloudwatch_logging_configuration - computed: true, optional: true, required: false
-  private _cloudwatchLoggingConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfigurationOutputReference(this, "cloudwatch_logging_configuration");
-  public get cloudwatchLoggingConfiguration() {
-    return this._cloudwatchLoggingConfiguration;
-  }
-  public putCloudwatchLoggingConfiguration(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationCloudwatchLoggingConfiguration) {
-    this._cloudwatchLoggingConfiguration.internalValue = value;
-  }
-  public resetCloudwatchLoggingConfiguration() {
-    this._cloudwatchLoggingConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchLoggingConfigurationInput() {
-    return this._cloudwatchLoggingConfiguration.internalValue;
-  }
-
-  // managed_logging_configuration - computed: true, optional: true, required: false
-  private _managedLoggingConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfigurationOutputReference(this, "managed_logging_configuration");
-  public get managedLoggingConfiguration() {
-    return this._managedLoggingConfiguration;
-  }
-  public putManagedLoggingConfiguration(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationManagedLoggingConfiguration) {
-    this._managedLoggingConfiguration.internalValue = value;
-  }
-  public resetManagedLoggingConfiguration() {
-    this._managedLoggingConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get managedLoggingConfigurationInput() {
-    return this._managedLoggingConfiguration.internalValue;
-  }
-
-  // s3_logging_configuration - computed: true, optional: true, required: false
-  private _s3LoggingConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfigurationOutputReference(this, "s3_logging_configuration");
-  public get s3LoggingConfiguration() {
-    return this._s3LoggingConfiguration;
-  }
-  public putS3LoggingConfiguration(value: AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationS3LoggingConfiguration) {
-    this._s3LoggingConfiguration.internalValue = value;
-  }
-  public resetS3LoggingConfiguration() {
-    this._s3LoggingConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3LoggingConfigurationInput() {
-    return this._s3LoggingConfiguration.internalValue;
-  }
+  return athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration {
   /**
@@ -4144,91 +2802,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfiguration
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_acl_option: cdktn.stringToTerraform(struct!.s3AclOption),
-  }
+  return athenaWorkGroupWorkGroupConfigurationResultConfigurationAclConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_acl_option: {
-      value: cdktn.stringToHclTerraform(struct!.s3AclOption),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3AclOption !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3AclOption = this._s3AclOption;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3AclOption = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3AclOption = value.s3AclOption;
-    }
-  }
-
-  // s3_acl_option - computed: true, optional: true, required: false
-  private _s3AclOption?: string; 
-  public get s3AclOption() {
-    return this.getStringAttribute('s3_acl_option');
-  }
-  public set s3AclOption(value: string) {
-    this._s3AclOption = value;
-  }
-  public resetS3AclOption() {
-    this._s3AclOption = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3AclOptionInput() {
-    return this._s3AclOption;
-  }
+  return athenaWorkGroupWorkGroupConfigurationResultConfigurationAclConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration {
   /**
@@ -4246,120 +2824,11 @@ export interface AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfiguration
 }
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfigurationToTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_option: cdktn.stringToTerraform(struct!.encryptionOption),
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-  }
+  return athenaWorkGroupWorkGroupConfigurationResultConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfigurationToHclTerraform(struct?: AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_option: {
-      value: cdktn.stringToHclTerraform(struct!.encryptionOption),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionOption !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionOption = this._encryptionOption;
-    }
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionOption = undefined;
-      this._kmsKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionOption = value.encryptionOption;
-      this._kmsKey = value.kmsKey;
-    }
-  }
-
-  // encryption_option - computed: true, optional: true, required: false
-  private _encryptionOption?: string; 
-  public get encryptionOption() {
-    return this.getStringAttribute('encryption_option');
-  }
-  public set encryptionOption(value: string) {
-    this._encryptionOption = value;
-  }
-  public resetEncryptionOption() {
-    this._encryptionOption = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionOptionInput() {
-    return this._encryptionOption;
-  }
-
-  // kms_key - computed: true, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
+  return athenaWorkGroupWorkGroupConfigurationResultConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdates {
   /**
@@ -4410,8 +2879,8 @@ export function athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationU
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    acl_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfigurationToTerraform(struct!.aclConfiguration),
-    encryption_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
+    acl_configuration: athenaWorkGroupWorkGroupConfigurationResultConfigurationAclConfigurationToTerraform(struct!.aclConfiguration),
+    encryption_configuration: athenaWorkGroupWorkGroupConfigurationResultConfigurationEncryptionConfigurationToTerraform(struct!.encryptionConfiguration),
     expected_bucket_owner: cdktn.stringToTerraform(struct!.expectedBucketOwner),
     output_location: cdktn.stringToTerraform(struct!.outputLocation),
     remove_acl_configuration: cdktn.booleanToTerraform(struct!.removeAclConfiguration),
@@ -4429,16 +2898,16 @@ export function athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationU
   }
   const attrs = {
     acl_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfigurationToHclTerraform(struct!.aclConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationResultConfigurationAclConfigurationToHclTerraform(struct!.aclConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationResultConfigurationAclConfiguration",
     },
     encryption_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationResultConfigurationEncryptionConfigurationToHclTerraform(struct!.encryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationResultConfigurationEncryptionConfiguration",
     },
     expected_bucket_owner: {
       value: cdktn.stringToHclTerraform(struct!.expectedBucketOwner),
@@ -4567,7 +3036,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpda
   }
 
   // acl_configuration - computed: true, optional: true, required: false
-  private _aclConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfigurationOutputReference(this, "acl_configuration");
+  private _aclConfiguration = new AthenaWorkGroupWorkGroupConfigurationResultConfigurationAclConfigurationOutputReference(this, "acl_configuration");
   public get aclConfiguration() {
     return this._aclConfiguration;
   }
@@ -4578,12 +3047,12 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpda
     this._aclConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get aclConfigurationInput() {
+  public get aclConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesAclConfiguration | cdktn.IResolvable | undefined {
     return this._aclConfiguration.internalValue;
   }
 
   // encryption_configuration - computed: true, optional: true, required: false
-  private _encryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfigurationOutputReference(this, "encryption_configuration");
+  private _encryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationResultConfigurationEncryptionConfigurationOutputReference(this, "encryption_configuration");
   public get encryptionConfiguration() {
     return this._encryptionConfiguration;
   }
@@ -4594,7 +3063,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpda
     this._encryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
+  public get encryptionConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesResultConfigurationUpdatesEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._encryptionConfiguration.internalValue;
   }
 
@@ -4787,13 +3256,13 @@ export function athenaWorkGroupWorkGroupConfigurationUpdatesToTerraform(struct?:
   return {
     additional_configuration: cdktn.stringToTerraform(struct!.additionalConfiguration),
     bytes_scanned_cutoff_per_query: cdktn.numberToTerraform(struct!.bytesScannedCutoffPerQuery),
-    customer_content_encryption_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfigurationToTerraform(struct!.customerContentEncryptionConfiguration),
+    customer_content_encryption_configuration: athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToTerraform(struct!.customerContentEncryptionConfiguration),
     enforce_work_group_configuration: cdktn.booleanToTerraform(struct!.enforceWorkGroupConfiguration),
-    engine_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationToTerraform(struct!.engineConfiguration),
-    engine_version: athenaWorkGroupWorkGroupConfigurationUpdatesEngineVersionToTerraform(struct!.engineVersion),
+    engine_configuration: athenaWorkGroupWorkGroupConfigurationEngineConfigurationToTerraform(struct!.engineConfiguration),
+    engine_version: athenaWorkGroupWorkGroupConfigurationEngineVersionToTerraform(struct!.engineVersion),
     execution_role: cdktn.stringToTerraform(struct!.executionRole),
-    managed_query_results_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationToTerraform(struct!.managedQueryResultsConfiguration),
-    monitoring_configuration: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationToTerraform(struct!.monitoringConfiguration),
+    managed_query_results_configuration: athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationToTerraform(struct!.managedQueryResultsConfiguration),
+    monitoring_configuration: athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationToTerraform(struct!.monitoringConfiguration),
     publish_cloudwatch_metrics_enabled: cdktn.booleanToTerraform(struct!.publishCloudwatchMetricsEnabled),
     remove_bytes_scanned_cutoff_per_query: cdktn.booleanToTerraform(struct!.removeBytesScannedCutoffPerQuery),
     remove_customer_content_encryption_configuration: cdktn.booleanToTerraform(struct!.removeCustomerContentEncryptionConfiguration),
@@ -4822,10 +3291,10 @@ export function athenaWorkGroupWorkGroupConfigurationUpdatesToHclTerraform(struc
       storageClassType: "number",
     },
     customer_content_encryption_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfigurationToHclTerraform(struct!.customerContentEncryptionConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationToHclTerraform(struct!.customerContentEncryptionConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfiguration",
     },
     enforce_work_group_configuration: {
       value: cdktn.booleanToHclTerraform(struct!.enforceWorkGroupConfiguration),
@@ -4834,16 +3303,16 @@ export function athenaWorkGroupWorkGroupConfigurationUpdatesToHclTerraform(struc
       storageClassType: "boolean",
     },
     engine_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationToHclTerraform(struct!.engineConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationEngineConfigurationToHclTerraform(struct!.engineConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationEngineConfiguration",
     },
     engine_version: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesEngineVersionToHclTerraform(struct!.engineVersion),
+      value: athenaWorkGroupWorkGroupConfigurationEngineVersionToHclTerraform(struct!.engineVersion),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationEngineVersion",
     },
     execution_role: {
       value: cdktn.stringToHclTerraform(struct!.executionRole),
@@ -4852,16 +3321,16 @@ export function athenaWorkGroupWorkGroupConfigurationUpdatesToHclTerraform(struc
       storageClassType: "string",
     },
     managed_query_results_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationToHclTerraform(struct!.managedQueryResultsConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationToHclTerraform(struct!.managedQueryResultsConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfiguration",
     },
     monitoring_configuration: {
-      value: athenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationToHclTerraform(struct!.monitoringConfiguration),
+      value: athenaWorkGroupWorkGroupConfigurationMonitoringConfigurationToHclTerraform(struct!.monitoringConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration",
+      storageClassType: "AthenaWorkGroupWorkGroupConfigurationMonitoringConfiguration",
     },
     publish_cloudwatch_metrics_enabled: {
       value: cdktn.booleanToHclTerraform(struct!.publishCloudwatchMetricsEnabled),
@@ -5052,7 +3521,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
   }
 
   // customer_content_encryption_configuration - computed: true, optional: true, required: false
-  private _customerContentEncryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfigurationOutputReference(this, "customer_content_encryption_configuration");
+  private _customerContentEncryptionConfiguration = new AthenaWorkGroupWorkGroupConfigurationCustomerContentEncryptionConfigurationOutputReference(this, "customer_content_encryption_configuration");
   public get customerContentEncryptionConfiguration() {
     return this._customerContentEncryptionConfiguration;
   }
@@ -5063,7 +3532,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
     this._customerContentEncryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customerContentEncryptionConfigurationInput() {
+  public get customerContentEncryptionConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesCustomerContentEncryptionConfiguration | cdktn.IResolvable | undefined {
     return this._customerContentEncryptionConfiguration.internalValue;
   }
 
@@ -5084,7 +3553,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
   }
 
   // engine_configuration - computed: true, optional: true, required: false
-  private _engineConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfigurationOutputReference(this, "engine_configuration");
+  private _engineConfiguration = new AthenaWorkGroupWorkGroupConfigurationEngineConfigurationOutputReference(this, "engine_configuration");
   public get engineConfiguration() {
     return this._engineConfiguration;
   }
@@ -5095,12 +3564,12 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
     this._engineConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get engineConfigurationInput() {
+  public get engineConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesEngineConfiguration | cdktn.IResolvable | undefined {
     return this._engineConfiguration.internalValue;
   }
 
   // engine_version - computed: true, optional: true, required: false
-  private _engineVersion = new AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersionOutputReference(this, "engine_version");
+  private _engineVersion = new AthenaWorkGroupWorkGroupConfigurationEngineVersionOutputReference(this, "engine_version");
   public get engineVersion() {
     return this._engineVersion;
   }
@@ -5111,7 +3580,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
     this._engineVersion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get engineVersionInput() {
+  public get engineVersionInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesEngineVersion | cdktn.IResolvable | undefined {
     return this._engineVersion.internalValue;
   }
 
@@ -5132,7 +3601,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
   }
 
   // managed_query_results_configuration - computed: true, optional: true, required: false
-  private _managedQueryResultsConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfigurationOutputReference(this, "managed_query_results_configuration");
+  private _managedQueryResultsConfiguration = new AthenaWorkGroupWorkGroupConfigurationManagedQueryResultsConfigurationOutputReference(this, "managed_query_results_configuration");
   public get managedQueryResultsConfiguration() {
     return this._managedQueryResultsConfiguration;
   }
@@ -5143,12 +3612,12 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
     this._managedQueryResultsConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get managedQueryResultsConfigurationInput() {
+  public get managedQueryResultsConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesManagedQueryResultsConfiguration | cdktn.IResolvable | undefined {
     return this._managedQueryResultsConfiguration.internalValue;
   }
 
   // monitoring_configuration - computed: true, optional: true, required: false
-  private _monitoringConfiguration = new AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfigurationOutputReference(this, "monitoring_configuration");
+  private _monitoringConfiguration = new AthenaWorkGroupWorkGroupConfigurationMonitoringConfigurationOutputReference(this, "monitoring_configuration");
   public get monitoringConfiguration() {
     return this._monitoringConfiguration;
   }
@@ -5159,7 +3628,7 @@ export class AthenaWorkGroupWorkGroupConfigurationUpdatesOutputReference extends
     this._monitoringConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get monitoringConfigurationInput() {
+  public get monitoringConfigurationInput(): AthenaWorkGroupWorkGroupConfigurationUpdatesMonitoringConfiguration | cdktn.IResolvable | undefined {
     return this._monitoringConfiguration.internalValue;
   }
 

@@ -45,120 +45,11 @@ export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExp
 }
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisToTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: true, optional: true, required: false
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  public resetAnalyzer() {
-    this._analyzer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: true, optional: true, required: false
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  public resetResultField() {
-    this._resultField = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateIsInAddressListStruct {
   /**
@@ -304,7 +195,7 @@ export function sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    analysis: sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisToTerraform(struct!.analysis),
+    analysis: sesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisToTerraform(struct!.analysis),
     is_in_address_list: sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct!.isInAddressList),
   }
 }
@@ -317,10 +208,10 @@ export function sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpr
   }
   const attrs = {
     analysis: {
-      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
+      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisToHclTerraform(struct!.analysis),
       isBlock: true,
       type: "struct",
-      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis",
+      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysis",
     },
     is_in_address_list: {
       value: sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct!.isInAddressList),
@@ -383,7 +274,7 @@ export class SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpress
   }
 
   // analysis - computed: true, optional: true, required: false
-  private _analysis = new SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysisOutputReference(this, "analysis");
+  private _analysis = new SesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysisOutputReference(this, "analysis");
   public get analysis() {
     return this._analysis;
   }
@@ -394,7 +285,7 @@ export class SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpress
     this._analysis.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
+  public get analysisInput(): SesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
     return this._analysis.internalValue;
   }
 
@@ -803,91 +694,11 @@ export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expres
 }
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateToTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateToHclTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression {
   /**
@@ -905,149 +716,11 @@ export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expres
 }
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionToTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    evaluate: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateToTerraform(struct!.evaluate),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToTerraform(struct);
 }
-
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionToHclTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    evaluate: {
-      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateToHclTerraform(struct!.evaluate),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._evaluate.internalValue = value.evaluate;
-      this._operator = value.operator;
-      this._values = value.values;
-    }
-  }
-
-  // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluateOutputReference(this, "evaluate");
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionEvaluate) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToHclTerraform(struct);
 }
 export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionEvaluateAnalysis {
   /**
@@ -1471,91 +1144,11 @@ export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpress
 }
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateToTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateToHclTerraform(struct?: SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: true, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+  return sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpression {
   /**
@@ -1578,7 +1171,7 @@ export function sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    evaluate: sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateToTerraform(struct!.evaluate),
+    evaluate: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToTerraform(struct!.evaluate),
     operator: cdktn.stringToTerraform(struct!.operator),
     value: cdktn.stringToTerraform(struct!.value),
   }
@@ -1592,10 +1185,10 @@ export function sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressi
   }
   const attrs = {
     evaluate: {
-      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateToHclTerraform(struct!.evaluate),
+      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateToHclTerraform(struct!.evaluate),
       isBlock: true,
       type: "struct",
-      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate",
+      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluate",
     },
     operator: {
       value: cdktn.stringToHclTerraform(struct!.operator),
@@ -1670,7 +1263,7 @@ export class SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionO
   }
 
   // evaluate - computed: true, optional: true, required: false
-  private _evaluate = new SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluateOutputReference(this, "evaluate");
+  private _evaluate = new SesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionEvaluateOutputReference(this, "evaluate");
   public get evaluate() {
     return this._evaluate;
   }
@@ -1681,7 +1274,7 @@ export class SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionO
     this._evaluate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
+  public get evaluateInput(): SesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionEvaluate | cdktn.IResolvable | undefined {
     return this._evaluate.internalValue;
   }
 
@@ -1748,7 +1341,7 @@ export function sesMailManagerTrafficPolicyPolicyStatementsConditionsToTerraform
   return {
     boolean_expression: sesMailManagerTrafficPolicyPolicyStatementsConditionsBooleanExpressionToTerraform(struct!.booleanExpression),
     ip_expression: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToTerraform(struct!.ipExpression),
-    ipv_6_expression: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionToTerraform(struct!.ipv6Expression),
+    ipv_6_expression: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToTerraform(struct!.ipv6Expression),
     string_expression: sesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionToTerraform(struct!.stringExpression),
     tls_expression: sesMailManagerTrafficPolicyPolicyStatementsConditionsTlsExpressionToTerraform(struct!.tlsExpression),
   }
@@ -1774,10 +1367,10 @@ export function sesMailManagerTrafficPolicyPolicyStatementsConditionsToHclTerraf
       storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpression",
     },
     ipv_6_expression: {
-      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionToHclTerraform(struct!.ipv6Expression),
+      value: sesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionToHclTerraform(struct!.ipv6Expression),
       isBlock: true,
       type: "struct",
-      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression",
+      storageClassType: "SesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpression",
     },
     string_expression: {
       value: sesMailManagerTrafficPolicyPolicyStatementsConditionsStringExpressionToHclTerraform(struct!.stringExpression),
@@ -1898,7 +1491,7 @@ export class SesMailManagerTrafficPolicyPolicyStatementsConditionsOutputReferenc
   }
 
   // ipv_6_expression - computed: true, optional: true, required: false
-  private _ipv6Expression = new SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6ExpressionOutputReference(this, "ipv_6_expression");
+  private _ipv6Expression = new SesMailManagerTrafficPolicyPolicyStatementsConditionsIpExpressionOutputReference(this, "ipv_6_expression");
   public get ipv6Expression() {
     return this._ipv6Expression;
   }
@@ -1909,7 +1502,7 @@ export class SesMailManagerTrafficPolicyPolicyStatementsConditionsOutputReferenc
     this._ipv6Expression.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ipv6ExpressionInput() {
+  public get ipv6ExpressionInput(): SesMailManagerTrafficPolicyPolicyStatementsConditionsIpv6Expression | cdktn.IResolvable | undefined {
     return this._ipv6Expression.internalValue;
   }
 

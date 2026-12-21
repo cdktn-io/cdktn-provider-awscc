@@ -26,105 +26,11 @@ export interface DataAwsccOutpostsSiteOperatingAddress {
 }
 
 export function dataAwsccOutpostsSiteOperatingAddressToTerraform(struct?: DataAwsccOutpostsSiteOperatingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOutpostsSiteShippingAddressToTerraform(struct);
 }
-
 
 export function dataAwsccOutpostsSiteOperatingAddressToHclTerraform(struct?: DataAwsccOutpostsSiteOperatingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOutpostsSiteOperatingAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOutpostsSiteOperatingAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOutpostsSiteOperatingAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // address_line_1 - computed: true, optional: false, required: false
-  public get addressLine1() {
-    return this.getStringAttribute('address_line_1');
-  }
-
-  // address_line_2 - computed: true, optional: false, required: false
-  public get addressLine2() {
-    return this.getStringAttribute('address_line_2');
-  }
-
-  // address_line_3 - computed: true, optional: false, required: false
-  public get addressLine3() {
-    return this.getStringAttribute('address_line_3');
-  }
-
-  // city - computed: true, optional: false, required: false
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-
-  // contact_name - computed: true, optional: false, required: false
-  public get contactName() {
-    return this.getStringAttribute('contact_name');
-  }
-
-  // contact_phone_number - computed: true, optional: false, required: false
-  public get contactPhoneNumber() {
-    return this.getStringAttribute('contact_phone_number');
-  }
-
-  // country_code - computed: true, optional: false, required: false
-  public get countryCode() {
-    return this.getStringAttribute('country_code');
-  }
-
-  // district_or_county - computed: true, optional: false, required: false
-  public get districtOrCounty() {
-    return this.getStringAttribute('district_or_county');
-  }
-
-  // municipality - computed: true, optional: false, required: false
-  public get municipality() {
-    return this.getStringAttribute('municipality');
-  }
-
-  // postal_code - computed: true, optional: false, required: false
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-
-  // state_or_region - computed: true, optional: false, required: false
-  public get stateOrRegion() {
-    return this.getStringAttribute('state_or_region');
-  }
+  return dataAwsccOutpostsSiteShippingAddressToHclTerraform(struct);
 }
 export interface DataAwsccOutpostsSiteRackPhysicalProperties {
 }
@@ -492,7 +398,7 @@ export class DataAwsccOutpostsSite extends cdktn.TerraformDataSource {
   }
 
   // operating_address - computed: true, optional: false, required: false
-  private _operatingAddress = new DataAwsccOutpostsSiteOperatingAddressOutputReference(this, "operating_address");
+  private _operatingAddress = new DataAwsccOutpostsSiteShippingAddressOutputReference(this, "operating_address");
   public get operatingAddress() {
     return this._operatingAddress;
   }

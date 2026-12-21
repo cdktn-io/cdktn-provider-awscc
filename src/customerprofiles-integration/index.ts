@@ -542,91 +542,11 @@ export interface CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSource
 }
 
 export function customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNowToTerraform(struct?: CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+  return customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct);
 }
-
 
 export function customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNowToHclTerraform(struct?: CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._object = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: true, optional: true, required: false
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  public resetObject() {
-    this._object = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+  return customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct);
 }
 export interface CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk {
   /**
@@ -636,91 +556,11 @@ export interface CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSource
 }
 
 export function customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendeskToTerraform(struct?: CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+  return customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct);
 }
-
 
 export function customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendeskToHclTerraform(struct?: CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._object = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: true, optional: true, required: false
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  public resetObject() {
-    this._object = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+  return customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct);
 }
 export interface CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorProperties {
   /**
@@ -754,8 +594,8 @@ export function customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceC
     marketo: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct!.marketo),
     s3: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesS3ToTerraform(struct!.s3),
     salesforce: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesSalesforceToTerraform(struct!.salesforce),
-    service_now: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNowToTerraform(struct!.serviceNow),
-    zendesk: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendeskToTerraform(struct!.zendesk),
+    service_now: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct!.serviceNow),
+    zendesk: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct!.zendesk),
   }
 }
 
@@ -785,16 +625,16 @@ export function customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceC
       storageClassType: "CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesSalesforce",
     },
     service_now: {
-      value: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNowToHclTerraform(struct!.serviceNow),
+      value: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "struct",
-      storageClassType: "CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNow",
+      storageClassType: "CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketo",
     },
     zendesk: {
-      value: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendeskToHclTerraform(struct!.zendesk),
+      value: customerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct!.zendesk),
       isBlock: true,
       type: "struct",
-      storageClassType: "CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk",
+      storageClassType: "CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketo",
     },
   };
 
@@ -917,7 +757,7 @@ export class CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConn
   }
 
   // service_now - computed: true, optional: true, required: false
-  private _serviceNow = new CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -928,12 +768,12 @@ export class CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConn
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesServiceNow | cdktn.IResolvable | undefined {
     return this._serviceNow.internalValue;
   }
 
   // zendesk - computed: true, optional: true, required: false
-  private _zendesk = new CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference(this, "zendesk");
+  private _zendesk = new CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -944,7 +784,7 @@ export class CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConn
     this._zendesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zendeskInput() {
+  public get zendeskInput(): CustomerprofilesIntegrationFlowDefinitionSourceFlowConfigSourceConnectorPropertiesZendesk | cdktn.IResolvable | undefined {
     return this._zendesk.internalValue;
   }
 }
@@ -2548,142 +2388,11 @@ export interface CustomerprofilesIntegrationObjectTypeNames {
 }
 
 export function customerprofilesIntegrationObjectTypeNamesToTerraform(struct?: CustomerprofilesIntegrationObjectTypeNames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return customerprofilesIntegrationTagsToTerraform(struct);
 }
-
 
 export function customerprofilesIntegrationObjectTypeNamesToHclTerraform(struct?: CustomerprofilesIntegrationObjectTypeNames | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesIntegrationObjectTypeNamesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CustomerprofilesIntegrationObjectTypeNames | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesIntegrationObjectTypeNames | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CustomerprofilesIntegrationObjectTypeNamesList extends cdktn.ComplexList {
-  public internalValue? : CustomerprofilesIntegrationObjectTypeNames[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CustomerprofilesIntegrationObjectTypeNamesOutputReference {
-    return new CustomerprofilesIntegrationObjectTypeNamesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return customerprofilesIntegrationTagsToHclTerraform(struct);
 }
 export interface CustomerprofilesIntegrationTags {
   /**
@@ -2977,7 +2686,7 @@ export class CustomerprofilesIntegration extends cdktn.TerraformResource {
   }
 
   // object_type_names - computed: true, optional: true, required: false
-  private _objectTypeNames = new CustomerprofilesIntegrationObjectTypeNamesList(this, "object_type_names", false);
+  private _objectTypeNames = new CustomerprofilesIntegrationTagsList(this, "object_type_names", false);
   public get objectTypeNames() {
     return this._objectTypeNames;
   }
@@ -2988,7 +2697,7 @@ export class CustomerprofilesIntegration extends cdktn.TerraformResource {
     this._objectTypeNames.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get objectTypeNamesInput() {
+  public get objectTypeNamesInput(): CustomerprofilesIntegrationObjectTypeNames[] | cdktn.IResolvable | undefined {
     return this._objectTypeNames.internalValue;
   }
 
@@ -3050,7 +2759,7 @@ export class CustomerprofilesIntegration extends cdktn.TerraformResource {
       event_trigger_names: cdktn.listMapper(cdktn.stringToTerraform, false)(this._eventTriggerNames),
       flow_definition: customerprofilesIntegrationFlowDefinitionToTerraform(this._flowDefinition.internalValue),
       object_type_name: cdktn.stringToTerraform(this._objectTypeName),
-      object_type_names: cdktn.listMapper(customerprofilesIntegrationObjectTypeNamesToTerraform, false)(this._objectTypeNames.internalValue),
+      object_type_names: cdktn.listMapper(customerprofilesIntegrationTagsToTerraform, false)(this._objectTypeNames.internalValue),
       scope: cdktn.stringToTerraform(this._scope),
       tags: cdktn.listMapper(customerprofilesIntegrationTagsToTerraform, false)(this._tags.internalValue),
       uri: cdktn.stringToTerraform(this._uri),
@@ -3084,10 +2793,10 @@ export class CustomerprofilesIntegration extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       object_type_names: {
-        value: cdktn.listMapperHcl(customerprofilesIntegrationObjectTypeNamesToHclTerraform, false)(this._objectTypeNames.internalValue),
+        value: cdktn.listMapperHcl(customerprofilesIntegrationTagsToHclTerraform, false)(this._objectTypeNames.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CustomerprofilesIntegrationObjectTypeNamesList",
+        storageClassType: "CustomerprofilesIntegrationTagsList",
       },
       scope: {
         value: cdktn.stringToHclTerraform(this._scope),

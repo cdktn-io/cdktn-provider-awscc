@@ -106,55 +106,11 @@ export interface DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeF
 }
 
 export function dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryToTerraform(struct?: DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToTerraform(struct);
 }
-
 
 export function dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryToHclTerraform(struct?: DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQuery | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization - computed: true, optional: false, required: false
-  public get authorization() {
-    return this.getStringAttribute('authorization');
-  }
+  return dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToHclTerraform(struct);
 }
 export interface DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormation {
 }
@@ -208,7 +164,7 @@ export class DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeForma
   }
 
   // lake_formation_query - computed: true, optional: false, required: false
-  private _lakeFormationQuery = new DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsLakeFormationLakeFormationQueryOutputReference(this, "lake_formation_query");
+  private _lakeFormationQuery = new DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectOutputReference(this, "lake_formation_query");
   public get lakeFormationQuery() {
     return this._lakeFormationQuery;
   }
@@ -366,55 +322,11 @@ export interface DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3Acc
 }
 
 export function dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessToTerraform(struct?: DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToTerraform(struct);
 }
-
 
 export function dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessToHclTerraform(struct?: DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccess | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // authorization - computed: true, optional: false, required: false
-  public get authorization() {
-    return this.getStringAttribute('authorization');
-  }
+  return dataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectToHclTerraform(struct);
 }
 export interface DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrants {
 }
@@ -468,7 +380,7 @@ export class DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessG
   }
 
   // read_write_access - computed: true, optional: false, required: false
-  private _readWriteAccess = new DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsS3AccessGrantsReadWriteAccessOutputReference(this, "read_write_access");
+  private _readWriteAccess = new DataAwsccRedshiftRedshiftIdcApplicationServiceIntegrationsRedshiftConnectOutputReference(this, "read_write_access");
   public get readWriteAccess() {
     return this._readWriteAccess;
   }

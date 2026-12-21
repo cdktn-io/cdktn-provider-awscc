@@ -85,60 +85,11 @@ export interface DataAwsccB2BiCapabilityConfigurationEdiOutputLocation {
 }
 
 export function dataAwsccB2BiCapabilityConfigurationEdiOutputLocationToTerraform(struct?: DataAwsccB2BiCapabilityConfigurationEdiOutputLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiCapabilityConfigurationEdiInputLocationToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiCapabilityConfigurationEdiOutputLocationToHclTerraform(struct?: DataAwsccB2BiCapabilityConfigurationEdiOutputLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiCapabilityConfigurationEdiOutputLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiCapabilityConfigurationEdiOutputLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiCapabilityConfigurationEdiOutputLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccB2BiCapabilityConfigurationEdiInputLocationToHclTerraform(struct);
 }
 export interface DataAwsccB2BiCapabilityConfigurationEdiTypeX12Details {
 }
@@ -315,7 +266,7 @@ export class DataAwsccB2BiCapabilityConfigurationEdiOutputReference extends cdkt
   }
 
   // output_location - computed: true, optional: false, required: false
-  private _outputLocation = new DataAwsccB2BiCapabilityConfigurationEdiOutputLocationOutputReference(this, "output_location");
+  private _outputLocation = new DataAwsccB2BiCapabilityConfigurationEdiInputLocationOutputReference(this, "output_location");
   public get outputLocation() {
     return this._outputLocation;
   }

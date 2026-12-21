@@ -185,142 +185,11 @@ export interface FrauddetectorDetectorEventTypeEntityTypesTags {
 }
 
 export function frauddetectorDetectorEventTypeEntityTypesTagsToTerraform(struct?: FrauddetectorDetectorEventTypeEntityTypesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return frauddetectorDetectorTagsToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorEventTypeEntityTypesTagsToHclTerraform(struct?: FrauddetectorDetectorEventTypeEntityTypesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorEventTypeEntityTypesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorEventTypeEntityTypesTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorEventTypeEntityTypesTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FrauddetectorDetectorEventTypeEntityTypesTagsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorEventTypeEntityTypesTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorEventTypeEntityTypesTagsOutputReference {
-    return new FrauddetectorDetectorEventTypeEntityTypesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorTagsToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorEventTypeEntityTypes {
   /**
@@ -362,287 +231,11 @@ export interface FrauddetectorDetectorEventTypeEntityTypes {
 }
 
 export function frauddetectorDetectorEventTypeEntityTypesToTerraform(struct?: FrauddetectorDetectorEventTypeEntityTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    created_time: cdktn.stringToTerraform(struct!.createdTime),
-    description: cdktn.stringToTerraform(struct!.description),
-    inline: cdktn.booleanToTerraform(struct!.inline),
-    last_updated_time: cdktn.stringToTerraform(struct!.lastUpdatedTime),
-    name: cdktn.stringToTerraform(struct!.name),
-    tags: cdktn.listMapper(frauddetectorDetectorEventTypeEntityTypesTagsToTerraform, false)(struct!.tags),
-  }
+  return frauddetectorDetectorRulesOutcomesToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorEventTypeEntityTypesToHclTerraform(struct?: FrauddetectorDetectorEventTypeEntityTypes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    created_time: {
-      value: cdktn.stringToHclTerraform(struct!.createdTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    inline: {
-      value: cdktn.booleanToHclTerraform(struct!.inline),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    last_updated_time: {
-      value: cdktn.stringToHclTerraform(struct!.lastUpdatedTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tags: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeEntityTypesTagsToHclTerraform, false)(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "FrauddetectorDetectorEventTypeEntityTypesTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorEventTypeEntityTypesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorEventTypeEntityTypes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._createdTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.createdTime = this._createdTime;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._inline !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inline = this._inline;
-    }
-    if (this._lastUpdatedTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastUpdatedTime = this._lastUpdatedTime;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorEventTypeEntityTypes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._createdTime = undefined;
-      this._description = undefined;
-      this._inline = undefined;
-      this._lastUpdatedTime = undefined;
-      this._name = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._createdTime = value.createdTime;
-      this._description = value.description;
-      this._inline = value.inline;
-      this._lastUpdatedTime = value.lastUpdatedTime;
-      this._name = value.name;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // arn - computed: true, optional: true, required: false
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  public resetArn() {
-    this._arn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // created_time - computed: true, optional: true, required: false
-  private _createdTime?: string; 
-  public get createdTime() {
-    return this.getStringAttribute('created_time');
-  }
-  public set createdTime(value: string) {
-    this._createdTime = value;
-  }
-  public resetCreatedTime() {
-    this._createdTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get createdTimeInput() {
-    return this._createdTime;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // inline - computed: true, optional: true, required: false
-  private _inline?: boolean | cdktn.IResolvable; 
-  public get inline() {
-    return this.getBooleanAttribute('inline');
-  }
-  public set inline(value: boolean | cdktn.IResolvable) {
-    this._inline = value;
-  }
-  public resetInline() {
-    this._inline = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inlineInput() {
-    return this._inline;
-  }
-
-  // last_updated_time - computed: true, optional: true, required: false
-  private _lastUpdatedTime?: string; 
-  public get lastUpdatedTime() {
-    return this.getStringAttribute('last_updated_time');
-  }
-  public set lastUpdatedTime(value: string) {
-    this._lastUpdatedTime = value;
-  }
-  public resetLastUpdatedTime() {
-    this._lastUpdatedTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastUpdatedTimeInput() {
-    return this._lastUpdatedTime;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // tags - computed: true, optional: true, required: false
-  private _tags = new FrauddetectorDetectorEventTypeEntityTypesTagsList(this, "tags", false);
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: FrauddetectorDetectorEventTypeEntityTypesTags[] | cdktn.IResolvable) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class FrauddetectorDetectorEventTypeEntityTypesList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorEventTypeEntityTypes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorEventTypeEntityTypesOutputReference {
-    return new FrauddetectorDetectorEventTypeEntityTypesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorRulesOutcomesToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorEventTypeEventVariablesTags {
   /**
@@ -656,142 +249,11 @@ export interface FrauddetectorDetectorEventTypeEventVariablesTags {
 }
 
 export function frauddetectorDetectorEventTypeEventVariablesTagsToTerraform(struct?: FrauddetectorDetectorEventTypeEventVariablesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return frauddetectorDetectorTagsToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorEventTypeEventVariablesTagsToHclTerraform(struct?: FrauddetectorDetectorEventTypeEventVariablesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorEventTypeEventVariablesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorEventTypeEventVariablesTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorEventTypeEventVariablesTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FrauddetectorDetectorEventTypeEventVariablesTagsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorEventTypeEventVariablesTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorEventTypeEventVariablesTagsOutputReference {
-    return new FrauddetectorDetectorEventTypeEventVariablesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorTagsToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorEventTypeEventVariables {
   /**
@@ -863,7 +325,7 @@ export function frauddetectorDetectorEventTypeEventVariablesToTerraform(struct?:
     inline: cdktn.booleanToTerraform(struct!.inline),
     last_updated_time: cdktn.stringToTerraform(struct!.lastUpdatedTime),
     name: cdktn.stringToTerraform(struct!.name),
-    tags: cdktn.listMapper(frauddetectorDetectorEventTypeEventVariablesTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(frauddetectorDetectorTagsToTerraform, false)(struct!.tags),
     variable_type: cdktn.stringToTerraform(struct!.variableType),
   }
 }
@@ -930,10 +392,10 @@ export function frauddetectorDetectorEventTypeEventVariablesToHclTerraform(struc
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeEventVariablesTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(frauddetectorDetectorTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "FrauddetectorDetectorEventTypeEventVariablesTagsList",
+      storageClassType: "FrauddetectorDetectorTagsList",
     },
     variable_type: {
       value: cdktn.stringToHclTerraform(struct!.variableType),
@@ -1196,7 +658,7 @@ export class FrauddetectorDetectorEventTypeEventVariablesOutputReference extends
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new FrauddetectorDetectorEventTypeEventVariablesTagsList(this, "tags", false);
+  private _tags = new FrauddetectorDetectorTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -1207,7 +669,7 @@ export class FrauddetectorDetectorEventTypeEventVariablesOutputReference extends
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): FrauddetectorDetectorEventTypeEventVariablesTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 
@@ -1259,142 +721,11 @@ export interface FrauddetectorDetectorEventTypeLabelsTags {
 }
 
 export function frauddetectorDetectorEventTypeLabelsTagsToTerraform(struct?: FrauddetectorDetectorEventTypeLabelsTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return frauddetectorDetectorTagsToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorEventTypeLabelsTagsToHclTerraform(struct?: FrauddetectorDetectorEventTypeLabelsTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorEventTypeLabelsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorEventTypeLabelsTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorEventTypeLabelsTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FrauddetectorDetectorEventTypeLabelsTagsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorEventTypeLabelsTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorEventTypeLabelsTagsOutputReference {
-    return new FrauddetectorDetectorEventTypeLabelsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorTagsToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorEventTypeLabels {
   /**
@@ -1436,287 +767,11 @@ export interface FrauddetectorDetectorEventTypeLabels {
 }
 
 export function frauddetectorDetectorEventTypeLabelsToTerraform(struct?: FrauddetectorDetectorEventTypeLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    created_time: cdktn.stringToTerraform(struct!.createdTime),
-    description: cdktn.stringToTerraform(struct!.description),
-    inline: cdktn.booleanToTerraform(struct!.inline),
-    last_updated_time: cdktn.stringToTerraform(struct!.lastUpdatedTime),
-    name: cdktn.stringToTerraform(struct!.name),
-    tags: cdktn.listMapper(frauddetectorDetectorEventTypeLabelsTagsToTerraform, false)(struct!.tags),
-  }
+  return frauddetectorDetectorRulesOutcomesToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorEventTypeLabelsToHclTerraform(struct?: FrauddetectorDetectorEventTypeLabels | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    created_time: {
-      value: cdktn.stringToHclTerraform(struct!.createdTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    inline: {
-      value: cdktn.booleanToHclTerraform(struct!.inline),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    last_updated_time: {
-      value: cdktn.stringToHclTerraform(struct!.lastUpdatedTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tags: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeLabelsTagsToHclTerraform, false)(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "FrauddetectorDetectorEventTypeLabelsTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorEventTypeLabelsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorEventTypeLabels | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._createdTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.createdTime = this._createdTime;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._inline !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inline = this._inline;
-    }
-    if (this._lastUpdatedTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastUpdatedTime = this._lastUpdatedTime;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorEventTypeLabels | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._createdTime = undefined;
-      this._description = undefined;
-      this._inline = undefined;
-      this._lastUpdatedTime = undefined;
-      this._name = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._createdTime = value.createdTime;
-      this._description = value.description;
-      this._inline = value.inline;
-      this._lastUpdatedTime = value.lastUpdatedTime;
-      this._name = value.name;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // arn - computed: true, optional: true, required: false
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  public resetArn() {
-    this._arn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // created_time - computed: true, optional: true, required: false
-  private _createdTime?: string; 
-  public get createdTime() {
-    return this.getStringAttribute('created_time');
-  }
-  public set createdTime(value: string) {
-    this._createdTime = value;
-  }
-  public resetCreatedTime() {
-    this._createdTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get createdTimeInput() {
-    return this._createdTime;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // inline - computed: true, optional: true, required: false
-  private _inline?: boolean | cdktn.IResolvable; 
-  public get inline() {
-    return this.getBooleanAttribute('inline');
-  }
-  public set inline(value: boolean | cdktn.IResolvable) {
-    this._inline = value;
-  }
-  public resetInline() {
-    this._inline = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inlineInput() {
-    return this._inline;
-  }
-
-  // last_updated_time - computed: true, optional: true, required: false
-  private _lastUpdatedTime?: string; 
-  public get lastUpdatedTime() {
-    return this.getStringAttribute('last_updated_time');
-  }
-  public set lastUpdatedTime(value: string) {
-    this._lastUpdatedTime = value;
-  }
-  public resetLastUpdatedTime() {
-    this._lastUpdatedTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastUpdatedTimeInput() {
-    return this._lastUpdatedTime;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // tags - computed: true, optional: true, required: false
-  private _tags = new FrauddetectorDetectorEventTypeLabelsTagsList(this, "tags", false);
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: FrauddetectorDetectorEventTypeLabelsTags[] | cdktn.IResolvable) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class FrauddetectorDetectorEventTypeLabelsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorEventTypeLabels[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorEventTypeLabelsOutputReference {
-    return new FrauddetectorDetectorEventTypeLabelsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorRulesOutcomesToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorEventTypeTags {
   /**
@@ -1730,142 +785,11 @@ export interface FrauddetectorDetectorEventTypeTags {
 }
 
 export function frauddetectorDetectorEventTypeTagsToTerraform(struct?: FrauddetectorDetectorEventTypeTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return frauddetectorDetectorTagsToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorEventTypeTagsToHclTerraform(struct?: FrauddetectorDetectorEventTypeTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorEventTypeTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorEventTypeTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorEventTypeTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FrauddetectorDetectorEventTypeTagsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorEventTypeTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorEventTypeTagsOutputReference {
-    return new FrauddetectorDetectorEventTypeTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorTagsToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorEventType {
   /**
@@ -1911,12 +835,12 @@ export function frauddetectorDetectorEventTypeToTerraform(struct?: Frauddetector
   }
   return {
     description: cdktn.stringToTerraform(struct!.description),
-    entity_types: cdktn.listMapper(frauddetectorDetectorEventTypeEntityTypesToTerraform, false)(struct!.entityTypes),
+    entity_types: cdktn.listMapper(frauddetectorDetectorRulesOutcomesToTerraform, false)(struct!.entityTypes),
     event_variables: cdktn.listMapper(frauddetectorDetectorEventTypeEventVariablesToTerraform, false)(struct!.eventVariables),
     inline: cdktn.booleanToTerraform(struct!.inline),
-    labels: cdktn.listMapper(frauddetectorDetectorEventTypeLabelsToTerraform, false)(struct!.labels),
+    labels: cdktn.listMapper(frauddetectorDetectorRulesOutcomesToTerraform, false)(struct!.labels),
     name: cdktn.stringToTerraform(struct!.name),
-    tags: cdktn.listMapper(frauddetectorDetectorEventTypeTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(frauddetectorDetectorTagsToTerraform, false)(struct!.tags),
   }
 }
 
@@ -1934,10 +858,10 @@ export function frauddetectorDetectorEventTypeToHclTerraform(struct?: Frauddetec
       storageClassType: "string",
     },
     entity_types: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeEntityTypesToHclTerraform, false)(struct!.entityTypes),
+      value: cdktn.listMapperHcl(frauddetectorDetectorRulesOutcomesToHclTerraform, false)(struct!.entityTypes),
       isBlock: true,
       type: "list",
-      storageClassType: "FrauddetectorDetectorEventTypeEntityTypesList",
+      storageClassType: "FrauddetectorDetectorRulesOutcomesList",
     },
     event_variables: {
       value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeEventVariablesToHclTerraform, false)(struct!.eventVariables),
@@ -1952,10 +876,10 @@ export function frauddetectorDetectorEventTypeToHclTerraform(struct?: Frauddetec
       storageClassType: "boolean",
     },
     labels: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeLabelsToHclTerraform, false)(struct!.labels),
+      value: cdktn.listMapperHcl(frauddetectorDetectorRulesOutcomesToHclTerraform, false)(struct!.labels),
       isBlock: true,
       type: "list",
-      storageClassType: "FrauddetectorDetectorEventTypeLabelsList",
+      storageClassType: "FrauddetectorDetectorRulesOutcomesList",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -1964,10 +888,10 @@ export function frauddetectorDetectorEventTypeToHclTerraform(struct?: Frauddetec
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorEventTypeTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(frauddetectorDetectorTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "FrauddetectorDetectorEventTypeTagsList",
+      storageClassType: "FrauddetectorDetectorTagsList",
     },
   };
 
@@ -2080,7 +1004,7 @@ export class FrauddetectorDetectorEventTypeOutputReference extends cdktn.Complex
   }
 
   // entity_types - computed: true, optional: true, required: false
-  private _entityTypes = new FrauddetectorDetectorEventTypeEntityTypesList(this, "entity_types", false);
+  private _entityTypes = new FrauddetectorDetectorRulesOutcomesList(this, "entity_types", false);
   public get entityTypes() {
     return this._entityTypes;
   }
@@ -2091,7 +1015,7 @@ export class FrauddetectorDetectorEventTypeOutputReference extends cdktn.Complex
     this._entityTypes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get entityTypesInput() {
+  public get entityTypesInput(): FrauddetectorDetectorEventTypeEntityTypes[] | cdktn.IResolvable | undefined {
     return this._entityTypes.internalValue;
   }
 
@@ -2128,7 +1052,7 @@ export class FrauddetectorDetectorEventTypeOutputReference extends cdktn.Complex
   }
 
   // labels - computed: true, optional: true, required: false
-  private _labels = new FrauddetectorDetectorEventTypeLabelsList(this, "labels", false);
+  private _labels = new FrauddetectorDetectorRulesOutcomesList(this, "labels", false);
   public get labels() {
     return this._labels;
   }
@@ -2139,7 +1063,7 @@ export class FrauddetectorDetectorEventTypeOutputReference extends cdktn.Complex
     this._labels.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
+  public get labelsInput(): FrauddetectorDetectorEventTypeLabels[] | cdktn.IResolvable | undefined {
     return this._labels.internalValue;
   }
 
@@ -2165,7 +1089,7 @@ export class FrauddetectorDetectorEventTypeOutputReference extends cdktn.Complex
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new FrauddetectorDetectorEventTypeTagsList(this, "tags", false);
+  private _tags = new FrauddetectorDetectorTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -2176,7 +1100,7 @@ export class FrauddetectorDetectorEventTypeOutputReference extends cdktn.Complex
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): FrauddetectorDetectorEventTypeTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 }
@@ -2192,142 +1116,11 @@ export interface FrauddetectorDetectorRulesOutcomesTags {
 }
 
 export function frauddetectorDetectorRulesOutcomesTagsToTerraform(struct?: FrauddetectorDetectorRulesOutcomesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return frauddetectorDetectorTagsToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorRulesOutcomesTagsToHclTerraform(struct?: FrauddetectorDetectorRulesOutcomesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorRulesOutcomesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorRulesOutcomesTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorRulesOutcomesTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FrauddetectorDetectorRulesOutcomesTagsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorRulesOutcomesTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorRulesOutcomesTagsOutputReference {
-    return new FrauddetectorDetectorRulesOutcomesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorTagsToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorRulesOutcomes {
   /**
@@ -2380,7 +1173,7 @@ export function frauddetectorDetectorRulesOutcomesToTerraform(struct?: Frauddete
     inline: cdktn.booleanToTerraform(struct!.inline),
     last_updated_time: cdktn.stringToTerraform(struct!.lastUpdatedTime),
     name: cdktn.stringToTerraform(struct!.name),
-    tags: cdktn.listMapper(frauddetectorDetectorRulesOutcomesTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(frauddetectorDetectorTagsToTerraform, false)(struct!.tags),
   }
 }
 
@@ -2428,10 +1221,10 @@ export function frauddetectorDetectorRulesOutcomesToHclTerraform(struct?: Fraudd
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorRulesOutcomesTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(frauddetectorDetectorTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "FrauddetectorDetectorRulesOutcomesTagsList",
+      storageClassType: "FrauddetectorDetectorTagsList",
     },
   };
 
@@ -2616,7 +1409,7 @@ export class FrauddetectorDetectorRulesOutcomesOutputReference extends cdktn.Com
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new FrauddetectorDetectorRulesOutcomesTagsList(this, "tags", false);
+  private _tags = new FrauddetectorDetectorTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -2627,7 +1420,7 @@ export class FrauddetectorDetectorRulesOutcomesOutputReference extends cdktn.Com
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): FrauddetectorDetectorRulesOutcomesTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 }
@@ -2663,142 +1456,11 @@ export interface FrauddetectorDetectorRulesTags {
 }
 
 export function frauddetectorDetectorRulesTagsToTerraform(struct?: FrauddetectorDetectorRulesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return frauddetectorDetectorTagsToTerraform(struct);
 }
-
 
 export function frauddetectorDetectorRulesTagsToHclTerraform(struct?: FrauddetectorDetectorRulesTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class FrauddetectorDetectorRulesTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): FrauddetectorDetectorRulesTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: FrauddetectorDetectorRulesTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class FrauddetectorDetectorRulesTagsList extends cdktn.ComplexList {
-  public internalValue? : FrauddetectorDetectorRulesTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): FrauddetectorDetectorRulesTagsOutputReference {
-    return new FrauddetectorDetectorRulesTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return frauddetectorDetectorTagsToHclTerraform(struct);
 }
 export interface FrauddetectorDetectorRules {
   /**
@@ -2871,7 +1533,7 @@ export function frauddetectorDetectorRulesToTerraform(struct?: FrauddetectorDete
     outcomes: cdktn.listMapper(frauddetectorDetectorRulesOutcomesToTerraform, false)(struct!.outcomes),
     rule_id: cdktn.stringToTerraform(struct!.ruleId),
     rule_version: cdktn.stringToTerraform(struct!.ruleVersion),
-    tags: cdktn.listMapper(frauddetectorDetectorRulesTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(frauddetectorDetectorTagsToTerraform, false)(struct!.tags),
   }
 }
 
@@ -2943,10 +1605,10 @@ export function frauddetectorDetectorRulesToHclTerraform(struct?: FrauddetectorD
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(frauddetectorDetectorRulesTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(frauddetectorDetectorTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "FrauddetectorDetectorRulesTagsList",
+      storageClassType: "FrauddetectorDetectorTagsList",
     },
   };
 
@@ -3219,7 +1881,7 @@ export class FrauddetectorDetectorRulesOutputReference extends cdktn.ComplexObje
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new FrauddetectorDetectorRulesTagsList(this, "tags", false);
+  private _tags = new FrauddetectorDetectorTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -3230,7 +1892,7 @@ export class FrauddetectorDetectorRulesOutputReference extends cdktn.ComplexObje
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): FrauddetectorDetectorRulesTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 }

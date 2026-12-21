@@ -80,55 +80,11 @@ export interface DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicy
 }
 
 export function dataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicyToTerraform(struct?: DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyToTerraform(struct);
 }
-
 
 export function dataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicyToHclTerraform(struct?: DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cpu_utilization_percentage - computed: true, optional: false, required: false
-  public get cpuUtilizationPercentage() {
-    return this.getNumberAttribute('cpu_utilization_percentage');
-  }
+  return dataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyToHclTerraform(struct);
 }
 export interface DataAwsccKafkaconnectConnectorCapacityAutoScaling {
 }
@@ -206,7 +162,7 @@ export class DataAwsccKafkaconnectConnectorCapacityAutoScalingOutputReference ex
   }
 
   // scale_out_policy - computed: true, optional: false, required: false
-  private _scaleOutPolicy = new DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleOutPolicyOutputReference(this, "scale_out_policy");
+  private _scaleOutPolicy = new DataAwsccKafkaconnectConnectorCapacityAutoScalingScaleInPolicyOutputReference(this, "scale_out_policy");
   public get scaleOutPolicy() {
     return this._scaleOutPolicy;
   }

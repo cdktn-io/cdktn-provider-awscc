@@ -1300,91 +1300,11 @@ export interface MediaconnectDestinationEndpointConfigurationStandardProtocolCon
 }
 
 export function mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphraseToTerraform(struct?: MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphrase | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_arn: cdktn.stringToTerraform(struct!.secretArn),
-  }
+  return mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtCallerEncryptionPassphraseToTerraform(struct);
 }
-
 
 export function mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphraseToHclTerraform(struct?: MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphrase | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphraseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphrase | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretArn = this._secretArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphrase | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._secretArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._secretArn = value.secretArn;
-    }
-  }
-
-  // secret_arn - computed: true, optional: true, required: false
-  private _secretArn?: string; 
-  public get secretArn() {
-    return this.getStringAttribute('secret_arn');
-  }
-  public set secretArn(value: string) {
-    this._secretArn = value;
-  }
-  public resetSecretArn() {
-    this._secretArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretArnInput() {
-    return this._secretArn;
-  }
+  return mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtCallerEncryptionPassphraseToHclTerraform(struct);
 }
 export interface MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListener {
   /**
@@ -1427,7 +1347,7 @@ export function mediaconnectDestinationEndpointConfigurationStandardProtocolConf
   return {
     destination_address: cdktn.stringToTerraform(struct!.destinationAddress),
     destination_ingest_port: cdktn.numberToTerraform(struct!.destinationIngestPort),
-    encryption_passphrase: mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphraseToTerraform(struct!.encryptionPassphrase),
+    encryption_passphrase: mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtCallerEncryptionPassphraseToTerraform(struct!.encryptionPassphrase),
     minimum_latency_milliseconds: cdktn.numberToTerraform(struct!.minimumLatencyMilliseconds),
     stream_id: cdktn.stringToTerraform(struct!.streamId),
   }
@@ -1453,10 +1373,10 @@ export function mediaconnectDestinationEndpointConfigurationStandardProtocolConf
       storageClassType: "number",
     },
     encryption_passphrase: {
-      value: mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphraseToHclTerraform(struct!.encryptionPassphrase),
+      value: mediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtCallerEncryptionPassphraseToHclTerraform(struct!.encryptionPassphrase),
       isBlock: true,
       type: "struct",
-      storageClassType: "MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphrase",
+      storageClassType: "MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtCallerEncryptionPassphrase",
     },
     minimum_latency_milliseconds: {
       value: cdktn.numberToHclTerraform(struct!.minimumLatencyMilliseconds),
@@ -1575,7 +1495,7 @@ export class MediaconnectDestinationEndpointConfigurationStandardProtocolConfigu
   }
 
   // encryption_passphrase - computed: true, optional: true, required: false
-  private _encryptionPassphrase = new MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphraseOutputReference(this, "encryption_passphrase");
+  private _encryptionPassphrase = new MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtCallerEncryptionPassphraseOutputReference(this, "encryption_passphrase");
   public get encryptionPassphrase() {
     return this._encryptionPassphrase;
   }
@@ -1586,7 +1506,7 @@ export class MediaconnectDestinationEndpointConfigurationStandardProtocolConfigu
     this._encryptionPassphrase.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionPassphraseInput() {
+  public get encryptionPassphraseInput(): MediaconnectDestinationEndpointConfigurationStandardProtocolConfigurationSrtListenerEncryptionPassphrase | cdktn.IResolvable | undefined {
     return this._encryptionPassphrase.internalValue;
   }
 

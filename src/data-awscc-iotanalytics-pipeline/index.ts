@@ -214,75 +214,11 @@ export interface DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEn
 }
 
 export function dataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichToTerraform(struct?: DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToTerraform(struct);
 }
-
 
 export function dataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichToHclTerraform(struct?: DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrich | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute - computed: true, optional: false, required: false
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // next - computed: true, optional: false, required: false
-  public get next() {
-    return this.getStringAttribute('next');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // thing_name - computed: true, optional: false, required: false
-  public get thingName() {
-    return this.getStringAttribute('thing_name');
-  }
+  return dataAwsccIotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichToHclTerraform(struct);
 }
 export interface DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceShadowEnrich {
 }
@@ -628,65 +564,11 @@ export interface DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributes
 }
 
 export function dataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributesToTerraform(struct?: DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotanalyticsPipelinePipelineActivitiesRemoveAttributesToTerraform(struct);
 }
-
 
 export function dataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributesToHclTerraform(struct?: DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attributes - computed: true, optional: false, required: false
-  public get attributes() {
-    return this.getListAttribute('attributes');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // next - computed: true, optional: false, required: false
-  public get next() {
-    return this.getStringAttribute('next');
-  }
+  return dataAwsccIotanalyticsPipelinePipelineActivitiesRemoveAttributesToHclTerraform(struct);
 }
 export interface DataAwsccIotanalyticsPipelinePipelineActivities {
 }
@@ -758,7 +640,7 @@ export class DataAwsccIotanalyticsPipelinePipelineActivitiesOutputReference exte
   }
 
   // device_registry_enrich - computed: true, optional: false, required: false
-  private _deviceRegistryEnrich = new DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceRegistryEnrichOutputReference(this, "device_registry_enrich");
+  private _deviceRegistryEnrich = new DataAwsccIotanalyticsPipelinePipelineActivitiesDeviceShadowEnrichOutputReference(this, "device_registry_enrich");
   public get deviceRegistryEnrich() {
     return this._deviceRegistryEnrich;
   }
@@ -794,7 +676,7 @@ export class DataAwsccIotanalyticsPipelinePipelineActivitiesOutputReference exte
   }
 
   // select_attributes - computed: true, optional: false, required: false
-  private _selectAttributes = new DataAwsccIotanalyticsPipelinePipelineActivitiesSelectAttributesOutputReference(this, "select_attributes");
+  private _selectAttributes = new DataAwsccIotanalyticsPipelinePipelineActivitiesRemoveAttributesOutputReference(this, "select_attributes");
   public get selectAttributes() {
     return this._selectAttributes;
   }

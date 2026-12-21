@@ -254,142 +254,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesKeySchema {
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesKeySchemaToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesKeySchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute_name: cdktn.stringToTerraform(struct!.attributeName),
-    key_type: cdktn.stringToTerraform(struct!.keyType),
-  }
+  return dynamodbGlobalTableKeySchemaToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesKeySchemaToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesKeySchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute_name: {
-      value: cdktn.stringToHclTerraform(struct!.attributeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_type: {
-      value: cdktn.stringToHclTerraform(struct!.keyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesKeySchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesKeySchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeName = this._attributeName;
-    }
-    if (this._keyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyType = this._keyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesKeySchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributeName = undefined;
-      this._keyType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributeName = value.attributeName;
-      this._keyType = value.keyType;
-    }
-  }
-
-  // attribute_name - computed: true, optional: true, required: false
-  private _attributeName?: string; 
-  public get attributeName() {
-    return this.getStringAttribute('attribute_name');
-  }
-  public set attributeName(value: string) {
-    this._attributeName = value;
-  }
-  public resetAttributeName() {
-    this._attributeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeNameInput() {
-    return this._attributeName;
-  }
-
-  // key_type - computed: true, optional: true, required: false
-  private _keyType?: string; 
-  public get keyType() {
-    return this.getStringAttribute('key_type');
-  }
-  public set keyType(value: string) {
-    this._keyType = value;
-  }
-  public resetKeyType() {
-    this._keyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyTypeInput() {
-    return this._keyType;
-  }
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesKeySchemaList extends cdktn.ComplexList {
-  public internalValue? : DynamodbGlobalTableGlobalSecondaryIndexesKeySchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DynamodbGlobalTableGlobalSecondaryIndexesKeySchemaOutputReference {
-    return new DynamodbGlobalTableGlobalSecondaryIndexesKeySchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dynamodbGlobalTableKeySchemaToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesProjection {
   /**
@@ -403,120 +272,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesProjection {
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesProjectionToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesProjection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    non_key_attributes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.nonKeyAttributes),
-    projection_type: cdktn.stringToTerraform(struct!.projectionType),
-  }
+  return dynamodbGlobalTableVectorIndexesProjectionToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesProjectionToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesProjection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    non_key_attributes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.nonKeyAttributes),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    projection_type: {
-      value: cdktn.stringToHclTerraform(struct!.projectionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesProjectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesProjection | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nonKeyAttributes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nonKeyAttributes = this._nonKeyAttributes;
-    }
-    if (this._projectionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectionType = this._projectionType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesProjection | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._nonKeyAttributes = undefined;
-      this._projectionType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._nonKeyAttributes = value.nonKeyAttributes;
-      this._projectionType = value.projectionType;
-    }
-  }
-
-  // non_key_attributes - computed: true, optional: true, required: false
-  private _nonKeyAttributes?: string[]; 
-  public get nonKeyAttributes() {
-    return cdktn.Fn.tolist(this.getListAttribute('non_key_attributes'));
-  }
-  public set nonKeyAttributes(value: string[]) {
-    this._nonKeyAttributes = value;
-  }
-  public resetNonKeyAttributes() {
-    this._nonKeyAttributes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nonKeyAttributesInput() {
-    return this._nonKeyAttributes;
-  }
-
-  // projection_type - computed: true, optional: true, required: false
-  private _projectionType?: string; 
-  public get projectionType() {
-    return this.getStringAttribute('projection_type');
-  }
-  public set projectionType(value: string) {
-    this._projectionType = value;
-  }
-  public resetProjectionType() {
-    this._projectionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectionTypeInput() {
-    return this._projectionType;
-  }
+  return dynamodbGlobalTableVectorIndexesProjectionToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings {
   /**
@@ -526,91 +286,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughput
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettingsToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_read_request_units: cdktn.numberToTerraform(struct!.maxReadRequestUnits),
-  }
+  return dynamodbGlobalTableReadOnDemandThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_read_request_units: {
-      value: cdktn.numberToHclTerraform(struct!.maxReadRequestUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxReadRequestUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxReadRequestUnits = this._maxReadRequestUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxReadRequestUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxReadRequestUnits = value.maxReadRequestUnits;
-    }
-  }
-
-  // max_read_request_units - computed: true, optional: true, required: false
-  private _maxReadRequestUnits?: number; 
-  public get maxReadRequestUnits() {
-    return this.getNumberAttribute('max_read_request_units');
-  }
-  public set maxReadRequestUnits(value: number) {
-    this._maxReadRequestUnits = value;
-  }
-  public resetMaxReadRequestUnits() {
-    this._maxReadRequestUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxReadRequestUnitsInput() {
-    return this._maxReadRequestUnits;
-  }
+  return dynamodbGlobalTableReadOnDemandThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings {
   /**
@@ -620,91 +300,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThrough
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettingsToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    read_capacity_units: cdktn.numberToTerraform(struct!.readCapacityUnits),
-  }
+  return dynamodbGlobalTableReadProvisionedThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    read_capacity_units: {
-      value: cdktn.numberToHclTerraform(struct!.readCapacityUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._readCapacityUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.readCapacityUnits = this._readCapacityUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._readCapacityUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._readCapacityUnits = value.readCapacityUnits;
-    }
-  }
-
-  // read_capacity_units - computed: true, optional: true, required: false
-  private _readCapacityUnits?: number; 
-  public get readCapacityUnits() {
-    return this.getNumberAttribute('read_capacity_units');
-  }
-  public set readCapacityUnits(value: number) {
-    this._readCapacityUnits = value;
-  }
-  public resetReadCapacityUnits() {
-    this._readCapacityUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get readCapacityUnitsInput() {
-    return this._readCapacityUnits;
-  }
+  return dynamodbGlobalTableReadProvisionedThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput {
   /**
@@ -718,120 +318,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput {
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWarmThroughputToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    read_units_per_second: cdktn.numberToTerraform(struct!.readUnitsPerSecond),
-    write_units_per_second: cdktn.numberToTerraform(struct!.writeUnitsPerSecond),
-  }
+  return dynamodbGlobalTableWarmThroughputToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWarmThroughputToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    read_units_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.readUnitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    write_units_per_second: {
-      value: cdktn.numberToHclTerraform(struct!.writeUnitsPerSecond),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._readUnitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.readUnitsPerSecond = this._readUnitsPerSecond;
-    }
-    if (this._writeUnitsPerSecond !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.writeUnitsPerSecond = this._writeUnitsPerSecond;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._readUnitsPerSecond = undefined;
-      this._writeUnitsPerSecond = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._readUnitsPerSecond = value.readUnitsPerSecond;
-      this._writeUnitsPerSecond = value.writeUnitsPerSecond;
-    }
-  }
-
-  // read_units_per_second - computed: true, optional: true, required: false
-  private _readUnitsPerSecond?: number; 
-  public get readUnitsPerSecond() {
-    return this.getNumberAttribute('read_units_per_second');
-  }
-  public set readUnitsPerSecond(value: number) {
-    this._readUnitsPerSecond = value;
-  }
-  public resetReadUnitsPerSecond() {
-    this._readUnitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get readUnitsPerSecondInput() {
-    return this._readUnitsPerSecond;
-  }
-
-  // write_units_per_second - computed: true, optional: true, required: false
-  private _writeUnitsPerSecond?: number; 
-  public get writeUnitsPerSecond() {
-    return this.getNumberAttribute('write_units_per_second');
-  }
-  public set writeUnitsPerSecond(value: number) {
-    this._writeUnitsPerSecond = value;
-  }
-  public resetWriteUnitsPerSecond() {
-    this._writeUnitsPerSecond = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get writeUnitsPerSecondInput() {
-    return this._writeUnitsPerSecond;
-  }
+  return dynamodbGlobalTableWarmThroughputToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings {
   /**
@@ -841,91 +332,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughpu
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettingsToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_write_request_units: cdktn.numberToTerraform(struct!.maxWriteRequestUnits),
-  }
+  return dynamodbGlobalTableWriteOnDemandThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_write_request_units: {
-      value: cdktn.numberToHclTerraform(struct!.maxWriteRequestUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxWriteRequestUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxWriteRequestUnits = this._maxWriteRequestUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxWriteRequestUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxWriteRequestUnits = value.maxWriteRequestUnits;
-    }
-  }
-
-  // max_write_request_units - computed: true, optional: true, required: false
-  private _maxWriteRequestUnits?: number; 
-  public get maxWriteRequestUnits() {
-    return this.getNumberAttribute('max_write_request_units');
-  }
-  public set maxWriteRequestUnits(value: number) {
-    this._maxWriteRequestUnits = value;
-  }
-  public resetMaxWriteRequestUnits() {
-    this._maxWriteRequestUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxWriteRequestUnitsInput() {
-    return this._maxWriteRequestUnits;
-  }
+  return dynamodbGlobalTableWriteOnDemandThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration {
   /**
@@ -947,178 +358,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroug
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disable_scale_in: cdktn.booleanToTerraform(struct!.disableScaleIn),
-    scale_in_cooldown: cdktn.numberToTerraform(struct!.scaleInCooldown),
-    scale_out_cooldown: cdktn.numberToTerraform(struct!.scaleOutCooldown),
-    target_value: cdktn.numberToTerraform(struct!.targetValue),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disable_scale_in: {
-      value: cdktn.booleanToHclTerraform(struct!.disableScaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    scale_in_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleInCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOutCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_value: {
-      value: cdktn.numberToHclTerraform(struct!.targetValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disableScaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disableScaleIn = this._disableScaleIn;
-    }
-    if (this._scaleInCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleInCooldown = this._scaleInCooldown;
-    }
-    if (this._scaleOutCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOutCooldown = this._scaleOutCooldown;
-    }
-    if (this._targetValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetValue = this._targetValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = undefined;
-      this._scaleInCooldown = undefined;
-      this._scaleOutCooldown = undefined;
-      this._targetValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = value.disableScaleIn;
-      this._scaleInCooldown = value.scaleInCooldown;
-      this._scaleOutCooldown = value.scaleOutCooldown;
-      this._targetValue = value.targetValue;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: true, required: false
-  private _disableScaleIn?: boolean | cdktn.IResolvable; 
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-  public set disableScaleIn(value: boolean | cdktn.IResolvable) {
-    this._disableScaleIn = value;
-  }
-  public resetDisableScaleIn() {
-    this._disableScaleIn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disableScaleInInput() {
-    return this._disableScaleIn;
-  }
-
-  // scale_in_cooldown - computed: true, optional: true, required: false
-  private _scaleInCooldown?: number; 
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-  public set scaleInCooldown(value: number) {
-    this._scaleInCooldown = value;
-  }
-  public resetScaleInCooldown() {
-    this._scaleInCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInCooldownInput() {
-    return this._scaleInCooldown;
-  }
-
-  // scale_out_cooldown - computed: true, optional: true, required: false
-  private _scaleOutCooldown?: number; 
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-  public set scaleOutCooldown(value: number) {
-    this._scaleOutCooldown = value;
-  }
-  public resetScaleOutCooldown() {
-    this._scaleOutCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutCooldownInput() {
-    return this._scaleOutCooldown;
-  }
-
-  // target_value - computed: true, optional: true, required: false
-  private _targetValue?: number; 
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
-  public set targetValue(value: number) {
-    this._targetValue = value;
-  }
-  public resetTargetValue() {
-    this._targetValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetValueInput() {
-    return this._targetValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings {
   /**
@@ -1140,178 +384,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroug
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_capacity: cdktn.numberToTerraform(struct!.maxCapacity),
-    min_capacity: cdktn.numberToTerraform(struct!.minCapacity),
-    seed_capacity: cdktn.numberToTerraform(struct!.seedCapacity),
-    target_tracking_scaling_policy_configuration: dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.maxCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.minCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seed_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.seedCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_tracking_scaling_policy_configuration: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxCapacity = this._maxCapacity;
-    }
-    if (this._minCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minCapacity = this._minCapacity;
-    }
-    if (this._seedCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seedCapacity = this._seedCapacity;
-    }
-    if (this._targetTrackingScalingPolicyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetTrackingScalingPolicyConfiguration = this._targetTrackingScalingPolicyConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxCapacity = undefined;
-      this._minCapacity = undefined;
-      this._seedCapacity = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxCapacity = value.maxCapacity;
-      this._minCapacity = value.minCapacity;
-      this._seedCapacity = value.seedCapacity;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = value.targetTrackingScalingPolicyConfiguration;
-    }
-  }
-
-  // max_capacity - computed: true, optional: true, required: false
-  private _maxCapacity?: number; 
-  public get maxCapacity() {
-    return this.getNumberAttribute('max_capacity');
-  }
-  public set maxCapacity(value: number) {
-    this._maxCapacity = value;
-  }
-  public resetMaxCapacity() {
-    this._maxCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxCapacityInput() {
-    return this._maxCapacity;
-  }
-
-  // min_capacity - computed: true, optional: true, required: false
-  private _minCapacity?: number; 
-  public get minCapacity() {
-    return this.getNumberAttribute('min_capacity');
-  }
-  public set minCapacity(value: number) {
-    this._minCapacity = value;
-  }
-  public resetMinCapacity() {
-    this._minCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minCapacityInput() {
-    return this._minCapacity;
-  }
-
-  // seed_capacity - computed: true, optional: true, required: false
-  private _seedCapacity?: number; 
-  public get seedCapacity() {
-    return this.getNumberAttribute('seed_capacity');
-  }
-  public set seedCapacity(value: number) {
-    this._seedCapacity = value;
-  }
-  public resetSeedCapacity() {
-    this._seedCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get seedCapacityInput() {
-    return this._seedCapacity;
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: true, required: false
-  private _targetTrackingScalingPolicyConfiguration = new DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
-  public putTargetTrackingScalingPolicyConfiguration(value: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration) {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = value;
-  }
-  public resetTargetTrackingScalingPolicyConfiguration() {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetTrackingScalingPolicyConfigurationInput() {
-    return this._targetTrackingScalingPolicyConfiguration.internalValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings {
   /**
@@ -1321,91 +398,11 @@ export interface DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroug
 }
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsToTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    write_capacity_auto_scaling_settings: dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToTerraform(struct!.writeCapacityAutoScalingSettings),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    write_capacity_auto_scaling_settings: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToHclTerraform(struct!.writeCapacityAutoScalingSettings),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._writeCapacityAutoScalingSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.writeCapacityAutoScalingSettings = this._writeCapacityAutoScalingSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._writeCapacityAutoScalingSettings.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._writeCapacityAutoScalingSettings.internalValue = value.writeCapacityAutoScalingSettings;
-    }
-  }
-
-  // write_capacity_auto_scaling_settings - computed: true, optional: true, required: false
-  private _writeCapacityAutoScalingSettings = new DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsOutputReference(this, "write_capacity_auto_scaling_settings");
-  public get writeCapacityAutoScalingSettings() {
-    return this._writeCapacityAutoScalingSettings;
-  }
-  public putWriteCapacityAutoScalingSettings(value: DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings) {
-    this._writeCapacityAutoScalingSettings.internalValue = value;
-  }
-  public resetWriteCapacityAutoScalingSettings() {
-    this._writeCapacityAutoScalingSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get writeCapacityAutoScalingSettingsInput() {
-    return this._writeCapacityAutoScalingSettings.internalValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableGlobalSecondaryIndexes {
   /**
@@ -1449,13 +446,13 @@ export function dynamodbGlobalTableGlobalSecondaryIndexesToTerraform(struct?: Dy
   }
   return {
     index_name: cdktn.stringToTerraform(struct!.indexName),
-    key_schema: cdktn.listMapper(dynamodbGlobalTableGlobalSecondaryIndexesKeySchemaToTerraform, false)(struct!.keySchema),
-    projection: dynamodbGlobalTableGlobalSecondaryIndexesProjectionToTerraform(struct!.projection),
-    read_on_demand_throughput_settings: dynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettingsToTerraform(struct!.readOnDemandThroughputSettings),
-    read_provisioned_throughput_settings: dynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettingsToTerraform(struct!.readProvisionedThroughputSettings),
-    warm_throughput: dynamodbGlobalTableGlobalSecondaryIndexesWarmThroughputToTerraform(struct!.warmThroughput),
-    write_on_demand_throughput_settings: dynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettingsToTerraform(struct!.writeOnDemandThroughputSettings),
-    write_provisioned_throughput_settings: dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsToTerraform(struct!.writeProvisionedThroughputSettings),
+    key_schema: cdktn.listMapper(dynamodbGlobalTableKeySchemaToTerraform, false)(struct!.keySchema),
+    projection: dynamodbGlobalTableVectorIndexesProjectionToTerraform(struct!.projection),
+    read_on_demand_throughput_settings: dynamodbGlobalTableReadOnDemandThroughputSettingsToTerraform(struct!.readOnDemandThroughputSettings),
+    read_provisioned_throughput_settings: dynamodbGlobalTableReadProvisionedThroughputSettingsToTerraform(struct!.readProvisionedThroughputSettings),
+    warm_throughput: dynamodbGlobalTableWarmThroughputToTerraform(struct!.warmThroughput),
+    write_on_demand_throughput_settings: dynamodbGlobalTableWriteOnDemandThroughputSettingsToTerraform(struct!.writeOnDemandThroughputSettings),
+    write_provisioned_throughput_settings: dynamodbGlobalTableWriteProvisionedThroughputSettingsToTerraform(struct!.writeProvisionedThroughputSettings),
   }
 }
 
@@ -1473,46 +470,46 @@ export function dynamodbGlobalTableGlobalSecondaryIndexesToHclTerraform(struct?:
       storageClassType: "string",
     },
     key_schema: {
-      value: cdktn.listMapperHcl(dynamodbGlobalTableGlobalSecondaryIndexesKeySchemaToHclTerraform, false)(struct!.keySchema),
+      value: cdktn.listMapperHcl(dynamodbGlobalTableKeySchemaToHclTerraform, false)(struct!.keySchema),
       isBlock: true,
       type: "list",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesKeySchemaList",
+      storageClassType: "DynamodbGlobalTableKeySchemaList",
     },
     projection: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesProjectionToHclTerraform(struct!.projection),
+      value: dynamodbGlobalTableVectorIndexesProjectionToHclTerraform(struct!.projection),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesProjection",
+      storageClassType: "DynamodbGlobalTableVectorIndexesProjection",
     },
     read_on_demand_throughput_settings: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettingsToHclTerraform(struct!.readOnDemandThroughputSettings),
+      value: dynamodbGlobalTableReadOnDemandThroughputSettingsToHclTerraform(struct!.readOnDemandThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings",
+      storageClassType: "DynamodbGlobalTableReadOnDemandThroughputSettings",
     },
     read_provisioned_throughput_settings: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettingsToHclTerraform(struct!.readProvisionedThroughputSettings),
+      value: dynamodbGlobalTableReadProvisionedThroughputSettingsToHclTerraform(struct!.readProvisionedThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings",
+      storageClassType: "DynamodbGlobalTableReadProvisionedThroughputSettings",
     },
     warm_throughput: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesWarmThroughputToHclTerraform(struct!.warmThroughput),
+      value: dynamodbGlobalTableWarmThroughputToHclTerraform(struct!.warmThroughput),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput",
+      storageClassType: "DynamodbGlobalTableWarmThroughput",
     },
     write_on_demand_throughput_settings: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettingsToHclTerraform(struct!.writeOnDemandThroughputSettings),
+      value: dynamodbGlobalTableWriteOnDemandThroughputSettingsToHclTerraform(struct!.writeOnDemandThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings",
+      storageClassType: "DynamodbGlobalTableWriteOnDemandThroughputSettings",
     },
     write_provisioned_throughput_settings: {
-      value: dynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsToHclTerraform(struct!.writeProvisionedThroughputSettings),
+      value: dynamodbGlobalTableWriteProvisionedThroughputSettingsToHclTerraform(struct!.writeProvisionedThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings",
+      storageClassType: "DynamodbGlobalTableWriteProvisionedThroughputSettings",
     },
   };
 
@@ -1623,7 +620,7 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
   }
 
   // key_schema - computed: true, optional: true, required: false
-  private _keySchema = new DynamodbGlobalTableGlobalSecondaryIndexesKeySchemaList(this, "key_schema", false);
+  private _keySchema = new DynamodbGlobalTableKeySchemaList(this, "key_schema", false);
   public get keySchema() {
     return this._keySchema;
   }
@@ -1634,12 +631,12 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._keySchema.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get keySchemaInput() {
+  public get keySchemaInput(): DynamodbGlobalTableGlobalSecondaryIndexesKeySchema[] | cdktn.IResolvable | undefined {
     return this._keySchema.internalValue;
   }
 
   // projection - computed: true, optional: true, required: false
-  private _projection = new DynamodbGlobalTableGlobalSecondaryIndexesProjectionOutputReference(this, "projection");
+  private _projection = new DynamodbGlobalTableVectorIndexesProjectionOutputReference(this, "projection");
   public get projection() {
     return this._projection;
   }
@@ -1650,12 +647,12 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._projection.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get projectionInput() {
+  public get projectionInput(): DynamodbGlobalTableGlobalSecondaryIndexesProjection | cdktn.IResolvable | undefined {
     return this._projection.internalValue;
   }
 
   // read_on_demand_throughput_settings - computed: true, optional: true, required: false
-  private _readOnDemandThroughputSettings = new DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettingsOutputReference(this, "read_on_demand_throughput_settings");
+  private _readOnDemandThroughputSettings = new DynamodbGlobalTableReadOnDemandThroughputSettingsOutputReference(this, "read_on_demand_throughput_settings");
   public get readOnDemandThroughputSettings() {
     return this._readOnDemandThroughputSettings;
   }
@@ -1666,12 +663,12 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._readOnDemandThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readOnDemandThroughputSettingsInput() {
+  public get readOnDemandThroughputSettingsInput(): DynamodbGlobalTableGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable | undefined {
     return this._readOnDemandThroughputSettings.internalValue;
   }
 
   // read_provisioned_throughput_settings - computed: true, optional: true, required: false
-  private _readProvisionedThroughputSettings = new DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettingsOutputReference(this, "read_provisioned_throughput_settings");
+  private _readProvisionedThroughputSettings = new DynamodbGlobalTableReadProvisionedThroughputSettingsOutputReference(this, "read_provisioned_throughput_settings");
   public get readProvisionedThroughputSettings() {
     return this._readProvisionedThroughputSettings;
   }
@@ -1682,12 +679,12 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._readProvisionedThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readProvisionedThroughputSettingsInput() {
+  public get readProvisionedThroughputSettingsInput(): DynamodbGlobalTableGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable | undefined {
     return this._readProvisionedThroughputSettings.internalValue;
   }
 
   // warm_throughput - computed: true, optional: true, required: false
-  private _warmThroughput = new DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughputOutputReference(this, "warm_throughput");
+  private _warmThroughput = new DynamodbGlobalTableWarmThroughputOutputReference(this, "warm_throughput");
   public get warmThroughput() {
     return this._warmThroughput;
   }
@@ -1698,12 +695,12 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._warmThroughput.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get warmThroughputInput() {
+  public get warmThroughputInput(): DynamodbGlobalTableGlobalSecondaryIndexesWarmThroughput | cdktn.IResolvable | undefined {
     return this._warmThroughput.internalValue;
   }
 
   // write_on_demand_throughput_settings - computed: true, optional: true, required: false
-  private _writeOnDemandThroughputSettings = new DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettingsOutputReference(this, "write_on_demand_throughput_settings");
+  private _writeOnDemandThroughputSettings = new DynamodbGlobalTableWriteOnDemandThroughputSettingsOutputReference(this, "write_on_demand_throughput_settings");
   public get writeOnDemandThroughputSettings() {
     return this._writeOnDemandThroughputSettings;
   }
@@ -1714,12 +711,12 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._writeOnDemandThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get writeOnDemandThroughputSettingsInput() {
+  public get writeOnDemandThroughputSettingsInput(): DynamodbGlobalTableGlobalSecondaryIndexesWriteOnDemandThroughputSettings | cdktn.IResolvable | undefined {
     return this._writeOnDemandThroughputSettings.internalValue;
   }
 
   // write_provisioned_throughput_settings - computed: true, optional: true, required: false
-  private _writeProvisionedThroughputSettings = new DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettingsOutputReference(this, "write_provisioned_throughput_settings");
+  private _writeProvisionedThroughputSettings = new DynamodbGlobalTableWriteProvisionedThroughputSettingsOutputReference(this, "write_provisioned_throughput_settings");
   public get writeProvisionedThroughputSettings() {
     return this._writeProvisionedThroughputSettings;
   }
@@ -1730,7 +727,7 @@ export class DynamodbGlobalTableGlobalSecondaryIndexesOutputReference extends cd
     this._writeProvisionedThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get writeProvisionedThroughputSettingsInput() {
+  public get writeProvisionedThroughputSettingsInput(): DynamodbGlobalTableGlobalSecondaryIndexesWriteProvisionedThroughputSettings | cdktn.IResolvable | undefined {
     return this._writeProvisionedThroughputSettings.internalValue;
   }
 }
@@ -2031,142 +1028,11 @@ export interface DynamodbGlobalTableLocalSecondaryIndexesKeySchema {
 }
 
 export function dynamodbGlobalTableLocalSecondaryIndexesKeySchemaToTerraform(struct?: DynamodbGlobalTableLocalSecondaryIndexesKeySchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute_name: cdktn.stringToTerraform(struct!.attributeName),
-    key_type: cdktn.stringToTerraform(struct!.keyType),
-  }
+  return dynamodbGlobalTableKeySchemaToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableLocalSecondaryIndexesKeySchemaToHclTerraform(struct?: DynamodbGlobalTableLocalSecondaryIndexesKeySchema | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute_name: {
-      value: cdktn.stringToHclTerraform(struct!.attributeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_type: {
-      value: cdktn.stringToHclTerraform(struct!.keyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableLocalSecondaryIndexesKeySchemaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DynamodbGlobalTableLocalSecondaryIndexesKeySchema | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeName = this._attributeName;
-    }
-    if (this._keyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyType = this._keyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableLocalSecondaryIndexesKeySchema | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributeName = undefined;
-      this._keyType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributeName = value.attributeName;
-      this._keyType = value.keyType;
-    }
-  }
-
-  // attribute_name - computed: true, optional: true, required: false
-  private _attributeName?: string; 
-  public get attributeName() {
-    return this.getStringAttribute('attribute_name');
-  }
-  public set attributeName(value: string) {
-    this._attributeName = value;
-  }
-  public resetAttributeName() {
-    this._attributeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeNameInput() {
-    return this._attributeName;
-  }
-
-  // key_type - computed: true, optional: true, required: false
-  private _keyType?: string; 
-  public get keyType() {
-    return this.getStringAttribute('key_type');
-  }
-  public set keyType(value: string) {
-    this._keyType = value;
-  }
-  public resetKeyType() {
-    this._keyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyTypeInput() {
-    return this._keyType;
-  }
-}
-
-export class DynamodbGlobalTableLocalSecondaryIndexesKeySchemaList extends cdktn.ComplexList {
-  public internalValue? : DynamodbGlobalTableLocalSecondaryIndexesKeySchema[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DynamodbGlobalTableLocalSecondaryIndexesKeySchemaOutputReference {
-    return new DynamodbGlobalTableLocalSecondaryIndexesKeySchemaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dynamodbGlobalTableKeySchemaToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableLocalSecondaryIndexesProjection {
   /**
@@ -2180,120 +1046,11 @@ export interface DynamodbGlobalTableLocalSecondaryIndexesProjection {
 }
 
 export function dynamodbGlobalTableLocalSecondaryIndexesProjectionToTerraform(struct?: DynamodbGlobalTableLocalSecondaryIndexesProjection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    non_key_attributes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.nonKeyAttributes),
-    projection_type: cdktn.stringToTerraform(struct!.projectionType),
-  }
+  return dynamodbGlobalTableVectorIndexesProjectionToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableLocalSecondaryIndexesProjectionToHclTerraform(struct?: DynamodbGlobalTableLocalSecondaryIndexesProjection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    non_key_attributes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.nonKeyAttributes),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    projection_type: {
-      value: cdktn.stringToHclTerraform(struct!.projectionType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableLocalSecondaryIndexesProjectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableLocalSecondaryIndexesProjection | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nonKeyAttributes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nonKeyAttributes = this._nonKeyAttributes;
-    }
-    if (this._projectionType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectionType = this._projectionType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableLocalSecondaryIndexesProjection | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._nonKeyAttributes = undefined;
-      this._projectionType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._nonKeyAttributes = value.nonKeyAttributes;
-      this._projectionType = value.projectionType;
-    }
-  }
-
-  // non_key_attributes - computed: true, optional: true, required: false
-  private _nonKeyAttributes?: string[]; 
-  public get nonKeyAttributes() {
-    return cdktn.Fn.tolist(this.getListAttribute('non_key_attributes'));
-  }
-  public set nonKeyAttributes(value: string[]) {
-    this._nonKeyAttributes = value;
-  }
-  public resetNonKeyAttributes() {
-    this._nonKeyAttributes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nonKeyAttributesInput() {
-    return this._nonKeyAttributes;
-  }
-
-  // projection_type - computed: true, optional: true, required: false
-  private _projectionType?: string; 
-  public get projectionType() {
-    return this.getStringAttribute('projection_type');
-  }
-  public set projectionType(value: string) {
-    this._projectionType = value;
-  }
-  public resetProjectionType() {
-    this._projectionType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectionTypeInput() {
-    return this._projectionType;
-  }
+  return dynamodbGlobalTableVectorIndexesProjectionToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableLocalSecondaryIndexes {
   /**
@@ -2317,8 +1074,8 @@ export function dynamodbGlobalTableLocalSecondaryIndexesToTerraform(struct?: Dyn
   }
   return {
     index_name: cdktn.stringToTerraform(struct!.indexName),
-    key_schema: cdktn.listMapper(dynamodbGlobalTableLocalSecondaryIndexesKeySchemaToTerraform, false)(struct!.keySchema),
-    projection: dynamodbGlobalTableLocalSecondaryIndexesProjectionToTerraform(struct!.projection),
+    key_schema: cdktn.listMapper(dynamodbGlobalTableKeySchemaToTerraform, false)(struct!.keySchema),
+    projection: dynamodbGlobalTableVectorIndexesProjectionToTerraform(struct!.projection),
   }
 }
 
@@ -2336,16 +1093,16 @@ export function dynamodbGlobalTableLocalSecondaryIndexesToHclTerraform(struct?: 
       storageClassType: "string",
     },
     key_schema: {
-      value: cdktn.listMapperHcl(dynamodbGlobalTableLocalSecondaryIndexesKeySchemaToHclTerraform, false)(struct!.keySchema),
+      value: cdktn.listMapperHcl(dynamodbGlobalTableKeySchemaToHclTerraform, false)(struct!.keySchema),
       isBlock: true,
       type: "list",
-      storageClassType: "DynamodbGlobalTableLocalSecondaryIndexesKeySchemaList",
+      storageClassType: "DynamodbGlobalTableKeySchemaList",
     },
     projection: {
-      value: dynamodbGlobalTableLocalSecondaryIndexesProjectionToHclTerraform(struct!.projection),
+      value: dynamodbGlobalTableVectorIndexesProjectionToHclTerraform(struct!.projection),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableLocalSecondaryIndexesProjection",
+      storageClassType: "DynamodbGlobalTableVectorIndexesProjection",
     },
   };
 
@@ -2426,7 +1183,7 @@ export class DynamodbGlobalTableLocalSecondaryIndexesOutputReference extends cdk
   }
 
   // key_schema - computed: true, optional: true, required: false
-  private _keySchema = new DynamodbGlobalTableLocalSecondaryIndexesKeySchemaList(this, "key_schema", false);
+  private _keySchema = new DynamodbGlobalTableKeySchemaList(this, "key_schema", false);
   public get keySchema() {
     return this._keySchema;
   }
@@ -2437,12 +1194,12 @@ export class DynamodbGlobalTableLocalSecondaryIndexesOutputReference extends cdk
     this._keySchema.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get keySchemaInput() {
+  public get keySchemaInput(): DynamodbGlobalTableLocalSecondaryIndexesKeySchema[] | cdktn.IResolvable | undefined {
     return this._keySchema.internalValue;
   }
 
   // projection - computed: true, optional: true, required: false
-  private _projection = new DynamodbGlobalTableLocalSecondaryIndexesProjectionOutputReference(this, "projection");
+  private _projection = new DynamodbGlobalTableVectorIndexesProjectionOutputReference(this, "projection");
   public get projection() {
     return this._projection;
   }
@@ -2453,7 +1210,7 @@ export class DynamodbGlobalTableLocalSecondaryIndexesOutputReference extends cdk
     this._projection.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get projectionInput() {
+  public get projectionInput(): DynamodbGlobalTableLocalSecondaryIndexesProjection | cdktn.IResolvable | undefined {
     return this._projection.internalValue;
   }
 }
@@ -2804,120 +1561,11 @@ export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorIns
 }
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecificationToTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-    mode: cdktn.stringToTerraform(struct!.mode),
-  }
+  return dynamodbGlobalTableReplicasContributorInsightsSpecificationToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecificationToHclTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    mode: {
-      value: cdktn.stringToHclTerraform(struct!.mode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    if (this._mode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mode = this._mode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-      this._mode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-      this._mode = value.mode;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
-
-  // mode - computed: true, optional: true, required: false
-  private _mode?: string; 
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
-  public set mode(value: string) {
-    this._mode = value;
-  }
-  public resetMode() {
-    this._mode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modeInput() {
-    return this._mode;
-  }
+  return dynamodbGlobalTableReplicasContributorInsightsSpecificationToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings {
   /**
@@ -2927,91 +1575,11 @@ export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandTh
 }
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettingsToTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_read_request_units: cdktn.numberToTerraform(struct!.maxReadRequestUnits),
-  }
+  return dynamodbGlobalTableReadOnDemandThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_read_request_units: {
-      value: cdktn.numberToHclTerraform(struct!.maxReadRequestUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxReadRequestUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxReadRequestUnits = this._maxReadRequestUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxReadRequestUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxReadRequestUnits = value.maxReadRequestUnits;
-    }
-  }
-
-  // max_read_request_units - computed: true, optional: true, required: false
-  private _maxReadRequestUnits?: number; 
-  public get maxReadRequestUnits() {
-    return this.getNumberAttribute('max_read_request_units');
-  }
-  public set maxReadRequestUnits(value: number) {
-    this._maxReadRequestUnits = value;
-  }
-  public resetMaxReadRequestUnits() {
-    this._maxReadRequestUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxReadRequestUnitsInput() {
-    return this._maxReadRequestUnits;
-  }
+  return dynamodbGlobalTableReadOnDemandThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration {
   /**
@@ -3033,178 +1601,11 @@ export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisione
 }
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disable_scale_in: cdktn.booleanToTerraform(struct!.disableScaleIn),
-    scale_in_cooldown: cdktn.numberToTerraform(struct!.scaleInCooldown),
-    scale_out_cooldown: cdktn.numberToTerraform(struct!.scaleOutCooldown),
-    target_value: cdktn.numberToTerraform(struct!.targetValue),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disable_scale_in: {
-      value: cdktn.booleanToHclTerraform(struct!.disableScaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    scale_in_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleInCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOutCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_value: {
-      value: cdktn.numberToHclTerraform(struct!.targetValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disableScaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disableScaleIn = this._disableScaleIn;
-    }
-    if (this._scaleInCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleInCooldown = this._scaleInCooldown;
-    }
-    if (this._scaleOutCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOutCooldown = this._scaleOutCooldown;
-    }
-    if (this._targetValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetValue = this._targetValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = undefined;
-      this._scaleInCooldown = undefined;
-      this._scaleOutCooldown = undefined;
-      this._targetValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = value.disableScaleIn;
-      this._scaleInCooldown = value.scaleInCooldown;
-      this._scaleOutCooldown = value.scaleOutCooldown;
-      this._targetValue = value.targetValue;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: true, required: false
-  private _disableScaleIn?: boolean | cdktn.IResolvable; 
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-  public set disableScaleIn(value: boolean | cdktn.IResolvable) {
-    this._disableScaleIn = value;
-  }
-  public resetDisableScaleIn() {
-    this._disableScaleIn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disableScaleInInput() {
-    return this._disableScaleIn;
-  }
-
-  // scale_in_cooldown - computed: true, optional: true, required: false
-  private _scaleInCooldown?: number; 
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-  public set scaleInCooldown(value: number) {
-    this._scaleInCooldown = value;
-  }
-  public resetScaleInCooldown() {
-    this._scaleInCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInCooldownInput() {
-    return this._scaleInCooldown;
-  }
-
-  // scale_out_cooldown - computed: true, optional: true, required: false
-  private _scaleOutCooldown?: number; 
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-  public set scaleOutCooldown(value: number) {
-    this._scaleOutCooldown = value;
-  }
-  public resetScaleOutCooldown() {
-    this._scaleOutCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutCooldownInput() {
-    return this._scaleOutCooldown;
-  }
-
-  // target_value - computed: true, optional: true, required: false
-  private _targetValue?: number; 
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
-  public set targetValue(value: number) {
-    this._targetValue = value;
-  }
-  public resetTargetValue() {
-    this._targetValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetValueInput() {
-    return this._targetValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings {
   /**
@@ -3226,178 +1627,11 @@ export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisione
 }
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_capacity: cdktn.numberToTerraform(struct!.maxCapacity),
-    min_capacity: cdktn.numberToTerraform(struct!.minCapacity),
-    seed_capacity: cdktn.numberToTerraform(struct!.seedCapacity),
-    target_tracking_scaling_policy_configuration: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToHclTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.maxCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.minCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seed_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.seedCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_tracking_scaling_policy_configuration: {
-      value: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxCapacity = this._maxCapacity;
-    }
-    if (this._minCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minCapacity = this._minCapacity;
-    }
-    if (this._seedCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seedCapacity = this._seedCapacity;
-    }
-    if (this._targetTrackingScalingPolicyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetTrackingScalingPolicyConfiguration = this._targetTrackingScalingPolicyConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxCapacity = undefined;
-      this._minCapacity = undefined;
-      this._seedCapacity = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxCapacity = value.maxCapacity;
-      this._minCapacity = value.minCapacity;
-      this._seedCapacity = value.seedCapacity;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = value.targetTrackingScalingPolicyConfiguration;
-    }
-  }
-
-  // max_capacity - computed: true, optional: true, required: false
-  private _maxCapacity?: number; 
-  public get maxCapacity() {
-    return this.getNumberAttribute('max_capacity');
-  }
-  public set maxCapacity(value: number) {
-    this._maxCapacity = value;
-  }
-  public resetMaxCapacity() {
-    this._maxCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxCapacityInput() {
-    return this._maxCapacity;
-  }
-
-  // min_capacity - computed: true, optional: true, required: false
-  private _minCapacity?: number; 
-  public get minCapacity() {
-    return this.getNumberAttribute('min_capacity');
-  }
-  public set minCapacity(value: number) {
-    this._minCapacity = value;
-  }
-  public resetMinCapacity() {
-    this._minCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minCapacityInput() {
-    return this._minCapacity;
-  }
-
-  // seed_capacity - computed: true, optional: true, required: false
-  private _seedCapacity?: number; 
-  public get seedCapacity() {
-    return this.getNumberAttribute('seed_capacity');
-  }
-  public set seedCapacity(value: number) {
-    this._seedCapacity = value;
-  }
-  public resetSeedCapacity() {
-    this._seedCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get seedCapacityInput() {
-    return this._seedCapacity;
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: true, required: false
-  private _targetTrackingScalingPolicyConfiguration = new DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
-  public putTargetTrackingScalingPolicyConfiguration(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration) {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = value;
-  }
-  public resetTargetTrackingScalingPolicyConfiguration() {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetTrackingScalingPolicyConfigurationInput() {
-    return this._targetTrackingScalingPolicyConfiguration.internalValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings {
   /**
@@ -3411,120 +1645,11 @@ export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisione
 }
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsToTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    read_capacity_auto_scaling_settings: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToTerraform(struct!.readCapacityAutoScalingSettings),
-    read_capacity_units: cdktn.numberToTerraform(struct!.readCapacityUnits),
-  }
+  return dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    read_capacity_auto_scaling_settings: {
-      value: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToHclTerraform(struct!.readCapacityAutoScalingSettings),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings",
-    },
-    read_capacity_units: {
-      value: cdktn.numberToHclTerraform(struct!.readCapacityUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._readCapacityAutoScalingSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.readCapacityAutoScalingSettings = this._readCapacityAutoScalingSettings?.internalValue;
-    }
-    if (this._readCapacityUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.readCapacityUnits = this._readCapacityUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._readCapacityAutoScalingSettings.internalValue = undefined;
-      this._readCapacityUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._readCapacityAutoScalingSettings.internalValue = value.readCapacityAutoScalingSettings;
-      this._readCapacityUnits = value.readCapacityUnits;
-    }
-  }
-
-  // read_capacity_auto_scaling_settings - computed: true, optional: true, required: false
-  private _readCapacityAutoScalingSettings = new DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsOutputReference(this, "read_capacity_auto_scaling_settings");
-  public get readCapacityAutoScalingSettings() {
-    return this._readCapacityAutoScalingSettings;
-  }
-  public putReadCapacityAutoScalingSettings(value: DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings) {
-    this._readCapacityAutoScalingSettings.internalValue = value;
-  }
-  public resetReadCapacityAutoScalingSettings() {
-    this._readCapacityAutoScalingSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get readCapacityAutoScalingSettingsInput() {
-    return this._readCapacityAutoScalingSettings.internalValue;
-  }
-
-  // read_capacity_units - computed: true, optional: true, required: false
-  private _readCapacityUnits?: number; 
-  public get readCapacityUnits() {
-    return this.getNumberAttribute('read_capacity_units');
-  }
-  public set readCapacityUnits(value: number) {
-    this._readCapacityUnits = value;
-  }
-  public resetReadCapacityUnits() {
-    this._readCapacityUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get readCapacityUnitsInput() {
-    return this._readCapacityUnits;
-  }
+  return dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasGlobalSecondaryIndexes {
   /**
@@ -3551,10 +1676,10 @@ export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesToTerraform(str
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    contributor_insights_specification: dynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecificationToTerraform(struct!.contributorInsightsSpecification),
+    contributor_insights_specification: dynamodbGlobalTableReplicasContributorInsightsSpecificationToTerraform(struct!.contributorInsightsSpecification),
     index_name: cdktn.stringToTerraform(struct!.indexName),
-    read_on_demand_throughput_settings: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettingsToTerraform(struct!.readOnDemandThroughputSettings),
-    read_provisioned_throughput_settings: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsToTerraform(struct!.readProvisionedThroughputSettings),
+    read_on_demand_throughput_settings: dynamodbGlobalTableReadOnDemandThroughputSettingsToTerraform(struct!.readOnDemandThroughputSettings),
+    read_provisioned_throughput_settings: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToTerraform(struct!.readProvisionedThroughputSettings),
   }
 }
 
@@ -3566,10 +1691,10 @@ export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesToHclTerraform(
   }
   const attrs = {
     contributor_insights_specification: {
-      value: dynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecificationToHclTerraform(struct!.contributorInsightsSpecification),
+      value: dynamodbGlobalTableReplicasContributorInsightsSpecificationToHclTerraform(struct!.contributorInsightsSpecification),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecification",
+      storageClassType: "DynamodbGlobalTableReplicasContributorInsightsSpecification",
     },
     index_name: {
       value: cdktn.stringToHclTerraform(struct!.indexName),
@@ -3578,16 +1703,16 @@ export function dynamodbGlobalTableReplicasGlobalSecondaryIndexesToHclTerraform(
       storageClassType: "string",
     },
     read_on_demand_throughput_settings: {
-      value: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettingsToHclTerraform(struct!.readOnDemandThroughputSettings),
+      value: dynamodbGlobalTableReadOnDemandThroughputSettingsToHclTerraform(struct!.readOnDemandThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings",
+      storageClassType: "DynamodbGlobalTableReadOnDemandThroughputSettings",
     },
     read_provisioned_throughput_settings: {
-      value: dynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsToHclTerraform(struct!.readProvisionedThroughputSettings),
+      value: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToHclTerraform(struct!.readProvisionedThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings",
+      storageClassType: "DynamodbGlobalTableReplicasReadProvisionedThroughputSettings",
     },
   };
 
@@ -3658,7 +1783,7 @@ export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesOutputReference ex
   }
 
   // contributor_insights_specification - computed: true, optional: true, required: false
-  private _contributorInsightsSpecification = new DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecificationOutputReference(this, "contributor_insights_specification");
+  private _contributorInsightsSpecification = new DynamodbGlobalTableReplicasContributorInsightsSpecificationOutputReference(this, "contributor_insights_specification");
   public get contributorInsightsSpecification() {
     return this._contributorInsightsSpecification;
   }
@@ -3669,7 +1794,7 @@ export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesOutputReference ex
     this._contributorInsightsSpecification.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contributorInsightsSpecificationInput() {
+  public get contributorInsightsSpecificationInput(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesContributorInsightsSpecification | cdktn.IResolvable | undefined {
     return this._contributorInsightsSpecification.internalValue;
   }
 
@@ -3690,7 +1815,7 @@ export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesOutputReference ex
   }
 
   // read_on_demand_throughput_settings - computed: true, optional: true, required: false
-  private _readOnDemandThroughputSettings = new DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettingsOutputReference(this, "read_on_demand_throughput_settings");
+  private _readOnDemandThroughputSettings = new DynamodbGlobalTableReadOnDemandThroughputSettingsOutputReference(this, "read_on_demand_throughput_settings");
   public get readOnDemandThroughputSettings() {
     return this._readOnDemandThroughputSettings;
   }
@@ -3701,12 +1826,12 @@ export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesOutputReference ex
     this._readOnDemandThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readOnDemandThroughputSettingsInput() {
+  public get readOnDemandThroughputSettingsInput(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadOnDemandThroughputSettings | cdktn.IResolvable | undefined {
     return this._readOnDemandThroughputSettings.internalValue;
   }
 
   // read_provisioned_throughput_settings - computed: true, optional: true, required: false
-  private _readProvisionedThroughputSettings = new DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettingsOutputReference(this, "read_provisioned_throughput_settings");
+  private _readProvisionedThroughputSettings = new DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsOutputReference(this, "read_provisioned_throughput_settings");
   public get readProvisionedThroughputSettings() {
     return this._readProvisionedThroughputSettings;
   }
@@ -3717,7 +1842,7 @@ export class DynamodbGlobalTableReplicasGlobalSecondaryIndexesOutputReference ex
     this._readProvisionedThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readProvisionedThroughputSettingsInput() {
+  public get readProvisionedThroughputSettingsInput(): DynamodbGlobalTableReplicasGlobalSecondaryIndexesReadProvisionedThroughputSettings | cdktn.IResolvable | undefined {
     return this._readProvisionedThroughputSettings.internalValue;
   }
 }
@@ -4003,91 +2128,11 @@ export interface DynamodbGlobalTableReplicasReadOnDemandThroughputSettings {
 }
 
 export function dynamodbGlobalTableReplicasReadOnDemandThroughputSettingsToTerraform(struct?: DynamodbGlobalTableReplicasReadOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_read_request_units: cdktn.numberToTerraform(struct!.maxReadRequestUnits),
-  }
+  return dynamodbGlobalTableReadOnDemandThroughputSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasReadOnDemandThroughputSettingsToHclTerraform(struct?: DynamodbGlobalTableReplicasReadOnDemandThroughputSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_read_request_units: {
-      value: cdktn.numberToHclTerraform(struct!.maxReadRequestUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasReadOnDemandThroughputSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasReadOnDemandThroughputSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxReadRequestUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxReadRequestUnits = this._maxReadRequestUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasReadOnDemandThroughputSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxReadRequestUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxReadRequestUnits = value.maxReadRequestUnits;
-    }
-  }
-
-  // max_read_request_units - computed: true, optional: true, required: false
-  private _maxReadRequestUnits?: number; 
-  public get maxReadRequestUnits() {
-    return this.getNumberAttribute('max_read_request_units');
-  }
-  public set maxReadRequestUnits(value: number) {
-    this._maxReadRequestUnits = value;
-  }
-  public resetMaxReadRequestUnits() {
-    this._maxReadRequestUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxReadRequestUnitsInput() {
-    return this._maxReadRequestUnits;
-  }
+  return dynamodbGlobalTableReadOnDemandThroughputSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration {
   /**
@@ -4109,178 +2154,11 @@ export interface DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsRea
 }
 
 export function dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct?: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disable_scale_in: cdktn.booleanToTerraform(struct!.disableScaleIn),
-    scale_in_cooldown: cdktn.numberToTerraform(struct!.scaleInCooldown),
-    scale_out_cooldown: cdktn.numberToTerraform(struct!.scaleOutCooldown),
-    target_value: cdktn.numberToTerraform(struct!.targetValue),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct?: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disable_scale_in: {
-      value: cdktn.booleanToHclTerraform(struct!.disableScaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    scale_in_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleInCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out_cooldown: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOutCooldown),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_value: {
-      value: cdktn.numberToHclTerraform(struct!.targetValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disableScaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disableScaleIn = this._disableScaleIn;
-    }
-    if (this._scaleInCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleInCooldown = this._scaleInCooldown;
-    }
-    if (this._scaleOutCooldown !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOutCooldown = this._scaleOutCooldown;
-    }
-    if (this._targetValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetValue = this._targetValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = undefined;
-      this._scaleInCooldown = undefined;
-      this._scaleOutCooldown = undefined;
-      this._targetValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._disableScaleIn = value.disableScaleIn;
-      this._scaleInCooldown = value.scaleInCooldown;
-      this._scaleOutCooldown = value.scaleOutCooldown;
-      this._targetValue = value.targetValue;
-    }
-  }
-
-  // disable_scale_in - computed: true, optional: true, required: false
-  private _disableScaleIn?: boolean | cdktn.IResolvable; 
-  public get disableScaleIn() {
-    return this.getBooleanAttribute('disable_scale_in');
-  }
-  public set disableScaleIn(value: boolean | cdktn.IResolvable) {
-    this._disableScaleIn = value;
-  }
-  public resetDisableScaleIn() {
-    this._disableScaleIn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disableScaleInInput() {
-    return this._disableScaleIn;
-  }
-
-  // scale_in_cooldown - computed: true, optional: true, required: false
-  private _scaleInCooldown?: number; 
-  public get scaleInCooldown() {
-    return this.getNumberAttribute('scale_in_cooldown');
-  }
-  public set scaleInCooldown(value: number) {
-    this._scaleInCooldown = value;
-  }
-  public resetScaleInCooldown() {
-    this._scaleInCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInCooldownInput() {
-    return this._scaleInCooldown;
-  }
-
-  // scale_out_cooldown - computed: true, optional: true, required: false
-  private _scaleOutCooldown?: number; 
-  public get scaleOutCooldown() {
-    return this.getNumberAttribute('scale_out_cooldown');
-  }
-  public set scaleOutCooldown(value: number) {
-    this._scaleOutCooldown = value;
-  }
-  public resetScaleOutCooldown() {
-    this._scaleOutCooldown = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutCooldownInput() {
-    return this._scaleOutCooldown;
-  }
-
-  // target_value - computed: true, optional: true, required: false
-  private _targetValue?: number; 
-  public get targetValue() {
-    return this.getNumberAttribute('target_value');
-  }
-  public set targetValue(value: number) {
-    this._targetValue = value;
-  }
-  public resetTargetValue() {
-    this._targetValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetValueInput() {
-    return this._targetValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings {
   /**
@@ -4302,178 +2180,11 @@ export interface DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsRea
 }
 
 export function dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToTerraform(struct?: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_capacity: cdktn.numberToTerraform(struct!.maxCapacity),
-    min_capacity: cdktn.numberToTerraform(struct!.minCapacity),
-    seed_capacity: cdktn.numberToTerraform(struct!.seedCapacity),
-    target_tracking_scaling_policy_configuration: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToHclTerraform(struct?: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.maxCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.minCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seed_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.seedCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_tracking_scaling_policy_configuration: {
-      value: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationToHclTerraform(struct!.targetTrackingScalingPolicyConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxCapacity = this._maxCapacity;
-    }
-    if (this._minCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minCapacity = this._minCapacity;
-    }
-    if (this._seedCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seedCapacity = this._seedCapacity;
-    }
-    if (this._targetTrackingScalingPolicyConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetTrackingScalingPolicyConfiguration = this._targetTrackingScalingPolicyConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxCapacity = undefined;
-      this._minCapacity = undefined;
-      this._seedCapacity = undefined;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxCapacity = value.maxCapacity;
-      this._minCapacity = value.minCapacity;
-      this._seedCapacity = value.seedCapacity;
-      this._targetTrackingScalingPolicyConfiguration.internalValue = value.targetTrackingScalingPolicyConfiguration;
-    }
-  }
-
-  // max_capacity - computed: true, optional: true, required: false
-  private _maxCapacity?: number; 
-  public get maxCapacity() {
-    return this.getNumberAttribute('max_capacity');
-  }
-  public set maxCapacity(value: number) {
-    this._maxCapacity = value;
-  }
-  public resetMaxCapacity() {
-    this._maxCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxCapacityInput() {
-    return this._maxCapacity;
-  }
-
-  // min_capacity - computed: true, optional: true, required: false
-  private _minCapacity?: number; 
-  public get minCapacity() {
-    return this.getNumberAttribute('min_capacity');
-  }
-  public set minCapacity(value: number) {
-    this._minCapacity = value;
-  }
-  public resetMinCapacity() {
-    this._minCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minCapacityInput() {
-    return this._minCapacity;
-  }
-
-  // seed_capacity - computed: true, optional: true, required: false
-  private _seedCapacity?: number; 
-  public get seedCapacity() {
-    return this.getNumberAttribute('seed_capacity');
-  }
-  public set seedCapacity(value: number) {
-    this._seedCapacity = value;
-  }
-  public resetSeedCapacity() {
-    this._seedCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get seedCapacityInput() {
-    return this._seedCapacity;
-  }
-
-  // target_tracking_scaling_policy_configuration - computed: true, optional: true, required: false
-  private _targetTrackingScalingPolicyConfiguration = new DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfigurationOutputReference(this, "target_tracking_scaling_policy_configuration");
-  public get targetTrackingScalingPolicyConfiguration() {
-    return this._targetTrackingScalingPolicyConfiguration;
-  }
-  public putTargetTrackingScalingPolicyConfiguration(value: DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsTargetTrackingScalingPolicyConfiguration) {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = value;
-  }
-  public resetTargetTrackingScalingPolicyConfiguration() {
-    this._targetTrackingScalingPolicyConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetTrackingScalingPolicyConfigurationInput() {
-    return this._targetTrackingScalingPolicyConfiguration.internalValue;
-  }
+  return dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasReadProvisionedThroughputSettings {
   /**
@@ -4492,7 +2203,7 @@ export function dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToTe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    read_capacity_auto_scaling_settings: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToTerraform(struct!.readCapacityAutoScalingSettings),
+    read_capacity_auto_scaling_settings: dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToTerraform(struct!.readCapacityAutoScalingSettings),
     read_capacity_units: cdktn.numberToTerraform(struct!.readCapacityUnits),
   }
 }
@@ -4505,10 +2216,10 @@ export function dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToHc
   }
   const attrs = {
     read_capacity_auto_scaling_settings: {
-      value: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsToHclTerraform(struct!.readCapacityAutoScalingSettings),
+      value: dynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsToHclTerraform(struct!.readCapacityAutoScalingSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings",
+      storageClassType: "DynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettings",
     },
     read_capacity_units: {
       value: cdktn.numberToHclTerraform(struct!.readCapacityUnits),
@@ -4571,7 +2282,7 @@ export class DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsOutputR
   }
 
   // read_capacity_auto_scaling_settings - computed: true, optional: true, required: false
-  private _readCapacityAutoScalingSettings = new DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettingsOutputReference(this, "read_capacity_auto_scaling_settings");
+  private _readCapacityAutoScalingSettings = new DynamodbGlobalTableWriteProvisionedThroughputSettingsWriteCapacityAutoScalingSettingsOutputReference(this, "read_capacity_auto_scaling_settings");
   public get readCapacityAutoScalingSettings() {
     return this._readCapacityAutoScalingSettings;
   }
@@ -4582,7 +2293,7 @@ export class DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsOutputR
     this._readCapacityAutoScalingSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readCapacityAutoScalingSettingsInput() {
+  public get readCapacityAutoScalingSettingsInput(): DynamodbGlobalTableReplicasReadProvisionedThroughputSettingsReadCapacityAutoScalingSettings | cdktn.IResolvable | undefined {
     return this._readCapacityAutoScalingSettings.internalValue;
   }
 
@@ -4610,91 +2321,11 @@ export interface DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePo
 }
 
 export function dynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicyToTerraform(struct?: DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    policy_document: cdktn.stringToTerraform(struct!.policyDocument),
-  }
+  return dynamodbGlobalTableReplicasResourcePolicyToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicyToHclTerraform(struct?: DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    policy_document: {
-      value: cdktn.stringToHclTerraform(struct!.policyDocument),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._policyDocument !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.policyDocument = this._policyDocument;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._policyDocument = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._policyDocument = value.policyDocument;
-    }
-  }
-
-  // policy_document - computed: true, optional: true, required: false
-  private _policyDocument?: string; 
-  public get policyDocument() {
-    return this.getStringAttribute('policy_document');
-  }
-  public set policyDocument(value: string) {
-    this._policyDocument = value;
-  }
-  public resetPolicyDocument() {
-    this._policyDocument = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get policyDocumentInput() {
-    return this._policyDocument;
-  }
+  return dynamodbGlobalTableReplicasResourcePolicyToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasReplicaStreamSpecificationTags {
   /**
@@ -4708,142 +2339,11 @@ export interface DynamodbGlobalTableReplicasReplicaStreamSpecificationTags {
 }
 
 export function dynamodbGlobalTableReplicasReplicaStreamSpecificationTagsToTerraform(struct?: DynamodbGlobalTableReplicasReplicaStreamSpecificationTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return dynamodbGlobalTableReplicasTagsToTerraform(struct);
 }
-
 
 export function dynamodbGlobalTableReplicasReplicaStreamSpecificationTagsToHclTerraform(struct?: DynamodbGlobalTableReplicasReplicaStreamSpecificationTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DynamodbGlobalTableReplicasReplicaStreamSpecificationTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DynamodbGlobalTableReplicasReplicaStreamSpecificationTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DynamodbGlobalTableReplicasReplicaStreamSpecificationTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DynamodbGlobalTableReplicasReplicaStreamSpecificationTagsList extends cdktn.ComplexList {
-  public internalValue? : DynamodbGlobalTableReplicasReplicaStreamSpecificationTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DynamodbGlobalTableReplicasReplicaStreamSpecificationTagsOutputReference {
-    return new DynamodbGlobalTableReplicasReplicaStreamSpecificationTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dynamodbGlobalTableReplicasTagsToHclTerraform(struct);
 }
 export interface DynamodbGlobalTableReplicasReplicaStreamSpecification {
   /**
@@ -4862,8 +2362,8 @@ export function dynamodbGlobalTableReplicasReplicaStreamSpecificationToTerraform
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    resource_policy: dynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicyToTerraform(struct!.resourcePolicy),
-    tags: cdktn.listMapper(dynamodbGlobalTableReplicasReplicaStreamSpecificationTagsToTerraform, false)(struct!.tags),
+    resource_policy: dynamodbGlobalTableReplicasResourcePolicyToTerraform(struct!.resourcePolicy),
+    tags: cdktn.listMapper(dynamodbGlobalTableReplicasTagsToTerraform, false)(struct!.tags),
   }
 }
 
@@ -4875,16 +2375,16 @@ export function dynamodbGlobalTableReplicasReplicaStreamSpecificationToHclTerraf
   }
   const attrs = {
     resource_policy: {
-      value: dynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicyToHclTerraform(struct!.resourcePolicy),
+      value: dynamodbGlobalTableReplicasResourcePolicyToHclTerraform(struct!.resourcePolicy),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicy",
+      storageClassType: "DynamodbGlobalTableReplicasResourcePolicy",
     },
     tags: {
-      value: cdktn.listMapperHcl(dynamodbGlobalTableReplicasReplicaStreamSpecificationTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(dynamodbGlobalTableReplicasTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "set",
-      storageClassType: "DynamodbGlobalTableReplicasReplicaStreamSpecificationTagsList",
+      storageClassType: "DynamodbGlobalTableReplicasTagsList",
     },
   };
 
@@ -4941,7 +2441,7 @@ export class DynamodbGlobalTableReplicasReplicaStreamSpecificationOutputReferenc
   }
 
   // resource_policy - computed: true, optional: true, required: false
-  private _resourcePolicy = new DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicyOutputReference(this, "resource_policy");
+  private _resourcePolicy = new DynamodbGlobalTableReplicasResourcePolicyOutputReference(this, "resource_policy");
   public get resourcePolicy() {
     return this._resourcePolicy;
   }
@@ -4952,12 +2452,12 @@ export class DynamodbGlobalTableReplicasReplicaStreamSpecificationOutputReferenc
     this._resourcePolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourcePolicyInput() {
+  public get resourcePolicyInput(): DynamodbGlobalTableReplicasReplicaStreamSpecificationResourcePolicy | cdktn.IResolvable | undefined {
     return this._resourcePolicy.internalValue;
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new DynamodbGlobalTableReplicasReplicaStreamSpecificationTagsList(this, "tags", true);
+  private _tags = new DynamodbGlobalTableReplicasTagsList(this, "tags", true);
   public get tags() {
     return this._tags;
   }
@@ -4968,7 +2468,7 @@ export class DynamodbGlobalTableReplicasReplicaStreamSpecificationOutputReferenc
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): DynamodbGlobalTableReplicasReplicaStreamSpecificationTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 }
@@ -5385,7 +2885,7 @@ export function dynamodbGlobalTableReplicasToTerraform(struct?: DynamodbGlobalTa
     global_table_settings_replication_mode: cdktn.stringToTerraform(struct!.globalTableSettingsReplicationMode),
     kinesis_stream_specification: dynamodbGlobalTableReplicasKinesisStreamSpecificationToTerraform(struct!.kinesisStreamSpecification),
     point_in_time_recovery_specification: dynamodbGlobalTableReplicasPointInTimeRecoverySpecificationToTerraform(struct!.pointInTimeRecoverySpecification),
-    read_on_demand_throughput_settings: dynamodbGlobalTableReplicasReadOnDemandThroughputSettingsToTerraform(struct!.readOnDemandThroughputSettings),
+    read_on_demand_throughput_settings: dynamodbGlobalTableReadOnDemandThroughputSettingsToTerraform(struct!.readOnDemandThroughputSettings),
     read_provisioned_throughput_settings: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToTerraform(struct!.readProvisionedThroughputSettings),
     region: cdktn.stringToTerraform(struct!.region),
     replica_stream_specification: dynamodbGlobalTableReplicasReplicaStreamSpecificationToTerraform(struct!.replicaStreamSpecification),
@@ -5446,10 +2946,10 @@ export function dynamodbGlobalTableReplicasToHclTerraform(struct?: DynamodbGloba
       storageClassType: "DynamodbGlobalTableReplicasPointInTimeRecoverySpecification",
     },
     read_on_demand_throughput_settings: {
-      value: dynamodbGlobalTableReplicasReadOnDemandThroughputSettingsToHclTerraform(struct!.readOnDemandThroughputSettings),
+      value: dynamodbGlobalTableReadOnDemandThroughputSettingsToHclTerraform(struct!.readOnDemandThroughputSettings),
       isBlock: true,
       type: "struct",
-      storageClassType: "DynamodbGlobalTableReplicasReadOnDemandThroughputSettings",
+      storageClassType: "DynamodbGlobalTableReadOnDemandThroughputSettings",
     },
     read_provisioned_throughput_settings: {
       value: dynamodbGlobalTableReplicasReadProvisionedThroughputSettingsToHclTerraform(struct!.readProvisionedThroughputSettings),
@@ -5740,7 +3240,7 @@ export class DynamodbGlobalTableReplicasOutputReference extends cdktn.ComplexObj
   }
 
   // read_on_demand_throughput_settings - computed: true, optional: true, required: false
-  private _readOnDemandThroughputSettings = new DynamodbGlobalTableReplicasReadOnDemandThroughputSettingsOutputReference(this, "read_on_demand_throughput_settings");
+  private _readOnDemandThroughputSettings = new DynamodbGlobalTableReadOnDemandThroughputSettingsOutputReference(this, "read_on_demand_throughput_settings");
   public get readOnDemandThroughputSettings() {
     return this._readOnDemandThroughputSettings;
   }
@@ -5751,7 +3251,7 @@ export class DynamodbGlobalTableReplicasOutputReference extends cdktn.ComplexObj
     this._readOnDemandThroughputSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readOnDemandThroughputSettingsInput() {
+  public get readOnDemandThroughputSettingsInput(): DynamodbGlobalTableReplicasReadOnDemandThroughputSettings | cdktn.IResolvable | undefined {
     return this._readOnDemandThroughputSettings.internalValue;
   }
 

@@ -640,60 +640,11 @@ export interface DataAwsccB2BiTransformerInputConversionFormatOptionsX12 {
 }
 
 export function dataAwsccB2BiTransformerInputConversionFormatOptionsX12ToTerraform(struct?: DataAwsccB2BiTransformerInputConversionFormatOptionsX12): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerEdiTypeX12DetailsToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerInputConversionFormatOptionsX12ToHclTerraform(struct?: DataAwsccB2BiTransformerInputConversionFormatOptionsX12): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerInputConversionFormatOptionsX12OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerInputConversionFormatOptionsX12 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerInputConversionFormatOptionsX12 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // transaction_set - computed: true, optional: false, required: false
-  public get transactionSet() {
-    return this.getStringAttribute('transaction_set');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccB2BiTransformerEdiTypeX12DetailsToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerInputConversionFormatOptions {
 }
@@ -745,7 +696,7 @@ export class DataAwsccB2BiTransformerInputConversionFormatOptionsOutputReference
   }
 
   // x12 - computed: true, optional: false, required: false
-  private _x12 = new DataAwsccB2BiTransformerInputConversionFormatOptionsX12OutputReference(this, "x12");
+  private _x12 = new DataAwsccB2BiTransformerEdiTypeX12DetailsOutputReference(this, "x12");
   public get x12() {
     return this._x12;
   }
@@ -879,615 +830,101 @@ export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12Split
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12SplitOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // split_by - computed: true, optional: false, required: false
-  public get splitBy() {
-    return this.getStringAttribute('split_by');
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12SplitOptionsToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // codes_to_add - computed: true, optional: false, required: false
-  public get codesToAdd() {
-    return this.getListAttribute('codes_to_add');
-  }
-
-  // codes_to_remove - computed: true, optional: false, required: false
-  public get codesToRemove() {
-    return this.getListAttribute('codes_to_remove');
-  }
-
-  // element_id - computed: true, optional: false, required: false
-  public get elementId() {
-    return this.getStringAttribute('element_id');
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // element_id - computed: true, optional: false, required: false
-  public get elementId() {
-    return this.getStringAttribute('element_id');
-  }
-
-  // max_length - computed: true, optional: false, required: false
-  public get maxLength() {
-    return this.getNumberAttribute('max_length');
-  }
-
-  // min_length - computed: true, optional: false, required: false
-  public get minLength() {
-    return this.getNumberAttribute('min_length');
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // element_position - computed: true, optional: false, required: false
-  public get elementPosition() {
-    return this.getStringAttribute('element_position');
-  }
-
-  // requirement - computed: true, optional: false, required: false
-  public get requirement() {
-    return this.getStringAttribute('requirement');
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRules | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code_list_validation_rule - computed: true, optional: false, required: false
-  private _codeListValidationRule = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesCodeListValidationRuleOutputReference(this, "code_list_validation_rule");
-  public get codeListValidationRule() {
-    return this._codeListValidationRule;
-  }
-
-  // element_length_validation_rule - computed: true, optional: false, required: false
-  private _elementLengthValidationRule = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementLengthValidationRuleOutputReference(this, "element_length_validation_rule");
-  public get elementLengthValidationRule() {
-    return this._elementLengthValidationRule;
-  }
-
-  // element_requirement_validation_rule - computed: true, optional: false, required: false
-  private _elementRequirementValidationRule = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesElementRequirementValidationRuleOutputReference(this, "element_requirement_validation_rule");
-  public get elementRequirementValidationRule() {
-    return this._elementRequirementValidationRule;
-  }
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesOutputReference {
-    return new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsValidationRulesToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // validation_rules - computed: true, optional: false, required: false
-  private _validationRules = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsValidationRulesList(this, "validation_rules", false);
-  public get validationRules() {
-    return this._validationRules;
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ValidationOptionsToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12 {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // split_options - computed: true, optional: false, required: false
-  private _splitOptions = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12SplitOptionsOutputReference(this, "split_options");
-  public get splitOptions() {
-    return this._splitOptions;
-  }
-
-  // validation_options - computed: true, optional: false, required: false
-  private _validationOptions = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12ValidationOptionsOutputReference(this, "validation_options");
-  public get validationOptions() {
-    return this._validationOptions;
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsX12ToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionAdvancedOptions {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionAdvancedOptionsToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionAdvancedOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionAdvancedOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionAdvancedOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionAdvancedOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // x12 - computed: true, optional: false, required: false
-  private _x12 = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsX12OutputReference(this, "x12");
-  public get x12() {
-    return this._x12;
-  }
+  return dataAwsccB2BiTransformerInputConversionAdvancedOptionsToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionFormatOptionsX12 {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionFormatOptionsX12ToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionFormatOptionsX12): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerEdiTypeX12DetailsToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionFormatOptionsX12ToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionFormatOptionsX12): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionFormatOptionsX12OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionFormatOptionsX12 | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionFormatOptionsX12 | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // transaction_set - computed: true, optional: false, required: false
-  public get transactionSet() {
-    return this.getStringAttribute('transaction_set');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccB2BiTransformerEdiTypeX12DetailsToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversionFormatOptions {
 }
 
 export function dataAwsccB2BiTransformerOutputConversionFormatOptionsToTerraform(struct?: DataAwsccB2BiTransformerOutputConversionFormatOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccB2BiTransformerInputConversionFormatOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccB2BiTransformerOutputConversionFormatOptionsToHclTerraform(struct?: DataAwsccB2BiTransformerOutputConversionFormatOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccB2BiTransformerOutputConversionFormatOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccB2BiTransformerOutputConversionFormatOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccB2BiTransformerOutputConversionFormatOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // x12 - computed: true, optional: false, required: false
-  private _x12 = new DataAwsccB2BiTransformerOutputConversionFormatOptionsX12OutputReference(this, "x12");
-  public get x12() {
-    return this._x12;
-  }
+  return dataAwsccB2BiTransformerInputConversionFormatOptionsToHclTerraform(struct);
 }
 export interface DataAwsccB2BiTransformerOutputConversion {
 }
@@ -1539,13 +976,13 @@ export class DataAwsccB2BiTransformerOutputConversionOutputReference extends cdk
   }
 
   // advanced_options - computed: true, optional: false, required: false
-  private _advancedOptions = new DataAwsccB2BiTransformerOutputConversionAdvancedOptionsOutputReference(this, "advanced_options");
+  private _advancedOptions = new DataAwsccB2BiTransformerInputConversionAdvancedOptionsOutputReference(this, "advanced_options");
   public get advancedOptions() {
     return this._advancedOptions;
   }
 
   // format_options - computed: true, optional: false, required: false
-  private _formatOptions = new DataAwsccB2BiTransformerOutputConversionFormatOptionsOutputReference(this, "format_options");
+  private _formatOptions = new DataAwsccB2BiTransformerInputConversionFormatOptionsOutputReference(this, "format_options");
   public get formatOptions() {
     return this._formatOptions;
   }

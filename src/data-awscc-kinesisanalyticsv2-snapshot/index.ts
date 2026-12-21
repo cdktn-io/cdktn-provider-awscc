@@ -26,119 +26,21 @@ export interface DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSou
 }
 
 export function dataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationToTerraform(struct?: DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionToTerraform(struct);
 }
-
 
 export function dataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationToHclTerraform(struct?: DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key_id - computed: true, optional: false, required: false
-  public get keyId() {
-    return this.getStringAttribute('key_id');
-  }
-
-  // key_type - computed: true, optional: false, required: false
-  public get keyType() {
-    return this.getStringAttribute('key_type');
-  }
+  return dataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionToHclTerraform(struct);
 }
 export interface DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocation {
 }
 
 export function dataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocationToTerraform(struct?: DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationToTerraform(struct);
 }
-
 
 export function dataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocationToHclTerraform(struct?: DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: false, required: false
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-
-  // key_prefix - computed: true, optional: false, required: false
-  public get keyPrefix() {
-    return this.getStringAttribute('key_prefix');
-  }
+  return dataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationToHclTerraform(struct);
 }
 export interface DataAwsccKinesisanalyticsv2SnapshotImportSourceConfiguration {
 }
@@ -195,13 +97,13 @@ export class DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationOutputR
   }
 
   // source_encryption_configuration - computed: true, optional: false, required: false
-  private _sourceEncryptionConfiguration = new DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceEncryptionConfigurationOutputReference(this, "source_encryption_configuration");
+  private _sourceEncryptionConfiguration = new DataAwsccKinesisanalyticsv2SnapshotSnapshotEncryptionConfigurationDescriptionOutputReference(this, "source_encryption_configuration");
   public get sourceEncryptionConfiguration() {
     return this._sourceEncryptionConfiguration;
   }
 
   // source_s3_prefix_location - computed: true, optional: false, required: false
-  private _sourceS3PrefixLocation = new DataAwsccKinesisanalyticsv2SnapshotImportSourceConfigurationSourceS3PrefixLocationOutputReference(this, "source_s3_prefix_location");
+  private _sourceS3PrefixLocation = new DataAwsccKinesisanalyticsv2SnapshotSnapshotSourceDescriptionS3PrefixLocationOutputReference(this, "source_s3_prefix_location");
   public get sourceS3PrefixLocation() {
     return this._sourceS3PrefixLocation;
   }

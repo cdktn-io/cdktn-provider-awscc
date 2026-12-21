@@ -622,70 +622,11 @@ export interface ElasticacheServerlessCacheReaderEndpoint {
 }
 
 export function elasticacheServerlessCacheReaderEndpointToTerraform(struct?: ElasticacheServerlessCacheReaderEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return elasticacheServerlessCacheEndpointToTerraform(struct);
 }
-
 
 export function elasticacheServerlessCacheReaderEndpointToHclTerraform(struct?: ElasticacheServerlessCacheReaderEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ElasticacheServerlessCacheReaderEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ElasticacheServerlessCacheReaderEndpoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElasticacheServerlessCacheReaderEndpoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-
-  // address - computed: true, optional: false, required: false
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-
-  // port - computed: true, optional: false, required: false
-  public get port() {
-    return this.getStringAttribute('port');
-  }
+  return elasticacheServerlessCacheEndpointToHclTerraform(struct);
 }
 export interface ElasticacheServerlessCacheTags {
   /**
@@ -1094,7 +1035,7 @@ export class ElasticacheServerlessCache extends cdktn.TerraformResource {
   }
 
   // reader_endpoint - computed: true, optional: true, required: false
-  private _readerEndpoint = new ElasticacheServerlessCacheReaderEndpointOutputReference(this, "reader_endpoint");
+  private _readerEndpoint = new ElasticacheServerlessCacheEndpointOutputReference(this, "reader_endpoint");
   public get readerEndpoint() {
     return this._readerEndpoint;
   }
@@ -1105,7 +1046,7 @@ export class ElasticacheServerlessCache extends cdktn.TerraformResource {
     this._readerEndpoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readerEndpointInput() {
+  public get readerEndpointInput(): ElasticacheServerlessCacheReaderEndpoint | cdktn.IResolvable | undefined {
     return this._readerEndpoint.internalValue;
   }
 
@@ -1239,7 +1180,7 @@ export class ElasticacheServerlessCache extends cdktn.TerraformResource {
       kms_key_id: cdktn.stringToTerraform(this._kmsKeyId),
       major_engine_version: cdktn.stringToTerraform(this._majorEngineVersion),
       network_type: cdktn.stringToTerraform(this._networkType),
-      reader_endpoint: elasticacheServerlessCacheReaderEndpointToTerraform(this._readerEndpoint.internalValue),
+      reader_endpoint: elasticacheServerlessCacheEndpointToTerraform(this._readerEndpoint.internalValue),
       security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(this._securityGroupIds),
       serverless_cache_name: cdktn.stringToTerraform(this._serverlessCacheName),
       snapshot_arns_to_restore: cdktn.listMapper(cdktn.stringToTerraform, false)(this._snapshotArnsToRestore),
@@ -1313,10 +1254,10 @@ export class ElasticacheServerlessCache extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       reader_endpoint: {
-        value: elasticacheServerlessCacheReaderEndpointToHclTerraform(this._readerEndpoint.internalValue),
+        value: elasticacheServerlessCacheEndpointToHclTerraform(this._readerEndpoint.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "ElasticacheServerlessCacheReaderEndpoint",
+        storageClassType: "ElasticacheServerlessCacheEndpoint",
       },
       security_group_ids: {
         value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(this._securityGroupIds),

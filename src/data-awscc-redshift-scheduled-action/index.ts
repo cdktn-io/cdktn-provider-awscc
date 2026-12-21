@@ -154,55 +154,11 @@ export interface DataAwsccRedshiftScheduledActionTargetActionResumeCluster {
 }
 
 export function dataAwsccRedshiftScheduledActionTargetActionResumeClusterToTerraform(struct?: DataAwsccRedshiftScheduledActionTargetActionResumeCluster): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRedshiftScheduledActionTargetActionPauseClusterToTerraform(struct);
 }
-
 
 export function dataAwsccRedshiftScheduledActionTargetActionResumeClusterToHclTerraform(struct?: DataAwsccRedshiftScheduledActionTargetActionResumeCluster): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRedshiftScheduledActionTargetActionResumeClusterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccRedshiftScheduledActionTargetActionResumeCluster | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRedshiftScheduledActionTargetActionResumeCluster | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cluster_identifier - computed: true, optional: false, required: false
-  public get clusterIdentifier() {
-    return this.getStringAttribute('cluster_identifier');
-  }
+  return dataAwsccRedshiftScheduledActionTargetActionPauseClusterToHclTerraform(struct);
 }
 export interface DataAwsccRedshiftScheduledActionTargetAction {
 }
@@ -266,7 +222,7 @@ export class DataAwsccRedshiftScheduledActionTargetActionOutputReference extends
   }
 
   // resume_cluster - computed: true, optional: false, required: false
-  private _resumeCluster = new DataAwsccRedshiftScheduledActionTargetActionResumeClusterOutputReference(this, "resume_cluster");
+  private _resumeCluster = new DataAwsccRedshiftScheduledActionTargetActionPauseClusterOutputReference(this, "resume_cluster");
   public get resumeCluster() {
     return this._resumeCluster;
   }

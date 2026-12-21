@@ -439,171 +439,11 @@ export interface DatazoneProjectProfileEnvironmentConfigurationsConfigurationPar
 }
 
 export function datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersToTerraform(struct?: DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    is_editable: cdktn.booleanToTerraform(struct!.isEditable),
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesToTerraform(struct);
 }
-
 
 export function datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersToHclTerraform(struct?: DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    is_editable: {
-      value: cdktn.booleanToHclTerraform(struct!.isEditable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._isEditable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isEditable = this._isEditable;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._isEditable = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._isEditable = value.isEditable;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // is_editable - computed: true, optional: true, required: false
-  private _isEditable?: boolean | cdktn.IResolvable; 
-  public get isEditable() {
-    return this.getBooleanAttribute('is_editable');
-  }
-  public set isEditable(value: boolean | cdktn.IResolvable) {
-    this._isEditable = value;
-  }
-  public resetIsEditable() {
-    this._isEditable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isEditableInput() {
-    return this._isEditable;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersList extends cdktn.ComplexList {
-  public internalValue? : DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersOutputReference {
-    return new DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesToHclTerraform(struct);
 }
 export interface DatazoneProjectProfileEnvironmentConfigurationsConfigurationParameters {
   /**
@@ -627,7 +467,7 @@ export function datazoneProjectProfileEnvironmentConfigurationsConfigurationPara
   }
   return {
     parameter_overrides: cdktn.listMapper(datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesToTerraform, false)(struct!.parameterOverrides),
-    resolved_parameters: cdktn.listMapper(datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersToTerraform, false)(struct!.resolvedParameters),
+    resolved_parameters: cdktn.listMapper(datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesToTerraform, false)(struct!.resolvedParameters),
     ssm_path: cdktn.stringToTerraform(struct!.ssmPath),
   }
 }
@@ -646,10 +486,10 @@ export function datazoneProjectProfileEnvironmentConfigurationsConfigurationPara
       storageClassType: "DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesList",
     },
     resolved_parameters: {
-      value: cdktn.listMapperHcl(datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersToHclTerraform, false)(struct!.resolvedParameters),
+      value: cdktn.listMapperHcl(datazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesToHclTerraform, false)(struct!.resolvedParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersList",
+      storageClassType: "DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesList",
     },
     ssm_path: {
       value: cdktn.stringToHclTerraform(struct!.ssmPath),
@@ -734,7 +574,7 @@ export class DatazoneProjectProfileEnvironmentConfigurationsConfigurationParamet
   }
 
   // resolved_parameters - computed: true, optional: true, required: false
-  private _resolvedParameters = new DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParametersList(this, "resolved_parameters", false);
+  private _resolvedParameters = new DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersParameterOverridesList(this, "resolved_parameters", false);
   public get resolvedParameters() {
     return this._resolvedParameters;
   }
@@ -745,7 +585,7 @@ export class DatazoneProjectProfileEnvironmentConfigurationsConfigurationParamet
     this._resolvedParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resolvedParametersInput() {
+  public get resolvedParametersInput(): DatazoneProjectProfileEnvironmentConfigurationsConfigurationParametersResolvedParameters[] | cdktn.IResolvable | undefined {
     return this._resolvedParameters.internalValue;
   }
 

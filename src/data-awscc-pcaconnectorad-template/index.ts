@@ -85,60 +85,11 @@ export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateV
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriodToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriodToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getNumberAttribute('period');
-  }
-
-  // period_type - computed: true, optional: false, required: false
-  public get periodType() {
-    return this.getStringAttribute('period_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidity {
 }
@@ -196,7 +147,7 @@ export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValid
   }
 
   // validity_period - computed: true, optional: false, required: false
-  private _validityPeriod = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityValidityPeriodOutputReference(this, "validity_period");
+  private _validityPeriod = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodOutputReference(this, "validity_period");
   public get validityPeriod() {
     return this._validityPeriod;
   }
@@ -996,648 +947,101 @@ export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateV
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriodToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriodToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getNumberAttribute('period');
-  }
-
-  // period_type - computed: true, optional: false, required: false
-  public get periodType() {
-    return this.getStringAttribute('period_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriod {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriodToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriodToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getNumberAttribute('period');
-  }
-
-  // period_type - computed: true, optional: false, required: false
-  public get periodType() {
-    return this.getStringAttribute('period_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidity {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // renewal_period - computed: true, optional: false, required: false
-  private _renewalPeriod = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityRenewalPeriodOutputReference(this, "renewal_period");
-  public get renewalPeriod() {
-    return this._renewalPeriod;
-  }
-
-  // validity_period - computed: true, optional: false, required: false
-  private _validityPeriod = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityValidityPeriodOutputReference(this, "validity_period");
-  public get validityPeriod() {
-    return this._validityPeriod;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2EnrollmentFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable_key_reuse_on_nt_token_keyset_storage_full - computed: true, optional: false, required: false
-  public get enableKeyReuseOnNtTokenKeysetStorageFull() {
-    return this.getBooleanAttribute('enable_key_reuse_on_nt_token_keyset_storage_full');
-  }
-
-  // include_symmetric_algorithms - computed: true, optional: false, required: false
-  public get includeSymmetricAlgorithms() {
-    return this.getBooleanAttribute('include_symmetric_algorithms');
-  }
-
-  // no_security_extension - computed: true, optional: false, required: false
-  public get noSecurityExtension() {
-    return this.getBooleanAttribute('no_security_extension');
-  }
-
-  // remove_invalid_certificate_from_personal_store - computed: true, optional: false, required: false
-  public get removeInvalidCertificateFromPersonalStore() {
-    return this.getBooleanAttribute('remove_invalid_certificate_from_personal_store');
-  }
-
-  // user_interaction_required - computed: true, optional: false, required: false
-  public get userInteractionRequired() {
-    return this.getBooleanAttribute('user_interaction_required');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2EnrollmentFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPolicies {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesPoliciesToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPolicies | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPolicies | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_object_identifier - computed: true, optional: false, required: false
-  public get policyObjectIdentifier() {
-    return this.getStringAttribute('policy_object_identifier');
-  }
-
-  // policy_type - computed: true, optional: false, required: false
-  public get policyType() {
-    return this.getStringAttribute('policy_type');
-  }
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesOutputReference {
-    return new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesPoliciesToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPolicies {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPolicies | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPolicies | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // critical - computed: true, optional: false, required: false
-  public get critical() {
-    return this.getBooleanAttribute('critical');
-  }
-
-  // policies - computed: true, optional: false, required: false
-  private _policies = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesPoliciesList(this, "policies", false);
-  public get policies() {
-    return this._policies;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageUsageFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_encipherment - computed: true, optional: false, required: false
-  public get dataEncipherment() {
-    return this.getBooleanAttribute('data_encipherment');
-  }
-
-  // digital_signature - computed: true, optional: false, required: false
-  public get digitalSignature() {
-    return this.getBooleanAttribute('digital_signature');
-  }
-
-  // key_agreement - computed: true, optional: false, required: false
-  public get keyAgreement() {
-    return this.getBooleanAttribute('key_agreement');
-  }
-
-  // key_encipherment - computed: true, optional: false, required: false
-  public get keyEncipherment() {
-    return this.getBooleanAttribute('key_encipherment');
-  }
-
-  // non_repudiation - computed: true, optional: false, required: false
-  public get nonRepudiation() {
-    return this.getBooleanAttribute('non_repudiation');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageUsageFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsage {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // critical - computed: true, optional: false, required: false
-  public get critical() {
-    return this.getBooleanAttribute('critical');
-  }
-
-  // usage_flags - computed: true, optional: false, required: false
-  private _usageFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageUsageFlagsOutputReference(this, "usage_flags");
-  public get usageFlags() {
-    return this._usageFlags;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3Extensions {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3Extensions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3Extensions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3Extensions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3Extensions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // application_policies - computed: true, optional: false, required: false
-  private _applicationPolicies = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsApplicationPoliciesOutputReference(this, "application_policies");
-  public get applicationPolicies() {
-    return this._applicationPolicies;
-  }
-
-  // key_usage - computed: true, optional: false, required: false
-  private _keyUsage = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsKeyUsageOutputReference(this, "key_usage");
-  public get keyUsage() {
-    return this._keyUsage;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2GeneralFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auto_enrollment - computed: true, optional: false, required: false
-  public get autoEnrollment() {
-    return this.getBooleanAttribute('auto_enrollment');
-  }
-
-  // machine_type - computed: true, optional: false, required: false
-  public get machineType() {
-    return this.getBooleanAttribute('machine_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2GeneralFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesKeyUsagePropertyPropertyFlags {
 }
@@ -1911,100 +1315,11 @@ export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameF
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2SubjectNameFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // require_common_name - computed: true, optional: false, required: false
-  public get requireCommonName() {
-    return this.getBooleanAttribute('require_common_name');
-  }
-
-  // require_directory_path - computed: true, optional: false, required: false
-  public get requireDirectoryPath() {
-    return this.getBooleanAttribute('require_directory_path');
-  }
-
-  // require_dns_as_cn - computed: true, optional: false, required: false
-  public get requireDnsAsCn() {
-    return this.getBooleanAttribute('require_dns_as_cn');
-  }
-
-  // require_email - computed: true, optional: false, required: false
-  public get requireEmail() {
-    return this.getBooleanAttribute('require_email');
-  }
-
-  // san_require_directory_guid - computed: true, optional: false, required: false
-  public get sanRequireDirectoryGuid() {
-    return this.getBooleanAttribute('san_require_directory_guid');
-  }
-
-  // san_require_dns - computed: true, optional: false, required: false
-  public get sanRequireDns() {
-    return this.getBooleanAttribute('san_require_dns');
-  }
-
-  // san_require_domain_dns - computed: true, optional: false, required: false
-  public get sanRequireDomainDns() {
-    return this.getBooleanAttribute('san_require_domain_dns');
-  }
-
-  // san_require_email - computed: true, optional: false, required: false
-  public get sanRequireEmail() {
-    return this.getBooleanAttribute('san_require_email');
-  }
-
-  // san_require_spn - computed: true, optional: false, required: false
-  public get sanRequireSpn() {
-    return this.getBooleanAttribute('san_require_spn');
-  }
-
-  // san_require_upn - computed: true, optional: false, required: false
-  public get sanRequireUpn() {
-    return this.getBooleanAttribute('san_require_upn');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2SubjectNameFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV3 {
 }
@@ -2056,25 +1371,25 @@ export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3OutputReference 
   }
 
   // certificate_validity - computed: true, optional: false, required: false
-  private _certificateValidity = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3CertificateValidityOutputReference(this, "certificate_validity");
+  private _certificateValidity = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityOutputReference(this, "certificate_validity");
   public get certificateValidity() {
     return this._certificateValidity;
   }
 
   // enrollment_flags - computed: true, optional: false, required: false
-  private _enrollmentFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3EnrollmentFlagsOutputReference(this, "enrollment_flags");
+  private _enrollmentFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2EnrollmentFlagsOutputReference(this, "enrollment_flags");
   public get enrollmentFlags() {
     return this._enrollmentFlags;
   }
 
   // extensions - computed: true, optional: false, required: false
-  private _extensions = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3ExtensionsOutputReference(this, "extensions");
+  private _extensions = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsOutputReference(this, "extensions");
   public get extensions() {
     return this._extensions;
   }
 
   // general_flags - computed: true, optional: false, required: false
-  private _generalFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3GeneralFlagsOutputReference(this, "general_flags");
+  private _generalFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2GeneralFlagsOutputReference(this, "general_flags");
   public get generalFlags() {
     return this._generalFlags;
   }
@@ -2097,7 +1412,7 @@ export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV3OutputReference 
   }
 
   // subject_name_flags - computed: true, optional: false, required: false
-  private _subjectNameFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3SubjectNameFlagsOutputReference(this, "subject_name_flags");
+  private _subjectNameFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2SubjectNameFlagsOutputReference(this, "subject_name_flags");
   public get subjectNameFlags() {
     return this._subjectNameFlags;
   }
@@ -2111,847 +1426,131 @@ export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateV
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriodToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriodToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getNumberAttribute('period');
-  }
-
-  // period_type - computed: true, optional: false, required: false
-  public get periodType() {
-    return this.getStringAttribute('period_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriod {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriodToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriodToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getNumberAttribute('period');
-  }
-
-  // period_type - computed: true, optional: false, required: false
-  public get periodType() {
-    return this.getStringAttribute('period_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityRenewalPeriodToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidity {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // renewal_period - computed: true, optional: false, required: false
-  private _renewalPeriod = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityRenewalPeriodOutputReference(this, "renewal_period");
-  public get renewalPeriod() {
-    return this._renewalPeriod;
-  }
-
-  // validity_period - computed: true, optional: false, required: false
-  private _validityPeriod = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityValidityPeriodOutputReference(this, "validity_period");
-  public get validityPeriod() {
-    return this._validityPeriod;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2EnrollmentFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enable_key_reuse_on_nt_token_keyset_storage_full - computed: true, optional: false, required: false
-  public get enableKeyReuseOnNtTokenKeysetStorageFull() {
-    return this.getBooleanAttribute('enable_key_reuse_on_nt_token_keyset_storage_full');
-  }
-
-  // include_symmetric_algorithms - computed: true, optional: false, required: false
-  public get includeSymmetricAlgorithms() {
-    return this.getBooleanAttribute('include_symmetric_algorithms');
-  }
-
-  // no_security_extension - computed: true, optional: false, required: false
-  public get noSecurityExtension() {
-    return this.getBooleanAttribute('no_security_extension');
-  }
-
-  // remove_invalid_certificate_from_personal_store - computed: true, optional: false, required: false
-  public get removeInvalidCertificateFromPersonalStore() {
-    return this.getBooleanAttribute('remove_invalid_certificate_from_personal_store');
-  }
-
-  // user_interaction_required - computed: true, optional: false, required: false
-  public get userInteractionRequired() {
-    return this.getBooleanAttribute('user_interaction_required');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2EnrollmentFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPolicies {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesPoliciesToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPolicies | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPolicies | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_object_identifier - computed: true, optional: false, required: false
-  public get policyObjectIdentifier() {
-    return this.getStringAttribute('policy_object_identifier');
-  }
-
-  // policy_type - computed: true, optional: false, required: false
-  public get policyType() {
-    return this.getStringAttribute('policy_type');
-  }
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesOutputReference {
-    return new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesPoliciesToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPolicies {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPolicies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPolicies | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPolicies | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // critical - computed: true, optional: false, required: false
-  public get critical() {
-    return this.getBooleanAttribute('critical');
-  }
-
-  // policies - computed: true, optional: false, required: false
-  private _policies = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesPoliciesList(this, "policies", false);
-  public get policies() {
-    return this._policies;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsApplicationPoliciesToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageUsageFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_encipherment - computed: true, optional: false, required: false
-  public get dataEncipherment() {
-    return this.getBooleanAttribute('data_encipherment');
-  }
-
-  // digital_signature - computed: true, optional: false, required: false
-  public get digitalSignature() {
-    return this.getBooleanAttribute('digital_signature');
-  }
-
-  // key_agreement - computed: true, optional: false, required: false
-  public get keyAgreement() {
-    return this.getBooleanAttribute('key_agreement');
-  }
-
-  // key_encipherment - computed: true, optional: false, required: false
-  public get keyEncipherment() {
-    return this.getBooleanAttribute('key_encipherment');
-  }
-
-  // non_repudiation - computed: true, optional: false, required: false
-  public get nonRepudiation() {
-    return this.getBooleanAttribute('non_repudiation');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageUsageFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsage {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // critical - computed: true, optional: false, required: false
-  public get critical() {
-    return this.getBooleanAttribute('critical');
-  }
-
-  // usage_flags - computed: true, optional: false, required: false
-  private _usageFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageUsageFlagsOutputReference(this, "usage_flags");
-  public get usageFlags() {
-    return this._usageFlags;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsKeyUsageToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4Extensions {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4Extensions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4Extensions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4Extensions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4Extensions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // application_policies - computed: true, optional: false, required: false
-  private _applicationPolicies = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsApplicationPoliciesOutputReference(this, "application_policies");
-  public get applicationPolicies() {
-    return this._applicationPolicies;
-  }
-
-  // key_usage - computed: true, optional: false, required: false
-  private _keyUsage = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsKeyUsageOutputReference(this, "key_usage");
-  public get keyUsage() {
-    return this._keyUsage;
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2GeneralFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // auto_enrollment - computed: true, optional: false, required: false
-  public get autoEnrollment() {
-    return this.getBooleanAttribute('auto_enrollment');
-  }
-
-  // machine_type - computed: true, optional: false, required: false
-  public get machineType() {
-    return this.getBooleanAttribute('machine_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2GeneralFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlags {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesKeyUsagePropertyPropertyFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // decrypt - computed: true, optional: false, required: false
-  public get decrypt() {
-    return this.getBooleanAttribute('decrypt');
-  }
-
-  // key_agreement - computed: true, optional: false, required: false
-  public get keyAgreement() {
-    return this.getBooleanAttribute('key_agreement');
-  }
-
-  // sign - computed: true, optional: false, required: false
-  public get sign() {
-    return this.getBooleanAttribute('sign');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesKeyUsagePropertyPropertyFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsageProperty {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsageProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesKeyUsagePropertyToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsageProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsageProperty | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsageProperty | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // property_flags - computed: true, optional: false, required: false
-  private _propertyFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyPropertyFlagsOutputReference(this, "property_flags");
-  public get propertyFlags() {
-    return this._propertyFlags;
-  }
-
-  // property_type - computed: true, optional: false, required: false
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesKeyUsagePropertyToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributes {
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // algorithm - computed: true, optional: false, required: false
-  public get algorithm() {
-    return this.getStringAttribute('algorithm');
-  }
-
-  // crypto_providers - computed: true, optional: false, required: false
-  public get cryptoProviders() {
-    return this.getListAttribute('crypto_providers');
-  }
-
-  // key_spec - computed: true, optional: false, required: false
-  public get keySpec() {
-    return this.getStringAttribute('key_spec');
-  }
-
-  // key_usage_property - computed: true, optional: false, required: false
-  private _keyUsageProperty = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesKeyUsagePropertyOutputReference(this, "key_usage_property");
-  public get keyUsageProperty() {
-    return this._keyUsageProperty;
-  }
-
-  // minimal_key_length - computed: true, optional: false, required: false
-  public get minimalKeyLength() {
-    return this.getNumberAttribute('minimal_key_length');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyFlags {
 }
@@ -3036,100 +1635,11 @@ export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameF
 }
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlagsToTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2SubjectNameFlagsToTerraform(struct);
 }
-
 
 export function dataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlagsToHclTerraform(struct?: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // require_common_name - computed: true, optional: false, required: false
-  public get requireCommonName() {
-    return this.getBooleanAttribute('require_common_name');
-  }
-
-  // require_directory_path - computed: true, optional: false, required: false
-  public get requireDirectoryPath() {
-    return this.getBooleanAttribute('require_directory_path');
-  }
-
-  // require_dns_as_cn - computed: true, optional: false, required: false
-  public get requireDnsAsCn() {
-    return this.getBooleanAttribute('require_dns_as_cn');
-  }
-
-  // require_email - computed: true, optional: false, required: false
-  public get requireEmail() {
-    return this.getBooleanAttribute('require_email');
-  }
-
-  // san_require_directory_guid - computed: true, optional: false, required: false
-  public get sanRequireDirectoryGuid() {
-    return this.getBooleanAttribute('san_require_directory_guid');
-  }
-
-  // san_require_dns - computed: true, optional: false, required: false
-  public get sanRequireDns() {
-    return this.getBooleanAttribute('san_require_dns');
-  }
-
-  // san_require_domain_dns - computed: true, optional: false, required: false
-  public get sanRequireDomainDns() {
-    return this.getBooleanAttribute('san_require_domain_dns');
-  }
-
-  // san_require_email - computed: true, optional: false, required: false
-  public get sanRequireEmail() {
-    return this.getBooleanAttribute('san_require_email');
-  }
-
-  // san_require_spn - computed: true, optional: false, required: false
-  public get sanRequireSpn() {
-    return this.getBooleanAttribute('san_require_spn');
-  }
-
-  // san_require_upn - computed: true, optional: false, required: false
-  public get sanRequireUpn() {
-    return this.getBooleanAttribute('san_require_upn');
-  }
+  return dataAwsccPcaconnectoradTemplateDefinitionTemplateV2SubjectNameFlagsToHclTerraform(struct);
 }
 export interface DataAwsccPcaconnectoradTemplateDefinitionTemplateV4 {
 }
@@ -3181,25 +1691,25 @@ export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4OutputReference 
   }
 
   // certificate_validity - computed: true, optional: false, required: false
-  private _certificateValidity = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4CertificateValidityOutputReference(this, "certificate_validity");
+  private _certificateValidity = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2CertificateValidityOutputReference(this, "certificate_validity");
   public get certificateValidity() {
     return this._certificateValidity;
   }
 
   // enrollment_flags - computed: true, optional: false, required: false
-  private _enrollmentFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4EnrollmentFlagsOutputReference(this, "enrollment_flags");
+  private _enrollmentFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2EnrollmentFlagsOutputReference(this, "enrollment_flags");
   public get enrollmentFlags() {
     return this._enrollmentFlags;
   }
 
   // extensions - computed: true, optional: false, required: false
-  private _extensions = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4ExtensionsOutputReference(this, "extensions");
+  private _extensions = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2ExtensionsOutputReference(this, "extensions");
   public get extensions() {
     return this._extensions;
   }
 
   // general_flags - computed: true, optional: false, required: false
-  private _generalFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4GeneralFlagsOutputReference(this, "general_flags");
+  private _generalFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2GeneralFlagsOutputReference(this, "general_flags");
   public get generalFlags() {
     return this._generalFlags;
   }
@@ -3210,7 +1720,7 @@ export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4OutputReference 
   }
 
   // private_key_attributes - computed: true, optional: false, required: false
-  private _privateKeyAttributes = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4PrivateKeyAttributesOutputReference(this, "private_key_attributes");
+  private _privateKeyAttributes = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV3PrivateKeyAttributesOutputReference(this, "private_key_attributes");
   public get privateKeyAttributes() {
     return this._privateKeyAttributes;
   }
@@ -3222,7 +1732,7 @@ export class DataAwsccPcaconnectoradTemplateDefinitionTemplateV4OutputReference 
   }
 
   // subject_name_flags - computed: true, optional: false, required: false
-  private _subjectNameFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV4SubjectNameFlagsOutputReference(this, "subject_name_flags");
+  private _subjectNameFlags = new DataAwsccPcaconnectoradTemplateDefinitionTemplateV2SubjectNameFlagsOutputReference(this, "subject_name_flags");
   public get subjectNameFlags() {
     return this._subjectNameFlags;
   }

@@ -1271,120 +1271,11 @@ export interface IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLi
 }
 
 export function iotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveToTerraform(struct?: IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return iotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToTerraform(struct);
 }
-
 
 export function iotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveToHclTerraform(struct?: IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: true, optional: true, required: false
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  public resetUnit() {
-    this._unit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+  return iotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToHclTerraform(struct);
 }
 export interface IotfleetwiseCampaignDataPartitionsStorageOptions {
   /**
@@ -1408,7 +1299,7 @@ export function iotfleetwiseCampaignDataPartitionsStorageOptionsToTerraform(stru
   }
   return {
     maximum_size: iotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToTerraform(struct!.maximumSize),
-    minimum_time_to_live: iotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveToTerraform(struct!.minimumTimeToLive),
+    minimum_time_to_live: iotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToTerraform(struct!.minimumTimeToLive),
     storage_location: cdktn.stringToTerraform(struct!.storageLocation),
   }
 }
@@ -1427,10 +1318,10 @@ export function iotfleetwiseCampaignDataPartitionsStorageOptionsToHclTerraform(s
       storageClassType: "IotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSize",
     },
     minimum_time_to_live: {
-      value: iotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveToHclTerraform(struct!.minimumTimeToLive),
+      value: iotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeToHclTerraform(struct!.minimumTimeToLive),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive",
+      storageClassType: "IotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSize",
     },
     storage_location: {
       value: cdktn.stringToHclTerraform(struct!.storageLocation),
@@ -1515,7 +1406,7 @@ export class IotfleetwiseCampaignDataPartitionsStorageOptionsOutputReference ext
   }
 
   // minimum_time_to_live - computed: true, optional: true, required: false
-  private _minimumTimeToLive = new IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLiveOutputReference(this, "minimum_time_to_live");
+  private _minimumTimeToLive = new IotfleetwiseCampaignDataPartitionsStorageOptionsMaximumSizeOutputReference(this, "minimum_time_to_live");
   public get minimumTimeToLive() {
     return this._minimumTimeToLive;
   }
@@ -1526,7 +1417,7 @@ export class IotfleetwiseCampaignDataPartitionsStorageOptionsOutputReference ext
     this._minimumTimeToLive.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get minimumTimeToLiveInput() {
+  public get minimumTimeToLiveInput(): IotfleetwiseCampaignDataPartitionsStorageOptionsMinimumTimeToLive | cdktn.IResolvable | undefined {
     return this._minimumTimeToLive.internalValue;
   }
 

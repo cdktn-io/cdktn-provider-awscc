@@ -57,120 +57,11 @@ export interface AppstreamAppBlockPostSetupScriptDetailsScriptS3Location {
 }
 
 export function appstreamAppBlockPostSetupScriptDetailsScriptS3LocationToTerraform(struct?: AppstreamAppBlockPostSetupScriptDetailsScriptS3Location | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_bucket: cdktn.stringToTerraform(struct!.s3Bucket),
-    s3_key: cdktn.stringToTerraform(struct!.s3Key),
-  }
+  return appstreamAppBlockSetupScriptDetailsScriptS3LocationToTerraform(struct);
 }
-
 
 export function appstreamAppBlockPostSetupScriptDetailsScriptS3LocationToHclTerraform(struct?: AppstreamAppBlockPostSetupScriptDetailsScriptS3Location | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_bucket: {
-      value: cdktn.stringToHclTerraform(struct!.s3Bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_key: {
-      value: cdktn.stringToHclTerraform(struct!.s3Key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppstreamAppBlockPostSetupScriptDetailsScriptS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppstreamAppBlockPostSetupScriptDetailsScriptS3Location | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Bucket = this._s3Bucket;
-    }
-    if (this._s3Key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Key = this._s3Key;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppstreamAppBlockPostSetupScriptDetailsScriptS3Location | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Bucket = undefined;
-      this._s3Key = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Bucket = value.s3Bucket;
-      this._s3Key = value.s3Key;
-    }
-  }
-
-  // s3_bucket - computed: true, optional: true, required: false
-  private _s3Bucket?: string; 
-  public get s3Bucket() {
-    return this.getStringAttribute('s3_bucket');
-  }
-  public set s3Bucket(value: string) {
-    this._s3Bucket = value;
-  }
-  public resetS3Bucket() {
-    this._s3Bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3BucketInput() {
-    return this._s3Bucket;
-  }
-
-  // s3_key - computed: true, optional: true, required: false
-  private _s3Key?: string; 
-  public get s3Key() {
-    return this.getStringAttribute('s3_key');
-  }
-  public set s3Key(value: string) {
-    this._s3Key = value;
-  }
-  public resetS3Key() {
-    this._s3Key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3KeyInput() {
-    return this._s3Key;
-  }
+  return appstreamAppBlockSetupScriptDetailsScriptS3LocationToHclTerraform(struct);
 }
 export interface AppstreamAppBlockPostSetupScriptDetails {
   /**
@@ -192,178 +83,11 @@ export interface AppstreamAppBlockPostSetupScriptDetails {
 }
 
 export function appstreamAppBlockPostSetupScriptDetailsToTerraform(struct?: AppstreamAppBlockPostSetupScriptDetails | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    executable_parameters: cdktn.stringToTerraform(struct!.executableParameters),
-    executable_path: cdktn.stringToTerraform(struct!.executablePath),
-    script_s3_location: appstreamAppBlockPostSetupScriptDetailsScriptS3LocationToTerraform(struct!.scriptS3Location),
-    timeout_in_seconds: cdktn.numberToTerraform(struct!.timeoutInSeconds),
-  }
+  return appstreamAppBlockSetupScriptDetailsToTerraform(struct);
 }
-
 
 export function appstreamAppBlockPostSetupScriptDetailsToHclTerraform(struct?: AppstreamAppBlockPostSetupScriptDetails | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    executable_parameters: {
-      value: cdktn.stringToHclTerraform(struct!.executableParameters),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    executable_path: {
-      value: cdktn.stringToHclTerraform(struct!.executablePath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    script_s3_location: {
-      value: appstreamAppBlockPostSetupScriptDetailsScriptS3LocationToHclTerraform(struct!.scriptS3Location),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "AppstreamAppBlockPostSetupScriptDetailsScriptS3Location",
-    },
-    timeout_in_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutInSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppstreamAppBlockPostSetupScriptDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): AppstreamAppBlockPostSetupScriptDetails | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._executableParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.executableParameters = this._executableParameters;
-    }
-    if (this._executablePath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.executablePath = this._executablePath;
-    }
-    if (this._scriptS3Location?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scriptS3Location = this._scriptS3Location?.internalValue;
-    }
-    if (this._timeoutInSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutInSeconds = this._timeoutInSeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppstreamAppBlockPostSetupScriptDetails | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._executableParameters = undefined;
-      this._executablePath = undefined;
-      this._scriptS3Location.internalValue = undefined;
-      this._timeoutInSeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._executableParameters = value.executableParameters;
-      this._executablePath = value.executablePath;
-      this._scriptS3Location.internalValue = value.scriptS3Location;
-      this._timeoutInSeconds = value.timeoutInSeconds;
-    }
-  }
-
-  // executable_parameters - computed: true, optional: true, required: false
-  private _executableParameters?: string; 
-  public get executableParameters() {
-    return this.getStringAttribute('executable_parameters');
-  }
-  public set executableParameters(value: string) {
-    this._executableParameters = value;
-  }
-  public resetExecutableParameters() {
-    this._executableParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get executableParametersInput() {
-    return this._executableParameters;
-  }
-
-  // executable_path - computed: true, optional: true, required: false
-  private _executablePath?: string; 
-  public get executablePath() {
-    return this.getStringAttribute('executable_path');
-  }
-  public set executablePath(value: string) {
-    this._executablePath = value;
-  }
-  public resetExecutablePath() {
-    this._executablePath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get executablePathInput() {
-    return this._executablePath;
-  }
-
-  // script_s3_location - computed: true, optional: true, required: false
-  private _scriptS3Location = new AppstreamAppBlockPostSetupScriptDetailsScriptS3LocationOutputReference(this, "script_s3_location");
-  public get scriptS3Location() {
-    return this._scriptS3Location;
-  }
-  public putScriptS3Location(value: AppstreamAppBlockPostSetupScriptDetailsScriptS3Location) {
-    this._scriptS3Location.internalValue = value;
-  }
-  public resetScriptS3Location() {
-    this._scriptS3Location.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scriptS3LocationInput() {
-    return this._scriptS3Location.internalValue;
-  }
-
-  // timeout_in_seconds - computed: true, optional: true, required: false
-  private _timeoutInSeconds?: number; 
-  public get timeoutInSeconds() {
-    return this.getNumberAttribute('timeout_in_seconds');
-  }
-  public set timeoutInSeconds(value: number) {
-    this._timeoutInSeconds = value;
-  }
-  public resetTimeoutInSeconds() {
-    this._timeoutInSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutInSecondsInput() {
-    return this._timeoutInSeconds;
-  }
+  return appstreamAppBlockSetupScriptDetailsToHclTerraform(struct);
 }
 export interface AppstreamAppBlockSetupScriptDetailsScriptS3Location {
   /**
@@ -1167,7 +891,7 @@ export class AppstreamAppBlock extends cdktn.TerraformResource {
   }
 
   // post_setup_script_details - computed: true, optional: true, required: false
-  private _postSetupScriptDetails = new AppstreamAppBlockPostSetupScriptDetailsOutputReference(this, "post_setup_script_details");
+  private _postSetupScriptDetails = new AppstreamAppBlockSetupScriptDetailsOutputReference(this, "post_setup_script_details");
   public get postSetupScriptDetails() {
     return this._postSetupScriptDetails;
   }
@@ -1178,7 +902,7 @@ export class AppstreamAppBlock extends cdktn.TerraformResource {
     this._postSetupScriptDetails.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postSetupScriptDetailsInput() {
+  public get postSetupScriptDetailsInput(): AppstreamAppBlockPostSetupScriptDetails | cdktn.IResolvable | undefined {
     return this._postSetupScriptDetails.internalValue;
   }
 
@@ -1237,7 +961,7 @@ export class AppstreamAppBlock extends cdktn.TerraformResource {
       display_name: cdktn.stringToTerraform(this._displayName),
       name: cdktn.stringToTerraform(this._name),
       packaging_type: cdktn.stringToTerraform(this._packagingType),
-      post_setup_script_details: appstreamAppBlockPostSetupScriptDetailsToTerraform(this._postSetupScriptDetails.internalValue),
+      post_setup_script_details: appstreamAppBlockSetupScriptDetailsToTerraform(this._postSetupScriptDetails.internalValue),
       setup_script_details: appstreamAppBlockSetupScriptDetailsToTerraform(this._setupScriptDetails.internalValue),
       source_s3_location: appstreamAppBlockSourceS3LocationToTerraform(this._sourceS3Location.internalValue),
       tags: cdktn.listMapper(appstreamAppBlockTagsToTerraform, false)(this._tags.internalValue),
@@ -1271,10 +995,10 @@ export class AppstreamAppBlock extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       post_setup_script_details: {
-        value: appstreamAppBlockPostSetupScriptDetailsToHclTerraform(this._postSetupScriptDetails.internalValue),
+        value: appstreamAppBlockSetupScriptDetailsToHclTerraform(this._postSetupScriptDetails.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "AppstreamAppBlockPostSetupScriptDetails",
+        storageClassType: "AppstreamAppBlockSetupScriptDetails",
       },
       setup_script_details: {
         value: appstreamAppBlockSetupScriptDetailsToHclTerraform(this._setupScriptDetails.internalValue),

@@ -80,55 +80,11 @@ export interface DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUser {
 }
 
 export function dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUserToTerraform(struct?: DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToTerraform(struct);
 }
-
 
 export function dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUserToHclTerraform(struct?: DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
+  return dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamRoleToHclTerraform(struct);
 }
 export interface DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUser {
 }
@@ -240,7 +196,7 @@ export class DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityOutputReference
   }
 
   // iam_user - computed: true, optional: false, required: false
-  private _iamUser = new DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamUserOutputReference(this, "iam_user");
+  private _iamUser = new DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityIamRoleOutputReference(this, "iam_user");
   public get iamUser() {
     return this._iamUser;
   }
@@ -255,109 +211,21 @@ export interface DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortal {
 }
 
 export function dataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortalToTerraform(struct?: DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct);
 }
-
 
 export function dataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortalToHclTerraform(struct?: DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
+  return dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct);
 }
 export interface DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProject {
 }
 
 export function dataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProjectToTerraform(struct?: DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUserToTerraform(struct);
 }
-
 
 export function dataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProjectToHclTerraform(struct?: DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProjectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProject | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProject | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
+  return dataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUserToHclTerraform(struct);
 }
 export interface DataAwsccIotsitewiseAccessPolicyAccessPolicyResource {
 }
@@ -409,13 +277,13 @@ export class DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceOutputReference
   }
 
   // portal - computed: true, optional: false, required: false
-  private _portal = new DataAwsccIotsitewiseAccessPolicyAccessPolicyResourcePortalOutputReference(this, "portal");
+  private _portal = new DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUserOutputReference(this, "portal");
   public get portal() {
     return this._portal;
   }
 
   // project - computed: true, optional: false, required: false
-  private _project = new DataAwsccIotsitewiseAccessPolicyAccessPolicyResourceProjectOutputReference(this, "project");
+  private _project = new DataAwsccIotsitewiseAccessPolicyAccessPolicyIdentityUserOutputReference(this, "project");
   public get project() {
     return this._project;
   }

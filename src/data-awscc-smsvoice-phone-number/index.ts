@@ -80,55 +80,11 @@ export interface DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStop {
 }
 
 export function dataAwsccSmsvoicePhoneNumberMandatoryKeywordsStopToTerraform(struct?: DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStop): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSmsvoicePhoneNumberMandatoryKeywordsHelpToTerraform(struct);
 }
-
 
 export function dataAwsccSmsvoicePhoneNumberMandatoryKeywordsStopToHclTerraform(struct?: DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStop): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStopOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStop | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStop | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
+  return dataAwsccSmsvoicePhoneNumberMandatoryKeywordsHelpToHclTerraform(struct);
 }
 export interface DataAwsccSmsvoicePhoneNumberMandatoryKeywords {
 }
@@ -186,7 +142,7 @@ export class DataAwsccSmsvoicePhoneNumberMandatoryKeywordsOutputReference extend
   }
 
   // stop - computed: true, optional: false, required: false
-  private _stop = new DataAwsccSmsvoicePhoneNumberMandatoryKeywordsStopOutputReference(this, "stop");
+  private _stop = new DataAwsccSmsvoicePhoneNumberMandatoryKeywordsHelpOutputReference(this, "stop");
   public get stop() {
     return this._stop;
   }

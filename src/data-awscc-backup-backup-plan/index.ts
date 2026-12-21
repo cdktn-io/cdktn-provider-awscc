@@ -106,65 +106,11 @@ export interface DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLif
 }
 
 export function dataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleToTerraform(struct?: DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBackupBackupPlanBackupPlanBackupPlanRuleLifecycleToTerraform(struct);
 }
-
 
 export function dataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleToHclTerraform(struct?: DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycle | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // delete_after_days - computed: true, optional: false, required: false
-  public get deleteAfterDays() {
-    return this.getNumberAttribute('delete_after_days');
-  }
-
-  // move_to_cold_storage_after_days - computed: true, optional: false, required: false
-  public get moveToColdStorageAfterDays() {
-    return this.getNumberAttribute('move_to_cold_storage_after_days');
-  }
-
-  // opt_in_to_archive_for_supported_resources - computed: true, optional: false, required: false
-  public get optInToArchiveForSupportedResources() {
-    return this.getBooleanAttribute('opt_in_to_archive_for_supported_resources');
-  }
+  return dataAwsccBackupBackupPlanBackupPlanBackupPlanRuleLifecycleToHclTerraform(struct);
 }
 export interface DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActions {
 }
@@ -223,7 +169,7 @@ export class DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsOutputR
   }
 
   // lifecycle - computed: true, optional: false, required: false
-  private _lifecycle = new DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleCopyActionsLifecycleOutputReference(this, "lifecycle");
+  private _lifecycle = new DataAwsccBackupBackupPlanBackupPlanBackupPlanRuleLifecycleOutputReference(this, "lifecycle");
   public get lifecycle() {
     return this._lifecycle;
   }

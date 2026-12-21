@@ -530,114 +530,11 @@ export interface CodepipelineCustomActionTypeOutputArtifactDetails {
 }
 
 export function codepipelineCustomActionTypeOutputArtifactDetailsToTerraform(struct?: CodepipelineCustomActionTypeOutputArtifactDetails | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    maximum_count: cdktn.numberToTerraform(struct!.maximumCount),
-    minimum_count: cdktn.numberToTerraform(struct!.minimumCount),
-  }
+  return codepipelineCustomActionTypeInputArtifactDetailsToTerraform(struct);
 }
-
 
 export function codepipelineCustomActionTypeOutputArtifactDetailsToHclTerraform(struct?: CodepipelineCustomActionTypeOutputArtifactDetails | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    maximum_count: {
-      value: cdktn.numberToHclTerraform(struct!.maximumCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minimum_count: {
-      value: cdktn.numberToHclTerraform(struct!.minimumCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineCustomActionTypeOutputArtifactDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelineCustomActionTypeOutputArtifactDetails | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maximumCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumCount = this._maximumCount;
-    }
-    if (this._minimumCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumCount = this._minimumCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineCustomActionTypeOutputArtifactDetails | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maximumCount = undefined;
-      this._minimumCount = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maximumCount = value.maximumCount;
-      this._minimumCount = value.minimumCount;
-    }
-  }
-
-  // maximum_count - computed: false, optional: false, required: true
-  private _maximumCount?: number; 
-  public get maximumCount() {
-    return this.getNumberAttribute('maximum_count');
-  }
-  public set maximumCount(value: number) {
-    this._maximumCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumCountInput() {
-    return this._maximumCount;
-  }
-
-  // minimum_count - computed: false, optional: false, required: true
-  private _minimumCount?: number; 
-  public get minimumCount() {
-    return this.getNumberAttribute('minimum_count');
-  }
-  public set minimumCount(value: number) {
-    this._minimumCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumCountInput() {
-    return this._minimumCount;
-  }
+  return codepipelineCustomActionTypeInputArtifactDetailsToHclTerraform(struct);
 }
 export interface CodepipelineCustomActionTypeSettings {
   /**
@@ -1108,7 +1005,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
   }
 
   // output_artifact_details - computed: false, optional: false, required: true
-  private _outputArtifactDetails = new CodepipelineCustomActionTypeOutputArtifactDetailsOutputReference(this, "output_artifact_details");
+  private _outputArtifactDetails = new CodepipelineCustomActionTypeInputArtifactDetailsOutputReference(this, "output_artifact_details");
   public get outputArtifactDetails() {
     return this._outputArtifactDetails;
   }
@@ -1116,7 +1013,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
     this._outputArtifactDetails.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputArtifactDetailsInput() {
+  public get outputArtifactDetailsInput(): CodepipelineCustomActionTypeOutputArtifactDetails | cdktn.IResolvable | undefined {
     return this._outputArtifactDetails.internalValue;
   }
 
@@ -1187,7 +1084,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
       category: cdktn.stringToTerraform(this._category),
       configuration_properties: cdktn.listMapper(codepipelineCustomActionTypeConfigurationPropertiesToTerraform, false)(this._configurationProperties.internalValue),
       input_artifact_details: codepipelineCustomActionTypeInputArtifactDetailsToTerraform(this._inputArtifactDetails.internalValue),
-      output_artifact_details: codepipelineCustomActionTypeOutputArtifactDetailsToTerraform(this._outputArtifactDetails.internalValue),
+      output_artifact_details: codepipelineCustomActionTypeInputArtifactDetailsToTerraform(this._outputArtifactDetails.internalValue),
       provider_name: cdktn.stringToTerraform(this._providerName),
       settings: codepipelineCustomActionTypeSettingsToTerraform(this._settings.internalValue),
       tags: cdktn.listMapper(codepipelineCustomActionTypeTagsToTerraform, false)(this._tags.internalValue),
@@ -1216,10 +1113,10 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
         storageClassType: "CodepipelineCustomActionTypeInputArtifactDetails",
       },
       output_artifact_details: {
-        value: codepipelineCustomActionTypeOutputArtifactDetailsToHclTerraform(this._outputArtifactDetails.internalValue),
+        value: codepipelineCustomActionTypeInputArtifactDetailsToHclTerraform(this._outputArtifactDetails.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "CodepipelineCustomActionTypeOutputArtifactDetails",
+        storageClassType: "CodepipelineCustomActionTypeInputArtifactDetails",
       },
       provider_name: {
         value: cdktn.stringToHclTerraform(this._providerName),

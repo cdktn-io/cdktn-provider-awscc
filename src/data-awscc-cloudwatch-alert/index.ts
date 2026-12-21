@@ -680,119 +680,21 @@ export interface DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluation {
 }
 
 export function dataAwsccCloudwatchAlertRuleTelemetryRuleEvaluationToTerraform(struct?: DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCloudwatchAlertRuleSloRuleEvaluationToTerraform(struct);
 }
-
 
 export function dataAwsccCloudwatchAlertRuleTelemetryRuleEvaluationToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // interval_seconds - computed: true, optional: false, required: false
-  public get intervalSeconds() {
-    return this.getNumberAttribute('interval_seconds');
-  }
-
-  // pending_duration_seconds - computed: true, optional: false, required: false
-  public get pendingDurationSeconds() {
-    return this.getNumberAttribute('pending_duration_seconds');
-  }
-
-  // recovery_duration_seconds - computed: true, optional: false, required: false
-  public get recoveryDurationSeconds() {
-    return this.getNumberAttribute('recovery_duration_seconds');
-  }
+  return dataAwsccCloudwatchAlertRuleSloRuleEvaluationToHclTerraform(struct);
 }
 export interface DataAwsccCloudwatchAlertRuleTelemetryRuleNoData {
 }
 
 export function dataAwsccCloudwatchAlertRuleTelemetryRuleNoDataToTerraform(struct?: DataAwsccCloudwatchAlertRuleTelemetryRuleNoData): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCloudwatchAlertRuleSloRuleNoDataToTerraform(struct);
 }
-
 
 export function dataAwsccCloudwatchAlertRuleTelemetryRuleNoDataToHclTerraform(struct?: DataAwsccCloudwatchAlertRuleTelemetryRuleNoData): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCloudwatchAlertRuleTelemetryRuleNoDataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCloudwatchAlertRuleTelemetryRuleNoData | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCloudwatchAlertRuleTelemetryRuleNoData | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // treat_as - computed: true, optional: false, required: false
-  public get treatAs() {
-    return this.getStringAttribute('treat_as');
-  }
+  return dataAwsccCloudwatchAlertRuleSloRuleNoDataToHclTerraform(struct);
 }
 export interface DataAwsccCloudwatchAlertRuleTelemetryRuleQuery {
 }
@@ -909,13 +811,13 @@ export class DataAwsccCloudwatchAlertRuleTelemetryRuleOutputReference extends cd
   }
 
   // evaluation - computed: true, optional: false, required: false
-  private _evaluation = new DataAwsccCloudwatchAlertRuleTelemetryRuleEvaluationOutputReference(this, "evaluation");
+  private _evaluation = new DataAwsccCloudwatchAlertRuleSloRuleEvaluationOutputReference(this, "evaluation");
   public get evaluation() {
     return this._evaluation;
   }
 
   // no_data - computed: true, optional: false, required: false
-  private _noData = new DataAwsccCloudwatchAlertRuleTelemetryRuleNoDataOutputReference(this, "no_data");
+  private _noData = new DataAwsccCloudwatchAlertRuleSloRuleNoDataOutputReference(this, "no_data");
   public get noData() {
     return this._noData;
   }

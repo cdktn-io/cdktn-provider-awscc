@@ -75,149 +75,11 @@ export interface IotSoftwarePackageVersionArtifactS3Location {
 }
 
 export function iotSoftwarePackageVersionArtifactS3LocationToTerraform(struct?: IotSoftwarePackageVersionArtifactS3Location | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    key: cdktn.stringToTerraform(struct!.key),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return iotSoftwarePackageVersionSbomS3LocationToTerraform(struct);
 }
-
 
 export function iotSoftwarePackageVersionArtifactS3LocationToHclTerraform(struct?: IotSoftwarePackageVersionArtifactS3Location | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotSoftwarePackageVersionArtifactS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotSoftwarePackageVersionArtifactS3Location | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotSoftwarePackageVersionArtifactS3Location | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucket = undefined;
-      this._key = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucket = value.bucket;
-      this._key = value.key;
-      this._version = value.version;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return iotSoftwarePackageVersionSbomS3LocationToHclTerraform(struct);
 }
 export interface IotSoftwarePackageVersionArtifact {
   /**
@@ -229,91 +91,11 @@ export interface IotSoftwarePackageVersionArtifact {
 }
 
 export function iotSoftwarePackageVersionArtifactToTerraform(struct?: IotSoftwarePackageVersionArtifact | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_location: iotSoftwarePackageVersionArtifactS3LocationToTerraform(struct!.s3Location),
-  }
+  return iotSoftwarePackageVersionSbomToTerraform(struct);
 }
-
 
 export function iotSoftwarePackageVersionArtifactToHclTerraform(struct?: IotSoftwarePackageVersionArtifact | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_location: {
-      value: iotSoftwarePackageVersionArtifactS3LocationToHclTerraform(struct!.s3Location),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "IotSoftwarePackageVersionArtifactS3Location",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotSoftwarePackageVersionArtifactOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotSoftwarePackageVersionArtifact | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Location?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Location = this._s3Location?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotSoftwarePackageVersionArtifact | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Location.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Location.internalValue = value.s3Location;
-    }
-  }
-
-  // s3_location - computed: true, optional: true, required: false
-  private _s3Location = new IotSoftwarePackageVersionArtifactS3LocationOutputReference(this, "s3_location");
-  public get s3Location() {
-    return this._s3Location;
-  }
-  public putS3Location(value: IotSoftwarePackageVersionArtifactS3Location) {
-    this._s3Location.internalValue = value;
-  }
-  public resetS3Location() {
-    this._s3Location.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3LocationInput() {
-    return this._s3Location.internalValue;
-  }
+  return iotSoftwarePackageVersionSbomToHclTerraform(struct);
 }
 export interface IotSoftwarePackageVersionSbomS3Location {
   /**
@@ -797,7 +579,7 @@ export class IotSoftwarePackageVersion extends cdktn.TerraformResource {
   // ==========
 
   // artifact - computed: true, optional: true, required: false
-  private _artifact = new IotSoftwarePackageVersionArtifactOutputReference(this, "artifact");
+  private _artifact = new IotSoftwarePackageVersionSbomOutputReference(this, "artifact");
   public get artifact() {
     return this._artifact;
   }
@@ -808,7 +590,7 @@ export class IotSoftwarePackageVersion extends cdktn.TerraformResource {
     this._artifact.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get artifactInput() {
+  public get artifactInput(): IotSoftwarePackageVersionArtifact | cdktn.IResolvable | undefined {
     return this._artifact.internalValue;
   }
 
@@ -952,7 +734,7 @@ export class IotSoftwarePackageVersion extends cdktn.TerraformResource {
 
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
-      artifact: iotSoftwarePackageVersionArtifactToTerraform(this._artifact.internalValue),
+      artifact: iotSoftwarePackageVersionSbomToTerraform(this._artifact.internalValue),
       attributes: cdktn.hashMapper(cdktn.stringToTerraform)(this._attributes),
       description: cdktn.stringToTerraform(this._description),
       package_name: cdktn.stringToTerraform(this._packageName),
@@ -966,10 +748,10 @@ export class IotSoftwarePackageVersion extends cdktn.TerraformResource {
   protected synthesizeHclAttributes(): { [name: string]: any } {
     const attrs = {
       artifact: {
-        value: iotSoftwarePackageVersionArtifactToHclTerraform(this._artifact.internalValue),
+        value: iotSoftwarePackageVersionSbomToHclTerraform(this._artifact.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "IotSoftwarePackageVersionArtifact",
+        storageClassType: "IotSoftwarePackageVersionSbom",
       },
       attributes: {
         value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(this._attributes),

@@ -1032,91 +1032,11 @@ export interface WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptio
 }
 
 export function workspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptionsToTerraform(struct?: WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+  return workspacesinstancesWorkspaceInstanceManagedInstanceMonitoringToTerraform(struct);
 }
-
 
 export function workspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptionsToHclTerraform(struct?: WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._enabled = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: true, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+  return workspacesinstancesWorkspaceInstanceManagedInstanceMonitoringToHclTerraform(struct);
 }
 export interface WorkspacesinstancesWorkspaceInstanceManagedInstanceHibernationOptions {
   /**
@@ -2576,142 +2496,11 @@ export interface WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecifica
 }
 
 export function workspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsToTerraform(struct?: WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return workspacesinstancesWorkspaceInstanceTagsToTerraform(struct);
 }
-
 
 export function workspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsToHclTerraform(struct?: WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsList extends cdktn.ComplexList {
-  public internalValue? : WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsOutputReference {
-    return new WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return workspacesinstancesWorkspaceInstanceTagsToHclTerraform(struct);
 }
 export interface WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecifications {
   /**
@@ -2731,7 +2520,7 @@ export function workspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificat
   }
   return {
     resource_type: cdktn.stringToTerraform(struct!.resourceType),
-    tags: cdktn.listMapper(workspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsToTerraform, false)(struct!.tags),
+    tags: cdktn.listMapper(workspacesinstancesWorkspaceInstanceTagsToTerraform, false)(struct!.tags),
   }
 }
 
@@ -2749,10 +2538,10 @@ export function workspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificat
       storageClassType: "string",
     },
     tags: {
-      value: cdktn.listMapperHcl(workspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsToHclTerraform, false)(struct!.tags),
+      value: cdktn.listMapperHcl(workspacesinstancesWorkspaceInstanceTagsToHclTerraform, false)(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsList",
+      storageClassType: "WorkspacesinstancesWorkspaceInstanceTagsList",
     },
   };
 
@@ -2827,7 +2616,7 @@ export class WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecification
   }
 
   // tags - computed: true, optional: true, required: false
-  private _tags = new WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTagsList(this, "tags", false);
+  private _tags = new WorkspacesinstancesWorkspaceInstanceTagsList(this, "tags", false);
   public get tags() {
     return this._tags;
   }
@@ -2838,7 +2627,7 @@ export class WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecification
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): WorkspacesinstancesWorkspaceInstanceManagedInstanceTagSpecificationsTags[] | cdktn.IResolvable | undefined {
     return this._tags.internalValue;
   }
 }
@@ -2978,7 +2767,7 @@ export function workspacesinstancesWorkspaceInstanceManagedInstanceToTerraform(s
     disable_api_stop: cdktn.booleanToTerraform(struct!.disableApiStop),
     ebs_optimized: cdktn.booleanToTerraform(struct!.ebsOptimized),
     enable_primary_ipv_6: cdktn.booleanToTerraform(struct!.enablePrimaryIpv6),
-    enclave_options: workspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptionsToTerraform(struct!.enclaveOptions),
+    enclave_options: workspacesinstancesWorkspaceInstanceManagedInstanceMonitoringToTerraform(struct!.enclaveOptions),
     hibernation_options: workspacesinstancesWorkspaceInstanceManagedInstanceHibernationOptionsToTerraform(struct!.hibernationOptions),
     iam_instance_profile: workspacesinstancesWorkspaceInstanceManagedInstanceIamInstanceProfileToTerraform(struct!.iamInstanceProfile),
     image_id: cdktn.stringToTerraform(struct!.imageId),
@@ -3049,10 +2838,10 @@ export function workspacesinstancesWorkspaceInstanceManagedInstanceToHclTerrafor
       storageClassType: "boolean",
     },
     enclave_options: {
-      value: workspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptionsToHclTerraform(struct!.enclaveOptions),
+      value: workspacesinstancesWorkspaceInstanceManagedInstanceMonitoringToHclTerraform(struct!.enclaveOptions),
       isBlock: true,
       type: "struct",
-      storageClassType: "WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptions",
+      storageClassType: "WorkspacesinstancesWorkspaceInstanceManagedInstanceMonitoring",
     },
     hibernation_options: {
       value: workspacesinstancesWorkspaceInstanceManagedInstanceHibernationOptionsToHclTerraform(struct!.hibernationOptions),
@@ -3461,7 +3250,7 @@ export class WorkspacesinstancesWorkspaceInstanceManagedInstanceOutputReference 
   }
 
   // enclave_options - computed: true, optional: true, required: false
-  private _enclaveOptions = new WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptionsOutputReference(this, "enclave_options");
+  private _enclaveOptions = new WorkspacesinstancesWorkspaceInstanceManagedInstanceMonitoringOutputReference(this, "enclave_options");
   public get enclaveOptions() {
     return this._enclaveOptions;
   }
@@ -3472,7 +3261,7 @@ export class WorkspacesinstancesWorkspaceInstanceManagedInstanceOutputReference 
     this._enclaveOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get enclaveOptionsInput() {
+  public get enclaveOptionsInput(): WorkspacesinstancesWorkspaceInstanceManagedInstanceEnclaveOptions | cdktn.IResolvable | undefined {
     return this._enclaveOptions.internalValue;
   }
 

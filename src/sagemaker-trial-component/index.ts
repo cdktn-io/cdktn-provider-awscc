@@ -429,140 +429,11 @@ export interface SagemakerTrialComponentOutputArtifacts {
 }
 
 export function sagemakerTrialComponentOutputArtifactsToTerraform(struct?: SagemakerTrialComponentOutputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    media_type: cdktn.stringToTerraform(struct!.mediaType),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return sagemakerTrialComponentInputArtifactsToTerraform(struct);
 }
-
 
 export function sagemakerTrialComponentOutputArtifactsToHclTerraform(struct?: SagemakerTrialComponentOutputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    media_type: {
-      value: cdktn.stringToHclTerraform(struct!.mediaType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerTrialComponentOutputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): SagemakerTrialComponentOutputArtifacts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mediaType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mediaType = this._mediaType;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerTrialComponentOutputArtifacts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mediaType = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mediaType = value.mediaType;
-      this._value = value.value;
-    }
-  }
-
-  // media_type - computed: true, optional: true, required: false
-  private _mediaType?: string; 
-  public get mediaType() {
-    return this.getStringAttribute('media_type');
-  }
-  public set mediaType(value: string) {
-    this._mediaType = value;
-  }
-  public resetMediaType() {
-    this._mediaType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mediaTypeInput() {
-    return this._mediaType;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SagemakerTrialComponentOutputArtifactsMap extends cdktn.ComplexMap {
-  public internalValue? : { [key: string]: SagemakerTrialComponentOutputArtifacts } | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): SagemakerTrialComponentOutputArtifactsOutputReference {
-    return new SagemakerTrialComponentOutputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return sagemakerTrialComponentInputArtifactsToHclTerraform(struct);
 }
 export interface SagemakerTrialComponentParameters {
   /**
@@ -1134,7 +1005,7 @@ export class SagemakerTrialComponent extends cdktn.TerraformResource {
   }
 
   // output_artifacts - computed: true, optional: true, required: false
-  private _outputArtifacts = new SagemakerTrialComponentOutputArtifactsMap(this, "output_artifacts");
+  private _outputArtifacts = new SagemakerTrialComponentInputArtifactsMap(this, "output_artifacts");
   public get outputArtifacts() {
     return this._outputArtifacts;
   }
@@ -1145,7 +1016,7 @@ export class SagemakerTrialComponent extends cdktn.TerraformResource {
     this._outputArtifacts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputArtifactsInput() {
+  public get outputArtifactsInput(): { [key: string]: SagemakerTrialComponentOutputArtifacts } | cdktn.IResolvable | undefined {
     return this._outputArtifacts.internalValue;
   }
 
@@ -1224,7 +1095,7 @@ export class SagemakerTrialComponent extends cdktn.TerraformResource {
       display_name: cdktn.stringToTerraform(this._displayName),
       input_artifacts: cdktn.hashMapper(sagemakerTrialComponentInputArtifactsToTerraform)(this._inputArtifacts.internalValue),
       metadata_properties: sagemakerTrialComponentMetadataPropertiesToTerraform(this._metadataProperties.internalValue),
-      output_artifacts: cdktn.hashMapper(sagemakerTrialComponentOutputArtifactsToTerraform)(this._outputArtifacts.internalValue),
+      output_artifacts: cdktn.hashMapper(sagemakerTrialComponentInputArtifactsToTerraform)(this._outputArtifacts.internalValue),
       parameters: cdktn.hashMapper(sagemakerTrialComponentParametersToTerraform)(this._parameters.internalValue),
       status: sagemakerTrialComponentStatusToTerraform(this._status.internalValue),
       tags: cdktn.listMapper(sagemakerTrialComponentTagsToTerraform, false)(this._tags.internalValue),
@@ -1253,10 +1124,10 @@ export class SagemakerTrialComponent extends cdktn.TerraformResource {
         storageClassType: "SagemakerTrialComponentMetadataProperties",
       },
       output_artifacts: {
-        value: cdktn.hashMapperHcl(sagemakerTrialComponentOutputArtifactsToHclTerraform)(this._outputArtifacts.internalValue),
+        value: cdktn.hashMapperHcl(sagemakerTrialComponentInputArtifactsToHclTerraform)(this._outputArtifacts.internalValue),
         isBlock: true,
         type: "map",
-        storageClassType: "SagemakerTrialComponentOutputArtifactsMap",
+        storageClassType: "SagemakerTrialComponentInputArtifactsMap",
       },
       parameters: {
         value: cdktn.hashMapperHcl(sagemakerTrialComponentParametersToHclTerraform)(this._parameters.internalValue),

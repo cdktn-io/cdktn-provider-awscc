@@ -196,142 +196,11 @@ export interface SagemakerProjectServiceCatalogProvisioningDetailsProvisioningPa
 }
 
 export function sagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersToTerraform(struct?: SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return sagemakerProjectTagsToTerraform(struct);
 }
-
 
 export function sagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersToHclTerraform(struct?: SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersList extends cdktn.ComplexList {
-  public internalValue? : SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersOutputReference {
-    return new SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerProjectTagsToHclTerraform(struct);
 }
 export interface SagemakerProjectServiceCatalogProvisioningDetails {
   /**
@@ -369,7 +238,7 @@ export function sagemakerProjectServiceCatalogProvisioningDetailsToTerraform(str
     path_id: cdktn.stringToTerraform(struct!.pathId),
     product_id: cdktn.stringToTerraform(struct!.productId),
     provisioning_artifact_id: cdktn.stringToTerraform(struct!.provisioningArtifactId),
-    provisioning_parameters: cdktn.listMapper(sagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersToTerraform, false)(struct!.provisioningParameters),
+    provisioning_parameters: cdktn.listMapper(sagemakerProjectTagsToTerraform, false)(struct!.provisioningParameters),
   }
 }
 
@@ -399,10 +268,10 @@ export function sagemakerProjectServiceCatalogProvisioningDetailsToHclTerraform(
       storageClassType: "string",
     },
     provisioning_parameters: {
-      value: cdktn.listMapperHcl(sagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersToHclTerraform, false)(struct!.provisioningParameters),
+      value: cdktn.listMapperHcl(sagemakerProjectTagsToHclTerraform, false)(struct!.provisioningParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersList",
+      storageClassType: "SagemakerProjectTagsList",
     },
   };
 
@@ -519,7 +388,7 @@ export class SagemakerProjectServiceCatalogProvisioningDetailsOutputReference ex
   }
 
   // provisioning_parameters - computed: true, optional: true, required: false
-  private _provisioningParameters = new SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParametersList(this, "provisioning_parameters", false);
+  private _provisioningParameters = new SagemakerProjectTagsList(this, "provisioning_parameters", false);
   public get provisioningParameters() {
     return this._provisioningParameters;
   }
@@ -530,7 +399,7 @@ export class SagemakerProjectServiceCatalogProvisioningDetailsOutputReference ex
     this._provisioningParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get provisioningParametersInput() {
+  public get provisioningParametersInput(): SagemakerProjectServiceCatalogProvisioningDetailsProvisioningParameters[] | cdktn.IResolvable | undefined {
     return this._provisioningParameters.internalValue;
   }
 }
@@ -703,142 +572,11 @@ export interface SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetai
 }
 
 export function sagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersToTerraform(struct?: SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return sagemakerProjectTagsToTerraform(struct);
 }
-
 
 export function sagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersToHclTerraform(struct?: SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersList extends cdktn.ComplexList {
-  public internalValue? : SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersOutputReference {
-    return new SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerProjectTagsToHclTerraform(struct);
 }
 export interface SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetail {
   /**
@@ -873,7 +611,7 @@ export function sagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetail
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    parameters: cdktn.listMapper(sagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersToTerraform, false)(struct!.parameters),
+    parameters: cdktn.listMapper(sagemakerProjectTagsToTerraform, false)(struct!.parameters),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     template_name: cdktn.stringToTerraform(struct!.templateName),
     template_url: cdktn.stringToTerraform(struct!.templateUrl),
@@ -888,10 +626,10 @@ export function sagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetail
   }
   const attrs = {
     parameters: {
-      value: cdktn.listMapperHcl(sagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersToHclTerraform, false)(struct!.parameters),
+      value: cdktn.listMapperHcl(sagemakerProjectTagsToHclTerraform, false)(struct!.parameters),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersList",
+      storageClassType: "SagemakerProjectTagsList",
     },
     role_arn: {
       value: cdktn.stringToHclTerraform(struct!.roleArn),
@@ -978,7 +716,7 @@ export class SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailOut
   }
 
   // parameters - computed: true, optional: true, required: false
-  private _parameters = new SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParametersList(this, "parameters", false);
+  private _parameters = new SagemakerProjectTagsList(this, "parameters", false);
   public get parameters() {
     return this._parameters;
   }
@@ -989,7 +727,7 @@ export class SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailOut
     this._parameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
+  public get parametersInput(): SagemakerProjectTemplateProviderDetailsCfnTemplateProviderDetailParameters[] | cdktn.IResolvable | undefined {
     return this._parameters.internalValue;
   }
 

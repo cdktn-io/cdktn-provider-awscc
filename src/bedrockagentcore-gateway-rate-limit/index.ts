@@ -57,142 +57,11 @@ export interface BedrockagentcoreGatewayRateLimitEntriesConnections {
 }
 
 export function bedrockagentcoreGatewayRateLimitEntriesConnectionsToTerraform(struct?: BedrockagentcoreGatewayRateLimitEntriesConnections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    period: cdktn.stringToTerraform(struct!.period),
-    rate: cdktn.numberToTerraform(struct!.rate),
-  }
+  return bedrockagentcoreGatewayRateLimitEntriesTokensToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRateLimitEntriesConnectionsToHclTerraform(struct?: BedrockagentcoreGatewayRateLimitEntriesConnections | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    period: {
-      value: cdktn.stringToHclTerraform(struct!.period),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rate: {
-      value: cdktn.numberToHclTerraform(struct!.rate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRateLimitEntriesConnectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRateLimitEntriesConnections | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._period !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.period = this._period;
-    }
-    if (this._rate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rate = this._rate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRateLimitEntriesConnections | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._period = undefined;
-      this._rate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._period = value.period;
-      this._rate = value.rate;
-    }
-  }
-
-  // period - computed: true, optional: true, required: false
-  private _period?: string; 
-  public get period() {
-    return this.getStringAttribute('period');
-  }
-  public set period(value: string) {
-    this._period = value;
-  }
-  public resetPeriod() {
-    this._period = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get periodInput() {
-    return this._period;
-  }
-
-  // rate - computed: true, optional: true, required: false
-  private _rate?: number; 
-  public get rate() {
-    return this.getNumberAttribute('rate');
-  }
-  public set rate(value: number) {
-    this._rate = value;
-  }
-  public resetRate() {
-    this._rate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rateInput() {
-    return this._rate;
-  }
-}
-
-export class BedrockagentcoreGatewayRateLimitEntriesConnectionsList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreGatewayRateLimitEntriesConnections[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreGatewayRateLimitEntriesConnectionsOutputReference {
-    return new BedrockagentcoreGatewayRateLimitEntriesConnectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRateLimitEntriesRequests {
   /**
@@ -208,142 +77,11 @@ export interface BedrockagentcoreGatewayRateLimitEntriesRequests {
 }
 
 export function bedrockagentcoreGatewayRateLimitEntriesRequestsToTerraform(struct?: BedrockagentcoreGatewayRateLimitEntriesRequests | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    period: cdktn.stringToTerraform(struct!.period),
-    rate: cdktn.numberToTerraform(struct!.rate),
-  }
+  return bedrockagentcoreGatewayRateLimitEntriesTokensToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRateLimitEntriesRequestsToHclTerraform(struct?: BedrockagentcoreGatewayRateLimitEntriesRequests | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    period: {
-      value: cdktn.stringToHclTerraform(struct!.period),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rate: {
-      value: cdktn.numberToHclTerraform(struct!.rate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRateLimitEntriesRequestsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRateLimitEntriesRequests | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._period !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.period = this._period;
-    }
-    if (this._rate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rate = this._rate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRateLimitEntriesRequests | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._period = undefined;
-      this._rate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._period = value.period;
-      this._rate = value.rate;
-    }
-  }
-
-  // period - computed: true, optional: true, required: false
-  private _period?: string; 
-  public get period() {
-    return this.getStringAttribute('period');
-  }
-  public set period(value: string) {
-    this._period = value;
-  }
-  public resetPeriod() {
-    this._period = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get periodInput() {
-    return this._period;
-  }
-
-  // rate - computed: true, optional: true, required: false
-  private _rate?: number; 
-  public get rate() {
-    return this.getNumberAttribute('rate');
-  }
-  public set rate(value: number) {
-    this._rate = value;
-  }
-  public resetRate() {
-    this._rate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rateInput() {
-    return this._rate;
-  }
-}
-
-export class BedrockagentcoreGatewayRateLimitEntriesRequestsList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreGatewayRateLimitEntriesRequests[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreGatewayRateLimitEntriesRequestsOutputReference {
-    return new BedrockagentcoreGatewayRateLimitEntriesRequestsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRateLimitEntriesTokens {
   /**
@@ -529,9 +267,9 @@ export function bedrockagentcoreGatewayRateLimitEntriesToTerraform(struct?: Bedr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    connections: cdktn.listMapper(bedrockagentcoreGatewayRateLimitEntriesConnectionsToTerraform, false)(struct!.connections),
+    connections: cdktn.listMapper(bedrockagentcoreGatewayRateLimitEntriesTokensToTerraform, false)(struct!.connections),
     dimensions: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dimensions),
-    requests: cdktn.listMapper(bedrockagentcoreGatewayRateLimitEntriesRequestsToTerraform, false)(struct!.requests),
+    requests: cdktn.listMapper(bedrockagentcoreGatewayRateLimitEntriesTokensToTerraform, false)(struct!.requests),
     tokens: cdktn.listMapper(bedrockagentcoreGatewayRateLimitEntriesTokensToTerraform, false)(struct!.tokens),
   }
 }
@@ -544,10 +282,10 @@ export function bedrockagentcoreGatewayRateLimitEntriesToHclTerraform(struct?: B
   }
   const attrs = {
     connections: {
-      value: cdktn.listMapperHcl(bedrockagentcoreGatewayRateLimitEntriesConnectionsToHclTerraform, false)(struct!.connections),
+      value: cdktn.listMapperHcl(bedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform, false)(struct!.connections),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentcoreGatewayRateLimitEntriesConnectionsList",
+      storageClassType: "BedrockagentcoreGatewayRateLimitEntriesTokensList",
     },
     dimensions: {
       value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.dimensions),
@@ -556,10 +294,10 @@ export function bedrockagentcoreGatewayRateLimitEntriesToHclTerraform(struct?: B
       storageClassType: "stringMap",
     },
     requests: {
-      value: cdktn.listMapperHcl(bedrockagentcoreGatewayRateLimitEntriesRequestsToHclTerraform, false)(struct!.requests),
+      value: cdktn.listMapperHcl(bedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform, false)(struct!.requests),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentcoreGatewayRateLimitEntriesRequestsList",
+      storageClassType: "BedrockagentcoreGatewayRateLimitEntriesTokensList",
     },
     tokens: {
       value: cdktn.listMapperHcl(bedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform, false)(struct!.tokens),
@@ -636,7 +374,7 @@ export class BedrockagentcoreGatewayRateLimitEntriesOutputReference extends cdkt
   }
 
   // connections - computed: true, optional: true, required: false
-  private _connections = new BedrockagentcoreGatewayRateLimitEntriesConnectionsList(this, "connections", false);
+  private _connections = new BedrockagentcoreGatewayRateLimitEntriesTokensList(this, "connections", false);
   public get connections() {
     return this._connections;
   }
@@ -647,7 +385,7 @@ export class BedrockagentcoreGatewayRateLimitEntriesOutputReference extends cdkt
     this._connections.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get connectionsInput() {
+  public get connectionsInput(): BedrockagentcoreGatewayRateLimitEntriesConnections[] | cdktn.IResolvable | undefined {
     return this._connections.internalValue;
   }
 
@@ -665,7 +403,7 @@ export class BedrockagentcoreGatewayRateLimitEntriesOutputReference extends cdkt
   }
 
   // requests - computed: true, optional: true, required: false
-  private _requests = new BedrockagentcoreGatewayRateLimitEntriesRequestsList(this, "requests", false);
+  private _requests = new BedrockagentcoreGatewayRateLimitEntriesTokensList(this, "requests", false);
   public get requests() {
     return this._requests;
   }
@@ -676,7 +414,7 @@ export class BedrockagentcoreGatewayRateLimitEntriesOutputReference extends cdkt
     this._requests.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestsInput() {
+  public get requestsInput(): BedrockagentcoreGatewayRateLimitEntriesRequests[] | cdktn.IResolvable | undefined {
     return this._requests.internalValue;
   }
 

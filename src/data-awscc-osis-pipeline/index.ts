@@ -382,130 +382,21 @@ export interface DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions
 }
 
 export function dataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsToTerraform(struct?: DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOsisPipelineVpcOptionsVpcAttachmentOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsToHclTerraform(struct?: DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attach_to_vpc - computed: true, optional: false, required: false
-  public get attachToVpc() {
-    return this.getBooleanAttribute('attach_to_vpc');
-  }
-
-  // cidr_block - computed: true, optional: false, required: false
-  public get cidrBlock() {
-    return this.getStringAttribute('cidr_block');
-  }
+  return dataAwsccOsisPipelineVpcOptionsVpcAttachmentOptionsToHclTerraform(struct);
 }
 export interface DataAwsccOsisPipelineVpcEndpointsVpcOptions {
 }
 
 export function dataAwsccOsisPipelineVpcEndpointsVpcOptionsToTerraform(struct?: DataAwsccOsisPipelineVpcEndpointsVpcOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccOsisPipelineVpcOptionsToTerraform(struct);
 }
-
 
 export function dataAwsccOsisPipelineVpcEndpointsVpcOptionsToHclTerraform(struct?: DataAwsccOsisPipelineVpcEndpointsVpcOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccOsisPipelineVpcEndpointsVpcOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccOsisPipelineVpcEndpointsVpcOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccOsisPipelineVpcEndpointsVpcOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // security_group_ids - computed: true, optional: false, required: false
-  public get securityGroupIds() {
-    return this.getListAttribute('security_group_ids');
-  }
-
-  // subnet_ids - computed: true, optional: false, required: false
-  public get subnetIds() {
-    return this.getListAttribute('subnet_ids');
-  }
-
-  // vpc_attachment_options - computed: true, optional: false, required: false
-  private _vpcAttachmentOptions = new DataAwsccOsisPipelineVpcEndpointsVpcOptionsVpcAttachmentOptionsOutputReference(this, "vpc_attachment_options");
-  public get vpcAttachmentOptions() {
-    return this._vpcAttachmentOptions;
-  }
-
-  // vpc_endpoint_management - computed: true, optional: false, required: false
-  public get vpcEndpointManagement() {
-    return this.getStringAttribute('vpc_endpoint_management');
-  }
+  return dataAwsccOsisPipelineVpcOptionsToHclTerraform(struct);
 }
 export interface DataAwsccOsisPipelineVpcEndpoints {
 }
@@ -569,7 +460,7 @@ export class DataAwsccOsisPipelineVpcEndpointsOutputReference extends cdktn.Comp
   }
 
   // vpc_options - computed: true, optional: false, required: false
-  private _vpcOptions = new DataAwsccOsisPipelineVpcEndpointsVpcOptionsOutputReference(this, "vpc_options");
+  private _vpcOptions = new DataAwsccOsisPipelineVpcOptionsOutputReference(this, "vpc_options");
   public get vpcOptions() {
     return this._vpcOptions;
   }

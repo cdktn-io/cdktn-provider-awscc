@@ -517,91 +517,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationAudioModalityP
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
@@ -912,7 +832,7 @@ export function bedrockDataAutomationProjectOverrideConfigurationAudioToTerrafor
   }
   return {
     language_configuration: bedrockDataAutomationProjectOverrideConfigurationAudioLanguageConfigurationToTerraform(struct!.languageConfiguration),
-    modality_processing: bedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingToTerraform(struct!.modalityProcessing),
+    modality_processing: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.modalityProcessing),
     sensitive_data_configuration: bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct!.sensitiveDataConfiguration),
   }
 }
@@ -931,10 +851,10 @@ export function bedrockDataAutomationProjectOverrideConfigurationAudioToHclTerra
       storageClassType: "BedrockDataAutomationProjectOverrideConfigurationAudioLanguageConfiguration",
     },
     modality_processing: {
-      value: bedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingToHclTerraform(struct!.modalityProcessing),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.modalityProcessing),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     sensitive_data_configuration: {
       value: bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct!.sensitiveDataConfiguration),
@@ -1019,7 +939,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationAudioOutputReferen
   }
 
   // modality_processing - computed: true, optional: true, required: false
-  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingOutputReference(this, "modality_processing");
+  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "modality_processing");
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -1030,7 +950,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationAudioOutputReferen
     this._modalityProcessing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
+  public get modalityProcessingInput(): BedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable | undefined {
     return this._modalityProcessing.internalValue;
   }
 
@@ -1058,91 +978,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationDocumentModali
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
@@ -1156,120 +996,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationDocumentSensit
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pii_entity_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.piiEntityTypes),
-    redaction_mask_mode: cdktn.stringToTerraform(struct!.redactionMaskMode),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pii_entity_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.piiEntityTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    redaction_mask_mode: {
-      value: cdktn.stringToHclTerraform(struct!.redactionMaskMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._piiEntityTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntityTypes = this._piiEntityTypes;
-    }
-    if (this._redactionMaskMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redactionMaskMode = this._redactionMaskMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = undefined;
-      this._redactionMaskMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = value.piiEntityTypes;
-      this._redactionMaskMode = value.redactionMaskMode;
-    }
-  }
-
-  // pii_entity_types - computed: true, optional: true, required: false
-  private _piiEntityTypes?: string[]; 
-  public get piiEntityTypes() {
-    return this.getListAttribute('pii_entity_types');
-  }
-  public set piiEntityTypes(value: string[]) {
-    this._piiEntityTypes = value;
-  }
-  public resetPiiEntityTypes() {
-    this._piiEntityTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntityTypesInput() {
-    return this._piiEntityTypes;
-  }
-
-  // redaction_mask_mode - computed: true, optional: true, required: false
-  private _redactionMaskMode?: string; 
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
-  public set redactionMaskMode(value: string) {
-    this._redactionMaskMode = value;
-  }
-  public resetRedactionMaskMode() {
-    this._redactionMaskMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redactionMaskModeInput() {
-    return this._redactionMaskMode;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration {
   /**
@@ -1287,149 +1018,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationDocumentSensit
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detection_mode: cdktn.stringToTerraform(struct!.detectionMode),
-    detection_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.detectionScope),
-    pii_entities_configuration: bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct!.piiEntitiesConfiguration),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detection_mode: {
-      value: cdktn.stringToHclTerraform(struct!.detectionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    detection_scope: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.detectionScope),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    pii_entities_configuration: {
-      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct!.piiEntitiesConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detectionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionMode = this._detectionMode;
-    }
-    if (this._detectionScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionScope = this._detectionScope;
-    }
-    if (this._piiEntitiesConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntitiesConfiguration = this._piiEntitiesConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detectionMode = undefined;
-      this._detectionScope = undefined;
-      this._piiEntitiesConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detectionMode = value.detectionMode;
-      this._detectionScope = value.detectionScope;
-      this._piiEntitiesConfiguration.internalValue = value.piiEntitiesConfiguration;
-    }
-  }
-
-  // detection_mode - computed: true, optional: true, required: false
-  private _detectionMode?: string; 
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-  public set detectionMode(value: string) {
-    this._detectionMode = value;
-  }
-  public resetDetectionMode() {
-    this._detectionMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionModeInput() {
-    return this._detectionMode;
-  }
-
-  // detection_scope - computed: true, optional: true, required: false
-  private _detectionScope?: string[]; 
-  public get detectionScope() {
-    return this.getListAttribute('detection_scope');
-  }
-  public set detectionScope(value: string[]) {
-    this._detectionScope = value;
-  }
-  public resetDetectionScope() {
-    this._detectionScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionScopeInput() {
-    return this._detectionScope;
-  }
-
-  // pii_entities_configuration - computed: true, optional: true, required: false
-  private _piiEntitiesConfiguration = new BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this, "pii_entities_configuration");
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
-  public putPiiEntitiesConfiguration(value: BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration) {
-    this._piiEntitiesConfiguration.internalValue = value;
-  }
-  public resetPiiEntitiesConfiguration() {
-    this._piiEntitiesConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntitiesConfigurationInput() {
-    return this._piiEntitiesConfiguration.internalValue;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter {
   /**
@@ -1546,8 +1139,8 @@ export function bedrockDataAutomationProjectOverrideConfigurationDocumentToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    modality_processing: bedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingToTerraform(struct!.modalityProcessing),
-    sensitive_data_configuration: bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToTerraform(struct!.sensitiveDataConfiguration),
+    modality_processing: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.modalityProcessing),
+    sensitive_data_configuration: bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct!.sensitiveDataConfiguration),
     splitter: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.splitter),
   }
 }
@@ -1560,16 +1153,16 @@ export function bedrockDataAutomationProjectOverrideConfigurationDocumentToHclTe
   }
   const attrs = {
     modality_processing: {
-      value: bedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingToHclTerraform(struct!.modalityProcessing),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.modalityProcessing),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     sensitive_data_configuration: {
-      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToHclTerraform(struct!.sensitiveDataConfiguration),
+      value: bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct!.sensitiveDataConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfiguration",
     },
     splitter: {
       value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.splitter),
@@ -1638,7 +1231,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationDocumentOutputRefe
   }
 
   // modality_processing - computed: true, optional: true, required: false
-  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference(this, "modality_processing");
+  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "modality_processing");
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -1649,12 +1242,12 @@ export class BedrockDataAutomationProjectOverrideConfigurationDocumentOutputRefe
     this._modalityProcessing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
+  public get modalityProcessingInput(): BedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable | undefined {
     return this._modalityProcessing.internalValue;
   }
 
   // sensitive_data_configuration - computed: true, optional: true, required: false
-  private _sensitiveDataConfiguration = new BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
+  private _sensitiveDataConfiguration = new BedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
   public get sensitiveDataConfiguration() {
     return this._sensitiveDataConfiguration;
   }
@@ -1665,7 +1258,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationDocumentOutputRefe
     this._sensitiveDataConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sensitiveDataConfigurationInput() {
+  public get sensitiveDataConfigurationInput(): BedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable | undefined {
     return this._sensitiveDataConfiguration.internalValue;
   }
 
@@ -1693,91 +1286,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationImageModalityP
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
@@ -1791,120 +1304,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationImageSensitive
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pii_entity_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.piiEntityTypes),
-    redaction_mask_mode: cdktn.stringToTerraform(struct!.redactionMaskMode),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pii_entity_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.piiEntityTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    redaction_mask_mode: {
-      value: cdktn.stringToHclTerraform(struct!.redactionMaskMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._piiEntityTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntityTypes = this._piiEntityTypes;
-    }
-    if (this._redactionMaskMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redactionMaskMode = this._redactionMaskMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = undefined;
-      this._redactionMaskMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = value.piiEntityTypes;
-      this._redactionMaskMode = value.redactionMaskMode;
-    }
-  }
-
-  // pii_entity_types - computed: true, optional: true, required: false
-  private _piiEntityTypes?: string[]; 
-  public get piiEntityTypes() {
-    return this.getListAttribute('pii_entity_types');
-  }
-  public set piiEntityTypes(value: string[]) {
-    this._piiEntityTypes = value;
-  }
-  public resetPiiEntityTypes() {
-    this._piiEntityTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntityTypesInput() {
-    return this._piiEntityTypes;
-  }
-
-  // redaction_mask_mode - computed: true, optional: true, required: false
-  private _redactionMaskMode?: string; 
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
-  public set redactionMaskMode(value: string) {
-    this._redactionMaskMode = value;
-  }
-  public resetRedactionMaskMode() {
-    this._redactionMaskMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redactionMaskModeInput() {
-    return this._redactionMaskMode;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration {
   /**
@@ -1922,149 +1326,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationImageSensitive
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detection_mode: cdktn.stringToTerraform(struct!.detectionMode),
-    detection_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.detectionScope),
-    pii_entities_configuration: bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct!.piiEntitiesConfiguration),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detection_mode: {
-      value: cdktn.stringToHclTerraform(struct!.detectionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    detection_scope: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.detectionScope),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    pii_entities_configuration: {
-      value: bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct!.piiEntitiesConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detectionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionMode = this._detectionMode;
-    }
-    if (this._detectionScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionScope = this._detectionScope;
-    }
-    if (this._piiEntitiesConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntitiesConfiguration = this._piiEntitiesConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detectionMode = undefined;
-      this._detectionScope = undefined;
-      this._piiEntitiesConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detectionMode = value.detectionMode;
-      this._detectionScope = value.detectionScope;
-      this._piiEntitiesConfiguration.internalValue = value.piiEntitiesConfiguration;
-    }
-  }
-
-  // detection_mode - computed: true, optional: true, required: false
-  private _detectionMode?: string; 
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-  public set detectionMode(value: string) {
-    this._detectionMode = value;
-  }
-  public resetDetectionMode() {
-    this._detectionMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionModeInput() {
-    return this._detectionMode;
-  }
-
-  // detection_scope - computed: true, optional: true, required: false
-  private _detectionScope?: string[]; 
-  public get detectionScope() {
-    return this.getListAttribute('detection_scope');
-  }
-  public set detectionScope(value: string[]) {
-    this._detectionScope = value;
-  }
-  public resetDetectionScope() {
-    this._detectionScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionScopeInput() {
-    return this._detectionScope;
-  }
-
-  // pii_entities_configuration - computed: true, optional: true, required: false
-  private _piiEntitiesConfiguration = new BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this, "pii_entities_configuration");
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
-  public putPiiEntitiesConfiguration(value: BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration) {
-    this._piiEntitiesConfiguration.internalValue = value;
-  }
-  public resetPiiEntitiesConfiguration() {
-    this._piiEntitiesConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntitiesConfigurationInput() {
-    return this._piiEntitiesConfiguration.internalValue;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationImage {
   /**
@@ -2083,8 +1349,8 @@ export function bedrockDataAutomationProjectOverrideConfigurationImageToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    modality_processing: bedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingToTerraform(struct!.modalityProcessing),
-    sensitive_data_configuration: bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationToTerraform(struct!.sensitiveDataConfiguration),
+    modality_processing: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.modalityProcessing),
+    sensitive_data_configuration: bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct!.sensitiveDataConfiguration),
   }
 }
 
@@ -2096,16 +1362,16 @@ export function bedrockDataAutomationProjectOverrideConfigurationImageToHclTerra
   }
   const attrs = {
     modality_processing: {
-      value: bedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingToHclTerraform(struct!.modalityProcessing),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.modalityProcessing),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     sensitive_data_configuration: {
-      value: bedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationToHclTerraform(struct!.sensitiveDataConfiguration),
+      value: bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct!.sensitiveDataConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfiguration",
     },
   };
 
@@ -2162,7 +1428,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationImageOutputReferen
   }
 
   // modality_processing - computed: true, optional: true, required: false
-  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingOutputReference(this, "modality_processing");
+  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "modality_processing");
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -2173,12 +1439,12 @@ export class BedrockDataAutomationProjectOverrideConfigurationImageOutputReferen
     this._modalityProcessing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
+  public get modalityProcessingInput(): BedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable | undefined {
     return this._modalityProcessing.internalValue;
   }
 
   // sensitive_data_configuration - computed: true, optional: true, required: false
-  private _sensitiveDataConfiguration = new BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
+  private _sensitiveDataConfiguration = new BedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
   public get sensitiveDataConfiguration() {
     return this._sensitiveDataConfiguration;
   }
@@ -2189,7 +1455,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationImageOutputReferen
     this._sensitiveDataConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sensitiveDataConfigurationInput() {
+  public get sensitiveDataConfigurationInput(): BedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable | undefined {
     return this._sensitiveDataConfiguration.internalValue;
   }
 }
@@ -2394,91 +1660,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationVideoModalityP
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
@@ -2492,120 +1678,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationVideoSensitive
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pii_entity_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.piiEntityTypes),
-    redaction_mask_mode: cdktn.stringToTerraform(struct!.redactionMaskMode),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pii_entity_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.piiEntityTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    redaction_mask_mode: {
-      value: cdktn.stringToHclTerraform(struct!.redactionMaskMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._piiEntityTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntityTypes = this._piiEntityTypes;
-    }
-    if (this._redactionMaskMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redactionMaskMode = this._redactionMaskMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = undefined;
-      this._redactionMaskMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = value.piiEntityTypes;
-      this._redactionMaskMode = value.redactionMaskMode;
-    }
-  }
-
-  // pii_entity_types - computed: true, optional: true, required: false
-  private _piiEntityTypes?: string[]; 
-  public get piiEntityTypes() {
-    return this.getListAttribute('pii_entity_types');
-  }
-  public set piiEntityTypes(value: string[]) {
-    this._piiEntityTypes = value;
-  }
-  public resetPiiEntityTypes() {
-    this._piiEntityTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntityTypesInput() {
-    return this._piiEntityTypes;
-  }
-
-  // redaction_mask_mode - computed: true, optional: true, required: false
-  private _redactionMaskMode?: string; 
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
-  public set redactionMaskMode(value: string) {
-    this._redactionMaskMode = value;
-  }
-  public resetRedactionMaskMode() {
-    this._redactionMaskMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redactionMaskModeInput() {
-    return this._redactionMaskMode;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration {
   /**
@@ -2623,149 +1700,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationVideoSensitive
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detection_mode: cdktn.stringToTerraform(struct!.detectionMode),
-    detection_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.detectionScope),
-    pii_entities_configuration: bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct!.piiEntitiesConfiguration),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detection_mode: {
-      value: cdktn.stringToHclTerraform(struct!.detectionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    detection_scope: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.detectionScope),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    pii_entities_configuration: {
-      value: bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct!.piiEntitiesConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detectionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionMode = this._detectionMode;
-    }
-    if (this._detectionScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionScope = this._detectionScope;
-    }
-    if (this._piiEntitiesConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntitiesConfiguration = this._piiEntitiesConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detectionMode = undefined;
-      this._detectionScope = undefined;
-      this._piiEntitiesConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detectionMode = value.detectionMode;
-      this._detectionScope = value.detectionScope;
-      this._piiEntitiesConfiguration.internalValue = value.piiEntitiesConfiguration;
-    }
-  }
-
-  // detection_mode - computed: true, optional: true, required: false
-  private _detectionMode?: string; 
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-  public set detectionMode(value: string) {
-    this._detectionMode = value;
-  }
-  public resetDetectionMode() {
-    this._detectionMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionModeInput() {
-    return this._detectionMode;
-  }
-
-  // detection_scope - computed: true, optional: true, required: false
-  private _detectionScope?: string[]; 
-  public get detectionScope() {
-    return this.getListAttribute('detection_scope');
-  }
-  public set detectionScope(value: string[]) {
-    this._detectionScope = value;
-  }
-  public resetDetectionScope() {
-    this._detectionScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionScopeInput() {
-    return this._detectionScope;
-  }
-
-  // pii_entities_configuration - computed: true, optional: true, required: false
-  private _piiEntitiesConfiguration = new BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this, "pii_entities_configuration");
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
-  public putPiiEntitiesConfiguration(value: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration) {
-    this._piiEntitiesConfiguration.internalValue = value;
-  }
-  public resetPiiEntitiesConfiguration() {
-    this._piiEntitiesConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntitiesConfigurationInput() {
-    return this._piiEntitiesConfiguration.internalValue;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfigurationVideo {
   /**
@@ -2779,120 +1718,11 @@ export interface BedrockDataAutomationProjectOverrideConfigurationVideo {
 }
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoToTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    modality_processing: bedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingToTerraform(struct!.modalityProcessing),
-    sensitive_data_configuration: bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToTerraform(struct!.sensitiveDataConfiguration),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationImageToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectOverrideConfigurationVideoToHclTerraform(struct?: BedrockDataAutomationProjectOverrideConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    modality_processing: {
-      value: bedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingToHclTerraform(struct!.modalityProcessing),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing",
-    },
-    sensitive_data_configuration: {
-      value: bedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToHclTerraform(struct!.sensitiveDataConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectOverrideConfigurationVideoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectOverrideConfigurationVideo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._modalityProcessing?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modalityProcessing = this._modalityProcessing?.internalValue;
-    }
-    if (this._sensitiveDataConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitiveDataConfiguration = this._sensitiveDataConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectOverrideConfigurationVideo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._modalityProcessing.internalValue = undefined;
-      this._sensitiveDataConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._modalityProcessing.internalValue = value.modalityProcessing;
-      this._sensitiveDataConfiguration.internalValue = value.sensitiveDataConfiguration;
-    }
-  }
-
-  // modality_processing - computed: true, optional: true, required: false
-  private _modalityProcessing = new BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingOutputReference(this, "modality_processing");
-  public get modalityProcessing() {
-    return this._modalityProcessing;
-  }
-  public putModalityProcessing(value: BedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing) {
-    this._modalityProcessing.internalValue = value;
-  }
-  public resetModalityProcessing() {
-    this._modalityProcessing.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
-    return this._modalityProcessing.internalValue;
-  }
-
-  // sensitive_data_configuration - computed: true, optional: true, required: false
-  private _sensitiveDataConfiguration = new BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
-  public get sensitiveDataConfiguration() {
-    return this._sensitiveDataConfiguration;
-  }
-  public putSensitiveDataConfiguration(value: BedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration) {
-    this._sensitiveDataConfiguration.internalValue = value;
-  }
-  public resetSensitiveDataConfiguration() {
-    this._sensitiveDataConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitiveDataConfigurationInput() {
-    return this._sensitiveDataConfiguration.internalValue;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationImageToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectOverrideConfiguration {
   /**
@@ -2929,7 +1759,7 @@ export function bedrockDataAutomationProjectOverrideConfigurationToTerraform(str
     document: bedrockDataAutomationProjectOverrideConfigurationDocumentToTerraform(struct!.document),
     image: bedrockDataAutomationProjectOverrideConfigurationImageToTerraform(struct!.image),
     modality_routing: bedrockDataAutomationProjectOverrideConfigurationModalityRoutingToTerraform(struct!.modalityRouting),
-    video: bedrockDataAutomationProjectOverrideConfigurationVideoToTerraform(struct!.video),
+    video: bedrockDataAutomationProjectOverrideConfigurationImageToTerraform(struct!.video),
   }
 }
 
@@ -2965,10 +1795,10 @@ export function bedrockDataAutomationProjectOverrideConfigurationToHclTerraform(
       storageClassType: "BedrockDataAutomationProjectOverrideConfigurationModalityRouting",
     },
     video: {
-      value: bedrockDataAutomationProjectOverrideConfigurationVideoToHclTerraform(struct!.video),
+      value: bedrockDataAutomationProjectOverrideConfigurationImageToHclTerraform(struct!.video),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationVideo",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationImage",
     },
   };
 
@@ -3107,7 +1937,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationOutputReference ex
   }
 
   // video - computed: true, optional: true, required: false
-  private _video = new BedrockDataAutomationProjectOverrideConfigurationVideoOutputReference(this, "video");
+  private _video = new BedrockDataAutomationProjectOverrideConfigurationImageOutputReference(this, "video");
   public get video() {
     return this._video;
   }
@@ -3118,7 +1948,7 @@ export class BedrockDataAutomationProjectOverrideConfigurationOutputReference ex
     this._video.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get videoInput() {
+  public get videoInput(): BedrockDataAutomationProjectOverrideConfigurationVideo | cdktn.IResolvable | undefined {
     return this._video.internalValue;
   }
 }
@@ -3130,91 +1960,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationAudioExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling {
   /**
@@ -3224,91 +1974,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationAudioExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript {
   /**
@@ -3327,8 +1997,8 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationAudioExtr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    channel_labeling: bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToTerraform(struct!.channelLabeling),
-    speaker_labeling: bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToTerraform(struct!.speakerLabeling),
+    channel_labeling: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.channelLabeling),
+    speaker_labeling: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.speakerLabeling),
   }
 }
 
@@ -3340,16 +2010,16 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationAudioExtr
   }
   const attrs = {
     channel_labeling: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToHclTerraform(struct!.channelLabeling),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.channelLabeling),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     speaker_labeling: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToHclTerraform(struct!.speakerLabeling),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.speakerLabeling),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
   };
 
@@ -3406,7 +2076,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationAudioExtract
   }
 
   // channel_labeling - computed: true, optional: true, required: false
-  private _channelLabeling = new BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference(this, "channel_labeling");
+  private _channelLabeling = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "channel_labeling");
   public get channelLabeling() {
     return this._channelLabeling;
   }
@@ -3417,12 +2087,12 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationAudioExtract
     this._channelLabeling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get channelLabelingInput() {
+  public get channelLabelingInput(): BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable | undefined {
     return this._channelLabeling.internalValue;
   }
 
   // speaker_labeling - computed: true, optional: true, required: false
-  private _speakerLabeling = new BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference(this, "speaker_labeling");
+  private _speakerLabeling = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "speaker_labeling");
   public get speakerLabeling() {
     return this._speakerLabeling;
   }
@@ -3433,7 +2103,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationAudioExtract
     this._speakerLabeling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get speakerLabelingInput() {
+  public get speakerLabelingInput(): BedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable | undefined {
     return this._speakerLabeling.internalValue;
   }
 }
@@ -4047,91 +2717,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationDocument
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularity {
   /**
@@ -4244,7 +2834,7 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentE
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bounding_box: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToTerraform(struct!.boundingBox),
+    bounding_box: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.boundingBox),
     granularity: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform(struct!.granularity),
   }
 }
@@ -4257,10 +2847,10 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentE
   }
   const attrs = {
     bounding_box: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToHclTerraform(struct!.boundingBox),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.boundingBox),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     granularity: {
       value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform(struct!.granularity),
@@ -4323,7 +2913,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtr
   }
 
   // bounding_box - computed: true, optional: true, required: false
-  private _boundingBox = new BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference(this, "bounding_box");
+  private _boundingBox = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "bounding_box");
   public get boundingBox() {
     return this._boundingBox;
   }
@@ -4334,7 +2924,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtr
     this._boundingBox.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get boundingBoxInput() {
+  public get boundingBoxInput(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable | undefined {
     return this._boundingBox.internalValue;
   }
 
@@ -4362,91 +2952,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationDocument
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat {
   /**
@@ -4456,91 +2966,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationDocument
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat {
   /**
@@ -4550,91 +2980,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationDocument
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._types = value.types;
-    }
-  }
-
-  // types - computed: true, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormat {
   /**
@@ -4653,8 +3003,8 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentO
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    additional_file_format: bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToTerraform(struct!.additionalFileFormat),
-    text_format: bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToTerraform(struct!.textFormat),
+    additional_file_format: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.additionalFileFormat),
+    text_format: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform(struct!.textFormat),
   }
 }
 
@@ -4666,16 +3016,16 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentO
   }
   const attrs = {
     additional_file_format: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToHclTerraform(struct!.additionalFileFormat),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.additionalFileFormat),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     text_format: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToHclTerraform(struct!.textFormat),
+      value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform(struct!.textFormat),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat",
+      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularity",
     },
   };
 
@@ -4732,7 +3082,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutp
   }
 
   // additional_file_format - computed: true, optional: true, required: false
-  private _additionalFileFormat = new BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference(this, "additional_file_format");
+  private _additionalFileFormat = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "additional_file_format");
   public get additionalFileFormat() {
     return this._additionalFileFormat;
   }
@@ -4743,12 +3093,12 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutp
     this._additionalFileFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalFileFormatInput() {
+  public get additionalFileFormatInput(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable | undefined {
     return this._additionalFileFormat.internalValue;
   }
 
   // text_format - computed: true, optional: true, required: false
-  private _textFormat = new BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference(this, "text_format");
+  private _textFormat = new BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityOutputReference(this, "text_format");
   public get textFormat() {
     return this._textFormat;
   }
@@ -4759,7 +3109,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutp
     this._textFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get textFormatInput() {
+  public get textFormatInput(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable | undefined {
     return this._textFormat.internalValue;
   }
 }
@@ -4785,7 +3135,7 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentT
   }
   return {
     extraction: bedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionToTerraform(struct!.extraction),
-    generative_field: bedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldToTerraform(struct!.generativeField),
+    generative_field: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.generativeField),
     output_format: bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatToTerraform(struct!.outputFormat),
   }
 }
@@ -4804,10 +3154,10 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationDocumentT
       storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationDocumentExtraction",
     },
     generative_field: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldToHclTerraform(struct!.generativeField),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.generativeField),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     output_format: {
       value: bedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatToHclTerraform(struct!.outputFormat),
@@ -4892,7 +3242,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutp
   }
 
   // generative_field - computed: true, optional: true, required: false
-  private _generativeField = new BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference(this, "generative_field");
+  private _generativeField = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "generative_field");
   public get generativeField() {
     return this._generativeField;
   }
@@ -4903,7 +3253,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationDocumentOutp
     this._generativeField.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get generativeFieldInput() {
+  public get generativeFieldInput(): BedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable | undefined {
     return this._generativeField.internalValue;
   }
 
@@ -4931,91 +3281,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationImageExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory {
   /**
@@ -5029,120 +3299,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationImageExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: true, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationImageExtraction {
   /**
@@ -5161,8 +3322,8 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationImageExtr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bounding_box: bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToTerraform(struct!.boundingBox),
-    category: bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryToTerraform(struct!.category),
+    bounding_box: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct!.boundingBox),
+    category: bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct!.category),
   }
 }
 
@@ -5174,16 +3335,16 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationImageExtr
   }
   const attrs = {
     bounding_box: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToHclTerraform(struct!.boundingBox),
+      value: bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct!.boundingBox),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox",
+      storageClassType: "BedrockDataAutomationProjectOverrideConfigurationDocumentSplitter",
     },
     category: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryToHclTerraform(struct!.category),
+      value: bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct!.category),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory",
+      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeField",
     },
   };
 
@@ -5240,7 +3401,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationImageExtract
   }
 
   // bounding_box - computed: true, optional: true, required: false
-  private _boundingBox = new BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference(this, "bounding_box");
+  private _boundingBox = new BedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "bounding_box");
   public get boundingBox() {
     return this._boundingBox;
   }
@@ -5251,12 +3412,12 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationImageExtract
     this._boundingBox.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get boundingBoxInput() {
+  public get boundingBoxInput(): BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable | undefined {
     return this._boundingBox.internalValue;
   }
 
   // category - computed: true, optional: true, required: false
-  private _category = new BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference(this, "category");
+  private _category = new BedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldOutputReference(this, "category");
   public get category() {
     return this._category;
   }
@@ -5267,7 +3428,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationImageExtract
     this._category.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
+  public get categoryInput(): BedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable | undefined {
     return this._category.internalValue;
   }
 }
@@ -5283,120 +3444,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationImageGen
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: true, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationImage {
   /**
@@ -5416,7 +3468,7 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationImageToTe
   }
   return {
     extraction: bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionToTerraform(struct!.extraction),
-    generative_field: bedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldToTerraform(struct!.generativeField),
+    generative_field: bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct!.generativeField),
   }
 }
 
@@ -5434,10 +3486,10 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationImageToHc
       storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationImageExtraction",
     },
     generative_field: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldToHclTerraform(struct!.generativeField),
+      value: bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct!.generativeField),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField",
+      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeField",
     },
   };
 
@@ -5510,7 +3562,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationImageOutputR
   }
 
   // generative_field - computed: true, optional: true, required: false
-  private _generativeField = new BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference(this, "generative_field");
+  private _generativeField = new BedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldOutputReference(this, "generative_field");
   public get generativeField() {
     return this._generativeField;
   }
@@ -5521,7 +3573,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationImageOutputR
     this._generativeField.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get generativeFieldInput() {
+  public get generativeFieldInput(): BedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable | undefined {
     return this._generativeField.internalValue;
   }
 }
@@ -5533,91 +3585,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+  return bedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory {
   /**
@@ -5631,120 +3603,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: true, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction {
   /**
@@ -5758,120 +3621,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoExt
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bounding_box: bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToTerraform(struct!.boundingBox),
-    category: bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryToTerraform(struct!.category),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bounding_box: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToHclTerraform(struct!.boundingBox),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox",
-    },
-    category: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryToHclTerraform(struct!.category),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boundingBox?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boundingBox = this._boundingBox?.internalValue;
-    }
-    if (this._category?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._boundingBox.internalValue = undefined;
-      this._category.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._boundingBox.internalValue = value.boundingBox;
-      this._category.internalValue = value.category;
-    }
-  }
-
-  // bounding_box - computed: true, optional: true, required: false
-  private _boundingBox = new BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference(this, "bounding_box");
-  public get boundingBox() {
-    return this._boundingBox;
-  }
-  public putBoundingBox(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox) {
-    this._boundingBox.internalValue = value;
-  }
-  public resetBoundingBox() {
-    this._boundingBox.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boundingBoxInput() {
-    return this._boundingBox.internalValue;
-  }
-
-  // category - computed: true, optional: true, required: false
-  private _category = new BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference(this, "category");
-  public get category() {
-    return this._category;
-  }
-  public putCategory(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory) {
-    this._category.internalValue = value;
-  }
-  public resetCategory() {
-    this._category.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category.internalValue;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationImageExtractionToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField {
   /**
@@ -5885,120 +3639,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationVideoGen
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: true, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: true, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return this.getListAttribute('types');
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfigurationVideo {
   /**
@@ -6012,120 +3657,11 @@ export interface BedrockDataAutomationProjectStandardOutputConfigurationVideo {
 }
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoToTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction: bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionToTerraform(struct!.extraction),
-    generative_field: bedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldToTerraform(struct!.generativeField),
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationImageToTerraform(struct);
 }
-
 
 export function bedrockDataAutomationProjectStandardOutputConfigurationVideoToHclTerraform(struct?: BedrockDataAutomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionToHclTerraform(struct!.extraction),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction",
-    },
-    generative_field: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldToHclTerraform(struct!.generativeField),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockDataAutomationProjectStandardOutputConfigurationVideoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockDataAutomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extraction?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extraction = this._extraction?.internalValue;
-    }
-    if (this._generativeField?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generativeField = this._generativeField?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockDataAutomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extraction.internalValue = undefined;
-      this._generativeField.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extraction.internalValue = value.extraction;
-      this._generativeField.internalValue = value.generativeField;
-    }
-  }
-
-  // extraction - computed: true, optional: true, required: false
-  private _extraction = new BedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionOutputReference(this, "extraction");
-  public get extraction() {
-    return this._extraction;
-  }
-  public putExtraction(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction) {
-    this._extraction.internalValue = value;
-  }
-  public resetExtraction() {
-    this._extraction.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionInput() {
-    return this._extraction.internalValue;
-  }
-
-  // generative_field - computed: true, optional: true, required: false
-  private _generativeField = new BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference(this, "generative_field");
-  public get generativeField() {
-    return this._generativeField;
-  }
-  public putGenerativeField(value: BedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField) {
-    this._generativeField.internalValue = value;
-  }
-  public resetGenerativeField() {
-    this._generativeField.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generativeFieldInput() {
-    return this._generativeField.internalValue;
-  }
+  return bedrockDataAutomationProjectStandardOutputConfigurationImageToHclTerraform(struct);
 }
 export interface BedrockDataAutomationProjectStandardOutputConfiguration {
   /**
@@ -6155,7 +3691,7 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationToTerrafo
     audio: bedrockDataAutomationProjectStandardOutputConfigurationAudioToTerraform(struct!.audio),
     document: bedrockDataAutomationProjectStandardOutputConfigurationDocumentToTerraform(struct!.document),
     image: bedrockDataAutomationProjectStandardOutputConfigurationImageToTerraform(struct!.image),
-    video: bedrockDataAutomationProjectStandardOutputConfigurationVideoToTerraform(struct!.video),
+    video: bedrockDataAutomationProjectStandardOutputConfigurationImageToTerraform(struct!.video),
   }
 }
 
@@ -6185,10 +3721,10 @@ export function bedrockDataAutomationProjectStandardOutputConfigurationToHclTerr
       storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationImage",
     },
     video: {
-      value: bedrockDataAutomationProjectStandardOutputConfigurationVideoToHclTerraform(struct!.video),
+      value: bedrockDataAutomationProjectStandardOutputConfigurationImageToHclTerraform(struct!.video),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationVideo",
+      storageClassType: "BedrockDataAutomationProjectStandardOutputConfigurationImage",
     },
   };
 
@@ -6305,7 +3841,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationOutputRefere
   }
 
   // video - computed: true, optional: true, required: false
-  private _video = new BedrockDataAutomationProjectStandardOutputConfigurationVideoOutputReference(this, "video");
+  private _video = new BedrockDataAutomationProjectStandardOutputConfigurationImageOutputReference(this, "video");
   public get video() {
     return this._video;
   }
@@ -6316,7 +3852,7 @@ export class BedrockDataAutomationProjectStandardOutputConfigurationOutputRefere
     this._video.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get videoInput() {
+  public get videoInput(): BedrockDataAutomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable | undefined {
     return this._video.internalValue;
   }
 }

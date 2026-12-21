@@ -230,55 +230,11 @@ export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudio
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessing | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration {
 }
@@ -460,7 +416,7 @@ export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioOutp
   }
 
   // modality_processing - computed: true, optional: false, required: false
-  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioModalityProcessingOutputReference(this, "modality_processing");
+  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "modality_processing");
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -475,179 +431,31 @@ export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocum
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessing | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // pii_entity_types - computed: true, optional: false, required: false
-  public get piiEntityTypes() {
-    return this.getListAttribute('pii_entity_types');
-  }
-
-  // redaction_mask_mode - computed: true, optional: false, required: false
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // detection_mode - computed: true, optional: false, required: false
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-
-  // detection_scope - computed: true, optional: false, required: false
-  public get detectionScope() {
-    return this.getListAttribute('detection_scope');
-  }
-
-  // pii_entities_configuration - computed: true, optional: false, required: false
-  private _piiEntitiesConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this, "pii_entities_configuration");
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitter {
 }
@@ -753,13 +561,13 @@ export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentO
   }
 
   // modality_processing - computed: true, optional: false, required: false
-  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference(this, "modality_processing");
+  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "modality_processing");
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
 
   // sensitive_data_configuration - computed: true, optional: false, required: false
-  private _sensitiveDataConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
+  private _sensitiveDataConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
   public get sensitiveDataConfiguration() {
     return this._sensitiveDataConfiguration;
   }
@@ -774,179 +582,31 @@ export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationImage
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessing | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // pii_entity_types - computed: true, optional: false, required: false
-  public get piiEntityTypes() {
-    return this.getListAttribute('pii_entity_types');
-  }
-
-  // redaction_mask_mode - computed: true, optional: false, required: false
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // detection_mode - computed: true, optional: false, required: false
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-
-  // detection_scope - computed: true, optional: false, required: false
-  public get detectionScope() {
-    return this.getListAttribute('detection_scope');
-  }
-
-  // pii_entities_configuration - computed: true, optional: false, required: false
-  private _piiEntitiesConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this, "pii_entities_configuration");
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationImage {
 }
@@ -998,13 +658,13 @@ export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageOutp
   }
 
   // modality_processing - computed: true, optional: false, required: false
-  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageModalityProcessingOutputReference(this, "modality_processing");
+  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "modality_processing");
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
 
   // sensitive_data_configuration - computed: true, optional: false, required: false
-  private _sensitiveDataConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
+  private _sensitiveDataConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
   public get sensitiveDataConfiguration() {
     return this._sensitiveDataConfiguration;
   }
@@ -1082,240 +742,41 @@ export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideo
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessing | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // pii_entity_types - computed: true, optional: false, required: false
-  public get piiEntityTypes() {
-    return this.getListAttribute('pii_entity_types');
-  }
-
-  // redaction_mask_mode - computed: true, optional: false, required: false
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // detection_mode - computed: true, optional: false, required: false
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-
-  // detection_scope - computed: true, optional: false, required: false
-  public get detectionScope() {
-    return this.getListAttribute('detection_scope');
-  }
-
-  // pii_entities_configuration - computed: true, optional: false, required: false
-  private _piiEntitiesConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this, "pii_entities_configuration");
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideo {
 }
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoToTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // modality_processing - computed: true, optional: false, required: false
-  private _modalityProcessing = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoModalityProcessingOutputReference(this, "modality_processing");
-  public get modalityProcessing() {
-    return this._modalityProcessing;
-  }
-
-  // sensitive_data_configuration - computed: true, optional: false, required: false
-  private _sensitiveDataConfiguration = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference(this, "sensitive_data_configuration");
-  public get sensitiveDataConfiguration() {
-    return this._sensitiveDataConfiguration;
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationImageToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectOverrideConfiguration {
 }
@@ -1391,7 +852,7 @@ export class DataAwsccBedrockDataAutomationProjectOverrideConfigurationOutputRef
   }
 
   // video - computed: true, optional: false, required: false
-  private _video = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationVideoOutputReference(this, "video");
+  private _video = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationImageOutputReference(this, "video");
   public get video() {
     return this._video;
   }
@@ -1400,109 +861,21 @@ export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguratio
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript {
 }
@@ -1554,13 +927,13 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAud
   }
 
   // channel_labeling - computed: true, optional: false, required: false
-  private _channelLabeling = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference(this, "channel_labeling");
+  private _channelLabeling = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "channel_labeling");
   public get channelLabeling() {
     return this._channelLabeling;
   }
 
   // speaker_labeling - computed: true, optional: false, required: false
-  private _speakerLabeling = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference(this, "speaker_labeling");
+  private _speakerLabeling = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "speaker_labeling");
   public get speakerLabeling() {
     return this._speakerLabeling;
   }
@@ -1864,55 +1237,11 @@ export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguratio
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularity {
 }
@@ -2018,7 +1347,7 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDoc
   }
 
   // bounding_box - computed: true, optional: false, required: false
-  private _boundingBox = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference(this, "bounding_box");
+  private _boundingBox = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "bounding_box");
   public get boundingBox() {
     return this._boundingBox;
   }
@@ -2033,163 +1362,31 @@ export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguratio
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeField | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // types - computed: true, optional: false, required: false
-  public get types() {
-    return this.getListAttribute('types');
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormat {
 }
@@ -2241,13 +1438,13 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDoc
   }
 
   // additional_file_format - computed: true, optional: false, required: false
-  private _additionalFileFormat = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference(this, "additional_file_format");
+  private _additionalFileFormat = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "additional_file_format");
   public get additionalFileFormat() {
     return this._additionalFileFormat;
   }
 
   // text_format - computed: true, optional: false, required: false
-  private _textFormat = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference(this, "text_format");
+  private _textFormat = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentExtractionGranularityOutputReference(this, "text_format");
   public get textFormat() {
     return this._textFormat;
   }
@@ -2308,7 +1505,7 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDoc
   }
 
   // generative_field - computed: true, optional: false, required: false
-  private _generativeField = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference(this, "generative_field");
+  private _generativeField = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "generative_field");
   public get generativeField() {
     return this._generativeField;
   }
@@ -2323,114 +1520,21 @@ export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguratio
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBox | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // types - computed: true, optional: false, required: false
-  public get types() {
-    return this.getListAttribute('types');
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtraction {
 }
@@ -2482,13 +1586,13 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationIma
   }
 
   // bounding_box - computed: true, optional: false, required: false
-  private _boundingBox = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference(this, "bounding_box");
+  private _boundingBox = new DataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterOutputReference(this, "bounding_box");
   public get boundingBox() {
     return this._boundingBox;
   }
 
   // category - computed: true, optional: false, required: false
-  private _category = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference(this, "category");
+  private _category = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldOutputReference(this, "category");
   public get category() {
     return this._category;
   }
@@ -2497,60 +1601,11 @@ export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguratio
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeField | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // types - computed: true, optional: false, required: false
-  public get types() {
-    return this.getListAttribute('types');
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImage {
 }
@@ -2608,7 +1663,7 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationIma
   }
 
   // generative_field - computed: true, optional: false, required: false
-  private _generativeField = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference(this, "generative_field");
+  private _generativeField = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldOutputReference(this, "generative_field");
   public get generativeField() {
     return this._generativeField;
   }
@@ -2617,295 +1672,51 @@ export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguratio
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
+  return dataAwsccBedrockDataAutomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // types - computed: true, optional: false, required: false
-  public get types() {
-    return this.getListAttribute('types');
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtraction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bounding_box - computed: true, optional: false, required: false
-  private _boundingBox = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference(this, "bounding_box");
-  public get boundingBox() {
-    return this._boundingBox;
-  }
-
-  // category - computed: true, optional: false, required: false
-  private _category = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference(this, "category");
-  public get category() {
-    return this._category;
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageExtractionToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeField | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // types - computed: true, optional: false, required: false
-  public get types() {
-    return this.getListAttribute('types');
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideo {
 }
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoToTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoToHclTerraform(struct?: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // extraction - computed: true, optional: false, required: false
-  private _extraction = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoExtractionOutputReference(this, "extraction");
-  public get extraction() {
-    return this._extraction;
-  }
-
-  // generative_field - computed: true, optional: false, required: false
-  private _generativeField = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference(this, "generative_field");
-  public get generativeField() {
-    return this._generativeField;
-  }
+  return dataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageToHclTerraform(struct);
 }
 export interface DataAwsccBedrockDataAutomationProjectStandardOutputConfiguration {
 }
@@ -2975,7 +1786,7 @@ export class DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationOut
   }
 
   // video - computed: true, optional: false, required: false
-  private _video = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationVideoOutputReference(this, "video");
+  private _video = new DataAwsccBedrockDataAutomationProjectStandardOutputConfigurationImageOutputReference(this, "video");
   public get video() {
     return this._video;
   }

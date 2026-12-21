@@ -819,91 +819,11 @@ export interface BedrockPromptVariantsTemplateConfigurationChatMessagesContentCa
 }
 
 export function bedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointToTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function bedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointToHclTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return bedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface BedrockPromptVariantsTemplateConfigurationChatMessagesContent {
   /**
@@ -921,142 +841,11 @@ export interface BedrockPromptVariantsTemplateConfigurationChatMessagesContent {
 }
 
 export function bedrockPromptVariantsTemplateConfigurationChatMessagesContentToTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatMessagesContent | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cache_point: bedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointToTerraform(struct!.cachePoint),
-    text: cdktn.stringToTerraform(struct!.text),
-  }
+  return bedrockPromptVariantsTemplateConfigurationChatSystemToTerraform(struct);
 }
-
 
 export function bedrockPromptVariantsTemplateConfigurationChatMessagesContentToHclTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatMessagesContent | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cache_point: {
-      value: bedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointToHclTerraform(struct!.cachePoint),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockPromptVariantsTemplateConfigurationChatMessagesContentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockPromptVariantsTemplateConfigurationChatMessagesContent | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cachePoint?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cachePoint = this._cachePoint?.internalValue;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockPromptVariantsTemplateConfigurationChatMessagesContent | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cachePoint.internalValue = undefined;
-      this._text = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cachePoint.internalValue = value.cachePoint;
-      this._text = value.text;
-    }
-  }
-
-  // cache_point - computed: true, optional: true, required: false
-  private _cachePoint = new BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePointOutputReference(this, "cache_point");
-  public get cachePoint() {
-    return this._cachePoint;
-  }
-  public putCachePoint(value: BedrockPromptVariantsTemplateConfigurationChatMessagesContentCachePoint) {
-    this._cachePoint.internalValue = value;
-  }
-  public resetCachePoint() {
-    this._cachePoint.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cachePointInput() {
-    return this._cachePoint.internalValue;
-  }
-
-  // text - computed: true, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
-}
-
-export class BedrockPromptVariantsTemplateConfigurationChatMessagesContentList extends cdktn.ComplexList {
-  public internalValue? : BedrockPromptVariantsTemplateConfigurationChatMessagesContent[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockPromptVariantsTemplateConfigurationChatMessagesContentOutputReference {
-    return new BedrockPromptVariantsTemplateConfigurationChatMessagesContentOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockPromptVariantsTemplateConfigurationChatSystemToHclTerraform(struct);
 }
 export interface BedrockPromptVariantsTemplateConfigurationChatMessages {
   /**
@@ -1079,7 +868,7 @@ export function bedrockPromptVariantsTemplateConfigurationChatMessagesToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    content: cdktn.listMapper(bedrockPromptVariantsTemplateConfigurationChatMessagesContentToTerraform, false)(struct!.content),
+    content: cdktn.listMapper(bedrockPromptVariantsTemplateConfigurationChatSystemToTerraform, false)(struct!.content),
     role: cdktn.stringToTerraform(struct!.role),
   }
 }
@@ -1092,10 +881,10 @@ export function bedrockPromptVariantsTemplateConfigurationChatMessagesToHclTerra
   }
   const attrs = {
     content: {
-      value: cdktn.listMapperHcl(bedrockPromptVariantsTemplateConfigurationChatMessagesContentToHclTerraform, false)(struct!.content),
+      value: cdktn.listMapperHcl(bedrockPromptVariantsTemplateConfigurationChatSystemToHclTerraform, false)(struct!.content),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockPromptVariantsTemplateConfigurationChatMessagesContentList",
+      storageClassType: "BedrockPromptVariantsTemplateConfigurationChatSystemList",
     },
     role: {
       value: cdktn.stringToHclTerraform(struct!.role),
@@ -1160,7 +949,7 @@ export class BedrockPromptVariantsTemplateConfigurationChatMessagesOutputReferen
   }
 
   // content - computed: true, optional: true, required: false
-  private _content = new BedrockPromptVariantsTemplateConfigurationChatMessagesContentList(this, "content", false);
+  private _content = new BedrockPromptVariantsTemplateConfigurationChatSystemList(this, "content", false);
   public get content() {
     return this._content;
   }
@@ -1171,7 +960,7 @@ export class BedrockPromptVariantsTemplateConfigurationChatMessagesOutputReferen
     this._content.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contentInput() {
+  public get contentInput(): BedrockPromptVariantsTemplateConfigurationChatMessagesContent[] | cdktn.IResolvable | undefined {
     return this._content.internalValue;
   }
 
@@ -1221,91 +1010,11 @@ export interface BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint 
 }
 
 export function bedrockPromptVariantsTemplateConfigurationChatSystemCachePointToTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function bedrockPromptVariantsTemplateConfigurationChatSystemCachePointToHclTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockPromptVariantsTemplateConfigurationChatSystemCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return bedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface BedrockPromptVariantsTemplateConfigurationChatSystem {
   /**
@@ -1328,7 +1037,7 @@ export function bedrockPromptVariantsTemplateConfigurationChatSystemToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cache_point: bedrockPromptVariantsTemplateConfigurationChatSystemCachePointToTerraform(struct!.cachePoint),
+    cache_point: bedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct!.cachePoint),
     text: cdktn.stringToTerraform(struct!.text),
   }
 }
@@ -1341,10 +1050,10 @@ export function bedrockPromptVariantsTemplateConfigurationChatSystemToHclTerrafo
   }
   const attrs = {
     cache_point: {
-      value: bedrockPromptVariantsTemplateConfigurationChatSystemCachePointToHclTerraform(struct!.cachePoint),
+      value: bedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct!.cachePoint),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint",
+      storageClassType: "BedrockPromptVariantsTemplateConfigurationTextCachePoint",
     },
     text: {
       value: cdktn.stringToHclTerraform(struct!.text),
@@ -1409,7 +1118,7 @@ export class BedrockPromptVariantsTemplateConfigurationChatSystemOutputReference
   }
 
   // cache_point - computed: true, optional: true, required: false
-  private _cachePoint = new BedrockPromptVariantsTemplateConfigurationChatSystemCachePointOutputReference(this, "cache_point");
+  private _cachePoint = new BedrockPromptVariantsTemplateConfigurationTextCachePointOutputReference(this, "cache_point");
   public get cachePoint() {
     return this._cachePoint;
   }
@@ -1420,7 +1129,7 @@ export class BedrockPromptVariantsTemplateConfigurationChatSystemOutputReference
     this._cachePoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cachePointInput() {
+  public get cachePointInput(): BedrockPromptVariantsTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable | undefined {
     return this._cachePoint.internalValue;
   }
 
@@ -1732,91 +1441,11 @@ export interface BedrockPromptVariantsTemplateConfigurationChatToolConfiguration
 }
 
 export function bedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointToTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function bedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointToHclTerraform(struct?: BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return bedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsToolSpecInputSchema {
   /**
@@ -2097,7 +1726,7 @@ export function bedrockPromptVariantsTemplateConfigurationChatToolConfigurationT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cache_point: bedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointToTerraform(struct!.cachePoint),
+    cache_point: bedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct!.cachePoint),
     tool_spec: bedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsToolSpecToTerraform(struct!.toolSpec),
   }
 }
@@ -2110,10 +1739,10 @@ export function bedrockPromptVariantsTemplateConfigurationChatToolConfigurationT
   }
   const attrs = {
     cache_point: {
-      value: bedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointToHclTerraform(struct!.cachePoint),
+      value: bedrockPromptVariantsTemplateConfigurationTextCachePointToHclTerraform(struct!.cachePoint),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint",
+      storageClassType: "BedrockPromptVariantsTemplateConfigurationTextCachePoint",
     },
     tool_spec: {
       value: bedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsToolSpecToHclTerraform(struct!.toolSpec),
@@ -2178,7 +1807,7 @@ export class BedrockPromptVariantsTemplateConfigurationChatToolConfigurationTool
   }
 
   // cache_point - computed: true, optional: true, required: false
-  private _cachePoint = new BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePointOutputReference(this, "cache_point");
+  private _cachePoint = new BedrockPromptVariantsTemplateConfigurationTextCachePointOutputReference(this, "cache_point");
   public get cachePoint() {
     return this._cachePoint;
   }
@@ -2189,7 +1818,7 @@ export class BedrockPromptVariantsTemplateConfigurationChatToolConfigurationTool
     this._cachePoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cachePointInput() {
+  public get cachePointInput(): BedrockPromptVariantsTemplateConfigurationChatToolConfigurationToolsCachePoint | cdktn.IResolvable | undefined {
     return this._cachePoint.internalValue;
   }
 
@@ -2667,113 +2296,11 @@ export interface BedrockPromptVariantsTemplateConfigurationTextInputVariables {
 }
 
 export function bedrockPromptVariantsTemplateConfigurationTextInputVariablesToTerraform(struct?: BedrockPromptVariantsTemplateConfigurationTextInputVariables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return bedrockPromptVariantsTemplateConfigurationChatInputVariablesToTerraform(struct);
 }
-
 
 export function bedrockPromptVariantsTemplateConfigurationTextInputVariablesToHclTerraform(struct?: BedrockPromptVariantsTemplateConfigurationTextInputVariables | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockPromptVariantsTemplateConfigurationTextInputVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockPromptVariantsTemplateConfigurationTextInputVariables | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockPromptVariantsTemplateConfigurationTextInputVariables | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class BedrockPromptVariantsTemplateConfigurationTextInputVariablesList extends cdktn.ComplexList {
-  public internalValue? : BedrockPromptVariantsTemplateConfigurationTextInputVariables[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockPromptVariantsTemplateConfigurationTextInputVariablesOutputReference {
-    return new BedrockPromptVariantsTemplateConfigurationTextInputVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockPromptVariantsTemplateConfigurationChatInputVariablesToHclTerraform(struct);
 }
 export interface BedrockPromptVariantsTemplateConfigurationTextTextS3Location {
   /**
@@ -2975,7 +2502,7 @@ export function bedrockPromptVariantsTemplateConfigurationTextToTerraform(struct
   }
   return {
     cache_point: bedrockPromptVariantsTemplateConfigurationTextCachePointToTerraform(struct!.cachePoint),
-    input_variables: cdktn.listMapper(bedrockPromptVariantsTemplateConfigurationTextInputVariablesToTerraform, false)(struct!.inputVariables),
+    input_variables: cdktn.listMapper(bedrockPromptVariantsTemplateConfigurationChatInputVariablesToTerraform, false)(struct!.inputVariables),
     text: cdktn.stringToTerraform(struct!.text),
     text_s3_location: bedrockPromptVariantsTemplateConfigurationTextTextS3LocationToTerraform(struct!.textS3Location),
   }
@@ -2995,10 +2522,10 @@ export function bedrockPromptVariantsTemplateConfigurationTextToHclTerraform(str
       storageClassType: "BedrockPromptVariantsTemplateConfigurationTextCachePoint",
     },
     input_variables: {
-      value: cdktn.listMapperHcl(bedrockPromptVariantsTemplateConfigurationTextInputVariablesToHclTerraform, false)(struct!.inputVariables),
+      value: cdktn.listMapperHcl(bedrockPromptVariantsTemplateConfigurationChatInputVariablesToHclTerraform, false)(struct!.inputVariables),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockPromptVariantsTemplateConfigurationTextInputVariablesList",
+      storageClassType: "BedrockPromptVariantsTemplateConfigurationChatInputVariablesList",
     },
     text: {
       value: cdktn.stringToHclTerraform(struct!.text),
@@ -3095,7 +2622,7 @@ export class BedrockPromptVariantsTemplateConfigurationTextOutputReference exten
   }
 
   // input_variables - computed: true, optional: true, required: false
-  private _inputVariables = new BedrockPromptVariantsTemplateConfigurationTextInputVariablesList(this, "input_variables", false);
+  private _inputVariables = new BedrockPromptVariantsTemplateConfigurationChatInputVariablesList(this, "input_variables", false);
   public get inputVariables() {
     return this._inputVariables;
   }
@@ -3106,7 +2633,7 @@ export class BedrockPromptVariantsTemplateConfigurationTextOutputReference exten
     this._inputVariables.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputVariablesInput() {
+  public get inputVariablesInput(): BedrockPromptVariantsTemplateConfigurationTextInputVariables[] | cdktn.IResolvable | undefined {
     return this._inputVariables.internalValue;
   }
 

@@ -106,241 +106,31 @@ export interface DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeType {
 }
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeToTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaRegionToTerraform(struct);
 }
-
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeToHclTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeType): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeType | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeType | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comparison - computed: true, optional: false, required: false
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeOutputReference {
-    return new DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaRegionToHclTerraform(struct);
 }
 export interface DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings {
 }
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsToTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform(struct);
 }
-
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsToHclTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comparison - computed: true, optional: false, required: false
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsOutputReference {
-    return new DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToHclTerraform(struct);
 }
 export interface DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays {
 }
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysToTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToTerraform(struct);
 }
-
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysToHclTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDays | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comparison - computed: true, optional: false, required: false
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysOutputReference {
-    return new DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibToHclTerraform(struct);
 }
 export interface DataAwsccComputeoptimizerAutomationRuleCriteriaRegion {
 }
@@ -426,81 +216,11 @@ export interface DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArn {
 }
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnToTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaRegionToTerraform(struct);
 }
-
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnToHclTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArn): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArn | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArn | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comparison - computed: true, optional: false, required: false
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnOutputReference {
-    return new DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaRegionToHclTerraform(struct);
 }
 export interface DataAwsccComputeoptimizerAutomationRuleCriteriaResourceTag {
 }
@@ -591,81 +311,11 @@ export interface DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeeded {
 }
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededToTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeeded): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaRegionToTerraform(struct);
 }
-
 
 export function dataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededToHclTerraform(struct?: DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeeded): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeeded | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeeded | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // comparison - computed: true, optional: false, required: false
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-
-  // values - computed: true, optional: false, required: false
-  public get values() {
-    return this.getListAttribute('values');
-  }
-}
-
-export class DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededOutputReference {
-    return new DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccComputeoptimizerAutomationRuleCriteriaRegionToHclTerraform(struct);
 }
 export interface DataAwsccComputeoptimizerAutomationRuleCriteria {
 }
@@ -723,19 +373,19 @@ export class DataAwsccComputeoptimizerAutomationRuleCriteriaOutputReference exte
   }
 
   // ebs_volume_type - computed: true, optional: false, required: false
-  private _ebsVolumeType = new DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeTypeList(this, "ebs_volume_type", false);
+  private _ebsVolumeType = new DataAwsccComputeoptimizerAutomationRuleCriteriaRegionList(this, "ebs_volume_type", false);
   public get ebsVolumeType() {
     return this._ebsVolumeType;
   }
 
   // estimated_monthly_savings - computed: true, optional: false, required: false
-  private _estimatedMonthlySavings = new DataAwsccComputeoptimizerAutomationRuleCriteriaEstimatedMonthlySavingsList(this, "estimated_monthly_savings", false);
+  private _estimatedMonthlySavings = new DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList(this, "estimated_monthly_savings", false);
   public get estimatedMonthlySavings() {
     return this._estimatedMonthlySavings;
   }
 
   // look_back_period_in_days - computed: true, optional: false, required: false
-  private _lookBackPeriodInDays = new DataAwsccComputeoptimizerAutomationRuleCriteriaLookBackPeriodInDaysList(this, "look_back_period_in_days", false);
+  private _lookBackPeriodInDays = new DataAwsccComputeoptimizerAutomationRuleCriteriaEbsVolumeSizeInGibList(this, "look_back_period_in_days", false);
   public get lookBackPeriodInDays() {
     return this._lookBackPeriodInDays;
   }
@@ -747,7 +397,7 @@ export class DataAwsccComputeoptimizerAutomationRuleCriteriaOutputReference exte
   }
 
   // resource_arn - computed: true, optional: false, required: false
-  private _resourceArn = new DataAwsccComputeoptimizerAutomationRuleCriteriaResourceArnList(this, "resource_arn", false);
+  private _resourceArn = new DataAwsccComputeoptimizerAutomationRuleCriteriaRegionList(this, "resource_arn", false);
   public get resourceArn() {
     return this._resourceArn;
   }
@@ -759,7 +409,7 @@ export class DataAwsccComputeoptimizerAutomationRuleCriteriaOutputReference exte
   }
 
   // restart_needed - computed: true, optional: false, required: false
-  private _restartNeeded = new DataAwsccComputeoptimizerAutomationRuleCriteriaRestartNeededList(this, "restart_needed", false);
+  private _restartNeeded = new DataAwsccComputeoptimizerAutomationRuleCriteriaRegionList(this, "restart_needed", false);
   public get restartNeeded() {
     return this._restartNeeded;
   }

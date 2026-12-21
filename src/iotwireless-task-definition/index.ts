@@ -65,149 +65,11 @@ export interface IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVe
 }
 
 export function iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionToTerraform(struct?: IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    model: cdktn.stringToTerraform(struct!.model),
-    package_version: cdktn.stringToTerraform(struct!.packageVersion),
-    station: cdktn.stringToTerraform(struct!.station),
-  }
+  return iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct);
 }
-
 
 export function iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionToHclTerraform(struct?: IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    package_version: {
-      value: cdktn.stringToHclTerraform(struct!.packageVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    station: {
-      value: cdktn.stringToHclTerraform(struct!.station),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    if (this._packageVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.packageVersion = this._packageVersion;
-    }
-    if (this._station !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.station = this._station;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._model = undefined;
-      this._packageVersion = undefined;
-      this._station = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._model = value.model;
-      this._packageVersion = value.packageVersion;
-      this._station = value.station;
-    }
-  }
-
-  // model - computed: true, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
-
-  // package_version - computed: true, optional: true, required: false
-  private _packageVersion?: string; 
-  public get packageVersion() {
-    return this.getStringAttribute('package_version');
-  }
-  public set packageVersion(value: string) {
-    this._packageVersion = value;
-  }
-  public resetPackageVersion() {
-    this._packageVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get packageVersionInput() {
-    return this._packageVersion;
-  }
-
-  // station - computed: true, optional: true, required: false
-  private _station?: string; 
-  public get station() {
-    return this.getStringAttribute('station');
-  }
-  public set station(value: string) {
-    this._station = value;
-  }
-  public resetStation() {
-    this._station = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stationInput() {
-    return this._station;
-  }
+  return iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct);
 }
 export interface IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion {
   /**
@@ -225,149 +87,11 @@ export interface IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVer
 }
 
 export function iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionToTerraform(struct?: IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    model: cdktn.stringToTerraform(struct!.model),
-    package_version: cdktn.stringToTerraform(struct!.packageVersion),
-    station: cdktn.stringToTerraform(struct!.station),
-  }
+  return iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct);
 }
-
 
 export function iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionToHclTerraform(struct?: IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    package_version: {
-      value: cdktn.stringToHclTerraform(struct!.packageVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    station: {
-      value: cdktn.stringToHclTerraform(struct!.station),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    if (this._packageVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.packageVersion = this._packageVersion;
-    }
-    if (this._station !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.station = this._station;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._model = undefined;
-      this._packageVersion = undefined;
-      this._station = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._model = value.model;
-      this._packageVersion = value.packageVersion;
-      this._station = value.station;
-    }
-  }
-
-  // model - computed: true, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
-
-  // package_version - computed: true, optional: true, required: false
-  private _packageVersion?: string; 
-  public get packageVersion() {
-    return this.getStringAttribute('package_version');
-  }
-  public set packageVersion(value: string) {
-    this._packageVersion = value;
-  }
-  public resetPackageVersion() {
-    this._packageVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get packageVersionInput() {
-    return this._packageVersion;
-  }
-
-  // station - computed: true, optional: true, required: false
-  private _station?: string; 
-  public get station() {
-    return this.getStringAttribute('station');
-  }
-  public set station(value: string) {
-    this._station = value;
-  }
-  public resetStation() {
-    this._station = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stationInput() {
-    return this._station;
-  }
+  return iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct);
 }
 export interface IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntry {
   /**
@@ -386,8 +110,8 @@ export function iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    current_version: iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionToTerraform(struct!.currentVersion),
-    update_version: iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionToTerraform(struct!.updateVersion),
+    current_version: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct!.currentVersion),
+    update_version: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct!.updateVersion),
   }
 }
 
@@ -399,16 +123,16 @@ export function iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryToHclTerra
   }
   const attrs = {
     current_version: {
-      value: iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionToHclTerraform(struct!.currentVersion),
+      value: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct!.currentVersion),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion",
+      storageClassType: "IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersion",
     },
     update_version: {
-      value: iotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionToHclTerraform(struct!.updateVersion),
+      value: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct!.updateVersion),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion",
+      storageClassType: "IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersion",
     },
   };
 
@@ -465,7 +189,7 @@ export class IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryOutputReferen
   }
 
   // current_version - computed: true, optional: true, required: false
-  private _currentVersion = new IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionOutputReference(this, "current_version");
+  private _currentVersion = new IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionOutputReference(this, "current_version");
   public get currentVersion() {
     return this._currentVersion;
   }
@@ -476,12 +200,12 @@ export class IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryOutputReferen
     this._currentVersion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get currentVersionInput() {
+  public get currentVersionInput(): IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | cdktn.IResolvable | undefined {
     return this._currentVersion.internalValue;
   }
 
   // update_version - computed: true, optional: true, required: false
-  private _updateVersion = new IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionOutputReference(this, "update_version");
+  private _updateVersion = new IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionOutputReference(this, "update_version");
   public get updateVersion() {
     return this._updateVersion;
   }
@@ -492,7 +216,7 @@ export class IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryOutputReferen
     this._updateVersion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get updateVersionInput() {
+  public get updateVersionInput(): IotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | cdktn.IResolvable | undefined {
     return this._updateVersion.internalValue;
   }
 }
@@ -661,149 +385,11 @@ export interface IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion {
 }
 
 export function iotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionToTerraform(struct?: IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    model: cdktn.stringToTerraform(struct!.model),
-    package_version: cdktn.stringToTerraform(struct!.packageVersion),
-    station: cdktn.stringToTerraform(struct!.station),
-  }
+  return iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct);
 }
-
 
 export function iotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionToHclTerraform(struct?: IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    package_version: {
-      value: cdktn.stringToHclTerraform(struct!.packageVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    station: {
-      value: cdktn.stringToHclTerraform(struct!.station),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    if (this._packageVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.packageVersion = this._packageVersion;
-    }
-    if (this._station !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.station = this._station;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._model = undefined;
-      this._packageVersion = undefined;
-      this._station = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._model = value.model;
-      this._packageVersion = value.packageVersion;
-      this._station = value.station;
-    }
-  }
-
-  // model - computed: true, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
-
-  // package_version - computed: true, optional: true, required: false
-  private _packageVersion?: string; 
-  public get packageVersion() {
-    return this.getStringAttribute('package_version');
-  }
-  public set packageVersion(value: string) {
-    this._packageVersion = value;
-  }
-  public resetPackageVersion() {
-    this._packageVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get packageVersionInput() {
-    return this._packageVersion;
-  }
-
-  // station - computed: true, optional: true, required: false
-  private _station?: string; 
-  public get station() {
-    return this.getStringAttribute('station');
-  }
-  public set station(value: string) {
-    this._station = value;
-  }
-  public resetStation() {
-    this._station = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stationInput() {
-    return this._station;
-  }
+  return iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct);
 }
 export interface IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersion {
   /**
@@ -990,7 +576,7 @@ export function iotwirelessTaskDefinitionUpdateLoRaWanToTerraform(struct?: Iotwi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    current_version: iotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionToTerraform(struct!.currentVersion),
+    current_version: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct!.currentVersion),
     sig_key_crc: cdktn.numberToTerraform(struct!.sigKeyCrc),
     update_signature: cdktn.stringToTerraform(struct!.updateSignature),
     update_version: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct!.updateVersion),
@@ -1005,10 +591,10 @@ export function iotwirelessTaskDefinitionUpdateLoRaWanToHclTerraform(struct?: Io
   }
   const attrs = {
     current_version: {
-      value: iotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionToHclTerraform(struct!.currentVersion),
+      value: iotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct!.currentVersion),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion",
+      storageClassType: "IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersion",
     },
     sig_key_crc: {
       value: cdktn.numberToHclTerraform(struct!.sigKeyCrc),
@@ -1095,7 +681,7 @@ export class IotwirelessTaskDefinitionUpdateLoRaWanOutputReference extends cdktn
   }
 
   // current_version - computed: true, optional: true, required: false
-  private _currentVersion = new IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionOutputReference(this, "current_version");
+  private _currentVersion = new IotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionOutputReference(this, "current_version");
   public get currentVersion() {
     return this._currentVersion;
   }
@@ -1106,7 +692,7 @@ export class IotwirelessTaskDefinitionUpdateLoRaWanOutputReference extends cdktn
     this._currentVersion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get currentVersionInput() {
+  public get currentVersionInput(): IotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | cdktn.IResolvable | undefined {
     return this._currentVersion.internalValue;
   }
 

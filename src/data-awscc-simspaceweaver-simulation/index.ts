@@ -85,60 +85,11 @@ export interface DataAwsccSimspaceweaverSimulationSnapshotS3Location {
 }
 
 export function dataAwsccSimspaceweaverSimulationSnapshotS3LocationToTerraform(struct?: DataAwsccSimspaceweaverSimulationSnapshotS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccSimspaceweaverSimulationSchemaS3LocationToTerraform(struct);
 }
-
 
 export function dataAwsccSimspaceweaverSimulationSnapshotS3LocationToHclTerraform(struct?: DataAwsccSimspaceweaverSimulationSnapshotS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccSimspaceweaverSimulationSnapshotS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccSimspaceweaverSimulationSnapshotS3Location | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccSimspaceweaverSimulationSnapshotS3Location | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket_name - computed: true, optional: false, required: false
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-
-  // object_key - computed: true, optional: false, required: false
-  public get objectKey() {
-    return this.getStringAttribute('object_key');
-  }
+  return dataAwsccSimspaceweaverSimulationSchemaS3LocationToHclTerraform(struct);
 }
 
 /**
@@ -239,7 +190,7 @@ export class DataAwsccSimspaceweaverSimulation extends cdktn.TerraformDataSource
   }
 
   // snapshot_s3_location - computed: true, optional: false, required: false
-  private _snapshotS3Location = new DataAwsccSimspaceweaverSimulationSnapshotS3LocationOutputReference(this, "snapshot_s3_location");
+  private _snapshotS3Location = new DataAwsccSimspaceweaverSimulationSchemaS3LocationOutputReference(this, "snapshot_s3_location");
   public get snapshotS3Location() {
     return this._snapshotS3Location;
   }

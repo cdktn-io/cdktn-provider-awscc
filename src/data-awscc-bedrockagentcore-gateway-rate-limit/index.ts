@@ -26,161 +26,21 @@ export interface DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnections {
 }
 
 export function dataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsToTerraform(struct?: DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcoreGatewayRateLimitEntriesTokensToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsToHclTerraform(struct?: DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnections | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnections | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getStringAttribute('period');
-  }
-
-  // rate - computed: true, optional: false, required: false
-  public get rate() {
-    return this.getNumberAttribute('rate');
-  }
-}
-
-export class DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsOutputReference {
-    return new DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequests {
 }
 
 export function dataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsToTerraform(struct?: DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccBedrockagentcoreGatewayRateLimitEntriesTokensToTerraform(struct);
 }
-
 
 export function dataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsToHclTerraform(struct?: DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequests | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequests | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // period - computed: true, optional: false, required: false
-  public get period() {
-    return this.getStringAttribute('period');
-  }
-
-  // rate - computed: true, optional: false, required: false
-  public get rate() {
-    return this.getNumberAttribute('rate');
-  }
-}
-
-export class DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsOutputReference {
-    return new DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccBedrockagentcoreGatewayRateLimitEntriesTokensToHclTerraform(struct);
 }
 export interface DataAwsccBedrockagentcoreGatewayRateLimitEntriesTokens {
 }
@@ -314,7 +174,7 @@ export class DataAwsccBedrockagentcoreGatewayRateLimitEntriesOutputReference ext
   }
 
   // connections - computed: true, optional: false, required: false
-  private _connections = new DataAwsccBedrockagentcoreGatewayRateLimitEntriesConnectionsList(this, "connections", false);
+  private _connections = new DataAwsccBedrockagentcoreGatewayRateLimitEntriesTokensList(this, "connections", false);
   public get connections() {
     return this._connections;
   }
@@ -326,7 +186,7 @@ export class DataAwsccBedrockagentcoreGatewayRateLimitEntriesOutputReference ext
   }
 
   // requests - computed: true, optional: false, required: false
-  private _requests = new DataAwsccBedrockagentcoreGatewayRateLimitEntriesRequestsList(this, "requests", false);
+  private _requests = new DataAwsccBedrockagentcoreGatewayRateLimitEntriesTokensList(this, "requests", false);
   public get requests() {
     return this._requests;
   }

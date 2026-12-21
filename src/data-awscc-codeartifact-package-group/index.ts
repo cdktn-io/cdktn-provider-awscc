@@ -26,119 +26,21 @@ export interface DataAwsccCodeartifactPackageGroupOriginConfigurationRestriction
 }
 
 export function dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamToTerraform(struct?: DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct);
 }
-
 
 export function dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamToHclTerraform(struct?: DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstream | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // repositories - computed: true, optional: false, required: false
-  public get repositories() {
-    return this.getListAttribute('repositories');
-  }
-
-  // restriction_mode - computed: true, optional: false, required: false
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
+  return dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct);
 }
 export interface DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream {
 }
 
 export function dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamToTerraform(struct?: DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublishToTerraform(struct);
 }
-
 
 export function dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamToHclTerraform(struct?: DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstream | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // repositories - computed: true, optional: false, required: false
-  public get repositories() {
-    return this.getListAttribute('repositories');
-  }
-
-  // restriction_mode - computed: true, optional: false, required: false
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
+  return dataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublishToHclTerraform(struct);
 }
 export interface DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublish {
 }
@@ -249,13 +151,13 @@ export class DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsOut
   }
 
   // external_upstream - computed: true, optional: false, required: false
-  private _externalUpstream = new DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsExternalUpstreamOutputReference(this, "external_upstream");
+  private _externalUpstream = new DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublishOutputReference(this, "external_upstream");
   public get externalUpstream() {
     return this._externalUpstream;
   }
 
   // internal_upstream - computed: true, optional: false, required: false
-  private _internalUpstream = new DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsInternalUpstreamOutputReference(this, "internal_upstream");
+  private _internalUpstream = new DataAwsccCodeartifactPackageGroupOriginConfigurationRestrictionsPublishOutputReference(this, "internal_upstream");
   public get internalUpstream() {
     return this._internalUpstream;
   }

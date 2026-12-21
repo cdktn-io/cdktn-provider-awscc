@@ -77,178 +77,11 @@ export interface QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigu
 }
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueToTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    date_value: cdktn.stringToTerraform(struct!.dateValue),
-    long_value: cdktn.numberToTerraform(struct!.longValue),
-    string_list_value: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringListValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct);
 }
-
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueToHclTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    date_value: {
-      value: cdktn.stringToHclTerraform(struct!.dateValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    long_value: {
-      value: cdktn.numberToHclTerraform(struct!.longValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_list_value: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringListValue),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dateValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateValue = this._dateValue;
-    }
-    if (this._longValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.longValue = this._longValue;
-    }
-    if (this._stringListValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dateValue = undefined;
-      this._longValue = undefined;
-      this._stringListValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dateValue = value.dateValue;
-      this._longValue = value.longValue;
-      this._stringListValue = value.stringListValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // date_value - computed: true, optional: true, required: false
-  private _dateValue?: string; 
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-  public set dateValue(value: string) {
-    this._dateValue = value;
-  }
-  public resetDateValue() {
-    this._dateValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateValueInput() {
-    return this._dateValue;
-  }
-
-  // long_value - computed: true, optional: true, required: false
-  private _longValue?: number; 
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-  public set longValue(value: number) {
-    this._longValue = value;
-  }
-  public resetLongValue() {
-    this._longValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get longValueInput() {
-    return this._longValue;
-  }
-
-  // string_list_value - computed: true, optional: true, required: false
-  private _stringListValue?: string[]; 
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-  public set stringListValue(value: string[]) {
-    this._stringListValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct);
 }
 export interface QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsCondition {
   /**
@@ -273,7 +106,7 @@ export function qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigur
   return {
     key: cdktn.stringToTerraform(struct!.key),
     operator: cdktn.stringToTerraform(struct!.operator),
-    value: qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueToTerraform(struct!.value),
+    value: qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct!.value),
   }
 }
 
@@ -297,10 +130,10 @@ export function qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigur
       storageClassType: "string",
     },
     value: {
-      value: qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueToHclTerraform(struct!.value),
+      value: qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct!.value),
       isBlock: true,
       type: "struct",
-      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue",
+      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValue",
     },
   };
 
@@ -395,7 +228,7 @@ export class QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurati
   }
 
   // value - computed: true, optional: true, required: false
-  private _value = new QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValueOutputReference(this, "value");
+  private _value = new QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueOutputReference(this, "value");
   public get value() {
     return this._value;
   }
@@ -406,7 +239,7 @@ export class QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurati
     this._value.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get valueInput() {
+  public get valueInput(): QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionValue | cdktn.IResolvable | undefined {
     return this._value.internalValue;
   }
 }
@@ -965,178 +798,11 @@ export interface QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractio
 }
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueToTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    date_value: cdktn.stringToTerraform(struct!.dateValue),
-    long_value: cdktn.numberToTerraform(struct!.longValue),
-    string_list_value: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringListValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct);
 }
-
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueToHclTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    date_value: {
-      value: cdktn.stringToHclTerraform(struct!.dateValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    long_value: {
-      value: cdktn.numberToHclTerraform(struct!.longValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_list_value: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringListValue),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dateValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateValue = this._dateValue;
-    }
-    if (this._longValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.longValue = this._longValue;
-    }
-    if (this._stringListValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dateValue = undefined;
-      this._longValue = undefined;
-      this._stringListValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dateValue = value.dateValue;
-      this._longValue = value.longValue;
-      this._stringListValue = value.stringListValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // date_value - computed: true, optional: true, required: false
-  private _dateValue?: string; 
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-  public set dateValue(value: string) {
-    this._dateValue = value;
-  }
-  public resetDateValue() {
-    this._dateValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateValueInput() {
-    return this._dateValue;
-  }
-
-  // long_value - computed: true, optional: true, required: false
-  private _longValue?: number; 
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-  public set longValue(value: number) {
-    this._longValue = value;
-  }
-  public resetLongValue() {
-    this._longValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get longValueInput() {
-    return this._longValue;
-  }
-
-  // string_list_value - computed: true, optional: true, required: false
-  private _stringListValue?: string[]; 
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-  public set stringListValue(value: string[]) {
-    this._stringListValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct);
 }
 export interface QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition {
   /**
@@ -1154,149 +820,11 @@ export interface QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractio
 }
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueToTerraform(struct!.value),
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct);
 }
-
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToHclTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._operator = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._operator = value.operator;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct);
 }
 export interface QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration {
   /**
@@ -1318,178 +846,11 @@ export interface QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractio
 }
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationToTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    invocation_condition: qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToTerraform(struct!.invocationCondition),
-    lambda_arn: cdktn.stringToTerraform(struct!.lambdaArn),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    s3_bucket_name: cdktn.stringToTerraform(struct!.s3BucketName),
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct);
 }
-
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationToHclTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    invocation_condition: {
-      value: qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionToHclTerraform(struct!.invocationCondition),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition",
-    },
-    lambda_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lambdaArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.s3BucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._invocationCondition?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invocationCondition = this._invocationCondition?.internalValue;
-    }
-    if (this._lambdaArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lambdaArn = this._lambdaArn;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._s3BucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3BucketName = this._s3BucketName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._invocationCondition.internalValue = undefined;
-      this._lambdaArn = undefined;
-      this._roleArn = undefined;
-      this._s3BucketName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._invocationCondition.internalValue = value.invocationCondition;
-      this._lambdaArn = value.lambdaArn;
-      this._roleArn = value.roleArn;
-      this._s3BucketName = value.s3BucketName;
-    }
-  }
-
-  // invocation_condition - computed: true, optional: true, required: false
-  private _invocationCondition = new QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationConditionOutputReference(this, "invocation_condition");
-  public get invocationCondition() {
-    return this._invocationCondition;
-  }
-  public putInvocationCondition(value: QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationInvocationCondition) {
-    this._invocationCondition.internalValue = value;
-  }
-  public resetInvocationCondition() {
-    this._invocationCondition.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invocationConditionInput() {
-    return this._invocationCondition.internalValue;
-  }
-
-  // lambda_arn - computed: true, optional: true, required: false
-  private _lambdaArn?: string; 
-  public get lambdaArn() {
-    return this.getStringAttribute('lambda_arn');
-  }
-  public set lambdaArn(value: string) {
-    this._lambdaArn = value;
-  }
-  public resetLambdaArn() {
-    this._lambdaArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lambdaArnInput() {
-    return this._lambdaArn;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // s3_bucket_name - computed: true, optional: true, required: false
-  private _s3BucketName?: string; 
-  public get s3BucketName() {
-    return this.getStringAttribute('s3_bucket_name');
-  }
-  public set s3BucketName(value: string) {
-    this._s3BucketName = value;
-  }
-  public resetS3BucketName() {
-    this._s3BucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3BucketNameInput() {
-    return this._s3BucketName;
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct);
 }
 export interface QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue {
   /**
@@ -1511,178 +872,11 @@ export interface QbusinessDataSourceDocumentEnrichmentConfigurationPreExtraction
 }
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueToTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    date_value: cdktn.stringToTerraform(struct!.dateValue),
-    long_value: cdktn.numberToTerraform(struct!.longValue),
-    string_list_value: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stringListValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToTerraform(struct);
 }
-
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueToHclTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    date_value: {
-      value: cdktn.stringToHclTerraform(struct!.dateValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    long_value: {
-      value: cdktn.numberToHclTerraform(struct!.longValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_list_value: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stringListValue),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dateValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateValue = this._dateValue;
-    }
-    if (this._longValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.longValue = this._longValue;
-    }
-    if (this._stringListValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dateValue = undefined;
-      this._longValue = undefined;
-      this._stringListValue = undefined;
-      this._stringValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dateValue = value.dateValue;
-      this._longValue = value.longValue;
-      this._stringListValue = value.stringListValue;
-      this._stringValue = value.stringValue;
-    }
-  }
-
-  // date_value - computed: true, optional: true, required: false
-  private _dateValue?: string; 
-  public get dateValue() {
-    return this.getStringAttribute('date_value');
-  }
-  public set dateValue(value: string) {
-    this._dateValue = value;
-  }
-  public resetDateValue() {
-    this._dateValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateValueInput() {
-    return this._dateValue;
-  }
-
-  // long_value - computed: true, optional: true, required: false
-  private _longValue?: number; 
-  public get longValue() {
-    return this.getNumberAttribute('long_value');
-  }
-  public set longValue(value: number) {
-    this._longValue = value;
-  }
-  public resetLongValue() {
-    this._longValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get longValueInput() {
-    return this._longValue;
-  }
-
-  // string_list_value - computed: true, optional: true, required: false
-  private _stringListValue?: string[]; 
-  public get stringListValue() {
-    return this.getListAttribute('string_list_value');
-  }
-  public set stringListValue(value: string[]) {
-    this._stringListValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue;
-  }
-
-  // string_value - computed: true, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsTargetValueToHclTerraform(struct);
 }
 export interface QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition {
   /**
@@ -1700,149 +894,11 @@ export interface QbusinessDataSourceDocumentEnrichmentConfigurationPreExtraction
 }
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueToTerraform(struct!.value),
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct);
 }
-
 
 export function qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToHclTerraform(struct?: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._operator = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._operator = value.operator;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // operator - computed: true, optional: true, required: false
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  public resetOperator() {
-    this._operator = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct);
 }
 export interface QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfiguration {
   /**
@@ -1869,7 +925,7 @@ export function qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionH
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    invocation_condition: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToTerraform(struct!.invocationCondition),
+    invocation_condition: qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToTerraform(struct!.invocationCondition),
     lambda_arn: cdktn.stringToTerraform(struct!.lambdaArn),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
     s3_bucket_name: cdktn.stringToTerraform(struct!.s3BucketName),
@@ -1884,10 +940,10 @@ export function qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionH
   }
   const attrs = {
     invocation_condition: {
-      value: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionToHclTerraform(struct!.invocationCondition),
+      value: qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionToHclTerraform(struct!.invocationCondition),
       isBlock: true,
       type: "struct",
-      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition",
+      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsCondition",
     },
     lambda_arn: {
       value: cdktn.stringToHclTerraform(struct!.lambdaArn),
@@ -1974,7 +1030,7 @@ export class QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHook
   }
 
   // invocation_condition - computed: true, optional: true, required: false
-  private _invocationCondition = new QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationConditionOutputReference(this, "invocation_condition");
+  private _invocationCondition = new QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsConditionOutputReference(this, "invocation_condition");
   public get invocationCondition() {
     return this._invocationCondition;
   }
@@ -1985,7 +1041,7 @@ export class QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHook
     this._invocationCondition.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get invocationConditionInput() {
+  public get invocationConditionInput(): QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationInvocationCondition | cdktn.IResolvable | undefined {
     return this._invocationCondition.internalValue;
   }
 
@@ -2059,7 +1115,7 @@ export function qbusinessDataSourceDocumentEnrichmentConfigurationToTerraform(st
   }
   return {
     inline_configurations: cdktn.listMapper(qbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsToTerraform, false)(struct!.inlineConfigurations),
-    post_extraction_hook_configuration: qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationToTerraform(struct!.postExtractionHookConfiguration),
+    post_extraction_hook_configuration: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct!.postExtractionHookConfiguration),
     pre_extraction_hook_configuration: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToTerraform(struct!.preExtractionHookConfiguration),
   }
 }
@@ -2078,10 +1134,10 @@ export function qbusinessDataSourceDocumentEnrichmentConfigurationToHclTerraform
       storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationInlineConfigurationsList",
     },
     post_extraction_hook_configuration: {
-      value: qbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationToHclTerraform(struct!.postExtractionHookConfiguration),
+      value: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct!.postExtractionHookConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration",
+      storageClassType: "QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfiguration",
     },
     pre_extraction_hook_configuration: {
       value: qbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationToHclTerraform(struct!.preExtractionHookConfiguration),
@@ -2166,7 +1222,7 @@ export class QbusinessDataSourceDocumentEnrichmentConfigurationOutputReference e
   }
 
   // post_extraction_hook_configuration - computed: true, optional: true, required: false
-  private _postExtractionHookConfiguration = new QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfigurationOutputReference(this, "post_extraction_hook_configuration");
+  private _postExtractionHookConfiguration = new QbusinessDataSourceDocumentEnrichmentConfigurationPreExtractionHookConfigurationOutputReference(this, "post_extraction_hook_configuration");
   public get postExtractionHookConfiguration() {
     return this._postExtractionHookConfiguration;
   }
@@ -2177,7 +1233,7 @@ export class QbusinessDataSourceDocumentEnrichmentConfigurationOutputReference e
     this._postExtractionHookConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postExtractionHookConfigurationInput() {
+  public get postExtractionHookConfigurationInput(): QbusinessDataSourceDocumentEnrichmentConfigurationPostExtractionHookConfiguration | cdktn.IResolvable | undefined {
     return this._postExtractionHookConfiguration.internalValue;
   }
 

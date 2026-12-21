@@ -979,76 +979,11 @@ export interface DataAwsccEc2InstanceNetworkInterfacesIpv6Addresses {
 }
 
 export function dataAwsccEc2InstanceNetworkInterfacesIpv6AddressesToTerraform(struct?: DataAwsccEc2InstanceNetworkInterfacesIpv6Addresses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2InstanceIpv6AddressesToTerraform(struct);
 }
-
 
 export function dataAwsccEc2InstanceNetworkInterfacesIpv6AddressesToHclTerraform(struct?: DataAwsccEc2InstanceNetworkInterfacesIpv6Addresses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2InstanceNetworkInterfacesIpv6AddressesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2InstanceNetworkInterfacesIpv6Addresses | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2InstanceNetworkInterfacesIpv6Addresses | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ipv_6_address - computed: true, optional: false, required: false
-  public get ipv6Address() {
-    return this.getStringAttribute('ipv_6_address');
-  }
-}
-
-export class DataAwsccEc2InstanceNetworkInterfacesIpv6AddressesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2InstanceNetworkInterfacesIpv6AddressesOutputReference {
-    return new DataAwsccEc2InstanceNetworkInterfacesIpv6AddressesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2InstanceIpv6AddressesToHclTerraform(struct);
 }
 export interface DataAwsccEc2InstanceNetworkInterfacesPrivateIpAddresses {
 }
@@ -1223,7 +1158,7 @@ export class DataAwsccEc2InstanceNetworkInterfacesOutputReference extends cdktn.
   }
 
   // ipv_6_addresses - computed: true, optional: false, required: false
-  private _ipv6Addresses = new DataAwsccEc2InstanceNetworkInterfacesIpv6AddressesList(this, "ipv_6_addresses", false);
+  private _ipv6Addresses = new DataAwsccEc2InstanceIpv6AddressesList(this, "ipv_6_addresses", false);
   public get ipv6Addresses() {
     return this._ipv6Addresses;
   }

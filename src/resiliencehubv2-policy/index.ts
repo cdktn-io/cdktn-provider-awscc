@@ -439,149 +439,11 @@ export interface Resiliencehubv2PolicyMultiRegion {
 }
 
 export function resiliencehubv2PolicyMultiRegionToTerraform(struct?: Resiliencehubv2PolicyMultiRegion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disaster_recovery_approach: cdktn.stringToTerraform(struct!.disasterRecoveryApproach),
-    rpo_in_minutes: cdktn.numberToTerraform(struct!.rpoInMinutes),
-    rto_in_minutes: cdktn.numberToTerraform(struct!.rtoInMinutes),
-  }
+  return resiliencehubv2PolicyMultiAzToTerraform(struct);
 }
-
 
 export function resiliencehubv2PolicyMultiRegionToHclTerraform(struct?: Resiliencehubv2PolicyMultiRegion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disaster_recovery_approach: {
-      value: cdktn.stringToHclTerraform(struct!.disasterRecoveryApproach),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rpo_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.rpoInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    rto_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.rtoInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Resiliencehubv2PolicyMultiRegionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Resiliencehubv2PolicyMultiRegion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._disasterRecoveryApproach !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disasterRecoveryApproach = this._disasterRecoveryApproach;
-    }
-    if (this._rpoInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rpoInMinutes = this._rpoInMinutes;
-    }
-    if (this._rtoInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rtoInMinutes = this._rtoInMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Resiliencehubv2PolicyMultiRegion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._disasterRecoveryApproach = undefined;
-      this._rpoInMinutes = undefined;
-      this._rtoInMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._disasterRecoveryApproach = value.disasterRecoveryApproach;
-      this._rpoInMinutes = value.rpoInMinutes;
-      this._rtoInMinutes = value.rtoInMinutes;
-    }
-  }
-
-  // disaster_recovery_approach - computed: true, optional: true, required: false
-  private _disasterRecoveryApproach?: string; 
-  public get disasterRecoveryApproach() {
-    return this.getStringAttribute('disaster_recovery_approach');
-  }
-  public set disasterRecoveryApproach(value: string) {
-    this._disasterRecoveryApproach = value;
-  }
-  public resetDisasterRecoveryApproach() {
-    this._disasterRecoveryApproach = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disasterRecoveryApproachInput() {
-    return this._disasterRecoveryApproach;
-  }
-
-  // rpo_in_minutes - computed: true, optional: true, required: false
-  private _rpoInMinutes?: number; 
-  public get rpoInMinutes() {
-    return this.getNumberAttribute('rpo_in_minutes');
-  }
-  public set rpoInMinutes(value: number) {
-    this._rpoInMinutes = value;
-  }
-  public resetRpoInMinutes() {
-    this._rpoInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rpoInMinutesInput() {
-    return this._rpoInMinutes;
-  }
-
-  // rto_in_minutes - computed: true, optional: true, required: false
-  private _rtoInMinutes?: number; 
-  public get rtoInMinutes() {
-    return this.getNumberAttribute('rto_in_minutes');
-  }
-  public set rtoInMinutes(value: number) {
-    this._rtoInMinutes = value;
-  }
-  public resetRtoInMinutes() {
-    this._rtoInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rtoInMinutesInput() {
-    return this._rtoInMinutes;
-  }
+  return resiliencehubv2PolicyMultiAzToHclTerraform(struct);
 }
 export interface Resiliencehubv2PolicyTags {
   /**
@@ -899,7 +761,7 @@ export class Resiliencehubv2Policy extends cdktn.TerraformResource {
   }
 
   // multi_region - computed: true, optional: true, required: false
-  private _multiRegion = new Resiliencehubv2PolicyMultiRegionOutputReference(this, "multi_region");
+  private _multiRegion = new Resiliencehubv2PolicyMultiAzOutputReference(this, "multi_region");
   public get multiRegion() {
     return this._multiRegion;
   }
@@ -910,7 +772,7 @@ export class Resiliencehubv2Policy extends cdktn.TerraformResource {
     this._multiRegion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get multiRegionInput() {
+  public get multiRegionInput(): Resiliencehubv2PolicyMultiRegion | cdktn.IResolvable | undefined {
     return this._multiRegion.internalValue;
   }
 
@@ -980,7 +842,7 @@ export class Resiliencehubv2Policy extends cdktn.TerraformResource {
       description: cdktn.stringToTerraform(this._description),
       kms_key_id: cdktn.stringToTerraform(this._kmsKeyId),
       multi_az: resiliencehubv2PolicyMultiAzToTerraform(this._multiAz.internalValue),
-      multi_region: resiliencehubv2PolicyMultiRegionToTerraform(this._multiRegion.internalValue),
+      multi_region: resiliencehubv2PolicyMultiAzToTerraform(this._multiRegion.internalValue),
       name: cdktn.stringToTerraform(this._name),
       sharing_enabled: cdktn.booleanToTerraform(this._sharingEnabled),
       tags: cdktn.listMapper(resiliencehubv2PolicyTagsToTerraform, false)(this._tags.internalValue),
@@ -1020,10 +882,10 @@ export class Resiliencehubv2Policy extends cdktn.TerraformResource {
         storageClassType: "Resiliencehubv2PolicyMultiAz",
       },
       multi_region: {
-        value: resiliencehubv2PolicyMultiRegionToHclTerraform(this._multiRegion.internalValue),
+        value: resiliencehubv2PolicyMultiAzToHclTerraform(this._multiRegion.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "Resiliencehubv2PolicyMultiRegion",
+        storageClassType: "Resiliencehubv2PolicyMultiAz",
       },
       name: {
         value: cdktn.stringToHclTerraform(this._name),

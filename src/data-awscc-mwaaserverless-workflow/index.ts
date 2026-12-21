@@ -145,65 +145,11 @@ export interface DataAwsccMwaaserverlessWorkflowDefinitionS3Location {
 }
 
 export function dataAwsccMwaaserverlessWorkflowDefinitionS3LocationToTerraform(struct?: DataAwsccMwaaserverlessWorkflowDefinitionS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccMwaaserverlessWorkflowCodeS3LocationToTerraform(struct);
 }
-
 
 export function dataAwsccMwaaserverlessWorkflowDefinitionS3LocationToHclTerraform(struct?: DataAwsccMwaaserverlessWorkflowDefinitionS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccMwaaserverlessWorkflowDefinitionS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccMwaaserverlessWorkflowDefinitionS3Location | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccMwaaserverlessWorkflowDefinitionS3Location | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // bucket - computed: true, optional: false, required: false
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-
-  // object_key - computed: true, optional: false, required: false
-  public get objectKey() {
-    return this.getStringAttribute('object_key');
-  }
-
-  // version_id - computed: true, optional: false, required: false
-  public get versionId() {
-    return this.getStringAttribute('version_id');
-  }
+  return dataAwsccMwaaserverlessWorkflowCodeS3LocationToHclTerraform(struct);
 }
 export interface DataAwsccMwaaserverlessWorkflowEncryptionConfiguration {
 }
@@ -562,7 +508,7 @@ export class DataAwsccMwaaserverlessWorkflow extends cdktn.TerraformDataSource {
   }
 
   // definition_s3_location - computed: true, optional: false, required: false
-  private _definitionS3Location = new DataAwsccMwaaserverlessWorkflowDefinitionS3LocationOutputReference(this, "definition_s3_location");
+  private _definitionS3Location = new DataAwsccMwaaserverlessWorkflowCodeS3LocationOutputReference(this, "definition_s3_location");
   public get definitionS3Location() {
     return this._definitionS3Location;
   }

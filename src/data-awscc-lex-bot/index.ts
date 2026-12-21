@@ -9,8 +9,7 @@ import { DataAwsccLexBotBotFileS3LocationOutputReference,
 DataAwsccLexBotBotLocalesList, 
 DataAwsccLexBotBotTagsList, 
 DataAwsccLexBotDataPrivacyOutputReference, 
-DataAwsccLexBotTestBotAliasSettingsOutputReference, 
-DataAwsccLexBotTestBotAliasTagsList} from './index-structs/index';
+DataAwsccLexBotTestBotAliasSettingsOutputReference} from './index-structs/index';
 export * from './index-structs/index';
 import { Construct } from 'constructs';
 import * as cdktn from 'cdktn';
@@ -163,7 +162,7 @@ export class DataAwsccLexBot extends cdktn.TerraformDataSource {
   }
 
   // test_bot_alias_tags - computed: true, optional: false, required: false
-  private _testBotAliasTags = new DataAwsccLexBotTestBotAliasTagsList(this, "test_bot_alias_tags", true);
+  private _testBotAliasTags = new DataAwsccLexBotBotTagsList(this, "test_bot_alias_tags", true);
   public get testBotAliasTags() {
     return this._testBotAliasTags;
   }

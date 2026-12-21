@@ -206,142 +206,11 @@ export interface CognitoUserPoolUserValidationData {
 }
 
 export function cognitoUserPoolUserValidationDataToTerraform(struct?: CognitoUserPoolUserValidationData | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return cognitoUserPoolUserUserAttributesToTerraform(struct);
 }
-
 
 export function cognitoUserPoolUserValidationDataToHclTerraform(struct?: CognitoUserPoolUserValidationData | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoUserPoolUserValidationDataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CognitoUserPoolUserValidationData | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoUserPoolUserValidationData | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CognitoUserPoolUserValidationDataList extends cdktn.ComplexList {
-  public internalValue? : CognitoUserPoolUserValidationData[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CognitoUserPoolUserValidationDataOutputReference {
-    return new CognitoUserPoolUserValidationDataOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cognitoUserPoolUserUserAttributesToHclTerraform(struct);
 }
 
 /**
@@ -524,7 +393,7 @@ export class CognitoUserPoolUser extends cdktn.TerraformResource {
   }
 
   // validation_data - computed: true, optional: true, required: false
-  private _validationData = new CognitoUserPoolUserValidationDataList(this, "validation_data", false);
+  private _validationData = new CognitoUserPoolUserUserAttributesList(this, "validation_data", false);
   public get validationData() {
     return this._validationData;
   }
@@ -535,7 +404,7 @@ export class CognitoUserPoolUser extends cdktn.TerraformResource {
     this._validationData.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get validationDataInput() {
+  public get validationDataInput(): CognitoUserPoolUserValidationData[] | cdktn.IResolvable | undefined {
     return this._validationData.internalValue;
   }
 
@@ -552,7 +421,7 @@ export class CognitoUserPoolUser extends cdktn.TerraformResource {
       user_attributes: cdktn.listMapper(cognitoUserPoolUserUserAttributesToTerraform, false)(this._userAttributes.internalValue),
       user_pool_id: cdktn.stringToTerraform(this._userPoolId),
       username: cdktn.stringToTerraform(this._username),
-      validation_data: cdktn.listMapper(cognitoUserPoolUserValidationDataToTerraform, false)(this._validationData.internalValue),
+      validation_data: cdktn.listMapper(cognitoUserPoolUserUserAttributesToTerraform, false)(this._validationData.internalValue),
     };
   }
 
@@ -601,10 +470,10 @@ export class CognitoUserPoolUser extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       validation_data: {
-        value: cdktn.listMapperHcl(cognitoUserPoolUserValidationDataToHclTerraform, false)(this._validationData.internalValue),
+        value: cdktn.listMapperHcl(cognitoUserPoolUserUserAttributesToHclTerraform, false)(this._validationData.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CognitoUserPoolUserValidationDataList",
+        storageClassType: "CognitoUserPoolUserUserAttributesList",
       },
     };
 

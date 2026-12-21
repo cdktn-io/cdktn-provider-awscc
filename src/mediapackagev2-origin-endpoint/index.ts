@@ -874,120 +874,11 @@ export interface Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMul
 }
 
 export function mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewToTerraform(struct?: Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    layout: cdktn.stringToTerraform(struct!.layout),
-    sources: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sources),
-  }
+  return mediapackagev2OriginEndpointHlsManifestsFilterConfigurationMultiviewToTerraform(struct);
 }
-
 
 export function mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewToHclTerraform(struct?: Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    layout: {
-      value: cdktn.stringToHclTerraform(struct!.layout),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sources: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sources),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._layout !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.layout = this._layout;
-    }
-    if (this._sources !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sources = this._sources;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._layout = undefined;
-      this._sources = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._layout = value.layout;
-      this._sources = value.sources;
-    }
-  }
-
-  // layout - computed: true, optional: true, required: false
-  private _layout?: string; 
-  public get layout() {
-    return this.getStringAttribute('layout');
-  }
-  public set layout(value: string) {
-    this._layout = value;
-  }
-  public resetLayout() {
-    this._layout = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get layoutInput() {
-    return this._layout;
-  }
-
-  // sources - computed: true, optional: true, required: false
-  private _sources?: string[]; 
-  public get sources() {
-    return this.getListAttribute('sources');
-  }
-  public set sources(value: string[]) {
-    this._sources = value;
-  }
-  public resetSources() {
-    this._sources = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcesInput() {
-    return this._sources;
-  }
+  return mediapackagev2OriginEndpointHlsManifestsFilterConfigurationMultiviewToHclTerraform(struct);
 }
 export interface Mediapackagev2OriginEndpointDashManifestsFilterConfiguration {
   /**
@@ -1035,265 +926,11 @@ export interface Mediapackagev2OriginEndpointDashManifestsFilterConfiguration {
 }
 
 export function mediapackagev2OriginEndpointDashManifestsFilterConfigurationToTerraform(struct?: Mediapackagev2OriginEndpointDashManifestsFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    clip_start_time: cdktn.stringToTerraform(struct!.clipStartTime),
-    drm_settings: cdktn.stringToTerraform(struct!.drmSettings),
-    end: cdktn.stringToTerraform(struct!.end),
-    manifest_filter: cdktn.stringToTerraform(struct!.manifestFilter),
-    multiview: mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewToTerraform(struct!.multiview),
-    start: cdktn.stringToTerraform(struct!.start),
-    time_delay_seconds: cdktn.numberToTerraform(struct!.timeDelaySeconds),
-  }
+  return mediapackagev2OriginEndpointHlsManifestsFilterConfigurationToTerraform(struct);
 }
-
 
 export function mediapackagev2OriginEndpointDashManifestsFilterConfigurationToHclTerraform(struct?: Mediapackagev2OriginEndpointDashManifestsFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    clip_start_time: {
-      value: cdktn.stringToHclTerraform(struct!.clipStartTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    drm_settings: {
-      value: cdktn.stringToHclTerraform(struct!.drmSettings),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    end: {
-      value: cdktn.stringToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    manifest_filter: {
-      value: cdktn.stringToHclTerraform(struct!.manifestFilter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    multiview: {
-      value: mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewToHclTerraform(struct!.multiview),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview",
-    },
-    start: {
-      value: cdktn.stringToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_delay_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.timeDelaySeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Mediapackagev2OriginEndpointDashManifestsFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Mediapackagev2OriginEndpointDashManifestsFilterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clipStartTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clipStartTime = this._clipStartTime;
-    }
-    if (this._drmSettings !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.drmSettings = this._drmSettings;
-    }
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._manifestFilter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manifestFilter = this._manifestFilter;
-    }
-    if (this._multiview?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.multiview = this._multiview?.internalValue;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    if (this._timeDelaySeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeDelaySeconds = this._timeDelaySeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Mediapackagev2OriginEndpointDashManifestsFilterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clipStartTime = undefined;
-      this._drmSettings = undefined;
-      this._end = undefined;
-      this._manifestFilter = undefined;
-      this._multiview.internalValue = undefined;
-      this._start = undefined;
-      this._timeDelaySeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clipStartTime = value.clipStartTime;
-      this._drmSettings = value.drmSettings;
-      this._end = value.end;
-      this._manifestFilter = value.manifestFilter;
-      this._multiview.internalValue = value.multiview;
-      this._start = value.start;
-      this._timeDelaySeconds = value.timeDelaySeconds;
-    }
-  }
-
-  // clip_start_time - computed: true, optional: true, required: false
-  private _clipStartTime?: string; 
-  public get clipStartTime() {
-    return this.getStringAttribute('clip_start_time');
-  }
-  public set clipStartTime(value: string) {
-    this._clipStartTime = value;
-  }
-  public resetClipStartTime() {
-    this._clipStartTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clipStartTimeInput() {
-    return this._clipStartTime;
-  }
-
-  // drm_settings - computed: true, optional: true, required: false
-  private _drmSettings?: string; 
-  public get drmSettings() {
-    return this.getStringAttribute('drm_settings');
-  }
-  public set drmSettings(value: string) {
-    this._drmSettings = value;
-  }
-  public resetDrmSettings() {
-    this._drmSettings = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get drmSettingsInput() {
-    return this._drmSettings;
-  }
-
-  // end - computed: true, optional: true, required: false
-  private _end?: string; 
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-  public set end(value: string) {
-    this._end = value;
-  }
-  public resetEnd() {
-    this._end = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // manifest_filter - computed: true, optional: true, required: false
-  private _manifestFilter?: string; 
-  public get manifestFilter() {
-    return this.getStringAttribute('manifest_filter');
-  }
-  public set manifestFilter(value: string) {
-    this._manifestFilter = value;
-  }
-  public resetManifestFilter() {
-    this._manifestFilter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manifestFilterInput() {
-    return this._manifestFilter;
-  }
-
-  // multiview - computed: true, optional: true, required: false
-  private _multiview = new Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiviewOutputReference(this, "multiview");
-  public get multiview() {
-    return this._multiview;
-  }
-  public putMultiview(value: Mediapackagev2OriginEndpointDashManifestsFilterConfigurationMultiview) {
-    this._multiview.internalValue = value;
-  }
-  public resetMultiview() {
-    this._multiview.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get multiviewInput() {
-    return this._multiview.internalValue;
-  }
-
-  // start - computed: true, optional: true, required: false
-  private _start?: string; 
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-  public set start(value: string) {
-    this._start = value;
-  }
-  public resetStart() {
-    this._start = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
-
-  // time_delay_seconds - computed: true, optional: true, required: false
-  private _timeDelaySeconds?: number; 
-  public get timeDelaySeconds() {
-    return this.getNumberAttribute('time_delay_seconds');
-  }
-  public set timeDelaySeconds(value: number) {
-    this._timeDelaySeconds = value;
-  }
-  public resetTimeDelaySeconds() {
-    this._timeDelaySeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeDelaySecondsInput() {
-    return this._timeDelaySeconds;
-  }
+  return mediapackagev2OriginEndpointHlsManifestsFilterConfigurationToHclTerraform(struct);
 }
 export interface Mediapackagev2OriginEndpointDashManifestsProgramInformation {
   /**
@@ -2107,7 +1744,7 @@ export function mediapackagev2OriginEndpointDashManifestsToTerraform(struct?: Me
     compactness: cdktn.stringToTerraform(struct!.compactness),
     drm_signaling: cdktn.stringToTerraform(struct!.drmSignaling),
     dvb_settings: mediapackagev2OriginEndpointDashManifestsDvbSettingsToTerraform(struct!.dvbSettings),
-    filter_configuration: mediapackagev2OriginEndpointDashManifestsFilterConfigurationToTerraform(struct!.filterConfiguration),
+    filter_configuration: mediapackagev2OriginEndpointHlsManifestsFilterConfigurationToTerraform(struct!.filterConfiguration),
     manifest_name: cdktn.stringToTerraform(struct!.manifestName),
     manifest_window_seconds: cdktn.numberToTerraform(struct!.manifestWindowSeconds),
     min_buffer_time_seconds: cdktn.numberToTerraform(struct!.minBufferTimeSeconds),
@@ -2174,10 +1811,10 @@ export function mediapackagev2OriginEndpointDashManifestsToHclTerraform(struct?:
       storageClassType: "Mediapackagev2OriginEndpointDashManifestsDvbSettings",
     },
     filter_configuration: {
-      value: mediapackagev2OriginEndpointDashManifestsFilterConfigurationToHclTerraform(struct!.filterConfiguration),
+      value: mediapackagev2OriginEndpointHlsManifestsFilterConfigurationToHclTerraform(struct!.filterConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "Mediapackagev2OriginEndpointDashManifestsFilterConfiguration",
+      storageClassType: "Mediapackagev2OriginEndpointHlsManifestsFilterConfiguration",
     },
     manifest_name: {
       value: cdktn.stringToHclTerraform(struct!.manifestName),
@@ -2540,7 +2177,7 @@ export class Mediapackagev2OriginEndpointDashManifestsOutputReference extends cd
   }
 
   // filter_configuration - computed: true, optional: true, required: false
-  private _filterConfiguration = new Mediapackagev2OriginEndpointDashManifestsFilterConfigurationOutputReference(this, "filter_configuration");
+  private _filterConfiguration = new Mediapackagev2OriginEndpointHlsManifestsFilterConfigurationOutputReference(this, "filter_configuration");
   public get filterConfiguration() {
     return this._filterConfiguration;
   }
@@ -2551,7 +2188,7 @@ export class Mediapackagev2OriginEndpointDashManifestsOutputReference extends cd
     this._filterConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterConfigurationInput() {
+  public get filterConfigurationInput(): Mediapackagev2OriginEndpointDashManifestsFilterConfiguration | cdktn.IResolvable | undefined {
     return this._filterConfiguration.internalValue;
   }
 
@@ -4045,236 +3682,11 @@ export interface Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigu
 }
 
 export function mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationToTerraform(struct?: Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    clip_start_time: cdktn.stringToTerraform(struct!.clipStartTime),
-    drm_settings: cdktn.stringToTerraform(struct!.drmSettings),
-    end: cdktn.stringToTerraform(struct!.end),
-    manifest_filter: cdktn.stringToTerraform(struct!.manifestFilter),
-    start: cdktn.stringToTerraform(struct!.start),
-    time_delay_seconds: cdktn.numberToTerraform(struct!.timeDelaySeconds),
-  }
+  return mediapackagev2OriginEndpointMssManifestsFilterConfigurationToTerraform(struct);
 }
-
 
 export function mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationToHclTerraform(struct?: Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    clip_start_time: {
-      value: cdktn.stringToHclTerraform(struct!.clipStartTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    drm_settings: {
-      value: cdktn.stringToHclTerraform(struct!.drmSettings),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    end: {
-      value: cdktn.stringToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    manifest_filter: {
-      value: cdktn.stringToHclTerraform(struct!.manifestFilter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start: {
-      value: cdktn.stringToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_delay_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.timeDelaySeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clipStartTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clipStartTime = this._clipStartTime;
-    }
-    if (this._drmSettings !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.drmSettings = this._drmSettings;
-    }
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._manifestFilter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manifestFilter = this._manifestFilter;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    if (this._timeDelaySeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeDelaySeconds = this._timeDelaySeconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clipStartTime = undefined;
-      this._drmSettings = undefined;
-      this._end = undefined;
-      this._manifestFilter = undefined;
-      this._start = undefined;
-      this._timeDelaySeconds = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clipStartTime = value.clipStartTime;
-      this._drmSettings = value.drmSettings;
-      this._end = value.end;
-      this._manifestFilter = value.manifestFilter;
-      this._start = value.start;
-      this._timeDelaySeconds = value.timeDelaySeconds;
-    }
-  }
-
-  // clip_start_time - computed: true, optional: true, required: false
-  private _clipStartTime?: string; 
-  public get clipStartTime() {
-    return this.getStringAttribute('clip_start_time');
-  }
-  public set clipStartTime(value: string) {
-    this._clipStartTime = value;
-  }
-  public resetClipStartTime() {
-    this._clipStartTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clipStartTimeInput() {
-    return this._clipStartTime;
-  }
-
-  // drm_settings - computed: true, optional: true, required: false
-  private _drmSettings?: string; 
-  public get drmSettings() {
-    return this.getStringAttribute('drm_settings');
-  }
-  public set drmSettings(value: string) {
-    this._drmSettings = value;
-  }
-  public resetDrmSettings() {
-    this._drmSettings = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get drmSettingsInput() {
-    return this._drmSettings;
-  }
-
-  // end - computed: true, optional: true, required: false
-  private _end?: string; 
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-  public set end(value: string) {
-    this._end = value;
-  }
-  public resetEnd() {
-    this._end = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // manifest_filter - computed: true, optional: true, required: false
-  private _manifestFilter?: string; 
-  public get manifestFilter() {
-    return this.getStringAttribute('manifest_filter');
-  }
-  public set manifestFilter(value: string) {
-    this._manifestFilter = value;
-  }
-  public resetManifestFilter() {
-    this._manifestFilter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manifestFilterInput() {
-    return this._manifestFilter;
-  }
-
-  // start - computed: true, optional: true, required: false
-  private _start?: string; 
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-  public set start(value: string) {
-    this._start = value;
-  }
-  public resetStart() {
-    this._start = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
-
-  // time_delay_seconds - computed: true, optional: true, required: false
-  private _timeDelaySeconds?: number; 
-  public get timeDelaySeconds() {
-    return this.getNumberAttribute('time_delay_seconds');
-  }
-  public set timeDelaySeconds(value: number) {
-    this._timeDelaySeconds = value;
-  }
-  public resetTimeDelaySeconds() {
-    this._timeDelaySeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeDelaySecondsInput() {
-    return this._timeDelaySeconds;
-  }
+  return mediapackagev2OriginEndpointMssManifestsFilterConfigurationToHclTerraform(struct);
 }
 export interface Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls {
   /**
@@ -4288,120 +3700,11 @@ export interface Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls {
 }
 
 export function mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsToTerraform(struct?: Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ad_marker_hls: cdktn.stringToTerraform(struct!.adMarkerHls),
-    scte_in_manifests: cdktn.stringToTerraform(struct!.scteInManifests),
-  }
+  return mediapackagev2OriginEndpointHlsManifestsScteHlsToTerraform(struct);
 }
-
 
 export function mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsToHclTerraform(struct?: Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ad_marker_hls: {
-      value: cdktn.stringToHclTerraform(struct!.adMarkerHls),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scte_in_manifests: {
-      value: cdktn.stringToHclTerraform(struct!.scteInManifests),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._adMarkerHls !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.adMarkerHls = this._adMarkerHls;
-    }
-    if (this._scteInManifests !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scteInManifests = this._scteInManifests;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._adMarkerHls = undefined;
-      this._scteInManifests = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._adMarkerHls = value.adMarkerHls;
-      this._scteInManifests = value.scteInManifests;
-    }
-  }
-
-  // ad_marker_hls - computed: true, optional: true, required: false
-  private _adMarkerHls?: string; 
-  public get adMarkerHls() {
-    return this.getStringAttribute('ad_marker_hls');
-  }
-  public set adMarkerHls(value: string) {
-    this._adMarkerHls = value;
-  }
-  public resetAdMarkerHls() {
-    this._adMarkerHls = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get adMarkerHlsInput() {
-    return this._adMarkerHls;
-  }
-
-  // scte_in_manifests - computed: true, optional: true, required: false
-  private _scteInManifests?: string; 
-  public get scteInManifests() {
-    return this.getStringAttribute('scte_in_manifests');
-  }
-  public set scteInManifests(value: string) {
-    this._scteInManifests = value;
-  }
-  public resetScteInManifests() {
-    this._scteInManifests = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scteInManifestsInput() {
-    return this._scteInManifests;
-  }
+  return mediapackagev2OriginEndpointHlsManifestsScteHlsToHclTerraform(struct);
 }
 export interface Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag {
   /**
@@ -4419,120 +3722,11 @@ export interface Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag {
 }
 
 export function mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagToTerraform(struct?: Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    precise: cdktn.booleanToTerraform(struct!.precise),
-    time_offset: cdktn.numberToTerraform(struct!.timeOffset),
-  }
+  return mediapackagev2OriginEndpointHlsManifestsStartTagToTerraform(struct);
 }
-
 
 export function mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagToHclTerraform(struct?: Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    precise: {
-      value: cdktn.booleanToHclTerraform(struct!.precise),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    time_offset: {
-      value: cdktn.numberToHclTerraform(struct!.timeOffset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._precise !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.precise = this._precise;
-    }
-    if (this._timeOffset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeOffset = this._timeOffset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._precise = undefined;
-      this._timeOffset = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._precise = value.precise;
-      this._timeOffset = value.timeOffset;
-    }
-  }
-
-  // precise - computed: true, optional: true, required: false
-  private _precise?: boolean | cdktn.IResolvable; 
-  public get precise() {
-    return this.getBooleanAttribute('precise');
-  }
-  public set precise(value: boolean | cdktn.IResolvable) {
-    this._precise = value;
-  }
-  public resetPrecise() {
-    this._precise = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get preciseInput() {
-    return this._precise;
-  }
-
-  // time_offset - computed: true, optional: true, required: false
-  private _timeOffset?: number; 
-  public get timeOffset() {
-    return this.getNumberAttribute('time_offset');
-  }
-  public set timeOffset(value: number) {
-    this._timeOffset = value;
-  }
-  public resetTimeOffset() {
-    this._timeOffset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeOffsetInput() {
-    return this._timeOffset;
-  }
+  return mediapackagev2OriginEndpointHlsManifestsStartTagToHclTerraform(struct);
 }
 export interface Mediapackagev2OriginEndpointLowLatencyHlsManifests {
   /**
@@ -4602,12 +3796,12 @@ export function mediapackagev2OriginEndpointLowLatencyHlsManifestsToTerraform(st
   }
   return {
     child_manifest_name: cdktn.stringToTerraform(struct!.childManifestName),
-    filter_configuration: mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationToTerraform(struct!.filterConfiguration),
+    filter_configuration: mediapackagev2OriginEndpointMssManifestsFilterConfigurationToTerraform(struct!.filterConfiguration),
     manifest_name: cdktn.stringToTerraform(struct!.manifestName),
     manifest_window_seconds: cdktn.numberToTerraform(struct!.manifestWindowSeconds),
     program_date_time_interval_seconds: cdktn.numberToTerraform(struct!.programDateTimeIntervalSeconds),
-    scte_hls: mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsToTerraform(struct!.scteHls),
-    start_tag: mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagToTerraform(struct!.startTag),
+    scte_hls: mediapackagev2OriginEndpointHlsManifestsScteHlsToTerraform(struct!.scteHls),
+    start_tag: mediapackagev2OriginEndpointHlsManifestsStartTagToTerraform(struct!.startTag),
     uri_path_type: cdktn.stringToTerraform(struct!.uriPathType),
     url: cdktn.stringToTerraform(struct!.url),
     url_encode_child_manifest: cdktn.booleanToTerraform(struct!.urlEncodeChildManifest),
@@ -4628,10 +3822,10 @@ export function mediapackagev2OriginEndpointLowLatencyHlsManifestsToHclTerraform
       storageClassType: "string",
     },
     filter_configuration: {
-      value: mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationToHclTerraform(struct!.filterConfiguration),
+      value: mediapackagev2OriginEndpointMssManifestsFilterConfigurationToHclTerraform(struct!.filterConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration",
+      storageClassType: "Mediapackagev2OriginEndpointMssManifestsFilterConfiguration",
     },
     manifest_name: {
       value: cdktn.stringToHclTerraform(struct!.manifestName),
@@ -4652,16 +3846,16 @@ export function mediapackagev2OriginEndpointLowLatencyHlsManifestsToHclTerraform
       storageClassType: "number",
     },
     scte_hls: {
-      value: mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsToHclTerraform(struct!.scteHls),
+      value: mediapackagev2OriginEndpointHlsManifestsScteHlsToHclTerraform(struct!.scteHls),
       isBlock: true,
       type: "struct",
-      storageClassType: "Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls",
+      storageClassType: "Mediapackagev2OriginEndpointHlsManifestsScteHls",
     },
     start_tag: {
-      value: mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagToHclTerraform(struct!.startTag),
+      value: mediapackagev2OriginEndpointHlsManifestsStartTagToHclTerraform(struct!.startTag),
       isBlock: true,
       type: "struct",
-      storageClassType: "Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag",
+      storageClassType: "Mediapackagev2OriginEndpointHlsManifestsStartTag",
     },
     uri_path_type: {
       value: cdktn.stringToHclTerraform(struct!.uriPathType),
@@ -4802,7 +3996,7 @@ export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsOutputReference e
   }
 
   // filter_configuration - computed: true, optional: true, required: false
-  private _filterConfiguration = new Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfigurationOutputReference(this, "filter_configuration");
+  private _filterConfiguration = new Mediapackagev2OriginEndpointMssManifestsFilterConfigurationOutputReference(this, "filter_configuration");
   public get filterConfiguration() {
     return this._filterConfiguration;
   }
@@ -4813,7 +4007,7 @@ export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsOutputReference e
     this._filterConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterConfigurationInput() {
+  public get filterConfigurationInput(): Mediapackagev2OriginEndpointLowLatencyHlsManifestsFilterConfiguration | cdktn.IResolvable | undefined {
     return this._filterConfiguration.internalValue;
   }
 
@@ -4866,7 +4060,7 @@ export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsOutputReference e
   }
 
   // scte_hls - computed: true, optional: true, required: false
-  private _scteHls = new Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHlsOutputReference(this, "scte_hls");
+  private _scteHls = new Mediapackagev2OriginEndpointHlsManifestsScteHlsOutputReference(this, "scte_hls");
   public get scteHls() {
     return this._scteHls;
   }
@@ -4877,12 +4071,12 @@ export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsOutputReference e
     this._scteHls.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scteHlsInput() {
+  public get scteHlsInput(): Mediapackagev2OriginEndpointLowLatencyHlsManifestsScteHls | cdktn.IResolvable | undefined {
     return this._scteHls.internalValue;
   }
 
   // start_tag - computed: true, optional: true, required: false
-  private _startTag = new Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTagOutputReference(this, "start_tag");
+  private _startTag = new Mediapackagev2OriginEndpointHlsManifestsStartTagOutputReference(this, "start_tag");
   public get startTag() {
     return this._startTag;
   }
@@ -4893,7 +4087,7 @@ export class Mediapackagev2OriginEndpointLowLatencyHlsManifestsOutputReference e
     this._startTag.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTagInput() {
+  public get startTagInput(): Mediapackagev2OriginEndpointLowLatencyHlsManifestsStartTag | cdktn.IResolvable | undefined {
     return this._startTag.internalValue;
   }
 

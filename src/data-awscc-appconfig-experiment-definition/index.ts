@@ -274,94 +274,11 @@ export interface DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValues
 }
 
 export function dataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesToTerraform(struct?: DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppconfigExperimentDefinitionControlAttributeValuesToTerraform(struct);
 }
-
 
 export function dataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesToHclTerraform(struct?: DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectKey the key of this item in the map
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
-    super(terraformResource, terraformAttribute, false, complexObjectKey);
-  }
-
-  public get internalValue(): DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValues | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValues | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // boolean_value - computed: true, optional: false, required: false
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-
-  // number_array - computed: true, optional: false, required: false
-  public get numberArray() {
-    return this.getNumberListAttribute('number_array');
-  }
-
-  // number_value - computed: true, optional: false, required: false
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-
-  // string_array - computed: true, optional: false, required: false
-  public get stringArray() {
-    return this.getListAttribute('string_array');
-  }
-
-  // string_value - computed: true, optional: false, required: false
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-}
-
-export class DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesMap extends cdktn.ComplexMap {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute);
-  }
-
-  /**
-  * @param key the key of the item to return
-  */
-  public get(key: string): DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesOutputReference {
-    return new DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesOutputReference(this.terraformResource, this.terraformAttribute, key);
-  }
+  return dataAwsccAppconfigExperimentDefinitionControlAttributeValuesToHclTerraform(struct);
 }
 export interface DataAwsccAppconfigExperimentDefinitionTreatments {
 }
@@ -415,7 +332,7 @@ export class DataAwsccAppconfigExperimentDefinitionTreatmentsOutputReference ext
   }
 
   // attribute_values - computed: true, optional: false, required: false
-  private _attributeValues = new DataAwsccAppconfigExperimentDefinitionTreatmentsAttributeValuesMap(this, "attribute_values");
+  private _attributeValues = new DataAwsccAppconfigExperimentDefinitionControlAttributeValuesMap(this, "attribute_values");
   public get attributeValues() {
     return this._attributeValues;
   }

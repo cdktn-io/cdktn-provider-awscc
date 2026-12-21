@@ -26,60 +26,11 @@ export interface DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstack {
 }
 
 export function dataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstackToTerraform(struct?: DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstack): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2InstanceConnectEndpointPublicDnsNamesIpv4ToTerraform(struct);
 }
-
 
 export function dataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstackToHclTerraform(struct?: DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstack): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstack | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstack | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // dns_name - computed: true, optional: false, required: false
-  public get dnsName() {
-    return this.getStringAttribute('dns_name');
-  }
-
-  // fips_dns_name - computed: true, optional: false, required: false
-  public get fipsDnsName() {
-    return this.getStringAttribute('fips_dns_name');
-  }
+  return dataAwsccEc2InstanceConnectEndpointPublicDnsNamesIpv4ToHclTerraform(struct);
 }
 export interface DataAwsccEc2InstanceConnectEndpointPublicDnsNamesIpv4 {
 }
@@ -190,7 +141,7 @@ export class DataAwsccEc2InstanceConnectEndpointPublicDnsNamesOutputReference ex
   }
 
   // dualstack - computed: true, optional: false, required: false
-  private _dualstack = new DataAwsccEc2InstanceConnectEndpointPublicDnsNamesDualstackOutputReference(this, "dualstack");
+  private _dualstack = new DataAwsccEc2InstanceConnectEndpointPublicDnsNamesIpv4OutputReference(this, "dualstack");
   public get dualstack() {
     return this._dualstack;
   }

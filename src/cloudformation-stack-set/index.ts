@@ -1031,142 +1031,11 @@ export interface CloudformationStackSetStackInstancesGroupParameterOverrides {
 }
 
 export function cloudformationStackSetStackInstancesGroupParameterOverridesToTerraform(struct?: CloudformationStackSetStackInstancesGroupParameterOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    parameter_key: cdktn.stringToTerraform(struct!.parameterKey),
-    parameter_value: cdktn.stringToTerraform(struct!.parameterValue),
-  }
+  return cloudformationStackSetParametersToTerraform(struct);
 }
-
 
 export function cloudformationStackSetStackInstancesGroupParameterOverridesToHclTerraform(struct?: CloudformationStackSetStackInstancesGroupParameterOverrides | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    parameter_key: {
-      value: cdktn.stringToHclTerraform(struct!.parameterKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: cdktn.stringToHclTerraform(struct!.parameterValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudformationStackSetStackInstancesGroupParameterOverridesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudformationStackSetStackInstancesGroupParameterOverrides | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._parameterKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterKey = this._parameterKey;
-    }
-    if (this._parameterValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudformationStackSetStackInstancesGroupParameterOverrides | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._parameterKey = undefined;
-      this._parameterValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._parameterKey = value.parameterKey;
-      this._parameterValue = value.parameterValue;
-    }
-  }
-
-  // parameter_key - computed: true, optional: true, required: false
-  private _parameterKey?: string; 
-  public get parameterKey() {
-    return this.getStringAttribute('parameter_key');
-  }
-  public set parameterKey(value: string) {
-    this._parameterKey = value;
-  }
-  public resetParameterKey() {
-    this._parameterKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterKeyInput() {
-    return this._parameterKey;
-  }
-
-  // parameter_value - computed: true, optional: true, required: false
-  private _parameterValue?: string; 
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-  public set parameterValue(value: string) {
-    this._parameterValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue;
-  }
-}
-
-export class CloudformationStackSetStackInstancesGroupParameterOverridesList extends cdktn.ComplexList {
-  public internalValue? : CloudformationStackSetStackInstancesGroupParameterOverrides[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudformationStackSetStackInstancesGroupParameterOverridesOutputReference {
-    return new CloudformationStackSetStackInstancesGroupParameterOverridesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudformationStackSetParametersToHclTerraform(struct);
 }
 export interface CloudformationStackSetStackInstancesGroup {
   /**
@@ -1196,7 +1065,7 @@ export function cloudformationStackSetStackInstancesGroupToTerraform(struct?: Cl
   }
   return {
     deployment_targets: cloudformationStackSetStackInstancesGroupDeploymentTargetsToTerraform(struct!.deploymentTargets),
-    parameter_overrides: cdktn.listMapper(cloudformationStackSetStackInstancesGroupParameterOverridesToTerraform, false)(struct!.parameterOverrides),
+    parameter_overrides: cdktn.listMapper(cloudformationStackSetParametersToTerraform, false)(struct!.parameterOverrides),
     regions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.regions),
   }
 }
@@ -1215,10 +1084,10 @@ export function cloudformationStackSetStackInstancesGroupToHclTerraform(struct?:
       storageClassType: "CloudformationStackSetStackInstancesGroupDeploymentTargets",
     },
     parameter_overrides: {
-      value: cdktn.listMapperHcl(cloudformationStackSetStackInstancesGroupParameterOverridesToHclTerraform, false)(struct!.parameterOverrides),
+      value: cdktn.listMapperHcl(cloudformationStackSetParametersToHclTerraform, false)(struct!.parameterOverrides),
       isBlock: true,
       type: "set",
-      storageClassType: "CloudformationStackSetStackInstancesGroupParameterOverridesList",
+      storageClassType: "CloudformationStackSetParametersList",
     },
     regions: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.regions),
@@ -1305,7 +1174,7 @@ export class CloudformationStackSetStackInstancesGroupOutputReference extends cd
   }
 
   // parameter_overrides - computed: true, optional: true, required: false
-  private _parameterOverrides = new CloudformationStackSetStackInstancesGroupParameterOverridesList(this, "parameter_overrides", true);
+  private _parameterOverrides = new CloudformationStackSetParametersList(this, "parameter_overrides", true);
   public get parameterOverrides() {
     return this._parameterOverrides;
   }
@@ -1316,7 +1185,7 @@ export class CloudformationStackSetStackInstancesGroupOutputReference extends cd
     this._parameterOverrides.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parameterOverridesInput() {
+  public get parameterOverridesInput(): CloudformationStackSetStackInstancesGroupParameterOverrides[] | cdktn.IResolvable | undefined {
     return this._parameterOverrides.internalValue;
   }
 

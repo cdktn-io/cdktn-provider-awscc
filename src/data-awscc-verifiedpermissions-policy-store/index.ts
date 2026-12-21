@@ -80,61 +80,11 @@ export interface DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEnc
 }
 
 export function dataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsToTerraform(struct?: DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccVerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionStateToTerraform(struct);
 }
-
 
 export function dataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsToHclTerraform(struct?: DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_context - computed: true, optional: false, required: false
-  private _encryptionContext = new cdktn.StringMap(this, "encryption_context");
-  public get encryptionContext() {
-    return this._encryptionContext;
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
+  return dataAwsccVerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionStateToHclTerraform(struct);
 }
 export interface DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettings {
 }
@@ -191,7 +141,7 @@ export class DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsOutputRefe
   }
 
   // kms_encryption_settings - computed: true, optional: false, required: false
-  private _kmsEncryptionSettings = new DataAwsccVerifiedpermissionsPolicyStoreEncryptionSettingsKmsEncryptionSettingsOutputReference(this, "kms_encryption_settings");
+  private _kmsEncryptionSettings = new DataAwsccVerifiedpermissionsPolicyStoreEncryptionStateKmsEncryptionStateOutputReference(this, "kms_encryption_settings");
   public get kmsEncryptionSettings() {
     return this._kmsEncryptionSettings;
   }
@@ -454,55 +404,11 @@ export interface DataAwsccVerifiedpermissionsPolicyStoreValidationSettings {
 }
 
 export function dataAwsccVerifiedpermissionsPolicyStoreValidationSettingsToTerraform(struct?: DataAwsccVerifiedpermissionsPolicyStoreValidationSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccVerifiedpermissionsPolicyStoreDeletionProtectionToTerraform(struct);
 }
-
 
 export function dataAwsccVerifiedpermissionsPolicyStoreValidationSettingsToHclTerraform(struct?: DataAwsccVerifiedpermissionsPolicyStoreValidationSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccVerifiedpermissionsPolicyStoreValidationSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccVerifiedpermissionsPolicyStoreValidationSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccVerifiedpermissionsPolicyStoreValidationSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // mode - computed: true, optional: false, required: false
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
+  return dataAwsccVerifiedpermissionsPolicyStoreDeletionProtectionToHclTerraform(struct);
 }
 
 /**
@@ -622,7 +528,7 @@ export class DataAwsccVerifiedpermissionsPolicyStore extends cdktn.TerraformData
   }
 
   // validation_settings - computed: true, optional: false, required: false
-  private _validationSettings = new DataAwsccVerifiedpermissionsPolicyStoreValidationSettingsOutputReference(this, "validation_settings");
+  private _validationSettings = new DataAwsccVerifiedpermissionsPolicyStoreDeletionProtectionOutputReference(this, "validation_settings");
   public get validationSettings() {
     return this._validationSettings;
   }

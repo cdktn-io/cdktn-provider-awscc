@@ -175,91 +175,11 @@ export interface WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlai
 }
 
 export function wisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextToTerraform(struct?: WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-  }
+  return wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct);
 }
-
 
 export function wisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextToHclTerraform(struct?: WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-    }
-  }
-
-  // content - computed: true, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
+  return wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToHclTerraform(struct);
 }
 export interface WisdomMessageTemplateContentEmailMessageTemplateContentBody {
   /**
@@ -283,7 +203,7 @@ export function wisdomMessageTemplateContentEmailMessageTemplateContentBodyToTer
   }
   return {
     html: wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct!.html),
-    plain_text: wisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextToTerraform(struct!.plainText),
+    plain_text: wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct!.plainText),
   }
 }
 
@@ -301,10 +221,10 @@ export function wisdomMessageTemplateContentEmailMessageTemplateContentBodyToHcl
       storageClassType: "WisdomMessageTemplateContentEmailMessageTemplateContentBodyHtml",
     },
     plain_text: {
-      value: wisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextToHclTerraform(struct!.plainText),
+      value: wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToHclTerraform(struct!.plainText),
       isBlock: true,
       type: "struct",
-      storageClassType: "WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText",
+      storageClassType: "WisdomMessageTemplateContentEmailMessageTemplateContentBodyHtml",
     },
   };
 
@@ -377,7 +297,7 @@ export class WisdomMessageTemplateContentEmailMessageTemplateContentBodyOutputRe
   }
 
   // plain_text - computed: true, optional: true, required: false
-  private _plainText = new WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainTextOutputReference(this, "plain_text");
+  private _plainText = new WisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlOutputReference(this, "plain_text");
   public get plainText() {
     return this._plainText;
   }
@@ -388,7 +308,7 @@ export class WisdomMessageTemplateContentEmailMessageTemplateContentBodyOutputRe
     this._plainText.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get plainTextInput() {
+  public get plainTextInput(): WisdomMessageTemplateContentEmailMessageTemplateContentBodyPlainText | cdktn.IResolvable | undefined {
     return this._plainText.internalValue;
   }
 }
@@ -719,91 +639,11 @@ export interface WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainT
 }
 
 export function wisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextToTerraform(struct?: WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-  }
+  return wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct);
 }
-
 
 export function wisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextToHclTerraform(struct?: WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-    }
-  }
-
-  // content - computed: true, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
+  return wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToHclTerraform(struct);
 }
 export interface WisdomMessageTemplateContentSmsMessageTemplateContentBody {
   /**
@@ -820,7 +660,7 @@ export function wisdomMessageTemplateContentSmsMessageTemplateContentBodyToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    plain_text: wisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextToTerraform(struct!.plainText),
+    plain_text: wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToTerraform(struct!.plainText),
   }
 }
 
@@ -832,10 +672,10 @@ export function wisdomMessageTemplateContentSmsMessageTemplateContentBodyToHclTe
   }
   const attrs = {
     plain_text: {
-      value: wisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextToHclTerraform(struct!.plainText),
+      value: wisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlToHclTerraform(struct!.plainText),
       isBlock: true,
       type: "struct",
-      storageClassType: "WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText",
+      storageClassType: "WisdomMessageTemplateContentEmailMessageTemplateContentBodyHtml",
     },
   };
 
@@ -886,7 +726,7 @@ export class WisdomMessageTemplateContentSmsMessageTemplateContentBodyOutputRefe
   }
 
   // plain_text - computed: true, optional: true, required: false
-  private _plainText = new WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainTextOutputReference(this, "plain_text");
+  private _plainText = new WisdomMessageTemplateContentEmailMessageTemplateContentBodyHtmlOutputReference(this, "plain_text");
   public get plainText() {
     return this._plainText;
   }
@@ -897,7 +737,7 @@ export class WisdomMessageTemplateContentSmsMessageTemplateContentBodyOutputRefe
     this._plainText.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get plainTextInput() {
+  public get plainTextInput(): WisdomMessageTemplateContentSmsMessageTemplateContentBodyPlainText | cdktn.IResolvable | undefined {
     return this._plainText.internalValue;
   }
 }
@@ -3360,91 +3200,11 @@ export interface WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerE
 }
 
 export function wisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointToTerraform(struct?: WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address: cdktn.stringToTerraform(struct!.address),
-  }
+  return wisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToTerraform(struct);
 }
-
 
 export function wisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointToHclTerraform(struct?: WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address: {
-      value: cdktn.stringToHclTerraform(struct!.address),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._address !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address = this._address;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._address = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._address = value.address;
-    }
-  }
-
-  // address - computed: true, optional: true, required: false
-  private _address?: string; 
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-  public set address(value: string) {
-    this._address = value;
-  }
-  public resetAddress() {
-    this._address = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressInput() {
-    return this._address;
-  }
+  return wisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToHclTerraform(struct);
 }
 export interface WisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpoint {
   /**
@@ -3569,7 +3329,7 @@ export function wisdomMessageTemplateDefaultAttributesSystemAttributesToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    customer_endpoint: wisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointToTerraform(struct!.customerEndpoint),
+    customer_endpoint: wisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToTerraform(struct!.customerEndpoint),
     name: cdktn.stringToTerraform(struct!.name),
     system_endpoint: wisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToTerraform(struct!.systemEndpoint),
   }
@@ -3583,10 +3343,10 @@ export function wisdomMessageTemplateDefaultAttributesSystemAttributesToHclTerra
   }
   const attrs = {
     customer_endpoint: {
-      value: wisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointToHclTerraform(struct!.customerEndpoint),
+      value: wisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointToHclTerraform(struct!.customerEndpoint),
       isBlock: true,
       type: "struct",
-      storageClassType: "WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint",
+      storageClassType: "WisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpoint",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -3661,7 +3421,7 @@ export class WisdomMessageTemplateDefaultAttributesSystemAttributesOutputReferen
   }
 
   // customer_endpoint - computed: true, optional: true, required: false
-  private _customerEndpoint = new WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpointOutputReference(this, "customer_endpoint");
+  private _customerEndpoint = new WisdomMessageTemplateDefaultAttributesSystemAttributesSystemEndpointOutputReference(this, "customer_endpoint");
   public get customerEndpoint() {
     return this._customerEndpoint;
   }
@@ -3672,7 +3432,7 @@ export class WisdomMessageTemplateDefaultAttributesSystemAttributesOutputReferen
     this._customerEndpoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customerEndpointInput() {
+  public get customerEndpointInput(): WisdomMessageTemplateDefaultAttributesSystemAttributesCustomerEndpoint | cdktn.IResolvable | undefined {
     return this._customerEndpoint.internalValue;
   }
 

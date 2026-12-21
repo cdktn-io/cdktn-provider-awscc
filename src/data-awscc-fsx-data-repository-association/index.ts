@@ -80,55 +80,11 @@ export interface DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicy {
 }
 
 export function dataAwsccFsxDataRepositoryAssociationS3AutoImportPolicyToTerraform(struct?: DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccFsxDataRepositoryAssociationS3AutoExportPolicyToTerraform(struct);
 }
-
 
 export function dataAwsccFsxDataRepositoryAssociationS3AutoImportPolicyToHclTerraform(struct?: DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // events - computed: true, optional: false, required: false
-  public get events() {
-    return cdktn.Fn.tolist(this.getListAttribute('events'));
-  }
+  return dataAwsccFsxDataRepositoryAssociationS3AutoExportPolicyToHclTerraform(struct);
 }
 export interface DataAwsccFsxDataRepositoryAssociationS3 {
 }
@@ -186,7 +142,7 @@ export class DataAwsccFsxDataRepositoryAssociationS3OutputReference extends cdkt
   }
 
   // auto_import_policy - computed: true, optional: false, required: false
-  private _autoImportPolicy = new DataAwsccFsxDataRepositoryAssociationS3AutoImportPolicyOutputReference(this, "auto_import_policy");
+  private _autoImportPolicy = new DataAwsccFsxDataRepositoryAssociationS3AutoExportPolicyOutputReference(this, "auto_import_policy");
   public get autoImportPolicy() {
     return this._autoImportPolicy;
   }

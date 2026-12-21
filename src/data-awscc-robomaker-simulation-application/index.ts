@@ -85,119 +85,21 @@ export interface DataAwsccRobomakerSimulationApplicationRobotSoftwareSuite {
 }
 
 export function dataAwsccRobomakerSimulationApplicationRobotSoftwareSuiteToTerraform(struct?: DataAwsccRobomakerSimulationApplicationRobotSoftwareSuite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRobomakerSimulationApplicationRenderingEngineToTerraform(struct);
 }
-
 
 export function dataAwsccRobomakerSimulationApplicationRobotSoftwareSuiteToHclTerraform(struct?: DataAwsccRobomakerSimulationApplicationRobotSoftwareSuite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRobomakerSimulationApplicationRobotSoftwareSuiteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccRobomakerSimulationApplicationRobotSoftwareSuite | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRobomakerSimulationApplicationRobotSoftwareSuite | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccRobomakerSimulationApplicationRenderingEngineToHclTerraform(struct);
 }
 export interface DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuite {
 }
 
 export function dataAwsccRobomakerSimulationApplicationSimulationSoftwareSuiteToTerraform(struct?: DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRobomakerSimulationApplicationRenderingEngineToTerraform(struct);
 }
-
 
 export function dataAwsccRobomakerSimulationApplicationSimulationSoftwareSuiteToHclTerraform(struct?: DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuiteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuite | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuite | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccRobomakerSimulationApplicationRenderingEngineToHclTerraform(struct);
 }
 export interface DataAwsccRobomakerSimulationApplicationSources {
 }
@@ -383,13 +285,13 @@ export class DataAwsccRobomakerSimulationApplication extends cdktn.TerraformData
   }
 
   // robot_software_suite - computed: true, optional: false, required: false
-  private _robotSoftwareSuite = new DataAwsccRobomakerSimulationApplicationRobotSoftwareSuiteOutputReference(this, "robot_software_suite");
+  private _robotSoftwareSuite = new DataAwsccRobomakerSimulationApplicationRenderingEngineOutputReference(this, "robot_software_suite");
   public get robotSoftwareSuite() {
     return this._robotSoftwareSuite;
   }
 
   // simulation_software_suite - computed: true, optional: false, required: false
-  private _simulationSoftwareSuite = new DataAwsccRobomakerSimulationApplicationSimulationSoftwareSuiteOutputReference(this, "simulation_software_suite");
+  private _simulationSoftwareSuite = new DataAwsccRobomakerSimulationApplicationRenderingEngineOutputReference(this, "simulation_software_suite");
   public get simulationSoftwareSuite() {
     return this._simulationSoftwareSuite;
   }

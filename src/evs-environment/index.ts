@@ -589,91 +589,11 @@ export interface EvsEnvironmentInitialVlansEdgeVTep {
 }
 
 export function evsEnvironmentInitialVlansEdgeVTepToTerraform(struct?: EvsEnvironmentInitialVlansEdgeVTep | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansEdgeVTepToHclTerraform(struct?: EvsEnvironmentInitialVlansEdgeVTep | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansEdgeVTepOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansEdgeVTep | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansEdgeVTep | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansExpansionVlan1 {
   /**
@@ -683,91 +603,11 @@ export interface EvsEnvironmentInitialVlansExpansionVlan1 {
 }
 
 export function evsEnvironmentInitialVlansExpansionVlan1ToTerraform(struct?: EvsEnvironmentInitialVlansExpansionVlan1 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansExpansionVlan1ToHclTerraform(struct?: EvsEnvironmentInitialVlansExpansionVlan1 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansExpansionVlan1OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansExpansionVlan1 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansExpansionVlan1 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansExpansionVlan2 {
   /**
@@ -777,91 +617,11 @@ export interface EvsEnvironmentInitialVlansExpansionVlan2 {
 }
 
 export function evsEnvironmentInitialVlansExpansionVlan2ToTerraform(struct?: EvsEnvironmentInitialVlansExpansionVlan2 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansExpansionVlan2ToHclTerraform(struct?: EvsEnvironmentInitialVlansExpansionVlan2 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansExpansionVlan2OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansExpansionVlan2 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansExpansionVlan2 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansHcx {
   /**
@@ -965,91 +725,11 @@ export interface EvsEnvironmentInitialVlansNsxUpLink {
 }
 
 export function evsEnvironmentInitialVlansNsxUpLinkToTerraform(struct?: EvsEnvironmentInitialVlansNsxUpLink | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansNsxUpLinkToHclTerraform(struct?: EvsEnvironmentInitialVlansNsxUpLink | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansNsxUpLinkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansNsxUpLink | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansNsxUpLink | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansVMotion {
   /**
@@ -1059,91 +739,11 @@ export interface EvsEnvironmentInitialVlansVMotion {
 }
 
 export function evsEnvironmentInitialVlansVMotionToTerraform(struct?: EvsEnvironmentInitialVlansVMotion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansVMotionToHclTerraform(struct?: EvsEnvironmentInitialVlansVMotion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansVMotionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansVMotion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansVMotion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansVSan {
   /**
@@ -1153,91 +753,11 @@ export interface EvsEnvironmentInitialVlansVSan {
 }
 
 export function evsEnvironmentInitialVlansVSanToTerraform(struct?: EvsEnvironmentInitialVlansVSan | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansVSanToHclTerraform(struct?: EvsEnvironmentInitialVlansVSan | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansVSanOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansVSan | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansVSan | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansVTep {
   /**
@@ -1247,91 +767,11 @@ export interface EvsEnvironmentInitialVlansVTep {
 }
 
 export function evsEnvironmentInitialVlansVTepToTerraform(struct?: EvsEnvironmentInitialVlansVTep | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansVTepToHclTerraform(struct?: EvsEnvironmentInitialVlansVTep | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansVTepOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansVTep | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansVTep | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansVmManagement {
   /**
@@ -1341,91 +781,11 @@ export interface EvsEnvironmentInitialVlansVmManagement {
 }
 
 export function evsEnvironmentInitialVlansVmManagementToTerraform(struct?: EvsEnvironmentInitialVlansVmManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansVmManagementToHclTerraform(struct?: EvsEnvironmentInitialVlansVmManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansVmManagementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansVmManagement | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansVmManagement | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlansVmkManagement {
   /**
@@ -1435,91 +795,11 @@ export interface EvsEnvironmentInitialVlansVmkManagement {
 }
 
 export function evsEnvironmentInitialVlansVmkManagementToTerraform(struct?: EvsEnvironmentInitialVlansVmkManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr: cdktn.stringToTerraform(struct!.cidr),
-  }
+  return evsEnvironmentInitialVlansHcxToTerraform(struct);
 }
-
 
 export function evsEnvironmentInitialVlansVmkManagementToHclTerraform(struct?: EvsEnvironmentInitialVlansVmkManagement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr: {
-      value: cdktn.stringToHclTerraform(struct!.cidr),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EvsEnvironmentInitialVlansVmkManagementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): EvsEnvironmentInitialVlansVmkManagement | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidr !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidr = this._cidr;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EvsEnvironmentInitialVlansVmkManagement | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidr = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidr = value.cidr;
-    }
-  }
-
-  // cidr - computed: true, optional: true, required: false
-  private _cidr?: string; 
-  public get cidr() {
-    return this.getStringAttribute('cidr');
-  }
-  public set cidr(value: string) {
-    this._cidr = value;
-  }
-  public resetCidr() {
-    this._cidr = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrInput() {
-    return this._cidr;
-  }
+  return evsEnvironmentInitialVlansHcxToHclTerraform(struct);
 }
 export interface EvsEnvironmentInitialVlans {
   /**
@@ -1578,18 +858,18 @@ export function evsEnvironmentInitialVlansToTerraform(struct?: EvsEnvironmentIni
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    edge_v_tep: evsEnvironmentInitialVlansEdgeVTepToTerraform(struct!.edgeVTep),
-    expansion_vlan_1: evsEnvironmentInitialVlansExpansionVlan1ToTerraform(struct!.expansionVlan1),
-    expansion_vlan_2: evsEnvironmentInitialVlansExpansionVlan2ToTerraform(struct!.expansionVlan2),
+    edge_v_tep: evsEnvironmentInitialVlansHcxToTerraform(struct!.edgeVTep),
+    expansion_vlan_1: evsEnvironmentInitialVlansHcxToTerraform(struct!.expansionVlan1),
+    expansion_vlan_2: evsEnvironmentInitialVlansHcxToTerraform(struct!.expansionVlan2),
     hcx: evsEnvironmentInitialVlansHcxToTerraform(struct!.hcx),
     hcx_network_acl_id: cdktn.stringToTerraform(struct!.hcxNetworkAclId),
     is_hcx_public: cdktn.booleanToTerraform(struct!.isHcxPublic),
-    nsx_up_link: evsEnvironmentInitialVlansNsxUpLinkToTerraform(struct!.nsxUpLink),
-    v_motion: evsEnvironmentInitialVlansVMotionToTerraform(struct!.vMotion),
-    v_san: evsEnvironmentInitialVlansVSanToTerraform(struct!.vSan),
-    v_tep: evsEnvironmentInitialVlansVTepToTerraform(struct!.vTep),
-    vm_management: evsEnvironmentInitialVlansVmManagementToTerraform(struct!.vmManagement),
-    vmk_management: evsEnvironmentInitialVlansVmkManagementToTerraform(struct!.vmkManagement),
+    nsx_up_link: evsEnvironmentInitialVlansHcxToTerraform(struct!.nsxUpLink),
+    v_motion: evsEnvironmentInitialVlansHcxToTerraform(struct!.vMotion),
+    v_san: evsEnvironmentInitialVlansHcxToTerraform(struct!.vSan),
+    v_tep: evsEnvironmentInitialVlansHcxToTerraform(struct!.vTep),
+    vm_management: evsEnvironmentInitialVlansHcxToTerraform(struct!.vmManagement),
+    vmk_management: evsEnvironmentInitialVlansHcxToTerraform(struct!.vmkManagement),
   }
 }
 
@@ -1601,22 +881,22 @@ export function evsEnvironmentInitialVlansToHclTerraform(struct?: EvsEnvironment
   }
   const attrs = {
     edge_v_tep: {
-      value: evsEnvironmentInitialVlansEdgeVTepToHclTerraform(struct!.edgeVTep),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.edgeVTep),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansEdgeVTep",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     expansion_vlan_1: {
-      value: evsEnvironmentInitialVlansExpansionVlan1ToHclTerraform(struct!.expansionVlan1),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.expansionVlan1),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansExpansionVlan1",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     expansion_vlan_2: {
-      value: evsEnvironmentInitialVlansExpansionVlan2ToHclTerraform(struct!.expansionVlan2),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.expansionVlan2),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansExpansionVlan2",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     hcx: {
       value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.hcx),
@@ -1637,40 +917,40 @@ export function evsEnvironmentInitialVlansToHclTerraform(struct?: EvsEnvironment
       storageClassType: "boolean",
     },
     nsx_up_link: {
-      value: evsEnvironmentInitialVlansNsxUpLinkToHclTerraform(struct!.nsxUpLink),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.nsxUpLink),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansNsxUpLink",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     v_motion: {
-      value: evsEnvironmentInitialVlansVMotionToHclTerraform(struct!.vMotion),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.vMotion),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansVMotion",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     v_san: {
-      value: evsEnvironmentInitialVlansVSanToHclTerraform(struct!.vSan),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.vSan),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansVSan",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     v_tep: {
-      value: evsEnvironmentInitialVlansVTepToHclTerraform(struct!.vTep),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.vTep),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansVTep",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     vm_management: {
-      value: evsEnvironmentInitialVlansVmManagementToHclTerraform(struct!.vmManagement),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.vmManagement),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansVmManagement",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
     vmk_management: {
-      value: evsEnvironmentInitialVlansVmkManagementToHclTerraform(struct!.vmkManagement),
+      value: evsEnvironmentInitialVlansHcxToHclTerraform(struct!.vmkManagement),
       isBlock: true,
       type: "struct",
-      storageClassType: "EvsEnvironmentInitialVlansVmkManagement",
+      storageClassType: "EvsEnvironmentInitialVlansHcx",
     },
   };
 
@@ -1787,7 +1067,7 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
   }
 
   // edge_v_tep - computed: true, optional: true, required: false
-  private _edgeVTep = new EvsEnvironmentInitialVlansEdgeVTepOutputReference(this, "edge_v_tep");
+  private _edgeVTep = new EvsEnvironmentInitialVlansHcxOutputReference(this, "edge_v_tep");
   public get edgeVTep() {
     return this._edgeVTep;
   }
@@ -1798,12 +1078,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._edgeVTep.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get edgeVTepInput() {
+  public get edgeVTepInput(): EvsEnvironmentInitialVlansEdgeVTep | cdktn.IResolvable | undefined {
     return this._edgeVTep.internalValue;
   }
 
   // expansion_vlan_1 - computed: true, optional: true, required: false
-  private _expansionVlan1 = new EvsEnvironmentInitialVlansExpansionVlan1OutputReference(this, "expansion_vlan_1");
+  private _expansionVlan1 = new EvsEnvironmentInitialVlansHcxOutputReference(this, "expansion_vlan_1");
   public get expansionVlan1() {
     return this._expansionVlan1;
   }
@@ -1814,12 +1094,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._expansionVlan1.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get expansionVlan1Input() {
+  public get expansionVlan1Input(): EvsEnvironmentInitialVlansExpansionVlan1 | cdktn.IResolvable | undefined {
     return this._expansionVlan1.internalValue;
   }
 
   // expansion_vlan_2 - computed: true, optional: true, required: false
-  private _expansionVlan2 = new EvsEnvironmentInitialVlansExpansionVlan2OutputReference(this, "expansion_vlan_2");
+  private _expansionVlan2 = new EvsEnvironmentInitialVlansHcxOutputReference(this, "expansion_vlan_2");
   public get expansionVlan2() {
     return this._expansionVlan2;
   }
@@ -1830,7 +1110,7 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._expansionVlan2.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get expansionVlan2Input() {
+  public get expansionVlan2Input(): EvsEnvironmentInitialVlansExpansionVlan2 | cdktn.IResolvable | undefined {
     return this._expansionVlan2.internalValue;
   }
 
@@ -1883,7 +1163,7 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
   }
 
   // nsx_up_link - computed: true, optional: true, required: false
-  private _nsxUpLink = new EvsEnvironmentInitialVlansNsxUpLinkOutputReference(this, "nsx_up_link");
+  private _nsxUpLink = new EvsEnvironmentInitialVlansHcxOutputReference(this, "nsx_up_link");
   public get nsxUpLink() {
     return this._nsxUpLink;
   }
@@ -1894,12 +1174,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._nsxUpLink.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nsxUpLinkInput() {
+  public get nsxUpLinkInput(): EvsEnvironmentInitialVlansNsxUpLink | cdktn.IResolvable | undefined {
     return this._nsxUpLink.internalValue;
   }
 
   // v_motion - computed: true, optional: true, required: false
-  private _vMotion = new EvsEnvironmentInitialVlansVMotionOutputReference(this, "v_motion");
+  private _vMotion = new EvsEnvironmentInitialVlansHcxOutputReference(this, "v_motion");
   public get vMotion() {
     return this._vMotion;
   }
@@ -1910,12 +1190,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._vMotion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vMotionInput() {
+  public get vMotionInput(): EvsEnvironmentInitialVlansVMotion | cdktn.IResolvable | undefined {
     return this._vMotion.internalValue;
   }
 
   // v_san - computed: true, optional: true, required: false
-  private _vSan = new EvsEnvironmentInitialVlansVSanOutputReference(this, "v_san");
+  private _vSan = new EvsEnvironmentInitialVlansHcxOutputReference(this, "v_san");
   public get vSan() {
     return this._vSan;
   }
@@ -1926,12 +1206,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._vSan.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vSanInput() {
+  public get vSanInput(): EvsEnvironmentInitialVlansVSan | cdktn.IResolvable | undefined {
     return this._vSan.internalValue;
   }
 
   // v_tep - computed: true, optional: true, required: false
-  private _vTep = new EvsEnvironmentInitialVlansVTepOutputReference(this, "v_tep");
+  private _vTep = new EvsEnvironmentInitialVlansHcxOutputReference(this, "v_tep");
   public get vTep() {
     return this._vTep;
   }
@@ -1942,12 +1222,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._vTep.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vTepInput() {
+  public get vTepInput(): EvsEnvironmentInitialVlansVTep | cdktn.IResolvable | undefined {
     return this._vTep.internalValue;
   }
 
   // vm_management - computed: true, optional: true, required: false
-  private _vmManagement = new EvsEnvironmentInitialVlansVmManagementOutputReference(this, "vm_management");
+  private _vmManagement = new EvsEnvironmentInitialVlansHcxOutputReference(this, "vm_management");
   public get vmManagement() {
     return this._vmManagement;
   }
@@ -1958,12 +1238,12 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._vmManagement.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vmManagementInput() {
+  public get vmManagementInput(): EvsEnvironmentInitialVlansVmManagement | cdktn.IResolvable | undefined {
     return this._vmManagement.internalValue;
   }
 
   // vmk_management - computed: true, optional: true, required: false
-  private _vmkManagement = new EvsEnvironmentInitialVlansVmkManagementOutputReference(this, "vmk_management");
+  private _vmkManagement = new EvsEnvironmentInitialVlansHcxOutputReference(this, "vmk_management");
   public get vmkManagement() {
     return this._vmkManagement;
   }
@@ -1974,7 +1254,7 @@ export class EvsEnvironmentInitialVlansOutputReference extends cdktn.ComplexObje
     this._vmkManagement.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vmkManagementInput() {
+  public get vmkManagementInput(): EvsEnvironmentInitialVlansVmkManagement | cdktn.IResolvable | undefined {
     return this._vmkManagement.internalValue;
   }
 }

@@ -364,114 +364,11 @@ export interface ConnectHoursOfOperationConfigStartTime {
 }
 
 export function connectHoursOfOperationConfigStartTimeToTerraform(struct?: ConnectHoursOfOperationConfigStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-  }
+  return connectHoursOfOperationConfigEndTimeToTerraform(struct);
 }
-
 
 export function connectHoursOfOperationConfigStartTimeToHclTerraform(struct?: ConnectHoursOfOperationConfigStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectHoursOfOperationConfigStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectHoursOfOperationConfigStartTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectHoursOfOperationConfigStartTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hours = undefined;
-      this._minutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-    }
-  }
-
-  // hours - computed: false, optional: false, required: true
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: false, required: true
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
+  return connectHoursOfOperationConfigEndTimeToHclTerraform(struct);
 }
 export interface ConnectHoursOfOperationConfigA {
   /**
@@ -502,7 +399,7 @@ export function connectHoursOfOperationConfigAToTerraform(struct?: ConnectHoursO
   return {
     day: cdktn.stringToTerraform(struct!.day),
     end_time: connectHoursOfOperationConfigEndTimeToTerraform(struct!.endTime),
-    start_time: connectHoursOfOperationConfigStartTimeToTerraform(struct!.startTime),
+    start_time: connectHoursOfOperationConfigEndTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -526,10 +423,10 @@ export function connectHoursOfOperationConfigAToHclTerraform(struct?: ConnectHou
       storageClassType: "ConnectHoursOfOperationConfigEndTime",
     },
     start_time: {
-      value: connectHoursOfOperationConfigStartTimeToHclTerraform(struct!.startTime),
+      value: connectHoursOfOperationConfigEndTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectHoursOfOperationConfigStartTime",
+      storageClassType: "ConnectHoursOfOperationConfigEndTime",
     },
   };
 
@@ -620,7 +517,7 @@ export class ConnectHoursOfOperationConfigAOutputReference extends cdktn.Complex
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new ConnectHoursOfOperationConfigStartTimeOutputReference(this, "start_time");
+  private _startTime = new ConnectHoursOfOperationConfigEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -628,7 +525,7 @@ export class ConnectHoursOfOperationConfigAOutputReference extends cdktn.Complex
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): ConnectHoursOfOperationConfigStartTime | cdktn.IResolvable | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -799,120 +696,11 @@ export interface ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigS
 }
 
 export function connectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeToTerraform(struct?: ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-  }
+  return connectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToTerraform(struct);
 }
-
 
 export function connectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeToHclTerraform(struct?: ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hours = undefined;
-      this._minutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-    }
-  }
-
-  // hours - computed: true, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: true, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
+  return connectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToHclTerraform(struct);
 }
 export interface ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfig {
   /**
@@ -943,7 +731,7 @@ export function connectHoursOfOperationHoursOfOperationOverridesOverrideConfigTo
   return {
     day: cdktn.stringToTerraform(struct!.day),
     end_time: connectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToTerraform(struct!.endTime),
-    start_time: connectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeToTerraform(struct!.startTime),
+    start_time: connectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -967,10 +755,10 @@ export function connectHoursOfOperationHoursOfOperationOverridesOverrideConfigTo
       storageClassType: "ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTime",
     },
     start_time: {
-      value: connectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeToHclTerraform(struct!.startTime),
+      value: connectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime",
+      storageClassType: "ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTime",
     },
   };
 
@@ -1067,7 +855,7 @@ export class ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutpu
   }
 
   // start_time - computed: true, optional: true, required: false
-  private _startTime = new ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTimeOutputReference(this, "start_time");
+  private _startTime = new ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigEndTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1078,7 +866,7 @@ export class ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigOutpu
     this._startTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): ConnectHoursOfOperationHoursOfOperationOverridesOverrideConfigStartTime | cdktn.IResolvable | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -1812,142 +1600,11 @@ export interface ConnectHoursOfOperationParentHoursOfOperations {
 }
 
 export function connectHoursOfOperationParentHoursOfOperationsToTerraform(struct?: ConnectHoursOfOperationParentHoursOfOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectHoursOfOperationChildHoursOfOperationsToTerraform(struct);
 }
-
 
 export function connectHoursOfOperationParentHoursOfOperationsToHclTerraform(struct?: ConnectHoursOfOperationParentHoursOfOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectHoursOfOperationParentHoursOfOperationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ConnectHoursOfOperationParentHoursOfOperations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectHoursOfOperationParentHoursOfOperations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-      this._name = value.name;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class ConnectHoursOfOperationParentHoursOfOperationsList extends cdktn.ComplexList {
-  public internalValue? : ConnectHoursOfOperationParentHoursOfOperations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ConnectHoursOfOperationParentHoursOfOperationsOutputReference {
-    return new ConnectHoursOfOperationParentHoursOfOperationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return connectHoursOfOperationChildHoursOfOperationsToHclTerraform(struct);
 }
 export interface ConnectHoursOfOperationTags {
   /**
@@ -2267,7 +1924,7 @@ export class ConnectHoursOfOperation extends cdktn.TerraformResource {
   }
 
   // parent_hours_of_operations - computed: true, optional: true, required: false
-  private _parentHoursOfOperations = new ConnectHoursOfOperationParentHoursOfOperationsList(this, "parent_hours_of_operations", false);
+  private _parentHoursOfOperations = new ConnectHoursOfOperationChildHoursOfOperationsList(this, "parent_hours_of_operations", false);
   public get parentHoursOfOperations() {
     return this._parentHoursOfOperations;
   }
@@ -2278,7 +1935,7 @@ export class ConnectHoursOfOperation extends cdktn.TerraformResource {
     this._parentHoursOfOperations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parentHoursOfOperationsInput() {
+  public get parentHoursOfOperationsInput(): ConnectHoursOfOperationParentHoursOfOperations[] | cdktn.IResolvable | undefined {
     return this._parentHoursOfOperations.internalValue;
   }
 
@@ -2323,7 +1980,7 @@ export class ConnectHoursOfOperation extends cdktn.TerraformResource {
       hours_of_operation_overrides: cdktn.listMapper(connectHoursOfOperationHoursOfOperationOverridesToTerraform, false)(this._hoursOfOperationOverrides.internalValue),
       instance_arn: cdktn.stringToTerraform(this._instanceArn),
       name: cdktn.stringToTerraform(this._name),
-      parent_hours_of_operations: cdktn.listMapper(connectHoursOfOperationParentHoursOfOperationsToTerraform, false)(this._parentHoursOfOperations.internalValue),
+      parent_hours_of_operations: cdktn.listMapper(connectHoursOfOperationChildHoursOfOperationsToTerraform, false)(this._parentHoursOfOperations.internalValue),
       tags: cdktn.listMapper(connectHoursOfOperationTagsToTerraform, false)(this._tags.internalValue),
       time_zone: cdktn.stringToTerraform(this._timeZone),
     };
@@ -2368,10 +2025,10 @@ export class ConnectHoursOfOperation extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       parent_hours_of_operations: {
-        value: cdktn.listMapperHcl(connectHoursOfOperationParentHoursOfOperationsToHclTerraform, false)(this._parentHoursOfOperations.internalValue),
+        value: cdktn.listMapperHcl(connectHoursOfOperationChildHoursOfOperationsToHclTerraform, false)(this._parentHoursOfOperations.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ConnectHoursOfOperationParentHoursOfOperationsList",
+        storageClassType: "ConnectHoursOfOperationChildHoursOfOperationsList",
       },
       tags: {
         value: cdktn.listMapperHcl(connectHoursOfOperationTagsToHclTerraform, false)(this._tags.internalValue),

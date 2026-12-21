@@ -351,120 +351,11 @@ export interface CloudformationLambdaHookStackFiltersStackRoles {
 }
 
 export function cloudformationLambdaHookStackFiltersStackRolesToTerraform(struct?: CloudformationLambdaHookStackFiltersStackRoles | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclude: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.exclude),
-    include: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.include),
-  }
+  return cloudformationLambdaHookStackFiltersStackNamesToTerraform(struct);
 }
-
 
 export function cloudformationLambdaHookStackFiltersStackRolesToHclTerraform(struct?: CloudformationLambdaHookStackFiltersStackRoles | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclude: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.exclude),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    include: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.include),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudformationLambdaHookStackFiltersStackRolesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CloudformationLambdaHookStackFiltersStackRoles | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exclude !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exclude = this._exclude;
-    }
-    if (this._include !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.include = this._include;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudformationLambdaHookStackFiltersStackRoles | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._exclude = undefined;
-      this._include = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._exclude = value.exclude;
-      this._include = value.include;
-    }
-  }
-
-  // exclude - computed: true, optional: true, required: false
-  private _exclude?: string[]; 
-  public get exclude() {
-    return cdktn.Fn.tolist(this.getListAttribute('exclude'));
-  }
-  public set exclude(value: string[]) {
-    this._exclude = value;
-  }
-  public resetExclude() {
-    this._exclude = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludeInput() {
-    return this._exclude;
-  }
-
-  // include - computed: true, optional: true, required: false
-  private _include?: string[]; 
-  public get include() {
-    return cdktn.Fn.tolist(this.getListAttribute('include'));
-  }
-  public set include(value: string[]) {
-    this._include = value;
-  }
-  public resetInclude() {
-    this._include = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeInput() {
-    return this._include;
-  }
+  return cloudformationLambdaHookStackFiltersStackNamesToHclTerraform(struct);
 }
 export interface CloudformationLambdaHookStackFilters {
   /**
@@ -495,7 +386,7 @@ export function cloudformationLambdaHookStackFiltersToTerraform(struct?: Cloudfo
   return {
     filtering_criteria: cdktn.stringToTerraform(struct!.filteringCriteria),
     stack_names: cloudformationLambdaHookStackFiltersStackNamesToTerraform(struct!.stackNames),
-    stack_roles: cloudformationLambdaHookStackFiltersStackRolesToTerraform(struct!.stackRoles),
+    stack_roles: cloudformationLambdaHookStackFiltersStackNamesToTerraform(struct!.stackRoles),
   }
 }
 
@@ -519,10 +410,10 @@ export function cloudformationLambdaHookStackFiltersToHclTerraform(struct?: Clou
       storageClassType: "CloudformationLambdaHookStackFiltersStackNames",
     },
     stack_roles: {
-      value: cloudformationLambdaHookStackFiltersStackRolesToHclTerraform(struct!.stackRoles),
+      value: cloudformationLambdaHookStackFiltersStackNamesToHclTerraform(struct!.stackRoles),
       isBlock: true,
       type: "struct",
-      storageClassType: "CloudformationLambdaHookStackFiltersStackRoles",
+      storageClassType: "CloudformationLambdaHookStackFiltersStackNames",
     },
   };
 
@@ -617,7 +508,7 @@ export class CloudformationLambdaHookStackFiltersOutputReference extends cdktn.C
   }
 
   // stack_roles - computed: true, optional: true, required: false
-  private _stackRoles = new CloudformationLambdaHookStackFiltersStackRolesOutputReference(this, "stack_roles");
+  private _stackRoles = new CloudformationLambdaHookStackFiltersStackNamesOutputReference(this, "stack_roles");
   public get stackRoles() {
     return this._stackRoles;
   }
@@ -628,7 +519,7 @@ export class CloudformationLambdaHookStackFiltersOutputReference extends cdktn.C
     this._stackRoles.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stackRolesInput() {
+  public get stackRolesInput(): CloudformationLambdaHookStackFiltersStackRoles | cdktn.IResolvable | undefined {
     return this._stackRoles.internalValue;
   }
 }

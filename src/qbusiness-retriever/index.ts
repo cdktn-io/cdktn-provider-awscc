@@ -139,91 +139,11 @@ export interface QbusinessRetrieverConfigurationNativeIndexConfiguration {
 }
 
 export function qbusinessRetrieverConfigurationNativeIndexConfigurationToTerraform(struct?: QbusinessRetrieverConfigurationNativeIndexConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    index_id: cdktn.stringToTerraform(struct!.indexId),
-  }
+  return qbusinessRetrieverConfigurationKendraIndexConfigurationToTerraform(struct);
 }
-
 
 export function qbusinessRetrieverConfigurationNativeIndexConfigurationToHclTerraform(struct?: QbusinessRetrieverConfigurationNativeIndexConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    index_id: {
-      value: cdktn.stringToHclTerraform(struct!.indexId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QbusinessRetrieverConfigurationNativeIndexConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QbusinessRetrieverConfigurationNativeIndexConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._indexId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.indexId = this._indexId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QbusinessRetrieverConfigurationNativeIndexConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._indexId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._indexId = value.indexId;
-    }
-  }
-
-  // index_id - computed: true, optional: true, required: false
-  private _indexId?: string; 
-  public get indexId() {
-    return this.getStringAttribute('index_id');
-  }
-  public set indexId(value: string) {
-    this._indexId = value;
-  }
-  public resetIndexId() {
-    this._indexId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get indexIdInput() {
-    return this._indexId;
-  }
+  return qbusinessRetrieverConfigurationKendraIndexConfigurationToHclTerraform(struct);
 }
 export interface QbusinessRetrieverConfiguration {
   /**
@@ -243,7 +163,7 @@ export function qbusinessRetrieverConfigurationToTerraform(struct?: QbusinessRet
   }
   return {
     kendra_index_configuration: qbusinessRetrieverConfigurationKendraIndexConfigurationToTerraform(struct!.kendraIndexConfiguration),
-    native_index_configuration: qbusinessRetrieverConfigurationNativeIndexConfigurationToTerraform(struct!.nativeIndexConfiguration),
+    native_index_configuration: qbusinessRetrieverConfigurationKendraIndexConfigurationToTerraform(struct!.nativeIndexConfiguration),
   }
 }
 
@@ -261,10 +181,10 @@ export function qbusinessRetrieverConfigurationToHclTerraform(struct?: Qbusiness
       storageClassType: "QbusinessRetrieverConfigurationKendraIndexConfiguration",
     },
     native_index_configuration: {
-      value: qbusinessRetrieverConfigurationNativeIndexConfigurationToHclTerraform(struct!.nativeIndexConfiguration),
+      value: qbusinessRetrieverConfigurationKendraIndexConfigurationToHclTerraform(struct!.nativeIndexConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "QbusinessRetrieverConfigurationNativeIndexConfiguration",
+      storageClassType: "QbusinessRetrieverConfigurationKendraIndexConfiguration",
     },
   };
 
@@ -337,7 +257,7 @@ export class QbusinessRetrieverConfigurationOutputReference extends cdktn.Comple
   }
 
   // native_index_configuration - computed: true, optional: true, required: false
-  private _nativeIndexConfiguration = new QbusinessRetrieverConfigurationNativeIndexConfigurationOutputReference(this, "native_index_configuration");
+  private _nativeIndexConfiguration = new QbusinessRetrieverConfigurationKendraIndexConfigurationOutputReference(this, "native_index_configuration");
   public get nativeIndexConfiguration() {
     return this._nativeIndexConfiguration;
   }
@@ -348,7 +268,7 @@ export class QbusinessRetrieverConfigurationOutputReference extends cdktn.Comple
     this._nativeIndexConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nativeIndexConfigurationInput() {
+  public get nativeIndexConfigurationInput(): QbusinessRetrieverConfigurationNativeIndexConfiguration | cdktn.IResolvable | undefined {
     return this._nativeIndexConfiguration.internalValue;
   }
 }

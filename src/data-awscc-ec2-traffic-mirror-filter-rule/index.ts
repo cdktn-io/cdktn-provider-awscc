@@ -26,60 +26,11 @@ export interface DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRange {
 }
 
 export function dataAwsccEc2TrafficMirrorFilterRuleDestinationPortRangeToTerraform(struct?: DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2TrafficMirrorFilterRuleSourcePortRangeToTerraform(struct);
 }
-
 
 export function dataAwsccEc2TrafficMirrorFilterRuleDestinationPortRangeToHclTerraform(struct?: DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // from_port - computed: true, optional: false, required: false
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-
-  // to_port - computed: true, optional: false, required: false
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
+  return dataAwsccEc2TrafficMirrorFilterRuleSourcePortRangeToHclTerraform(struct);
 }
 export interface DataAwsccEc2TrafficMirrorFilterRuleSourcePortRange {
 }
@@ -290,7 +241,7 @@ export class DataAwsccEc2TrafficMirrorFilterRule extends cdktn.TerraformDataSour
   }
 
   // destination_port_range - computed: true, optional: false, required: false
-  private _destinationPortRange = new DataAwsccEc2TrafficMirrorFilterRuleDestinationPortRangeOutputReference(this, "destination_port_range");
+  private _destinationPortRange = new DataAwsccEc2TrafficMirrorFilterRuleSourcePortRangeOutputReference(this, "destination_port_range");
   public get destinationPortRange() {
     return this._destinationPortRange;
   }

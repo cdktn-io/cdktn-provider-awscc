@@ -85,55 +85,11 @@ export interface DataAwsccIotanalyticsDatasetActionsContainerActionVariablesData
 }
 
 export function dataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueToTerraform(struct?: DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotanalyticsDatasetTriggersTriggeringDatasetToTerraform(struct);
 }
-
 
 export function dataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueToHclTerraform(struct?: DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // dataset_name - computed: true, optional: false, required: false
-  public get datasetName() {
-    return this.getStringAttribute('dataset_name');
-  }
+  return dataAwsccIotanalyticsDatasetTriggersTriggeringDatasetToHclTerraform(struct);
 }
 export interface DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputFileUriValue {
 }
@@ -241,7 +197,7 @@ export class DataAwsccIotanalyticsDatasetActionsContainerActionVariablesOutputRe
   }
 
   // dataset_content_version_value - computed: true, optional: false, required: false
-  private _datasetContentVersionValue = new DataAwsccIotanalyticsDatasetActionsContainerActionVariablesDatasetContentVersionValueOutputReference(this, "dataset_content_version_value");
+  private _datasetContentVersionValue = new DataAwsccIotanalyticsDatasetTriggersTriggeringDatasetOutputReference(this, "dataset_content_version_value");
   public get datasetContentVersionValue() {
     return this._datasetContentVersionValue;
   }

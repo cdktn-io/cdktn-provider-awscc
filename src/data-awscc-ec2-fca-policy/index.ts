@@ -26,206 +26,31 @@ export interface DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecific
 }
 
 export function dataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct?: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct?: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cidr_label - computed: true, optional: false, required: false
-  public get cidrLabel() {
-    return this.getStringAttribute('cidr_label');
-  }
-
-  // cidr_range - computed: true, optional: false, required: false
-  public get cidrRange() {
-    return this.getStringAttribute('cidr_range');
-  }
-}
-
-export class DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference {
-    return new DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct);
 }
 export interface DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications {
 }
 
 export function dataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct?: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct?: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecifications | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // prefixes - computed: true, optional: false, required: false
-  private _prefixes = new DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsPrefixesList(this, "prefixes", false);
-  public get prefixes() {
-    return this._prefixes;
-  }
-
-  // prefixes_type - computed: true, optional: false, required: false
-  public get prefixesType() {
-    return this.getStringAttribute('prefixes_type');
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct);
 }
 export interface DataAwsccEc2FcaPolicyInstanceFcaPolicyDocument {
 }
 
 export function dataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentToTerraform(struct?: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocument): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentToHclTerraform(struct?: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocument): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2FcaPolicyInstanceFcaPolicyDocument | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FcaPolicyInstanceFcaPolicyDocument | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cidr_range_specifications - computed: true, optional: false, required: false
-  private _cidrRangeSpecifications = new DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentCidrRangeSpecificationsOutputReference(this, "cidr_range_specifications");
-  public get cidrRangeSpecifications() {
-    return this._cidrRangeSpecifications;
-  }
-
-  // dimensions - computed: true, optional: false, required: false
-  public get dimensions() {
-    return this.getListAttribute('dimensions');
-  }
-
-  // reporting_granularity - computed: true, optional: false, required: false
-  public get reportingGranularity() {
-    return this.getListAttribute('reporting_granularity');
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentToHclTerraform(struct);
 }
 export interface DataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixes {
 }
@@ -436,206 +261,31 @@ export interface DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecification
 }
 
 export function dataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct?: DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct?: DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cidr_label - computed: true, optional: false, required: false
-  public get cidrLabel() {
-    return this.getStringAttribute('cidr_label');
-  }
-
-  // cidr_range - computed: true, optional: false, required: false
-  public get cidrRange() {
-    return this.getStringAttribute('cidr_range');
-  }
-}
-
-export class DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference {
-    return new DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsPrefixesToHclTerraform(struct);
 }
 export interface DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications {
 }
 
 export function dataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct?: DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct?: DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecifications | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // prefixes - computed: true, optional: false, required: false
-  private _prefixes = new DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsPrefixesList(this, "prefixes", false);
-  public get prefixes() {
-    return this._prefixes;
-  }
-
-  // prefixes_type - computed: true, optional: false, required: false
-  public get prefixesType() {
-    return this.getStringAttribute('prefixes_type');
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentCidrRangeSpecificationsToHclTerraform(struct);
 }
 export interface DataAwsccEc2FcaPolicyPcxFcaPolicyDocument {
 }
 
 export function dataAwsccEc2FcaPolicyPcxFcaPolicyDocumentToTerraform(struct?: DataAwsccEc2FcaPolicyPcxFcaPolicyDocument): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentToTerraform(struct);
 }
-
 
 export function dataAwsccEc2FcaPolicyPcxFcaPolicyDocumentToHclTerraform(struct?: DataAwsccEc2FcaPolicyPcxFcaPolicyDocument): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEc2FcaPolicyPcxFcaPolicyDocument | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEc2FcaPolicyPcxFcaPolicyDocument | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cidr_range_specifications - computed: true, optional: false, required: false
-  private _cidrRangeSpecifications = new DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentCidrRangeSpecificationsOutputReference(this, "cidr_range_specifications");
-  public get cidrRangeSpecifications() {
-    return this._cidrRangeSpecifications;
-  }
-
-  // dimensions - computed: true, optional: false, required: false
-  public get dimensions() {
-    return this.getListAttribute('dimensions');
-  }
-
-  // reporting_granularity - computed: true, optional: false, required: false
-  public get reportingGranularity() {
-    return this.getListAttribute('reporting_granularity');
-  }
+  return dataAwsccEc2FcaPolicyNatFcaPolicyDocumentToHclTerraform(struct);
 }
 export interface DataAwsccEc2FcaPolicyTags {
 }
@@ -805,7 +455,7 @@ export class DataAwsccEc2FcaPolicy extends cdktn.TerraformDataSource {
   }
 
   // instance_fca_policy_document - computed: true, optional: false, required: false
-  private _instanceFcaPolicyDocument = new DataAwsccEc2FcaPolicyInstanceFcaPolicyDocumentOutputReference(this, "instance_fca_policy_document");
+  private _instanceFcaPolicyDocument = new DataAwsccEc2FcaPolicyNatFcaPolicyDocumentOutputReference(this, "instance_fca_policy_document");
   public get instanceFcaPolicyDocument() {
     return this._instanceFcaPolicyDocument;
   }
@@ -832,7 +482,7 @@ export class DataAwsccEc2FcaPolicy extends cdktn.TerraformDataSource {
   }
 
   // pcx_fca_policy_document - computed: true, optional: false, required: false
-  private _pcxFcaPolicyDocument = new DataAwsccEc2FcaPolicyPcxFcaPolicyDocumentOutputReference(this, "pcx_fca_policy_document");
+  private _pcxFcaPolicyDocument = new DataAwsccEc2FcaPolicyNatFcaPolicyDocumentOutputReference(this, "pcx_fca_policy_document");
   public get pcxFcaPolicyDocument() {
     return this._pcxFcaPolicyDocument;
   }

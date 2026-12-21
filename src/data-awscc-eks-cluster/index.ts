@@ -816,55 +816,11 @@ export interface DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancing 
 }
 
 export function dataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancingToTerraform(struct?: DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEksClusterZonalShiftConfigToTerraform(struct);
 }
-
 
 export function dataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancingToHclTerraform(struct?: DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancing): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancing | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancing | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
+  return dataAwsccEksClusterZonalShiftConfigToHclTerraform(struct);
 }
 export interface DataAwsccEksClusterKubernetesNetworkConfig {
 }
@@ -916,7 +872,7 @@ export class DataAwsccEksClusterKubernetesNetworkConfigOutputReference extends c
   }
 
   // elastic_load_balancing - computed: true, optional: false, required: false
-  private _elasticLoadBalancing = new DataAwsccEksClusterKubernetesNetworkConfigElasticLoadBalancingOutputReference(this, "elastic_load_balancing");
+  private _elasticLoadBalancing = new DataAwsccEksClusterZonalShiftConfigOutputReference(this, "elastic_load_balancing");
   public get elasticLoadBalancing() {
     return this._elasticLoadBalancing;
   }
@@ -1314,76 +1270,11 @@ export interface DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworks {
 }
 
 export function dataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksToTerraform(struct?: DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEksClusterRemoteNetworkConfigRemotePodNetworksToTerraform(struct);
 }
-
 
 export function dataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksToHclTerraform(struct?: DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworks): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworks | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworks | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // cidrs - computed: true, optional: false, required: false
-  public get cidrs() {
-    return this.getListAttribute('cidrs');
-  }
-}
-
-export class DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksOutputReference {
-    return new DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccEksClusterRemoteNetworkConfigRemotePodNetworksToHclTerraform(struct);
 }
 export interface DataAwsccEksClusterRemoteNetworkConfigRemotePodNetworks {
 }
@@ -1510,7 +1401,7 @@ export class DataAwsccEksClusterRemoteNetworkConfigOutputReference extends cdktn
   }
 
   // remote_node_networks - computed: true, optional: false, required: false
-  private _remoteNodeNetworks = new DataAwsccEksClusterRemoteNetworkConfigRemoteNodeNetworksList(this, "remote_node_networks", false);
+  private _remoteNodeNetworks = new DataAwsccEksClusterRemoteNetworkConfigRemotePodNetworksList(this, "remote_node_networks", false);
   public get remoteNodeNetworks() {
     return this._remoteNodeNetworks;
   }
@@ -1658,55 +1549,11 @@ export interface DataAwsccEksClusterStorageConfigBlockStorage {
 }
 
 export function dataAwsccEksClusterStorageConfigBlockStorageToTerraform(struct?: DataAwsccEksClusterStorageConfigBlockStorage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccEksClusterZonalShiftConfigToTerraform(struct);
 }
-
 
 export function dataAwsccEksClusterStorageConfigBlockStorageToHclTerraform(struct?: DataAwsccEksClusterStorageConfigBlockStorage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccEksClusterStorageConfigBlockStorageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccEksClusterStorageConfigBlockStorage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccEksClusterStorageConfigBlockStorage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // enabled - computed: true, optional: false, required: false
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
+  return dataAwsccEksClusterZonalShiftConfigToHclTerraform(struct);
 }
 export interface DataAwsccEksClusterStorageConfig {
 }
@@ -1758,7 +1605,7 @@ export class DataAwsccEksClusterStorageConfigOutputReference extends cdktn.Compl
   }
 
   // block_storage - computed: true, optional: false, required: false
-  private _blockStorage = new DataAwsccEksClusterStorageConfigBlockStorageOutputReference(this, "block_storage");
+  private _blockStorage = new DataAwsccEksClusterZonalShiftConfigOutputReference(this, "block_storage");
   public get blockStorage() {
     return this._blockStorage;
   }

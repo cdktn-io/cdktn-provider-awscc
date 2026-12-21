@@ -1929,149 +1929,11 @@ export interface ConnectWorkspaceThemeLightPaletteCanvas {
 }
 
 export function connectWorkspaceThemeLightPaletteCanvasToTerraform(struct?: ConnectWorkspaceThemeLightPaletteCanvas | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    active_background: cdktn.stringToTerraform(struct!.activeBackground),
-    container_background: cdktn.stringToTerraform(struct!.containerBackground),
-    page_background: cdktn.stringToTerraform(struct!.pageBackground),
-  }
+  return connectWorkspaceThemeDarkPaletteCanvasToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightPaletteCanvasToHclTerraform(struct?: ConnectWorkspaceThemeLightPaletteCanvas | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    active_background: {
-      value: cdktn.stringToHclTerraform(struct!.activeBackground),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    container_background: {
-      value: cdktn.stringToHclTerraform(struct!.containerBackground),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    page_background: {
-      value: cdktn.stringToHclTerraform(struct!.pageBackground),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightPaletteCanvasOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightPaletteCanvas | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._activeBackground !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.activeBackground = this._activeBackground;
-    }
-    if (this._containerBackground !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerBackground = this._containerBackground;
-    }
-    if (this._pageBackground !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pageBackground = this._pageBackground;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightPaletteCanvas | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._activeBackground = undefined;
-      this._containerBackground = undefined;
-      this._pageBackground = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._activeBackground = value.activeBackground;
-      this._containerBackground = value.containerBackground;
-      this._pageBackground = value.pageBackground;
-    }
-  }
-
-  // active_background - computed: true, optional: true, required: false
-  private _activeBackground?: string; 
-  public get activeBackground() {
-    return this.getStringAttribute('active_background');
-  }
-  public set activeBackground(value: string) {
-    this._activeBackground = value;
-  }
-  public resetActiveBackground() {
-    this._activeBackground = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get activeBackgroundInput() {
-    return this._activeBackground;
-  }
-
-  // container_background - computed: true, optional: true, required: false
-  private _containerBackground?: string; 
-  public get containerBackground() {
-    return this.getStringAttribute('container_background');
-  }
-  public set containerBackground(value: string) {
-    this._containerBackground = value;
-  }
-  public resetContainerBackground() {
-    this._containerBackground = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerBackgroundInput() {
-    return this._containerBackground;
-  }
-
-  // page_background - computed: true, optional: true, required: false
-  private _pageBackground?: string; 
-  public get pageBackground() {
-    return this.getStringAttribute('page_background');
-  }
-  public set pageBackground(value: string) {
-    this._pageBackground = value;
-  }
-  public resetPageBackground() {
-    this._pageBackground = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pageBackgroundInput() {
-    return this._pageBackground;
-  }
+  return connectWorkspaceThemeDarkPaletteCanvasToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLightPaletteHeader {
   /**
@@ -2093,178 +1955,11 @@ export interface ConnectWorkspaceThemeLightPaletteHeader {
 }
 
 export function connectWorkspaceThemeLightPaletteHeaderToTerraform(struct?: ConnectWorkspaceThemeLightPaletteHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    background: cdktn.stringToTerraform(struct!.background),
-    invert_actions_colors: cdktn.booleanToTerraform(struct!.invertActionsColors),
-    text: cdktn.stringToTerraform(struct!.text),
-    text_hover: cdktn.stringToTerraform(struct!.textHover),
-  }
+  return connectWorkspaceThemeDarkPaletteHeaderToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightPaletteHeaderToHclTerraform(struct?: ConnectWorkspaceThemeLightPaletteHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    background: {
-      value: cdktn.stringToHclTerraform(struct!.background),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_actions_colors: {
-      value: cdktn.booleanToHclTerraform(struct!.invertActionsColors),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_hover: {
-      value: cdktn.stringToHclTerraform(struct!.textHover),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightPaletteHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightPaletteHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._background !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.background = this._background;
-    }
-    if (this._invertActionsColors !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertActionsColors = this._invertActionsColors;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    if (this._textHover !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textHover = this._textHover;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightPaletteHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._background = undefined;
-      this._invertActionsColors = undefined;
-      this._text = undefined;
-      this._textHover = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._background = value.background;
-      this._invertActionsColors = value.invertActionsColors;
-      this._text = value.text;
-      this._textHover = value.textHover;
-    }
-  }
-
-  // background - computed: true, optional: true, required: false
-  private _background?: string; 
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-  public set background(value: string) {
-    this._background = value;
-  }
-  public resetBackground() {
-    this._background = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backgroundInput() {
-    return this._background;
-  }
-
-  // invert_actions_colors - computed: true, optional: true, required: false
-  private _invertActionsColors?: boolean | cdktn.IResolvable; 
-  public get invertActionsColors() {
-    return this.getBooleanAttribute('invert_actions_colors');
-  }
-  public set invertActionsColors(value: boolean | cdktn.IResolvable) {
-    this._invertActionsColors = value;
-  }
-  public resetInvertActionsColors() {
-    this._invertActionsColors = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertActionsColorsInput() {
-    return this._invertActionsColors;
-  }
-
-  // text - computed: true, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
-
-  // text_hover - computed: true, optional: true, required: false
-  private _textHover?: string; 
-  public get textHover() {
-    return this.getStringAttribute('text_hover');
-  }
-  public set textHover(value: string) {
-    this._textHover = value;
-  }
-  public resetTextHover() {
-    this._textHover = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textHoverInput() {
-    return this._textHover;
-  }
+  return connectWorkspaceThemeDarkPaletteHeaderToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLightPaletteNavigation {
   /**
@@ -2298,265 +1993,11 @@ export interface ConnectWorkspaceThemeLightPaletteNavigation {
 }
 
 export function connectWorkspaceThemeLightPaletteNavigationToTerraform(struct?: ConnectWorkspaceThemeLightPaletteNavigation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    background: cdktn.stringToTerraform(struct!.background),
-    invert_actions_colors: cdktn.booleanToTerraform(struct!.invertActionsColors),
-    text: cdktn.stringToTerraform(struct!.text),
-    text_active: cdktn.stringToTerraform(struct!.textActive),
-    text_background_active: cdktn.stringToTerraform(struct!.textBackgroundActive),
-    text_background_hover: cdktn.stringToTerraform(struct!.textBackgroundHover),
-    text_hover: cdktn.stringToTerraform(struct!.textHover),
-  }
+  return connectWorkspaceThemeDarkPaletteNavigationToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightPaletteNavigationToHclTerraform(struct?: ConnectWorkspaceThemeLightPaletteNavigation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    background: {
-      value: cdktn.stringToHclTerraform(struct!.background),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_actions_colors: {
-      value: cdktn.booleanToHclTerraform(struct!.invertActionsColors),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_active: {
-      value: cdktn.stringToHclTerraform(struct!.textActive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_background_active: {
-      value: cdktn.stringToHclTerraform(struct!.textBackgroundActive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_background_hover: {
-      value: cdktn.stringToHclTerraform(struct!.textBackgroundHover),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_hover: {
-      value: cdktn.stringToHclTerraform(struct!.textHover),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightPaletteNavigationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightPaletteNavigation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._background !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.background = this._background;
-    }
-    if (this._invertActionsColors !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertActionsColors = this._invertActionsColors;
-    }
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    if (this._textActive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textActive = this._textActive;
-    }
-    if (this._textBackgroundActive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textBackgroundActive = this._textBackgroundActive;
-    }
-    if (this._textBackgroundHover !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textBackgroundHover = this._textBackgroundHover;
-    }
-    if (this._textHover !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textHover = this._textHover;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightPaletteNavigation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._background = undefined;
-      this._invertActionsColors = undefined;
-      this._text = undefined;
-      this._textActive = undefined;
-      this._textBackgroundActive = undefined;
-      this._textBackgroundHover = undefined;
-      this._textHover = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._background = value.background;
-      this._invertActionsColors = value.invertActionsColors;
-      this._text = value.text;
-      this._textActive = value.textActive;
-      this._textBackgroundActive = value.textBackgroundActive;
-      this._textBackgroundHover = value.textBackgroundHover;
-      this._textHover = value.textHover;
-    }
-  }
-
-  // background - computed: true, optional: true, required: false
-  private _background?: string; 
-  public get background() {
-    return this.getStringAttribute('background');
-  }
-  public set background(value: string) {
-    this._background = value;
-  }
-  public resetBackground() {
-    this._background = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get backgroundInput() {
-    return this._background;
-  }
-
-  // invert_actions_colors - computed: true, optional: true, required: false
-  private _invertActionsColors?: boolean | cdktn.IResolvable; 
-  public get invertActionsColors() {
-    return this.getBooleanAttribute('invert_actions_colors');
-  }
-  public set invertActionsColors(value: boolean | cdktn.IResolvable) {
-    this._invertActionsColors = value;
-  }
-  public resetInvertActionsColors() {
-    this._invertActionsColors = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertActionsColorsInput() {
-    return this._invertActionsColors;
-  }
-
-  // text - computed: true, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
-
-  // text_active - computed: true, optional: true, required: false
-  private _textActive?: string; 
-  public get textActive() {
-    return this.getStringAttribute('text_active');
-  }
-  public set textActive(value: string) {
-    this._textActive = value;
-  }
-  public resetTextActive() {
-    this._textActive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textActiveInput() {
-    return this._textActive;
-  }
-
-  // text_background_active - computed: true, optional: true, required: false
-  private _textBackgroundActive?: string; 
-  public get textBackgroundActive() {
-    return this.getStringAttribute('text_background_active');
-  }
-  public set textBackgroundActive(value: string) {
-    this._textBackgroundActive = value;
-  }
-  public resetTextBackgroundActive() {
-    this._textBackgroundActive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textBackgroundActiveInput() {
-    return this._textBackgroundActive;
-  }
-
-  // text_background_hover - computed: true, optional: true, required: false
-  private _textBackgroundHover?: string; 
-  public get textBackgroundHover() {
-    return this.getStringAttribute('text_background_hover');
-  }
-  public set textBackgroundHover(value: string) {
-    this._textBackgroundHover = value;
-  }
-  public resetTextBackgroundHover() {
-    this._textBackgroundHover = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textBackgroundHoverInput() {
-    return this._textBackgroundHover;
-  }
-
-  // text_hover - computed: true, optional: true, required: false
-  private _textHover?: string; 
-  public get textHover() {
-    return this.getStringAttribute('text_hover');
-  }
-  public set textHover(value: string) {
-    this._textHover = value;
-  }
-  public resetTextHover() {
-    this._textHover = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textHoverInput() {
-    return this._textHover;
-  }
+  return connectWorkspaceThemeDarkPaletteNavigationToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLightPalettePrimary {
   /**
@@ -2574,149 +2015,11 @@ export interface ConnectWorkspaceThemeLightPalettePrimary {
 }
 
 export function connectWorkspaceThemeLightPalettePrimaryToTerraform(struct?: ConnectWorkspaceThemeLightPalettePrimary | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    active: cdktn.stringToTerraform(struct!.active),
-    contrast_text: cdktn.stringToTerraform(struct!.contrastText),
-    default: cdktn.stringToTerraform(struct!.default),
-  }
+  return connectWorkspaceThemeDarkPalettePrimaryToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightPalettePrimaryToHclTerraform(struct?: ConnectWorkspaceThemeLightPalettePrimary | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    active: {
-      value: cdktn.stringToHclTerraform(struct!.active),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    contrast_text: {
-      value: cdktn.stringToHclTerraform(struct!.contrastText),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    default: {
-      value: cdktn.stringToHclTerraform(struct!.default),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightPalettePrimaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightPalettePrimary | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._active !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.active = this._active;
-    }
-    if (this._contrastText !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contrastText = this._contrastText;
-    }
-    if (this._default !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.default = this._default;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightPalettePrimary | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._active = undefined;
-      this._contrastText = undefined;
-      this._default = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._active = value.active;
-      this._contrastText = value.contrastText;
-      this._default = value.default;
-    }
-  }
-
-  // active - computed: true, optional: true, required: false
-  private _active?: string; 
-  public get active() {
-    return this.getStringAttribute('active');
-  }
-  public set active(value: string) {
-    this._active = value;
-  }
-  public resetActive() {
-    this._active = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get activeInput() {
-    return this._active;
-  }
-
-  // contrast_text - computed: true, optional: true, required: false
-  private _contrastText?: string; 
-  public get contrastText() {
-    return this.getStringAttribute('contrast_text');
-  }
-  public set contrastText(value: string) {
-    this._contrastText = value;
-  }
-  public resetContrastText() {
-    this._contrastText = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contrastTextInput() {
-    return this._contrastText;
-  }
-
-  // default - computed: true, optional: true, required: false
-  private _default?: string; 
-  public get default() {
-    return this.getStringAttribute('default');
-  }
-  public set default(value: string) {
-    this._default = value;
-  }
-  public resetDefault() {
-    this._default = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultInput() {
-    return this._default;
-  }
+  return connectWorkspaceThemeDarkPalettePrimaryToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLightPalette {
   /**
@@ -2738,178 +2041,11 @@ export interface ConnectWorkspaceThemeLightPalette {
 }
 
 export function connectWorkspaceThemeLightPaletteToTerraform(struct?: ConnectWorkspaceThemeLightPalette | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    canvas: connectWorkspaceThemeLightPaletteCanvasToTerraform(struct!.canvas),
-    header: connectWorkspaceThemeLightPaletteHeaderToTerraform(struct!.header),
-    navigation: connectWorkspaceThemeLightPaletteNavigationToTerraform(struct!.navigation),
-    primary: connectWorkspaceThemeLightPalettePrimaryToTerraform(struct!.primary),
-  }
+  return connectWorkspaceThemeDarkPaletteToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightPaletteToHclTerraform(struct?: ConnectWorkspaceThemeLightPalette | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    canvas: {
-      value: connectWorkspaceThemeLightPaletteCanvasToHclTerraform(struct!.canvas),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightPaletteCanvas",
-    },
-    header: {
-      value: connectWorkspaceThemeLightPaletteHeaderToHclTerraform(struct!.header),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightPaletteHeader",
-    },
-    navigation: {
-      value: connectWorkspaceThemeLightPaletteNavigationToHclTerraform(struct!.navigation),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightPaletteNavigation",
-    },
-    primary: {
-      value: connectWorkspaceThemeLightPalettePrimaryToHclTerraform(struct!.primary),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightPalettePrimary",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightPaletteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightPalette | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._canvas?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.canvas = this._canvas?.internalValue;
-    }
-    if (this._header?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.header = this._header?.internalValue;
-    }
-    if (this._navigation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.navigation = this._navigation?.internalValue;
-    }
-    if (this._primary?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.primary = this._primary?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightPalette | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._canvas.internalValue = undefined;
-      this._header.internalValue = undefined;
-      this._navigation.internalValue = undefined;
-      this._primary.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._canvas.internalValue = value.canvas;
-      this._header.internalValue = value.header;
-      this._navigation.internalValue = value.navigation;
-      this._primary.internalValue = value.primary;
-    }
-  }
-
-  // canvas - computed: true, optional: true, required: false
-  private _canvas = new ConnectWorkspaceThemeLightPaletteCanvasOutputReference(this, "canvas");
-  public get canvas() {
-    return this._canvas;
-  }
-  public putCanvas(value: ConnectWorkspaceThemeLightPaletteCanvas) {
-    this._canvas.internalValue = value;
-  }
-  public resetCanvas() {
-    this._canvas.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get canvasInput() {
-    return this._canvas.internalValue;
-  }
-
-  // header - computed: true, optional: true, required: false
-  private _header = new ConnectWorkspaceThemeLightPaletteHeaderOutputReference(this, "header");
-  public get header() {
-    return this._header;
-  }
-  public putHeader(value: ConnectWorkspaceThemeLightPaletteHeader) {
-    this._header.internalValue = value;
-  }
-  public resetHeader() {
-    this._header.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerInput() {
-    return this._header.internalValue;
-  }
-
-  // navigation - computed: true, optional: true, required: false
-  private _navigation = new ConnectWorkspaceThemeLightPaletteNavigationOutputReference(this, "navigation");
-  public get navigation() {
-    return this._navigation;
-  }
-  public putNavigation(value: ConnectWorkspaceThemeLightPaletteNavigation) {
-    this._navigation.internalValue = value;
-  }
-  public resetNavigation() {
-    this._navigation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get navigationInput() {
-    return this._navigation.internalValue;
-  }
-
-  // primary - computed: true, optional: true, required: false
-  private _primary = new ConnectWorkspaceThemeLightPalettePrimaryOutputReference(this, "primary");
-  public get primary() {
-    return this._primary;
-  }
-  public putPrimary(value: ConnectWorkspaceThemeLightPalettePrimary) {
-    this._primary.internalValue = value;
-  }
-  public resetPrimary() {
-    this._primary.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get primaryInput() {
-    return this._primary.internalValue;
-  }
+  return connectWorkspaceThemeDarkPaletteToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLightTypographyFontFamily {
   /**
@@ -2919,91 +2055,11 @@ export interface ConnectWorkspaceThemeLightTypographyFontFamily {
 }
 
 export function connectWorkspaceThemeLightTypographyFontFamilyToTerraform(struct?: ConnectWorkspaceThemeLightTypographyFontFamily | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default: cdktn.stringToTerraform(struct!.default),
-  }
+  return connectWorkspaceThemeDarkTypographyFontFamilyToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightTypographyFontFamilyToHclTerraform(struct?: ConnectWorkspaceThemeLightTypographyFontFamily | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default: {
-      value: cdktn.stringToHclTerraform(struct!.default),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightTypographyFontFamilyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightTypographyFontFamily | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._default !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.default = this._default;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightTypographyFontFamily | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._default = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._default = value.default;
-    }
-  }
-
-  // default - computed: true, optional: true, required: false
-  private _default?: string; 
-  public get default() {
-    return this.getStringAttribute('default');
-  }
-  public set default(value: string) {
-    this._default = value;
-  }
-  public resetDefault() {
-    this._default = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultInput() {
-    return this._default;
-  }
+  return connectWorkspaceThemeDarkTypographyFontFamilyToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLightTypography {
   /**
@@ -3013,91 +2069,11 @@ export interface ConnectWorkspaceThemeLightTypography {
 }
 
 export function connectWorkspaceThemeLightTypographyToTerraform(struct?: ConnectWorkspaceThemeLightTypography | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    font_family: connectWorkspaceThemeLightTypographyFontFamilyToTerraform(struct!.fontFamily),
-  }
+  return connectWorkspaceThemeDarkTypographyToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightTypographyToHclTerraform(struct?: ConnectWorkspaceThemeLightTypography | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    font_family: {
-      value: connectWorkspaceThemeLightTypographyFontFamilyToHclTerraform(struct!.fontFamily),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightTypographyFontFamily",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightTypographyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLightTypography | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fontFamily?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fontFamily = this._fontFamily?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLightTypography | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fontFamily.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fontFamily.internalValue = value.fontFamily;
-    }
-  }
-
-  // font_family - computed: true, optional: true, required: false
-  private _fontFamily = new ConnectWorkspaceThemeLightTypographyFontFamilyOutputReference(this, "font_family");
-  public get fontFamily() {
-    return this._fontFamily;
-  }
-  public putFontFamily(value: ConnectWorkspaceThemeLightTypographyFontFamily) {
-    this._fontFamily.internalValue = value;
-  }
-  public resetFontFamily() {
-    this._fontFamily.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fontFamilyInput() {
-    return this._fontFamily.internalValue;
-  }
+  return connectWorkspaceThemeDarkTypographyToHclTerraform(struct);
 }
 export interface ConnectWorkspaceThemeLight {
   /**
@@ -3111,120 +2087,11 @@ export interface ConnectWorkspaceThemeLight {
 }
 
 export function connectWorkspaceThemeLightToTerraform(struct?: ConnectWorkspaceThemeLight | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    palette: connectWorkspaceThemeLightPaletteToTerraform(struct!.palette),
-    typography: connectWorkspaceThemeLightTypographyToTerraform(struct!.typography),
-  }
+  return connectWorkspaceThemeDarkToTerraform(struct);
 }
-
 
 export function connectWorkspaceThemeLightToHclTerraform(struct?: ConnectWorkspaceThemeLight | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    palette: {
-      value: connectWorkspaceThemeLightPaletteToHclTerraform(struct!.palette),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightPalette",
-    },
-    typography: {
-      value: connectWorkspaceThemeLightTypographyToHclTerraform(struct!.typography),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLightTypography",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectWorkspaceThemeLightOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectWorkspaceThemeLight | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._palette?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.palette = this._palette?.internalValue;
-    }
-    if (this._typography?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.typography = this._typography?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectWorkspaceThemeLight | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._palette.internalValue = undefined;
-      this._typography.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._palette.internalValue = value.palette;
-      this._typography.internalValue = value.typography;
-    }
-  }
-
-  // palette - computed: true, optional: true, required: false
-  private _palette = new ConnectWorkspaceThemeLightPaletteOutputReference(this, "palette");
-  public get palette() {
-    return this._palette;
-  }
-  public putPalette(value: ConnectWorkspaceThemeLightPalette) {
-    this._palette.internalValue = value;
-  }
-  public resetPalette() {
-    this._palette.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get paletteInput() {
-    return this._palette.internalValue;
-  }
-
-  // typography - computed: true, optional: true, required: false
-  private _typography = new ConnectWorkspaceThemeLightTypographyOutputReference(this, "typography");
-  public get typography() {
-    return this._typography;
-  }
-  public putTypography(value: ConnectWorkspaceThemeLightTypography) {
-    this._typography.internalValue = value;
-  }
-  public resetTypography() {
-    this._typography.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typographyInput() {
-    return this._typography.internalValue;
-  }
+  return connectWorkspaceThemeDarkToHclTerraform(struct);
 }
 export interface ConnectWorkspaceTheme {
   /**
@@ -3244,7 +2111,7 @@ export function connectWorkspaceThemeToTerraform(struct?: ConnectWorkspaceTheme 
   }
   return {
     dark: connectWorkspaceThemeDarkToTerraform(struct!.dark),
-    light: connectWorkspaceThemeLightToTerraform(struct!.light),
+    light: connectWorkspaceThemeDarkToTerraform(struct!.light),
   }
 }
 
@@ -3262,10 +2129,10 @@ export function connectWorkspaceThemeToHclTerraform(struct?: ConnectWorkspaceThe
       storageClassType: "ConnectWorkspaceThemeDark",
     },
     light: {
-      value: connectWorkspaceThemeLightToHclTerraform(struct!.light),
+      value: connectWorkspaceThemeDarkToHclTerraform(struct!.light),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectWorkspaceThemeLight",
+      storageClassType: "ConnectWorkspaceThemeDark",
     },
   };
 
@@ -3338,7 +2205,7 @@ export class ConnectWorkspaceThemeOutputReference extends cdktn.ComplexObject {
   }
 
   // light - computed: true, optional: true, required: false
-  private _light = new ConnectWorkspaceThemeLightOutputReference(this, "light");
+  private _light = new ConnectWorkspaceThemeDarkOutputReference(this, "light");
   public get light() {
     return this._light;
   }
@@ -3349,7 +2216,7 @@ export class ConnectWorkspaceThemeOutputReference extends cdktn.ComplexObject {
     this._light.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lightInput() {
+  public get lightInput(): ConnectWorkspaceThemeLight | cdktn.IResolvable | undefined {
     return this._light.internalValue;
   }
 }

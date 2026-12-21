@@ -59,142 +59,11 @@ export interface CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAtt
 }
 
 export function cloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesToTerraform(struct?: CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return cloudwatchDomainAccessGrantForOrganizationTagsToTerraform(struct);
 }
-
 
 export function cloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesToHclTerraform(struct?: CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesOutputReference {
-    return new CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchDomainAccessGrantForOrganizationTagsToHclTerraform(struct);
 }
 export interface CloudwatchDomainAccessGrantForOrganizationPrincipal {
   /**
@@ -223,7 +92,7 @@ export function cloudwatchDomainAccessGrantForOrganizationPrincipalToTerraform(s
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    principal_attributes: cdktn.listMapper(cloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesToTerraform, false)(struct!.principalAttributes),
+    principal_attributes: cdktn.listMapper(cloudwatchDomainAccessGrantForOrganizationTagsToTerraform, false)(struct!.principalAttributes),
     principal_id: cdktn.stringToTerraform(struct!.principalId),
     principal_type: cdktn.stringToTerraform(struct!.principalType),
   }
@@ -237,10 +106,10 @@ export function cloudwatchDomainAccessGrantForOrganizationPrincipalToHclTerrafor
   }
   const attrs = {
     principal_attributes: {
-      value: cdktn.listMapperHcl(cloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesToHclTerraform, false)(struct!.principalAttributes),
+      value: cdktn.listMapperHcl(cloudwatchDomainAccessGrantForOrganizationTagsToHclTerraform, false)(struct!.principalAttributes),
       isBlock: true,
       type: "set",
-      storageClassType: "CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesList",
+      storageClassType: "CloudwatchDomainAccessGrantForOrganizationTagsList",
     },
     principal_id: {
       value: cdktn.stringToHclTerraform(struct!.principalId),
@@ -315,7 +184,7 @@ export class CloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference 
   }
 
   // principal_attributes - computed: true, optional: true, required: false
-  private _principalAttributes = new CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributesList(this, "principal_attributes", true);
+  private _principalAttributes = new CloudwatchDomainAccessGrantForOrganizationTagsList(this, "principal_attributes", true);
   public get principalAttributes() {
     return this._principalAttributes;
   }
@@ -326,7 +195,7 @@ export class CloudwatchDomainAccessGrantForOrganizationPrincipalOutputReference 
     this._principalAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get principalAttributesInput() {
+  public get principalAttributesInput(): CloudwatchDomainAccessGrantForOrganizationPrincipalPrincipalAttributes[] | cdktn.IResolvable | undefined {
     return this._principalAttributes.internalValue;
   }
 

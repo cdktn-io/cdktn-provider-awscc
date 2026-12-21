@@ -26,129 +26,21 @@ export interface DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntry
 }
 
 export function dataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionToTerraform(struct?: DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct);
 }
-
 
 export function dataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionToHclTerraform(struct?: DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // package_version - computed: true, optional: false, required: false
-  public get packageVersion() {
-    return this.getStringAttribute('package_version');
-  }
-
-  // station - computed: true, optional: false, required: false
-  public get station() {
-    return this.getStringAttribute('station');
-  }
+  return dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct);
 }
 export interface DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion {
 }
 
 export function dataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionToTerraform(struct?: DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct);
 }
-
 
 export function dataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionToHclTerraform(struct?: DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // package_version - computed: true, optional: false, required: false
-  public get packageVersion() {
-    return this.getStringAttribute('package_version');
-  }
-
-  // station - computed: true, optional: false, required: false
-  public get station() {
-    return this.getStringAttribute('station');
-  }
+  return dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct);
 }
 export interface DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntry {
 }
@@ -200,13 +92,13 @@ export class DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryOutp
   }
 
   // current_version - computed: true, optional: false, required: false
-  private _currentVersion = new DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryCurrentVersionOutputReference(this, "current_version");
+  private _currentVersion = new DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionOutputReference(this, "current_version");
   public get currentVersion() {
     return this._currentVersion;
   }
 
   // update_version - computed: true, optional: false, required: false
-  private _updateVersion = new DataAwsccIotwirelessTaskDefinitionLoRaWanUpdateGatewayTaskEntryUpdateVersionOutputReference(this, "update_version");
+  private _updateVersion = new DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionOutputReference(this, "update_version");
   public get updateVersion() {
     return this._updateVersion;
   }
@@ -295,65 +187,11 @@ export interface DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion {
 }
 
 export function dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionToTerraform(struct?: DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToTerraform(struct);
 }
-
 
 export function dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionToHclTerraform(struct?: DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersion | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // model - computed: true, optional: false, required: false
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-
-  // package_version - computed: true, optional: false, required: false
-  public get packageVersion() {
-    return this.getStringAttribute('package_version');
-  }
-
-  // station - computed: true, optional: false, required: false
-  public get station() {
-    return this.getStringAttribute('station');
-  }
+  return dataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionToHclTerraform(struct);
 }
 export interface DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersion {
 }
@@ -469,7 +307,7 @@ export class DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanOutputReference exte
   }
 
   // current_version - computed: true, optional: false, required: false
-  private _currentVersion = new DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanCurrentVersionOutputReference(this, "current_version");
+  private _currentVersion = new DataAwsccIotwirelessTaskDefinitionUpdateLoRaWanUpdateVersionOutputReference(this, "current_version");
   public get currentVersion() {
     return this._currentVersion;
   }

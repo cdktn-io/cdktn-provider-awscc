@@ -204,60 +204,11 @@ export interface ConnectMetricLastModifiedUser {
 }
 
 export function connectMetricLastModifiedUserToTerraform(struct?: ConnectMetricLastModifiedUser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return connectMetricCreatedUserToTerraform(struct);
 }
-
 
 export function connectMetricLastModifiedUserToHclTerraform(struct?: ConnectMetricLastModifiedUser): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class ConnectMetricLastModifiedUserOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectMetricLastModifiedUser | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectMetricLastModifiedUser | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // aws_identity_arn - computed: true, optional: false, required: false
-  public get awsIdentityArn() {
-    return this.getStringAttribute('aws_identity_arn');
-  }
-
-  // connect_user_arn - computed: true, optional: false, required: false
-  public get connectUserArn() {
-    return this.getStringAttribute('connect_user_arn');
-  }
+  return connectMetricCreatedUserToHclTerraform(struct);
 }
 export interface ConnectMetricMetricCalculationCalculationComponentsMetricFiltersBooleanCondition {
   /**
@@ -1495,7 +1446,7 @@ export class ConnectMetric extends cdktn.TerraformResource {
   }
 
   // last_modified_user - computed: true, optional: false, required: false
-  private _lastModifiedUser = new ConnectMetricLastModifiedUserOutputReference(this, "last_modified_user");
+  private _lastModifiedUser = new ConnectMetricCreatedUserOutputReference(this, "last_modified_user");
   public get lastModifiedUser() {
     return this._lastModifiedUser;
   }

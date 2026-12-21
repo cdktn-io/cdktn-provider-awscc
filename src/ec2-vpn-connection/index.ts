@@ -903,113 +903,11 @@ export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionA
 }
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsToTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform(struct);
 }
-
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsToHclTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsList extends cdktn.ComplexList {
-  public internalValue? : Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsOutputReference {
-    return new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform(struct);
 }
 export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms {
   /**
@@ -1021,113 +919,11 @@ export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAl
 }
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsToTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform(struct);
 }
-
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsToHclTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsList extends cdktn.ComplexList {
-  public internalValue? : Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsOutputReference {
-    return new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform(struct);
 }
 export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers {
   /**
@@ -1139,113 +935,11 @@ export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumb
 }
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersToTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersToTerraform(struct);
 }
-
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersToHclTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersList extends cdktn.ComplexList {
-  public internalValue? : Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersOutputReference {
-    return new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersToHclTerraform(struct);
 }
 export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms {
   /**
@@ -1257,113 +951,11 @@ export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionA
 }
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsToTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform(struct);
 }
-
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsToHclTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsList extends cdktn.ComplexList {
-  public internalValue? : Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsOutputReference {
-    return new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform(struct);
 }
 export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms {
   /**
@@ -1375,113 +967,11 @@ export interface Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAl
 }
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsToTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform(struct);
 }
-
 
 export function ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsToHclTerraform(struct?: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsList extends cdktn.ComplexList {
-  public internalValue? : Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsOutputReference {
-    return new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform(struct);
 }
 export interface Ec2VpnConnectionVpnTunnelOptionsSpecifications {
   /**
@@ -1651,12 +1141,12 @@ export function ec2VpnConnectionVpnTunnelOptionsSpecificationsToTerraform(struct
     ike_versions: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform, false)(struct!.ikeVersions),
     log_options: ec2VpnConnectionVpnTunnelOptionsSpecificationsLogOptionsToTerraform(struct!.logOptions),
     phase_1_dh_group_numbers: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersToTerraform, false)(struct!.phase1DhGroupNumbers),
-    phase_1_encryption_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsToTerraform, false)(struct!.phase1EncryptionAlgorithms),
-    phase_1_integrity_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsToTerraform, false)(struct!.phase1IntegrityAlgorithms),
+    phase_1_encryption_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform, false)(struct!.phase1EncryptionAlgorithms),
+    phase_1_integrity_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform, false)(struct!.phase1IntegrityAlgorithms),
     phase_1_lifetime_seconds: cdktn.numberToTerraform(struct!.phase1LifetimeSeconds),
-    phase_2_dh_group_numbers: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersToTerraform, false)(struct!.phase2DhGroupNumbers),
-    phase_2_encryption_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsToTerraform, false)(struct!.phase2EncryptionAlgorithms),
-    phase_2_integrity_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsToTerraform, false)(struct!.phase2IntegrityAlgorithms),
+    phase_2_dh_group_numbers: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersToTerraform, false)(struct!.phase2DhGroupNumbers),
+    phase_2_encryption_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform, false)(struct!.phase2EncryptionAlgorithms),
+    phase_2_integrity_algorithms: cdktn.listMapper(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToTerraform, false)(struct!.phase2IntegrityAlgorithms),
     phase_2_lifetime_seconds: cdktn.numberToTerraform(struct!.phase2LifetimeSeconds),
     pre_shared_key: cdktn.stringToTerraform(struct!.preSharedKey),
     rekey_fuzz_percentage: cdktn.numberToTerraform(struct!.rekeyFuzzPercentage),
@@ -1712,16 +1202,16 @@ export function ec2VpnConnectionVpnTunnelOptionsSpecificationsToHclTerraform(str
       storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersList",
     },
     phase_1_encryption_algorithms: {
-      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsToHclTerraform, false)(struct!.phase1EncryptionAlgorithms),
+      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform, false)(struct!.phase1EncryptionAlgorithms),
       isBlock: true,
       type: "list",
-      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsList",
+      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList",
     },
     phase_1_integrity_algorithms: {
-      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsToHclTerraform, false)(struct!.phase1IntegrityAlgorithms),
+      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform, false)(struct!.phase1IntegrityAlgorithms),
       isBlock: true,
       type: "list",
-      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsList",
+      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList",
     },
     phase_1_lifetime_seconds: {
       value: cdktn.numberToHclTerraform(struct!.phase1LifetimeSeconds),
@@ -1730,22 +1220,22 @@ export function ec2VpnConnectionVpnTunnelOptionsSpecificationsToHclTerraform(str
       storageClassType: "number",
     },
     phase_2_dh_group_numbers: {
-      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersToHclTerraform, false)(struct!.phase2DhGroupNumbers),
+      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersToHclTerraform, false)(struct!.phase2DhGroupNumbers),
       isBlock: true,
       type: "list",
-      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersList",
+      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersList",
     },
     phase_2_encryption_algorithms: {
-      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsToHclTerraform, false)(struct!.phase2EncryptionAlgorithms),
+      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform, false)(struct!.phase2EncryptionAlgorithms),
       isBlock: true,
       type: "list",
-      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsList",
+      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList",
     },
     phase_2_integrity_algorithms: {
-      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsToHclTerraform, false)(struct!.phase2IntegrityAlgorithms),
+      value: cdktn.listMapperHcl(ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsToHclTerraform, false)(struct!.phase2IntegrityAlgorithms),
       isBlock: true,
       type: "list",
-      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsList",
+      storageClassType: "Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList",
     },
     phase_2_lifetime_seconds: {
       value: cdktn.numberToHclTerraform(struct!.phase2LifetimeSeconds),
@@ -2056,7 +1546,7 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
   }
 
   // phase_1_encryption_algorithms - computed: true, optional: true, required: false
-  private _phase1EncryptionAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithmsList(this, "phase_1_encryption_algorithms", false);
+  private _phase1EncryptionAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList(this, "phase_1_encryption_algorithms", false);
   public get phase1EncryptionAlgorithms() {
     return this._phase1EncryptionAlgorithms;
   }
@@ -2067,12 +1557,12 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
     this._phase1EncryptionAlgorithms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get phase1EncryptionAlgorithmsInput() {
+  public get phase1EncryptionAlgorithmsInput(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1EncryptionAlgorithms[] | cdktn.IResolvable | undefined {
     return this._phase1EncryptionAlgorithms.internalValue;
   }
 
   // phase_1_integrity_algorithms - computed: true, optional: true, required: false
-  private _phase1IntegrityAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithmsList(this, "phase_1_integrity_algorithms", false);
+  private _phase1IntegrityAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList(this, "phase_1_integrity_algorithms", false);
   public get phase1IntegrityAlgorithms() {
     return this._phase1IntegrityAlgorithms;
   }
@@ -2083,7 +1573,7 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
     this._phase1IntegrityAlgorithms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get phase1IntegrityAlgorithmsInput() {
+  public get phase1IntegrityAlgorithmsInput(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1IntegrityAlgorithms[] | cdktn.IResolvable | undefined {
     return this._phase1IntegrityAlgorithms.internalValue;
   }
 
@@ -2104,7 +1594,7 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
   }
 
   // phase_2_dh_group_numbers - computed: true, optional: true, required: false
-  private _phase2DhGroupNumbers = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbersList(this, "phase_2_dh_group_numbers", false);
+  private _phase2DhGroupNumbers = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase1DhGroupNumbersList(this, "phase_2_dh_group_numbers", false);
   public get phase2DhGroupNumbers() {
     return this._phase2DhGroupNumbers;
   }
@@ -2115,12 +1605,12 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
     this._phase2DhGroupNumbers.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get phase2DhGroupNumbersInput() {
+  public get phase2DhGroupNumbersInput(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2DhGroupNumbers[] | cdktn.IResolvable | undefined {
     return this._phase2DhGroupNumbers.internalValue;
   }
 
   // phase_2_encryption_algorithms - computed: true, optional: true, required: false
-  private _phase2EncryptionAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithmsList(this, "phase_2_encryption_algorithms", false);
+  private _phase2EncryptionAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList(this, "phase_2_encryption_algorithms", false);
   public get phase2EncryptionAlgorithms() {
     return this._phase2EncryptionAlgorithms;
   }
@@ -2131,12 +1621,12 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
     this._phase2EncryptionAlgorithms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get phase2EncryptionAlgorithmsInput() {
+  public get phase2EncryptionAlgorithmsInput(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2EncryptionAlgorithms[] | cdktn.IResolvable | undefined {
     return this._phase2EncryptionAlgorithms.internalValue;
   }
 
   // phase_2_integrity_algorithms - computed: true, optional: true, required: false
-  private _phase2IntegrityAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithmsList(this, "phase_2_integrity_algorithms", false);
+  private _phase2IntegrityAlgorithms = new Ec2VpnConnectionVpnTunnelOptionsSpecificationsIkeVersionsList(this, "phase_2_integrity_algorithms", false);
   public get phase2IntegrityAlgorithms() {
     return this._phase2IntegrityAlgorithms;
   }
@@ -2147,7 +1637,7 @@ export class Ec2VpnConnectionVpnTunnelOptionsSpecificationsOutputReference exten
     this._phase2IntegrityAlgorithms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get phase2IntegrityAlgorithmsInput() {
+  public get phase2IntegrityAlgorithmsInput(): Ec2VpnConnectionVpnTunnelOptionsSpecificationsPhase2IntegrityAlgorithms[] | cdktn.IResolvable | undefined {
     return this._phase2IntegrityAlgorithms.internalValue;
   }
 

@@ -26,81 +26,11 @@ export interface DataAwsccConnectDataTableRecordDataTableRecordPrimaryValues {
 }
 
 export function dataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesToTerraform(struct?: DataAwsccConnectDataTableRecordDataTableRecordPrimaryValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccConnectDataTableRecordDataTableRecordValuesToTerraform(struct);
 }
-
 
 export function dataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesToHclTerraform(struct?: DataAwsccConnectDataTableRecordDataTableRecordPrimaryValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccConnectDataTableRecordDataTableRecordPrimaryValues | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccConnectDataTableRecordDataTableRecordPrimaryValues | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // attribute_id - computed: true, optional: false, required: false
-  public get attributeId() {
-    return this.getStringAttribute('attribute_id');
-  }
-
-  // attribute_value - computed: true, optional: false, required: false
-  public get attributeValue() {
-    return this.getStringAttribute('attribute_value');
-  }
-}
-
-export class DataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesOutputReference {
-    return new DataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccConnectDataTableRecordDataTableRecordValuesToHclTerraform(struct);
 }
 export interface DataAwsccConnectDataTableRecordDataTableRecordValues {
 }
@@ -232,7 +162,7 @@ export class DataAwsccConnectDataTableRecordDataTableRecordOutputReference exten
   }
 
   // primary_values - computed: true, optional: false, required: false
-  private _primaryValues = new DataAwsccConnectDataTableRecordDataTableRecordPrimaryValuesList(this, "primary_values", false);
+  private _primaryValues = new DataAwsccConnectDataTableRecordDataTableRecordValuesList(this, "primary_values", false);
   public get primaryValues() {
     return this._primaryValues;
   }

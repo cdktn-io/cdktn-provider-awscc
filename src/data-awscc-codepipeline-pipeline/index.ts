@@ -150,125 +150,21 @@ export interface DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncrypt
 }
 
 export function dataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyToTerraform(struct?: DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineArtifactStoreEncryptionKeyToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyToHclTerraform(struct?: DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccCodepipelinePipelineArtifactStoreEncryptionKeyToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineArtifactStoresArtifactStore {
 }
 
 export function dataAwsccCodepipelinePipelineArtifactStoresArtifactStoreToTerraform(struct?: DataAwsccCodepipelinePipelineArtifactStoresArtifactStore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineArtifactStoreToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineArtifactStoresArtifactStoreToHclTerraform(struct?: DataAwsccCodepipelinePipelineArtifactStoresArtifactStore): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineArtifactStoresArtifactStore | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineArtifactStoresArtifactStore | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_key - computed: true, optional: false, required: false
-  private _encryptionKey = new DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-
-  // location - computed: true, optional: false, required: false
-  public get location() {
-    return this.getStringAttribute('location');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
+  return dataAwsccCodepipelinePipelineArtifactStoreToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineArtifactStores {
 }
@@ -322,7 +218,7 @@ export class DataAwsccCodepipelinePipelineArtifactStoresOutputReference extends 
   }
 
   // artifact_store - computed: true, optional: false, required: false
-  private _artifactStore = new DataAwsccCodepipelinePipelineArtifactStoresArtifactStoreOutputReference(this, "artifact_store");
+  private _artifactStore = new DataAwsccCodepipelinePipelineArtifactStoreOutputReference(this, "artifact_store");
   public get artifactStore() {
     return this._artifactStore;
   }
@@ -883,388 +779,51 @@ export interface DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesIn
 }
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsToTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsInputArtifactsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsInputArtifactsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId {
 }
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdToTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsActionTypeIdToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // category - computed: true, optional: false, required: false
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-
-  // owner - computed: true, optional: false, required: false
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-
-  // provider - computed: true, optional: false, required: false
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsActionTypeIdToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRules {
 }
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesToTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRules): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRules): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRules | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRules | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // commands - computed: true, optional: false, required: false
-  public get commands() {
-    return this.getListAttribute('commands');
-  }
-
-  // configuration - computed: true, optional: false, required: false
-  public get configuration() {
-    return this.getStringAttribute('configuration');
-  }
-
-  // input_artifacts - computed: true, optional: false, required: false
-  private _inputArtifacts = new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsList(this, "input_artifacts", false);
-  public get inputArtifacts() {
-    return this._inputArtifacts;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // region - computed: true, optional: false, required: false
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // rule_type_id - computed: true, optional: false, required: false
-  private _ruleTypeId = new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdOutputReference(this, "rule_type_id");
-  public get ruleTypeId() {
-    return this._ruleTypeId;
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesBeforeEntryConditions {
 }
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsToTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryConditionsToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntryConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesBeforeEntryConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesBeforeEntryConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // result - computed: true, optional: false, required: false
-  public get result() {
-    return this.getStringAttribute('result');
-  }
-
-  // rules - computed: true, optional: false, required: false
-  private _rules = new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsRulesList(this, "rules", false);
-  public get rules() {
-    return this._rules;
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesBeforeEntry {
 }
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryToTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesOnSuccessToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesBeforeEntryToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesBeforeEntry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesBeforeEntryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesBeforeEntry | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesBeforeEntry | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // conditions - computed: true, optional: false, required: false
-  private _conditions = new DataAwsccCodepipelinePipelineStagesBeforeEntryConditionsList(this, "conditions", false);
-  public get conditions() {
-    return this._conditions;
-  }
+  return dataAwsccCodepipelinePipelineStagesOnSuccessToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesBlockers {
 }
@@ -1350,145 +909,21 @@ export interface DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInpu
 }
 
 export function dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsToTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsInputArtifactsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsInputArtifactsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId {
 }
 
 export function dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdToTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsActionTypeIdToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // category - computed: true, optional: false, required: false
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-
-  // owner - computed: true, optional: false, required: false
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-
-  // provider - computed: true, optional: false, required: false
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsActionTypeIdToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesOnFailureConditionsRules {
 }
@@ -1552,7 +987,7 @@ export class DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesOutputRe
   }
 
   // input_artifacts - computed: true, optional: false, required: false
-  private _inputArtifacts = new DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsList(this, "input_artifacts", false);
+  private _inputArtifacts = new DataAwsccCodepipelinePipelineStagesActionsInputArtifactsList(this, "input_artifacts", false);
   public get inputArtifacts() {
     return this._inputArtifacts;
   }
@@ -1573,7 +1008,7 @@ export class DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesOutputRe
   }
 
   // rule_type_id - computed: true, optional: false, required: false
-  private _ruleTypeId = new DataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdOutputReference(this, "rule_type_id");
+  private _ruleTypeId = new DataAwsccCodepipelinePipelineStagesActionsActionTypeIdOutputReference(this, "rule_type_id");
   public get ruleTypeId() {
     return this._ruleTypeId;
   }
@@ -1802,333 +1237,41 @@ export interface DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInpu
 }
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsToTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsInputArtifactsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsInputArtifactsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId {
 }
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdToTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsActionTypeIdToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // category - computed: true, optional: false, required: false
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-
-  // owner - computed: true, optional: false, required: false
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-
-  // provider - computed: true, optional: false, required: false
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
+  return dataAwsccCodepipelinePipelineStagesActionsActionTypeIdToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRules {
 }
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesToTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRules): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRules): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRules | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRules | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // commands - computed: true, optional: false, required: false
-  public get commands() {
-    return this.getListAttribute('commands');
-  }
-
-  // configuration - computed: true, optional: false, required: false
-  public get configuration() {
-    return this.getStringAttribute('configuration');
-  }
-
-  // input_artifacts - computed: true, optional: false, required: false
-  private _inputArtifacts = new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsList(this, "input_artifacts", false);
-  public get inputArtifacts() {
-    return this._inputArtifacts;
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // region - computed: true, optional: false, required: false
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-
-  // role_arn - computed: true, optional: false, required: false
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-
-  // rule_type_id - computed: true, optional: false, required: false
-  private _ruleTypeId = new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdOutputReference(this, "rule_type_id");
-  public get ruleTypeId() {
-    return this._ruleTypeId;
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsRulesToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesOnSuccessConditions {
 }
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsToTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineStagesOnSuccessConditionsToHclTerraform(struct?: DataAwsccCodepipelinePipelineStagesOnSuccessConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineStagesOnSuccessConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineStagesOnSuccessConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // result - computed: true, optional: false, required: false
-  public get result() {
-    return this.getStringAttribute('result');
-  }
-
-  // rules - computed: true, optional: false, required: false
-  private _rules = new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsRulesList(this, "rules", false);
-  public get rules() {
-    return this._rules;
-  }
-}
-
-export class DataAwsccCodepipelinePipelineStagesOnSuccessConditionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccCodepipelinePipelineStagesOnSuccessConditionsOutputReference {
-    return new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccCodepipelinePipelineStagesOnFailureConditionsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineStagesOnSuccess {
 }
@@ -2180,7 +1323,7 @@ export class DataAwsccCodepipelinePipelineStagesOnSuccessOutputReference extends
   }
 
   // conditions - computed: true, optional: false, required: false
-  private _conditions = new DataAwsccCodepipelinePipelineStagesOnSuccessConditionsList(this, "conditions", false);
+  private _conditions = new DataAwsccCodepipelinePipelineStagesOnFailureConditionsList(this, "conditions", false);
   public get conditions() {
     return this._conditions;
   }
@@ -2243,7 +1386,7 @@ export class DataAwsccCodepipelinePipelineStagesOutputReference extends cdktn.Co
   }
 
   // before_entry - computed: true, optional: false, required: false
-  private _beforeEntry = new DataAwsccCodepipelinePipelineStagesBeforeEntryOutputReference(this, "before_entry");
+  private _beforeEntry = new DataAwsccCodepipelinePipelineStagesOnSuccessOutputReference(this, "before_entry");
   public get beforeEntry() {
     return this._beforeEntry;
   }
@@ -2374,119 +1517,21 @@ export interface DataAwsccCodepipelinePipelineTriggersGitConfigurationPullReques
 }
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranchesToTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranchesToHclTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranches | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranches | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths {
 }
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePathsToTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePathsToHclTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequest {
 }
@@ -2540,7 +1585,7 @@ export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestOut
   }
 
   // branches - computed: true, optional: false, required: false
-  private _branches = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestBranchesOutputReference(this, "branches");
+  private _branches = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "branches");
   public get branches() {
     return this._branches;
   }
@@ -2551,7 +1596,7 @@ export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestOut
   }
 
   // file_paths - computed: true, optional: false, required: false
-  private _filePaths = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPullRequestFilePathsOutputReference(this, "file_paths");
+  private _filePaths = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "file_paths");
   public get filePaths() {
     return this._filePaths;
   }
@@ -2579,119 +1624,21 @@ export interface DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranch
 }
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranchesToTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranchesToHclTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranches | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranches | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePaths {
 }
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePathsToTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function dataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePathsToHclTerraform(struct?: DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
+  return dataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface DataAwsccCodepipelinePipelineTriggersGitConfigurationPushTags {
 }
@@ -2804,13 +1751,13 @@ export class DataAwsccCodepipelinePipelineTriggersGitConfigurationPushOutputRefe
   }
 
   // branches - computed: true, optional: false, required: false
-  private _branches = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPushBranchesOutputReference(this, "branches");
+  private _branches = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "branches");
   public get branches() {
     return this._branches;
   }
 
   // file_paths - computed: true, optional: false, required: false
-  private _filePaths = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPushFilePathsOutputReference(this, "file_paths");
+  private _filePaths = new DataAwsccCodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "file_paths");
   public get filePaths() {
     return this._filePaths;
   }

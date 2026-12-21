@@ -26,189 +26,31 @@ export interface DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3Locatio
 }
 
 export function dataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3LocationToTerraform(struct?: DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppstreamAppBlockSourceS3LocationToTerraform(struct);
 }
-
 
 export function dataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3LocationToHclTerraform(struct?: DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3Location | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3Location | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // s3_bucket - computed: true, optional: false, required: false
-  public get s3Bucket() {
-    return this.getStringAttribute('s3_bucket');
-  }
-
-  // s3_key - computed: true, optional: false, required: false
-  public get s3Key() {
-    return this.getStringAttribute('s3_key');
-  }
+  return dataAwsccAppstreamAppBlockSourceS3LocationToHclTerraform(struct);
 }
 export interface DataAwsccAppstreamAppBlockPostSetupScriptDetails {
 }
 
 export function dataAwsccAppstreamAppBlockPostSetupScriptDetailsToTerraform(struct?: DataAwsccAppstreamAppBlockPostSetupScriptDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppstreamAppBlockSetupScriptDetailsToTerraform(struct);
 }
-
 
 export function dataAwsccAppstreamAppBlockPostSetupScriptDetailsToHclTerraform(struct?: DataAwsccAppstreamAppBlockPostSetupScriptDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppstreamAppBlockPostSetupScriptDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppstreamAppBlockPostSetupScriptDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppstreamAppBlockPostSetupScriptDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // executable_parameters - computed: true, optional: false, required: false
-  public get executableParameters() {
-    return this.getStringAttribute('executable_parameters');
-  }
-
-  // executable_path - computed: true, optional: false, required: false
-  public get executablePath() {
-    return this.getStringAttribute('executable_path');
-  }
-
-  // script_s3_location - computed: true, optional: false, required: false
-  private _scriptS3Location = new DataAwsccAppstreamAppBlockPostSetupScriptDetailsScriptS3LocationOutputReference(this, "script_s3_location");
-  public get scriptS3Location() {
-    return this._scriptS3Location;
-  }
-
-  // timeout_in_seconds - computed: true, optional: false, required: false
-  public get timeoutInSeconds() {
-    return this.getNumberAttribute('timeout_in_seconds');
-  }
+  return dataAwsccAppstreamAppBlockSetupScriptDetailsToHclTerraform(struct);
 }
 export interface DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3Location {
 }
 
 export function dataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3LocationToTerraform(struct?: DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccAppstreamAppBlockSourceS3LocationToTerraform(struct);
 }
-
 
 export function dataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3LocationToHclTerraform(struct?: DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3Location): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3LocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3Location | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3Location | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // s3_bucket - computed: true, optional: false, required: false
-  public get s3Bucket() {
-    return this.getStringAttribute('s3_bucket');
-  }
-
-  // s3_key - computed: true, optional: false, required: false
-  public get s3Key() {
-    return this.getStringAttribute('s3_key');
-  }
+  return dataAwsccAppstreamAppBlockSourceS3LocationToHclTerraform(struct);
 }
 export interface DataAwsccAppstreamAppBlockSetupScriptDetails {
 }
@@ -270,7 +112,7 @@ export class DataAwsccAppstreamAppBlockSetupScriptDetailsOutputReference extends
   }
 
   // script_s3_location - computed: true, optional: false, required: false
-  private _scriptS3Location = new DataAwsccAppstreamAppBlockSetupScriptDetailsScriptS3LocationOutputReference(this, "script_s3_location");
+  private _scriptS3Location = new DataAwsccAppstreamAppBlockSourceS3LocationOutputReference(this, "script_s3_location");
   public get scriptS3Location() {
     return this._scriptS3Location;
   }
@@ -532,7 +374,7 @@ export class DataAwsccAppstreamAppBlock extends cdktn.TerraformDataSource {
   }
 
   // post_setup_script_details - computed: true, optional: false, required: false
-  private _postSetupScriptDetails = new DataAwsccAppstreamAppBlockPostSetupScriptDetailsOutputReference(this, "post_setup_script_details");
+  private _postSetupScriptDetails = new DataAwsccAppstreamAppBlockSetupScriptDetailsOutputReference(this, "post_setup_script_details");
   public get postSetupScriptDetails() {
     return this._postSetupScriptDetails;
   }

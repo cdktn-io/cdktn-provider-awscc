@@ -90,275 +90,41 @@ export interface DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeCon
 }
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningToTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningToHclTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scope_type - computed: true, optional: false, required: false
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-
-  // scope_values - computed: true, optional: false, required: false
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning {
 }
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningToTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningToHclTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scope_type - computed: true, optional: false, required: false
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-
-  // scope_values - computed: true, optional: false, required: false
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning {
 }
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningToTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningToHclTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scope_type - computed: true, optional: false, required: false
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-
-  // scope_values - computed: true, optional: false, required: false
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfiguration {
 }
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationToTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationToHclTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // container_image_scanning - computed: true, optional: false, required: false
-  private _containerImageScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationContainerImageScanningOutputReference(this, "container_image_scanning");
-  public get containerImageScanning() {
-    return this._containerImageScanning;
-  }
-
-  // serverless_scanning - computed: true, optional: false, required: false
-  private _serverlessScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationServerlessScanningOutputReference(this, "serverless_scanning");
-  public get serverlessScanning() {
-    return this._serverlessScanning;
-  }
-
-  // vm_scanning - computed: true, optional: false, required: false
-  private _vmScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationVmScanningOutputReference(this, "vm_scanning");
-  public get vmScanning() {
-    return this._vmScanning;
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2ConnectorProviderConfigurationAzure {
 }
@@ -425,7 +191,7 @@ export class DataAwsccInspectorv2ConnectorProviderConfigurationAzureOutputRefere
   }
 
   // scope_configuration - computed: true, optional: false, required: false
-  private _scopeConfiguration = new DataAwsccInspectorv2ConnectorProviderConfigurationAzureScopeConfigurationOutputReference(this, "scope_configuration");
+  private _scopeConfiguration = new DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationOutputReference(this, "scope_configuration");
   public get scopeConfiguration() {
     return this._scopeConfiguration;
   }
@@ -434,139 +200,21 @@ export interface DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfi
 }
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningToTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningToHclTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scope_type - computed: true, optional: false, required: false
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-
-  // scope_values - computed: true, optional: false, required: false
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning {
 }
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningToTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToTerraform(struct);
 }
-
 
 export function dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningToHclTerraform(struct?: DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // scope_type - computed: true, optional: false, required: false
-  public get scopeType() {
-    return this.getStringAttribute('scope_type');
-  }
-
-  // scope_values - computed: true, optional: false, required: false
-  public get scopeValues() {
-    return this.getListAttribute('scope_values');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // state_reason - computed: true, optional: false, required: false
-  public get stateReason() {
-    return this.getStringAttribute('state_reason');
-  }
+  return dataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningToHclTerraform(struct);
 }
 export interface DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanning {
 }
@@ -687,13 +335,13 @@ export class DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigura
   }
 
   // container_image_scanning - computed: true, optional: false, required: false
-  private _containerImageScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationContainerImageScanningOutputReference(this, "container_image_scanning");
+  private _containerImageScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningOutputReference(this, "container_image_scanning");
   public get containerImageScanning() {
     return this._containerImageScanning;
   }
 
   // serverless_scanning - computed: true, optional: false, required: false
-  private _serverlessScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationServerlessScanningOutputReference(this, "serverless_scanning");
+  private _serverlessScanning = new DataAwsccInspectorv2ConnectorProviderConfigurationGcpScopeConfigurationVmScanningOutputReference(this, "serverless_scanning");
   public get serverlessScanning() {
     return this._serverlessScanning;
   }

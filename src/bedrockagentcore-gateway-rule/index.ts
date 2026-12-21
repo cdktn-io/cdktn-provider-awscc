@@ -172,120 +172,11 @@ export interface BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOv
 }
 
 export function bedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundleToTerraform(struct?: BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundle | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bundle_arn: cdktn.stringToTerraform(struct!.bundleArn),
-    bundle_version: cdktn.stringToTerraform(struct!.bundleVersion),
-  }
+  return bedrockagentcoreGatewayRuleActionsConfigurationBundleStaticOverrideToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundleToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundle | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bundle_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bundleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bundle_version: {
-      value: cdktn.stringToHclTerraform(struct!.bundleVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundle | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bundleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bundleArn = this._bundleArn;
-    }
-    if (this._bundleVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bundleVersion = this._bundleVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundle | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bundleArn = undefined;
-      this._bundleVersion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bundleArn = value.bundleArn;
-      this._bundleVersion = value.bundleVersion;
-    }
-  }
-
-  // bundle_arn - computed: true, optional: true, required: false
-  private _bundleArn?: string; 
-  public get bundleArn() {
-    return this.getStringAttribute('bundle_arn');
-  }
-  public set bundleArn(value: string) {
-    this._bundleArn = value;
-  }
-  public resetBundleArn() {
-    this._bundleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bundleArnInput() {
-    return this._bundleArn;
-  }
-
-  // bundle_version - computed: true, optional: true, required: false
-  private _bundleVersion?: string; 
-  public get bundleVersion() {
-    return this.getStringAttribute('bundle_version');
-  }
-  public set bundleVersion(value: string) {
-    this._bundleVersion = value;
-  }
-  public resetBundleVersion() {
-    this._bundleVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bundleVersionInput() {
-    return this._bundleVersion;
-  }
+  return bedrockagentcoreGatewayRuleActionsConfigurationBundleStaticOverrideToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplit {
   /**
@@ -316,7 +207,7 @@ export function bedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOve
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    configuration_bundle: bedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundleToTerraform(struct!.configurationBundle),
+    configuration_bundle: bedrockagentcoreGatewayRuleActionsConfigurationBundleStaticOverrideToTerraform(struct!.configurationBundle),
     description: cdktn.stringToTerraform(struct!.description),
     metadata: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.metadata),
     name: cdktn.stringToTerraform(struct!.name),
@@ -332,10 +223,10 @@ export function bedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOve
   }
   const attrs = {
     configuration_bundle: {
-      value: bedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundleToHclTerraform(struct!.configurationBundle),
+      value: bedrockagentcoreGatewayRuleActionsConfigurationBundleStaticOverrideToHclTerraform(struct!.configurationBundle),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundle",
+      storageClassType: "BedrockagentcoreGatewayRuleActionsConfigurationBundleStaticOverride",
     },
     description: {
       value: cdktn.stringToHclTerraform(struct!.description),
@@ -436,7 +327,7 @@ export class BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverri
   }
 
   // configuration_bundle - computed: true, optional: true, required: false
-  private _configurationBundle = new BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundleOutputReference(this, "configuration_bundle");
+  private _configurationBundle = new BedrockagentcoreGatewayRuleActionsConfigurationBundleStaticOverrideOutputReference(this, "configuration_bundle");
   public get configurationBundle() {
     return this._configurationBundle;
   }
@@ -447,7 +338,7 @@ export class BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverri
     this._configurationBundle.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get configurationBundleInput() {
+  public get configurationBundleInput(): BedrockagentcoreGatewayRuleActionsConfigurationBundleWeightedOverrideTrafficSplitConfigurationBundle | cdktn.IResolvable | undefined {
     return this._configurationBundle.internalValue;
   }
 
@@ -862,120 +753,11 @@ export interface BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallb
 }
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOnToTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    errors: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.errors),
-    status_codes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.statusCodes),
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOnToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    errors: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.errors),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    status_codes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.statusCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._errors !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errors = this._errors;
-    }
-    if (this._statusCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.statusCodes = this._statusCodes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._errors = undefined;
-      this._statusCodes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._errors = value.errors;
-      this._statusCodes = value.statusCodes;
-    }
-  }
-
-  // errors - computed: true, optional: true, required: false
-  private _errors?: string[]; 
-  public get errors() {
-    return this.getListAttribute('errors');
-  }
-  public set errors(value: string[]) {
-    this._errors = value;
-  }
-  public resetErrors() {
-    this._errors = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorsInput() {
-    return this._errors;
-  }
-
-  // status_codes - computed: true, optional: true, required: false
-  private _statusCodes?: string[]; 
-  public get statusCodes() {
-    return this.getListAttribute('status_codes');
-  }
-  public set statusCodes(value: string[]) {
-    this._statusCodes = value;
-  }
-  public resetStatusCodes() {
-    this._statusCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusCodesInput() {
-    return this._statusCodes;
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallback {
   /**
@@ -1005,7 +787,7 @@ export function bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallba
     first_byte_timeout_milliseconds: cdktn.numberToTerraform(struct!.firstByteTimeoutMilliseconds),
     model: cdktn.stringToTerraform(struct!.model),
     target_name: cdktn.stringToTerraform(struct!.targetName),
-    trigger_on: bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOnToTerraform(struct!.triggerOn),
+    trigger_on: bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToTerraform(struct!.triggerOn),
   }
 }
 
@@ -1035,10 +817,10 @@ export function bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallba
       storageClassType: "string",
     },
     trigger_on: {
-      value: bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOnToHclTerraform(struct!.triggerOn),
+      value: bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToHclTerraform(struct!.triggerOn),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOn",
+      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOn",
     },
   };
 
@@ -1157,7 +939,7 @@ export class BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackT
   }
 
   // trigger_on - computed: true, optional: true, required: false
-  private _triggerOn = new BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOnOutputReference(this, "trigger_on");
+  private _triggerOn = new BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnOutputReference(this, "trigger_on");
   public get triggerOn() {
     return this._triggerOn;
   }
@@ -1168,7 +950,7 @@ export class BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackT
     this._triggerOn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get triggerOnInput() {
+  public get triggerOnInput(): BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackTriggerOn | cdktn.IResolvable | undefined {
     return this._triggerOn.internalValue;
   }
 }
@@ -1680,91 +1462,11 @@ export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTra
 }
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreakerToTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreaker | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    mode: cdktn.stringToTerraform(struct!.mode),
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackCircuitBreakerToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreakerToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreaker | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    mode: {
-      value: cdktn.stringToHclTerraform(struct!.mode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreakerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreaker | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mode = this._mode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreaker | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mode = value.mode;
-    }
-  }
-
-  // mode - computed: true, optional: true, required: false
-  private _mode?: string; 
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
-  public set mode(value: string) {
-    this._mode = value;
-  }
-  public resetMode() {
-    this._mode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modeInput() {
-    return this._mode;
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackCircuitBreakerToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn {
   /**
@@ -1778,120 +1480,11 @@ export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTra
 }
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOnToTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    errors: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.errors),
-    status_codes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.statusCodes),
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOnToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    errors: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.errors),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    status_codes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.statusCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._errors !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errors = this._errors;
-    }
-    if (this._statusCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.statusCodes = this._statusCodes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._errors = undefined;
-      this._statusCodes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._errors = value.errors;
-      this._statusCodes = value.statusCodes;
-    }
-  }
-
-  // errors - computed: true, optional: true, required: false
-  private _errors?: string[]; 
-  public get errors() {
-    return this.getListAttribute('errors');
-  }
-  public set errors(value: string[]) {
-    this._errors = value;
-  }
-  public resetErrors() {
-    this._errors = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorsInput() {
-    return this._errors;
-  }
-
-  // status_codes - computed: true, optional: true, required: false
-  private _statusCodes?: string[]; 
-  public get statusCodes() {
-    return this.getListAttribute('status_codes');
-  }
-  public set statusCodes(value: string[]) {
-    this._statusCodes = value;
-  }
-  public resetStatusCodes() {
-    this._statusCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusCodesInput() {
-    return this._statusCodes;
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback {
   /**
@@ -1913,200 +1506,11 @@ export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTra
 }
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackToTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    first_byte_timeout_milliseconds: cdktn.numberToTerraform(struct!.firstByteTimeoutMilliseconds),
-    model: cdktn.stringToTerraform(struct!.model),
-    target_name: cdktn.stringToTerraform(struct!.targetName),
-    trigger_on: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOnToTerraform(struct!.triggerOn),
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    first_byte_timeout_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.firstByteTimeoutMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_name: {
-      value: cdktn.stringToHclTerraform(struct!.targetName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    trigger_on: {
-      value: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOnToHclTerraform(struct!.triggerOn),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._firstByteTimeoutMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.firstByteTimeoutMilliseconds = this._firstByteTimeoutMilliseconds;
-    }
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    if (this._targetName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetName = this._targetName;
-    }
-    if (this._triggerOn?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.triggerOn = this._triggerOn?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._firstByteTimeoutMilliseconds = undefined;
-      this._model = undefined;
-      this._targetName = undefined;
-      this._triggerOn.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._firstByteTimeoutMilliseconds = value.firstByteTimeoutMilliseconds;
-      this._model = value.model;
-      this._targetName = value.targetName;
-      this._triggerOn.internalValue = value.triggerOn;
-    }
-  }
-
-  // first_byte_timeout_milliseconds - computed: true, optional: true, required: false
-  private _firstByteTimeoutMilliseconds?: number; 
-  public get firstByteTimeoutMilliseconds() {
-    return this.getNumberAttribute('first_byte_timeout_milliseconds');
-  }
-  public set firstByteTimeoutMilliseconds(value: number) {
-    this._firstByteTimeoutMilliseconds = value;
-  }
-  public resetFirstByteTimeoutMilliseconds() {
-    this._firstByteTimeoutMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstByteTimeoutMillisecondsInput() {
-    return this._firstByteTimeoutMilliseconds;
-  }
-
-  // model - computed: true, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
-
-  // target_name - computed: true, optional: true, required: false
-  private _targetName?: string; 
-  public get targetName() {
-    return this.getStringAttribute('target_name');
-  }
-  public set targetName(value: string) {
-    this._targetName = value;
-  }
-  public resetTargetName() {
-    this._targetName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetNameInput() {
-    return this._targetName;
-  }
-
-  // trigger_on - computed: true, optional: true, required: false
-  private _triggerOn = new BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOnOutputReference(this, "trigger_on");
-  public get triggerOn() {
-    return this._triggerOn;
-  }
-  public putTriggerOn(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackTriggerOn) {
-    this._triggerOn.internalValue = value;
-  }
-  public resetTriggerOn() {
-    this._triggerOn.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get triggerOnInput() {
-    return this._triggerOn.internalValue;
-  }
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackOutputReference {
-    return new BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTargetFallbackToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn {
   /**
@@ -2120,120 +1524,11 @@ export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTra
 }
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOnToTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    errors: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.errors),
-    status_codes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.statusCodes),
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOnToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    errors: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.errors),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    status_codes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.statusCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._errors !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errors = this._errors;
-    }
-    if (this._statusCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.statusCodes = this._statusCodes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._errors = undefined;
-      this._statusCodes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._errors = value.errors;
-      this._statusCodes = value.statusCodes;
-    }
-  }
-
-  // errors - computed: true, optional: true, required: false
-  private _errors?: string[]; 
-  public get errors() {
-    return this.getListAttribute('errors');
-  }
-  public set errors(value: string[]) {
-    this._errors = value;
-  }
-  public resetErrors() {
-    this._errors = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorsInput() {
-    return this._errors;
-  }
-
-  // status_codes - computed: true, optional: true, required: false
-  private _statusCodes?: string[]; 
-  public get statusCodes() {
-    return this.getListAttribute('status_codes');
-  }
-  public set statusCodes(value: string[]) {
-    this._statusCodes = value;
-  }
-  public resetStatusCodes() {
-    this._statusCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get statusCodesInput() {
-    return this._statusCodes;
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackTriggerOnToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback {
   /**
@@ -2255,178 +1550,11 @@ export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTra
 }
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackToTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    circuit_breaker: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreakerToTerraform(struct!.circuitBreaker),
-    first_byte_timeout_milliseconds: cdktn.numberToTerraform(struct!.firstByteTimeoutMilliseconds),
-    target_fallback: cdktn.listMapper(bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackToTerraform, false)(struct!.targetFallback),
-    trigger_on: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOnToTerraform(struct!.triggerOn),
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackToTerraform(struct);
 }
-
 
 export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackToHclTerraform(struct?: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    circuit_breaker: {
-      value: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreakerToHclTerraform(struct!.circuitBreaker),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreaker",
-    },
-    first_byte_timeout_milliseconds: {
-      value: cdktn.numberToHclTerraform(struct!.firstByteTimeoutMilliseconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_fallback: {
-      value: cdktn.listMapperHcl(bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackToHclTerraform, false)(struct!.targetFallback),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackList",
-    },
-    trigger_on: {
-      value: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOnToHclTerraform(struct!.triggerOn),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._circuitBreaker?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.circuitBreaker = this._circuitBreaker?.internalValue;
-    }
-    if (this._firstByteTimeoutMilliseconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.firstByteTimeoutMilliseconds = this._firstByteTimeoutMilliseconds;
-    }
-    if (this._targetFallback?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetFallback = this._targetFallback?.internalValue;
-    }
-    if (this._triggerOn?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.triggerOn = this._triggerOn?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._circuitBreaker.internalValue = undefined;
-      this._firstByteTimeoutMilliseconds = undefined;
-      this._targetFallback.internalValue = undefined;
-      this._triggerOn.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._circuitBreaker.internalValue = value.circuitBreaker;
-      this._firstByteTimeoutMilliseconds = value.firstByteTimeoutMilliseconds;
-      this._targetFallback.internalValue = value.targetFallback;
-      this._triggerOn.internalValue = value.triggerOn;
-    }
-  }
-
-  // circuit_breaker - computed: true, optional: true, required: false
-  private _circuitBreaker = new BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreakerOutputReference(this, "circuit_breaker");
-  public get circuitBreaker() {
-    return this._circuitBreaker;
-  }
-  public putCircuitBreaker(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackCircuitBreaker) {
-    this._circuitBreaker.internalValue = value;
-  }
-  public resetCircuitBreaker() {
-    this._circuitBreaker.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get circuitBreakerInput() {
-    return this._circuitBreaker.internalValue;
-  }
-
-  // first_byte_timeout_milliseconds - computed: true, optional: true, required: false
-  private _firstByteTimeoutMilliseconds?: number; 
-  public get firstByteTimeoutMilliseconds() {
-    return this.getNumberAttribute('first_byte_timeout_milliseconds');
-  }
-  public set firstByteTimeoutMilliseconds(value: number) {
-    this._firstByteTimeoutMilliseconds = value;
-  }
-  public resetFirstByteTimeoutMilliseconds() {
-    this._firstByteTimeoutMilliseconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstByteTimeoutMillisecondsInput() {
-    return this._firstByteTimeoutMilliseconds;
-  }
-
-  // target_fallback - computed: true, optional: true, required: false
-  private _targetFallback = new BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallbackList(this, "target_fallback", false);
-  public get targetFallback() {
-    return this._targetFallback;
-  }
-  public putTargetFallback(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTargetFallback[] | cdktn.IResolvable) {
-    this._targetFallback.internalValue = value;
-  }
-  public resetTargetFallback() {
-    this._targetFallback.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetFallbackInput() {
-    return this._targetFallback.internalValue;
-  }
-
-  // trigger_on - computed: true, optional: true, required: false
-  private _triggerOn = new BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOnOutputReference(this, "trigger_on");
-  public get triggerOn() {
-    return this._triggerOn;
-  }
-  public putTriggerOn(value: BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackTriggerOn) {
-    this._triggerOn.internalValue = value;
-  }
-  public resetTriggerOn() {
-    this._triggerOn.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get triggerOnInput() {
-    return this._triggerOn.internalValue;
-  }
+  return bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackToHclTerraform(struct);
 }
 export interface BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplit {
   /**
@@ -2466,7 +1594,7 @@ export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTraf
   }
   return {
     description: cdktn.stringToTerraform(struct!.description),
-    fallback: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackToTerraform(struct!.fallback),
+    fallback: bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackToTerraform(struct!.fallback),
     metadata: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.metadata),
     model: cdktn.stringToTerraform(struct!.model),
     name: cdktn.stringToTerraform(struct!.name),
@@ -2489,10 +1617,10 @@ export function bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTraf
       storageClassType: "string",
     },
     fallback: {
-      value: bedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackToHclTerraform(struct!.fallback),
+      value: bedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackToHclTerraform(struct!.fallback),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback",
+      storageClassType: "BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallback",
     },
     metadata: {
       value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.metadata),
@@ -2627,7 +1755,7 @@ export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTraffic
   }
 
   // fallback - computed: true, optional: true, required: false
-  private _fallback = new BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallbackOutputReference(this, "fallback");
+  private _fallback = new BedrockagentcoreGatewayRuleActionsRouteToTargetStaticRouteFallbackOutputReference(this, "fallback");
   public get fallback() {
     return this._fallback;
   }
@@ -2638,7 +1766,7 @@ export class BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTraffic
     this._fallback.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fallbackInput() {
+  public get fallbackInput(): BedrockagentcoreGatewayRuleActionsRouteToTargetWeightedRouteTrafficSplitFallback | cdktn.IResolvable | undefined {
     return this._fallback.internalValue;
   }
 

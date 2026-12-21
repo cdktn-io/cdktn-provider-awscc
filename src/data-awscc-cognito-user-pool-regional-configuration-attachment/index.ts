@@ -100,60 +100,11 @@ export interface DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaCo
 }
 
 export function dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSenderToTerraform(struct?: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSender): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderToTerraform(struct);
 }
-
 
 export function dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSenderToHclTerraform(struct?: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSender): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSenderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSender | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSender | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // lambda_arn - computed: true, optional: false, required: false
-  public get lambdaArn() {
-    return this.getStringAttribute('lambda_arn');
-  }
-
-  // lambda_version - computed: true, optional: false, required: false
-  public get lambdaVersion() {
-    return this.getStringAttribute('lambda_version');
-  }
+  return dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderToHclTerraform(struct);
 }
 export interface DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSender {
 }
@@ -218,119 +169,21 @@ export interface DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaCo
 }
 
 export function dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederationToTerraform(struct?: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderToTerraform(struct);
 }
-
 
 export function dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederationToHclTerraform(struct?: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // lambda_arn - computed: true, optional: false, required: false
-  public get lambdaArn() {
-    return this.getStringAttribute('lambda_arn');
-  }
-
-  // lambda_version - computed: true, optional: false, required: false
-  public get lambdaVersion() {
-    return this.getStringAttribute('lambda_version');
-  }
+  return dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderToHclTerraform(struct);
 }
 export interface DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfig {
 }
 
 export function dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfigToTerraform(struct?: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderToTerraform(struct);
 }
-
 
 export function dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfigToHclTerraform(struct?: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // lambda_arn - computed: true, optional: false, required: false
-  public get lambdaArn() {
-    return this.getStringAttribute('lambda_arn');
-  }
-
-  // lambda_version - computed: true, optional: false, required: false
-  public get lambdaVersion() {
-    return this.getStringAttribute('lambda_version');
-  }
+  return dataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderToHclTerraform(struct);
 }
 export interface DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfig {
 }
@@ -387,7 +240,7 @@ export class DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfig
   }
 
   // custom_email_sender - computed: true, optional: false, required: false
-  private _customEmailSender = new DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomEmailSenderOutputReference(this, "custom_email_sender");
+  private _customEmailSender = new DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderOutputReference(this, "custom_email_sender");
   public get customEmailSender() {
     return this._customEmailSender;
   }
@@ -409,7 +262,7 @@ export class DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfig
   }
 
   // inbound_federation - computed: true, optional: false, required: false
-  private _inboundFederation = new DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigInboundFederationOutputReference(this, "inbound_federation");
+  private _inboundFederation = new DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderOutputReference(this, "inbound_federation");
   public get inboundFederation() {
     return this._inboundFederation;
   }
@@ -445,7 +298,7 @@ export class DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfig
   }
 
   // pre_token_generation_config - computed: true, optional: false, required: false
-  private _preTokenGenerationConfig = new DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigPreTokenGenerationConfigOutputReference(this, "pre_token_generation_config");
+  private _preTokenGenerationConfig = new DataAwsccCognitoUserPoolRegionalConfigurationAttachmentLambdaConfigCustomSmsSenderOutputReference(this, "pre_token_generation_config");
   public get preTokenGenerationConfig() {
     return this._preTokenGenerationConfig;
   }

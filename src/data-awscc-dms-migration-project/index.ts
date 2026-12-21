@@ -260,96 +260,11 @@ export interface DataAwsccDmsMigrationProjectTargetDataProviderDescriptors {
 }
 
 export function dataAwsccDmsMigrationProjectTargetDataProviderDescriptorsToTerraform(struct?: DataAwsccDmsMigrationProjectTargetDataProviderDescriptors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccDmsMigrationProjectSourceDataProviderDescriptorsToTerraform(struct);
 }
-
 
 export function dataAwsccDmsMigrationProjectTargetDataProviderDescriptorsToHclTerraform(struct?: DataAwsccDmsMigrationProjectTargetDataProviderDescriptors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccDmsMigrationProjectTargetDataProviderDescriptorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccDmsMigrationProjectTargetDataProviderDescriptors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccDmsMigrationProjectTargetDataProviderDescriptors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_provider_arn - computed: true, optional: false, required: false
-  public get dataProviderArn() {
-    return this.getStringAttribute('data_provider_arn');
-  }
-
-  // data_provider_identifier - computed: true, optional: false, required: false
-  public get dataProviderIdentifier() {
-    return this.getStringAttribute('data_provider_identifier');
-  }
-
-  // data_provider_name - computed: true, optional: false, required: false
-  public get dataProviderName() {
-    return this.getStringAttribute('data_provider_name');
-  }
-
-  // secrets_manager_access_role_arn - computed: true, optional: false, required: false
-  public get secretsManagerAccessRoleArn() {
-    return this.getStringAttribute('secrets_manager_access_role_arn');
-  }
-
-  // secrets_manager_secret_id - computed: true, optional: false, required: false
-  public get secretsManagerSecretId() {
-    return this.getStringAttribute('secrets_manager_secret_id');
-  }
-}
-
-export class DataAwsccDmsMigrationProjectTargetDataProviderDescriptorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccDmsMigrationProjectTargetDataProviderDescriptorsOutputReference {
-    return new DataAwsccDmsMigrationProjectTargetDataProviderDescriptorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccDmsMigrationProjectSourceDataProviderDescriptorsToHclTerraform(struct);
 }
 
 /**
@@ -482,7 +397,7 @@ export class DataAwsccDmsMigrationProject extends cdktn.TerraformDataSource {
   }
 
   // target_data_provider_descriptors - computed: true, optional: false, required: false
-  private _targetDataProviderDescriptors = new DataAwsccDmsMigrationProjectTargetDataProviderDescriptorsList(this, "target_data_provider_descriptors", true);
+  private _targetDataProviderDescriptors = new DataAwsccDmsMigrationProjectSourceDataProviderDescriptorsList(this, "target_data_provider_descriptors", true);
   public get targetDataProviderDescriptors() {
     return this._targetDataProviderDescriptors;
   }

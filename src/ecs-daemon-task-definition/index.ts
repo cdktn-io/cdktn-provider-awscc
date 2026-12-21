@@ -1642,142 +1642,11 @@ export interface EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecr
 }
 
 export function ecsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsToTerraform(struct?: EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value_from: cdktn.stringToTerraform(struct!.valueFrom),
-  }
+  return ecsDaemonTaskDefinitionContainerDefinitionsSecretsToTerraform(struct);
 }
-
 
 export function ecsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsToHclTerraform(struct?: EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value_from: {
-      value: cdktn.stringToHclTerraform(struct!.valueFrom),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._valueFrom !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.valueFrom = this._valueFrom;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._valueFrom = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._valueFrom = value.valueFrom;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value_from - computed: true, optional: true, required: false
-  private _valueFrom?: string; 
-  public get valueFrom() {
-    return this.getStringAttribute('value_from');
-  }
-  public set valueFrom(value: string) {
-    this._valueFrom = value;
-  }
-  public resetValueFrom() {
-    this._valueFrom = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueFromInput() {
-    return this._valueFrom;
-  }
-}
-
-export class EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsList extends cdktn.ComplexList {
-  public internalValue? : EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsOutputReference {
-    return new EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ecsDaemonTaskDefinitionContainerDefinitionsSecretsToHclTerraform(struct);
 }
 export interface EcsDaemonTaskDefinitionContainerDefinitionsLogConfiguration {
   /**
@@ -1824,7 +1693,7 @@ export function ecsDaemonTaskDefinitionContainerDefinitionsLogConfigurationToTer
   return {
     log_driver: cdktn.stringToTerraform(struct!.logDriver),
     options: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.options),
-    secret_options: cdktn.listMapper(ecsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsToTerraform, false)(struct!.secretOptions),
+    secret_options: cdktn.listMapper(ecsDaemonTaskDefinitionContainerDefinitionsSecretsToTerraform, false)(struct!.secretOptions),
   }
 }
 
@@ -1848,10 +1717,10 @@ export function ecsDaemonTaskDefinitionContainerDefinitionsLogConfigurationToHcl
       storageClassType: "stringMap",
     },
     secret_options: {
-      value: cdktn.listMapperHcl(ecsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsToHclTerraform, false)(struct!.secretOptions),
+      value: cdktn.listMapperHcl(ecsDaemonTaskDefinitionContainerDefinitionsSecretsToHclTerraform, false)(struct!.secretOptions),
       isBlock: true,
       type: "list",
-      storageClassType: "EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsList",
+      storageClassType: "EcsDaemonTaskDefinitionContainerDefinitionsSecretsList",
     },
   };
 
@@ -1946,7 +1815,7 @@ export class EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputRe
   }
 
   // secret_options - computed: true, optional: true, required: false
-  private _secretOptions = new EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptionsList(this, "secret_options", false);
+  private _secretOptions = new EcsDaemonTaskDefinitionContainerDefinitionsSecretsList(this, "secret_options", false);
   public get secretOptions() {
     return this._secretOptions;
   }
@@ -1957,7 +1826,7 @@ export class EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationOutputRe
     this._secretOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretOptionsInput() {
+  public get secretOptionsInput(): EcsDaemonTaskDefinitionContainerDefinitionsLogConfigurationSecretOptions[] | cdktn.IResolvable | undefined {
     return this._secretOptions.internalValue;
   }
 }

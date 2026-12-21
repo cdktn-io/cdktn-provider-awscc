@@ -1044,149 +1044,11 @@ export interface KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3
 }
 
 export function kinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3ConfigurationToTerraform(struct?: KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    expected_bucket_owner: cdktn.stringToTerraform(struct!.expectedBucketOwner),
-  }
+  return kinesisChannelS3DestinationConfigurationDeadLetterQueueS3ConfigurationToTerraform(struct);
 }
-
 
 export function kinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3ConfigurationToHclTerraform(struct?: KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3Configuration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    expected_bucket_owner: {
-      value: cdktn.stringToHclTerraform(struct!.expectedBucketOwner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3ConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3Configuration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._expectedBucketOwner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expectedBucketOwner = this._expectedBucketOwner;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3Configuration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._errorOutputPrefix = undefined;
-      this._expectedBucketOwner = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._expectedBucketOwner = value.expectedBucketOwner;
-    }
-  }
-
-  // bucket_arn - computed: true, optional: true, required: false
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  public resetBucketArn() {
-    this._bucketArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // error_output_prefix - computed: true, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // expected_bucket_owner - computed: true, optional: true, required: false
-  private _expectedBucketOwner?: string; 
-  public get expectedBucketOwner() {
-    return this.getStringAttribute('expected_bucket_owner');
-  }
-  public set expectedBucketOwner(value: string) {
-    this._expectedBucketOwner = value;
-  }
-  public resetExpectedBucketOwner() {
-    this._expectedBucketOwner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expectedBucketOwnerInput() {
-    return this._expectedBucketOwner;
-  }
+  return kinesisChannelS3DestinationConfigurationDeadLetterQueueS3ConfigurationToHclTerraform(struct);
 }
 export interface KinesisChannelS3TablesDestinationConfigurationS3TablesConfigurationListPartitionSpecPartitionFields {
   /**
@@ -1723,7 +1585,7 @@ export function kinesisChannelS3TablesDestinationConfigurationToTerraform(struct
   }
   return {
     data_freshness_in_seconds: cdktn.numberToTerraform(struct!.dataFreshnessInSeconds),
-    dead_letter_queue_s3_configuration: kinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3ConfigurationToTerraform(struct!.deadLetterQueueS3Configuration),
+    dead_letter_queue_s3_configuration: kinesisChannelS3DestinationConfigurationDeadLetterQueueS3ConfigurationToTerraform(struct!.deadLetterQueueS3Configuration),
     s3_tables_configuration_list: cdktn.listMapper(kinesisChannelS3TablesDestinationConfigurationS3TablesConfigurationListStructToTerraform, false)(struct!.s3TablesConfigurationList),
   }
 }
@@ -1742,10 +1604,10 @@ export function kinesisChannelS3TablesDestinationConfigurationToHclTerraform(str
       storageClassType: "number",
     },
     dead_letter_queue_s3_configuration: {
-      value: kinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3ConfigurationToHclTerraform(struct!.deadLetterQueueS3Configuration),
+      value: kinesisChannelS3DestinationConfigurationDeadLetterQueueS3ConfigurationToHclTerraform(struct!.deadLetterQueueS3Configuration),
       isBlock: true,
       type: "struct",
-      storageClassType: "KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3Configuration",
+      storageClassType: "KinesisChannelS3DestinationConfigurationDeadLetterQueueS3Configuration",
     },
     s3_tables_configuration_list: {
       value: cdktn.listMapperHcl(kinesisChannelS3TablesDestinationConfigurationS3TablesConfigurationListStructToHclTerraform, false)(struct!.s3TablesConfigurationList),
@@ -1830,7 +1692,7 @@ export class KinesisChannelS3TablesDestinationConfigurationOutputReference exten
   }
 
   // dead_letter_queue_s3_configuration - computed: true, optional: true, required: false
-  private _deadLetterQueueS3Configuration = new KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3ConfigurationOutputReference(this, "dead_letter_queue_s3_configuration");
+  private _deadLetterQueueS3Configuration = new KinesisChannelS3DestinationConfigurationDeadLetterQueueS3ConfigurationOutputReference(this, "dead_letter_queue_s3_configuration");
   public get deadLetterQueueS3Configuration() {
     return this._deadLetterQueueS3Configuration;
   }
@@ -1841,7 +1703,7 @@ export class KinesisChannelS3TablesDestinationConfigurationOutputReference exten
     this._deadLetterQueueS3Configuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deadLetterQueueS3ConfigurationInput() {
+  public get deadLetterQueueS3ConfigurationInput(): KinesisChannelS3TablesDestinationConfigurationDeadLetterQueueS3Configuration | cdktn.IResolvable | undefined {
     return this._deadLetterQueueS3Configuration.internalValue;
   }
 

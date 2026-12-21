@@ -240,161 +240,21 @@ export interface DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBoots
 }
 
 export function dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceToTerraform(struct?: DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSourceToTerraform(struct);
 }
-
 
 export function dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceToHclTerraform(struct?: DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // checksum - computed: true, optional: false, required: false
-  public get checksum() {
-    return this.getStringAttribute('checksum');
-  }
-
-  // s3_version_id - computed: true, optional: false, required: false
-  public get s3VersionId() {
-    return this.getStringAttribute('s3_version_id');
-  }
-
-  // script_location - computed: true, optional: false, required: false
-  public get scriptLocation() {
-    return this.getStringAttribute('script_location');
-  }
+  return dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSourceToHclTerraform(struct);
 }
 export interface DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped {
 }
 
 export function dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedToTerraform(struct?: DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToTerraform(struct);
 }
-
 
 export function dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedToHclTerraform(struct?: DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrapped | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arguments - computed: true, optional: false, required: false
-  public get arguments() {
-    return this.getListAttribute('arguments');
-  }
-
-  // execution_policy - computed: true, optional: false, required: false
-  public get executionPolicy() {
-    return this.getStringAttribute('execution_policy');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-
-  // on_error - computed: true, optional: false, required: false
-  public get onError() {
-    return this.getStringAttribute('on_error');
-  }
-
-  // script_source - computed: true, optional: false, required: false
-  private _scriptSource = new DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedScriptSourceOutputReference(this, "script_source");
-  public get scriptSource() {
-    return this._scriptSource;
-  }
-}
-
-export class DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedOutputReference {
-    return new DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyToHclTerraform(struct);
 }
 export interface DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyScriptSource {
 }
@@ -606,7 +466,7 @@ export class DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesOutputReferen
   }
 
   // node_bootstrapped - computed: true, optional: false, required: false
-  private _nodeBootstrapped = new DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeBootstrappedList(this, "node_bootstrapped", false);
+  private _nodeBootstrapped = new DataAwsccPcsComputeNodeGroupNodeLifecycleActionsStagesNodeReadyList(this, "node_bootstrapped", false);
   public get nodeBootstrapped() {
     return this._nodeBootstrapped;
   }

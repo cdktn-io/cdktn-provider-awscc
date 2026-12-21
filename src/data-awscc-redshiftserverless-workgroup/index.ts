@@ -245,81 +245,11 @@ export interface DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParameters {
 }
 
 export function dataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersToTerraform(struct?: DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRedshiftserverlessWorkgroupConfigParametersToTerraform(struct);
 }
-
 
 export function dataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersToHclTerraform(struct?: DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // parameter_key - computed: true, optional: false, required: false
-  public get parameterKey() {
-    return this.getStringAttribute('parameter_key');
-  }
-
-  // parameter_value - computed: true, optional: false, required: false
-  public get parameterValue() {
-    return this.getStringAttribute('parameter_value');
-  }
-}
-
-export class DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersOutputReference {
-    return new DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsccRedshiftserverlessWorkgroupConfigParametersToHclTerraform(struct);
 }
 export interface DataAwsccRedshiftserverlessWorkgroupWorkgroupEndpointVpcEndpointsNetworkInterfaces {
 }
@@ -566,60 +496,11 @@ export interface DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTa
 }
 
 export function dataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTargetToTerraform(struct?: DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccRedshiftserverlessWorkgroupPricePerformanceTargetToTerraform(struct);
 }
-
 
 export function dataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTargetToHclTerraform(struct?: DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTarget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // level - computed: true, optional: false, required: false
-  public get level() {
-    return this.getNumberAttribute('level');
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
+  return dataAwsccRedshiftserverlessWorkgroupPricePerformanceTargetToHclTerraform(struct);
 }
 export interface DataAwsccRedshiftserverlessWorkgroupWorkgroup {
 }
@@ -676,7 +557,7 @@ export class DataAwsccRedshiftserverlessWorkgroupWorkgroupOutputReference extend
   }
 
   // config_parameters - computed: true, optional: false, required: false
-  private _configParameters = new DataAwsccRedshiftserverlessWorkgroupWorkgroupConfigParametersList(this, "config_parameters", true);
+  private _configParameters = new DataAwsccRedshiftserverlessWorkgroupConfigParametersList(this, "config_parameters", true);
   public get configParameters() {
     return this._configParameters;
   }
@@ -708,7 +589,7 @@ export class DataAwsccRedshiftserverlessWorkgroupWorkgroupOutputReference extend
   }
 
   // price_performance_target - computed: true, optional: false, required: false
-  private _pricePerformanceTarget = new DataAwsccRedshiftserverlessWorkgroupWorkgroupPricePerformanceTargetOutputReference(this, "price_performance_target");
+  private _pricePerformanceTarget = new DataAwsccRedshiftserverlessWorkgroupPricePerformanceTargetOutputReference(this, "price_performance_target");
   public get pricePerformanceTarget() {
     return this._pricePerformanceTarget;
   }

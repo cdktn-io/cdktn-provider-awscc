@@ -61,120 +61,11 @@ export interface Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange {
 }
 
 export function ec2NetworkInsightsPathFilterAtDestinationDestinationPortRangeToTerraform(struct?: Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct);
 }
-
 
 export function ec2NetworkInsightsPathFilterAtDestinationDestinationPortRangeToHclTerraform(struct?: Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
+  return ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct);
 }
 export interface Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange {
   /**
@@ -188,120 +79,11 @@ export interface Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange {
 }
 
 export function ec2NetworkInsightsPathFilterAtDestinationSourcePortRangeToTerraform(struct?: Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct);
 }
-
 
 export function ec2NetworkInsightsPathFilterAtDestinationSourcePortRangeToHclTerraform(struct?: Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2NetworkInsightsPathFilterAtDestinationSourcePortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
+  return ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct);
 }
 export interface Ec2NetworkInsightsPathFilterAtDestination {
   /**
@@ -323,178 +105,11 @@ export interface Ec2NetworkInsightsPathFilterAtDestination {
 }
 
 export function ec2NetworkInsightsPathFilterAtDestinationToTerraform(struct?: Ec2NetworkInsightsPathFilterAtDestination | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    destination_address: cdktn.stringToTerraform(struct!.destinationAddress),
-    destination_port_range: ec2NetworkInsightsPathFilterAtDestinationDestinationPortRangeToTerraform(struct!.destinationPortRange),
-    source_address: cdktn.stringToTerraform(struct!.sourceAddress),
-    source_port_range: ec2NetworkInsightsPathFilterAtDestinationSourcePortRangeToTerraform(struct!.sourcePortRange),
-  }
+  return ec2NetworkInsightsPathFilterAtSourceToTerraform(struct);
 }
-
 
 export function ec2NetworkInsightsPathFilterAtDestinationToHclTerraform(struct?: Ec2NetworkInsightsPathFilterAtDestination | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    destination_address: {
-      value: cdktn.stringToHclTerraform(struct!.destinationAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    destination_port_range: {
-      value: ec2NetworkInsightsPathFilterAtDestinationDestinationPortRangeToHclTerraform(struct!.destinationPortRange),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange",
-    },
-    source_address: {
-      value: cdktn.stringToHclTerraform(struct!.sourceAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_port_range: {
-      value: ec2NetworkInsightsPathFilterAtDestinationSourcePortRangeToHclTerraform(struct!.sourcePortRange),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2NetworkInsightsPathFilterAtDestinationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2NetworkInsightsPathFilterAtDestination | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._destinationAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.destinationAddress = this._destinationAddress;
-    }
-    if (this._destinationPortRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.destinationPortRange = this._destinationPortRange?.internalValue;
-    }
-    if (this._sourceAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceAddress = this._sourceAddress;
-    }
-    if (this._sourcePortRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourcePortRange = this._sourcePortRange?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2NetworkInsightsPathFilterAtDestination | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._destinationAddress = undefined;
-      this._destinationPortRange.internalValue = undefined;
-      this._sourceAddress = undefined;
-      this._sourcePortRange.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._destinationAddress = value.destinationAddress;
-      this._destinationPortRange.internalValue = value.destinationPortRange;
-      this._sourceAddress = value.sourceAddress;
-      this._sourcePortRange.internalValue = value.sourcePortRange;
-    }
-  }
-
-  // destination_address - computed: true, optional: true, required: false
-  private _destinationAddress?: string; 
-  public get destinationAddress() {
-    return this.getStringAttribute('destination_address');
-  }
-  public set destinationAddress(value: string) {
-    this._destinationAddress = value;
-  }
-  public resetDestinationAddress() {
-    this._destinationAddress = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get destinationAddressInput() {
-    return this._destinationAddress;
-  }
-
-  // destination_port_range - computed: true, optional: true, required: false
-  private _destinationPortRange = new Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRangeOutputReference(this, "destination_port_range");
-  public get destinationPortRange() {
-    return this._destinationPortRange;
-  }
-  public putDestinationPortRange(value: Ec2NetworkInsightsPathFilterAtDestinationDestinationPortRange) {
-    this._destinationPortRange.internalValue = value;
-  }
-  public resetDestinationPortRange() {
-    this._destinationPortRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get destinationPortRangeInput() {
-    return this._destinationPortRange.internalValue;
-  }
-
-  // source_address - computed: true, optional: true, required: false
-  private _sourceAddress?: string; 
-  public get sourceAddress() {
-    return this.getStringAttribute('source_address');
-  }
-  public set sourceAddress(value: string) {
-    this._sourceAddress = value;
-  }
-  public resetSourceAddress() {
-    this._sourceAddress = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceAddressInput() {
-    return this._sourceAddress;
-  }
-
-  // source_port_range - computed: true, optional: true, required: false
-  private _sourcePortRange = new Ec2NetworkInsightsPathFilterAtDestinationSourcePortRangeOutputReference(this, "source_port_range");
-  public get sourcePortRange() {
-    return this._sourcePortRange;
-  }
-  public putSourcePortRange(value: Ec2NetworkInsightsPathFilterAtDestinationSourcePortRange) {
-    this._sourcePortRange.internalValue = value;
-  }
-  public resetSourcePortRange() {
-    this._sourcePortRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourcePortRangeInput() {
-    return this._sourcePortRange.internalValue;
-  }
+  return ec2NetworkInsightsPathFilterAtSourceToHclTerraform(struct);
 }
 export interface Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange {
   /**
@@ -508,120 +123,11 @@ export interface Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange {
 }
 
 export function ec2NetworkInsightsPathFilterAtSourceDestinationPortRangeToTerraform(struct?: Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct);
 }
-
 
 export function ec2NetworkInsightsPathFilterAtSourceDestinationPortRangeToHclTerraform(struct?: Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Ec2NetworkInsightsPathFilterAtSourceDestinationPortRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fromPort = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fromPort = value.fromPort;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
+  return ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct);
 }
 export interface Ec2NetworkInsightsPathFilterAtSourceSourcePortRange {
   /**
@@ -776,7 +282,7 @@ export function ec2NetworkInsightsPathFilterAtSourceToTerraform(struct?: Ec2Netw
   }
   return {
     destination_address: cdktn.stringToTerraform(struct!.destinationAddress),
-    destination_port_range: ec2NetworkInsightsPathFilterAtSourceDestinationPortRangeToTerraform(struct!.destinationPortRange),
+    destination_port_range: ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct!.destinationPortRange),
     source_address: cdktn.stringToTerraform(struct!.sourceAddress),
     source_port_range: ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToTerraform(struct!.sourcePortRange),
   }
@@ -796,10 +302,10 @@ export function ec2NetworkInsightsPathFilterAtSourceToHclTerraform(struct?: Ec2N
       storageClassType: "string",
     },
     destination_port_range: {
-      value: ec2NetworkInsightsPathFilterAtSourceDestinationPortRangeToHclTerraform(struct!.destinationPortRange),
+      value: ec2NetworkInsightsPathFilterAtSourceSourcePortRangeToHclTerraform(struct!.destinationPortRange),
       isBlock: true,
       type: "struct",
-      storageClassType: "Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange",
+      storageClassType: "Ec2NetworkInsightsPathFilterAtSourceSourcePortRange",
     },
     source_address: {
       value: cdktn.stringToHclTerraform(struct!.sourceAddress),
@@ -896,7 +402,7 @@ export class Ec2NetworkInsightsPathFilterAtSourceOutputReference extends cdktn.C
   }
 
   // destination_port_range - computed: true, optional: true, required: false
-  private _destinationPortRange = new Ec2NetworkInsightsPathFilterAtSourceDestinationPortRangeOutputReference(this, "destination_port_range");
+  private _destinationPortRange = new Ec2NetworkInsightsPathFilterAtSourceSourcePortRangeOutputReference(this, "destination_port_range");
   public get destinationPortRange() {
     return this._destinationPortRange;
   }
@@ -907,7 +413,7 @@ export class Ec2NetworkInsightsPathFilterAtSourceOutputReference extends cdktn.C
     this._destinationPortRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationPortRangeInput() {
+  public get destinationPortRangeInput(): Ec2NetworkInsightsPathFilterAtSourceDestinationPortRange | cdktn.IResolvable | undefined {
     return this._destinationPortRange.internalValue;
   }
 
@@ -1218,7 +724,7 @@ export class Ec2NetworkInsightsPath extends cdktn.TerraformResource {
   }
 
   // filter_at_destination - computed: true, optional: true, required: false
-  private _filterAtDestination = new Ec2NetworkInsightsPathFilterAtDestinationOutputReference(this, "filter_at_destination");
+  private _filterAtDestination = new Ec2NetworkInsightsPathFilterAtSourceOutputReference(this, "filter_at_destination");
   public get filterAtDestination() {
     return this._filterAtDestination;
   }
@@ -1229,7 +735,7 @@ export class Ec2NetworkInsightsPath extends cdktn.TerraformResource {
     this._filterAtDestination.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filterAtDestinationInput() {
+  public get filterAtDestinationInput(): Ec2NetworkInsightsPathFilterAtDestination | cdktn.IResolvable | undefined {
     return this._filterAtDestination.internalValue;
   }
 
@@ -1336,7 +842,7 @@ export class Ec2NetworkInsightsPath extends cdktn.TerraformResource {
       destination: cdktn.stringToTerraform(this._destination),
       destination_ip: cdktn.stringToTerraform(this._destinationIp),
       destination_port: cdktn.numberToTerraform(this._destinationPort),
-      filter_at_destination: ec2NetworkInsightsPathFilterAtDestinationToTerraform(this._filterAtDestination.internalValue),
+      filter_at_destination: ec2NetworkInsightsPathFilterAtSourceToTerraform(this._filterAtDestination.internalValue),
       filter_at_source: ec2NetworkInsightsPathFilterAtSourceToTerraform(this._filterAtSource.internalValue),
       protocol: cdktn.stringToTerraform(this._protocol),
       source: cdktn.stringToTerraform(this._source),
@@ -1366,10 +872,10 @@ export class Ec2NetworkInsightsPath extends cdktn.TerraformResource {
         storageClassType: "number",
       },
       filter_at_destination: {
-        value: ec2NetworkInsightsPathFilterAtDestinationToHclTerraform(this._filterAtDestination.internalValue),
+        value: ec2NetworkInsightsPathFilterAtSourceToHclTerraform(this._filterAtDestination.internalValue),
         isBlock: true,
         type: "struct",
-        storageClassType: "Ec2NetworkInsightsPathFilterAtDestination",
+        storageClassType: "Ec2NetworkInsightsPathFilterAtSource",
       },
       filter_at_source: {
         value: ec2NetworkInsightsPathFilterAtSourceToHclTerraform(this._filterAtSource.internalValue),

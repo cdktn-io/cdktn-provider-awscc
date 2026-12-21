@@ -404,120 +404,11 @@ export interface CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey {
 }
 
 export function codepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyToTerraform(struct?: CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return codepipelinePipelineArtifactStoreEncryptionKeyToTerraform(struct);
 }
-
 
 export function codepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyToHclTerraform(struct?: CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._id = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._id = value.id;
-      this._type = value.type;
-    }
-  }
-
-  // id - computed: true, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return codepipelinePipelineArtifactStoreEncryptionKeyToHclTerraform(struct);
 }
 export interface CodepipelinePipelineArtifactStoresArtifactStore {
   /**
@@ -541,149 +432,11 @@ export interface CodepipelinePipelineArtifactStoresArtifactStore {
 }
 
 export function codepipelinePipelineArtifactStoresArtifactStoreToTerraform(struct?: CodepipelinePipelineArtifactStoresArtifactStore | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    encryption_key: codepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyToTerraform(struct!.encryptionKey),
-    location: cdktn.stringToTerraform(struct!.location),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return codepipelinePipelineArtifactStoreToTerraform(struct);
 }
-
 
 export function codepipelinePipelineArtifactStoresArtifactStoreToHclTerraform(struct?: CodepipelinePipelineArtifactStoresArtifactStore | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    encryption_key: {
-      value: codepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyToHclTerraform(struct!.encryptionKey),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey",
-    },
-    location: {
-      value: cdktn.stringToHclTerraform(struct!.location),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineArtifactStoresArtifactStoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineArtifactStoresArtifactStore | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._encryptionKey?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKey = this._encryptionKey?.internalValue;
-    }
-    if (this._location !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.location = this._location;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineArtifactStoresArtifactStore | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = undefined;
-      this._location = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._encryptionKey.internalValue = value.encryptionKey;
-      this._location = value.location;
-      this._type = value.type;
-    }
-  }
-
-  // encryption_key - computed: true, optional: true, required: false
-  private _encryptionKey = new CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKeyOutputReference(this, "encryption_key");
-  public get encryptionKey() {
-    return this._encryptionKey;
-  }
-  public putEncryptionKey(value: CodepipelinePipelineArtifactStoresArtifactStoreEncryptionKey) {
-    this._encryptionKey.internalValue = value;
-  }
-  public resetEncryptionKey() {
-    this._encryptionKey.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyInput() {
-    return this._encryptionKey.internalValue;
-  }
-
-  // location - computed: true, optional: true, required: false
-  private _location?: string; 
-  public get location() {
-    return this.getStringAttribute('location');
-  }
-  public set location(value: string) {
-    this._location = value;
-  }
-  public resetLocation() {
-    this._location = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationInput() {
-    return this._location;
-  }
-
-  // type - computed: true, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+  return codepipelinePipelineArtifactStoreToHclTerraform(struct);
 }
 export interface CodepipelinePipelineArtifactStores {
   /**
@@ -706,7 +459,7 @@ export function codepipelinePipelineArtifactStoresToTerraform(struct?: Codepipel
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    artifact_store: codepipelinePipelineArtifactStoresArtifactStoreToTerraform(struct!.artifactStore),
+    artifact_store: codepipelinePipelineArtifactStoreToTerraform(struct!.artifactStore),
     region: cdktn.stringToTerraform(struct!.region),
   }
 }
@@ -719,10 +472,10 @@ export function codepipelinePipelineArtifactStoresToHclTerraform(struct?: Codepi
   }
   const attrs = {
     artifact_store: {
-      value: codepipelinePipelineArtifactStoresArtifactStoreToHclTerraform(struct!.artifactStore),
+      value: codepipelinePipelineArtifactStoreToHclTerraform(struct!.artifactStore),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodepipelinePipelineArtifactStoresArtifactStore",
+      storageClassType: "CodepipelinePipelineArtifactStore",
     },
     region: {
       value: cdktn.stringToHclTerraform(struct!.region),
@@ -787,7 +540,7 @@ export class CodepipelinePipelineArtifactStoresOutputReference extends cdktn.Com
   }
 
   // artifact_store - computed: true, optional: true, required: false
-  private _artifactStore = new CodepipelinePipelineArtifactStoresArtifactStoreOutputReference(this, "artifact_store");
+  private _artifactStore = new CodepipelinePipelineArtifactStoreOutputReference(this, "artifact_store");
   public get artifactStore() {
     return this._artifactStore;
   }
@@ -798,7 +551,7 @@ export class CodepipelinePipelineArtifactStoresOutputReference extends cdktn.Com
     this._artifactStore.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get artifactStoreInput() {
+  public get artifactStoreInput(): CodepipelinePipelineArtifactStoresArtifactStore | cdktn.IResolvable | undefined {
     return this._artifactStore.internalValue;
   }
 
@@ -2177,113 +1930,11 @@ export interface CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifa
 }
 
 export function codepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsToTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return codepipelinePipelineStagesActionsInputArtifactsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsToHclTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsOutputReference {
-    return new CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesActionsInputArtifactsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId {
   /**
@@ -2313,178 +1964,11 @@ export interface CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId 
 }
 
 export function codepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdToTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    category: cdktn.stringToTerraform(struct!.category),
-    owner: cdktn.stringToTerraform(struct!.owner),
-    provider: cdktn.stringToTerraform(struct!.provider),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdToHclTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    category: {
-      value: cdktn.stringToHclTerraform(struct!.category),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owner: {
-      value: cdktn.stringToHclTerraform(struct!.owner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provider: {
-      value: cdktn.stringToHclTerraform(struct!.provider),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._category !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category;
-    }
-    if (this._owner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.owner = this._owner;
-    }
-    if (this._provider !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provider = this._provider;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._category = undefined;
-      this._owner = undefined;
-      this._provider = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._category = value.category;
-      this._owner = value.owner;
-      this._provider = value.provider;
-      this._version = value.version;
-    }
-  }
-
-  // category - computed: true, optional: true, required: false
-  private _category?: string; 
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-  public set category(value: string) {
-    this._category = value;
-  }
-  public resetCategory() {
-    this._category = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category;
-  }
-
-  // owner - computed: true, optional: true, required: false
-  private _owner?: string; 
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-  public set owner(value: string) {
-    this._owner = value;
-  }
-  public resetOwner() {
-    this._owner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownerInput() {
-    return this._owner;
-  }
-
-  // provider - computed: true, optional: true, required: false
-  private _provider?: string; 
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-  public set provider(value: string) {
-    this._provider = value;
-  }
-  public resetProvider() {
-    this._provider = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get providerInput() {
-    return this._provider;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesBeforeEntryConditionsRules {
   /**
@@ -2530,287 +2014,11 @@ export interface CodepipelinePipelineStagesBeforeEntryConditionsRules {
 }
 
 export function codepipelinePipelineStagesBeforeEntryConditionsRulesToTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditionsRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    commands: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.commands),
-    configuration: cdktn.stringToTerraform(struct!.configuration),
-    input_artifacts: cdktn.listMapper(codepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsToTerraform, false)(struct!.inputArtifacts),
-    name: cdktn.stringToTerraform(struct!.name),
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    rule_type_id: codepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdToTerraform(struct!.ruleTypeId),
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesBeforeEntryConditionsRulesToHclTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditionsRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    commands: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.commands),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    configuration: {
-      value: cdktn.stringToHclTerraform(struct!.configuration),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    input_artifacts: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsToHclTerraform, false)(struct!.inputArtifacts),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule_type_id: {
-      value: codepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdToHclTerraform(struct!.ruleTypeId),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesBeforeEntryConditionsRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._commands !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.commands = this._commands;
-    }
-    if (this._configuration !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.configuration = this._configuration;
-    }
-    if (this._inputArtifacts?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputArtifacts = this._inputArtifacts?.internalValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._ruleTypeId?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleTypeId = this._ruleTypeId?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesBeforeEntryConditionsRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._commands = undefined;
-      this._configuration = undefined;
-      this._inputArtifacts.internalValue = undefined;
-      this._name = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._ruleTypeId.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._commands = value.commands;
-      this._configuration = value.configuration;
-      this._inputArtifacts.internalValue = value.inputArtifacts;
-      this._name = value.name;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._ruleTypeId.internalValue = value.ruleTypeId;
-    }
-  }
-
-  // commands - computed: true, optional: true, required: false
-  private _commands?: string[]; 
-  public get commands() {
-    return this.getListAttribute('commands');
-  }
-  public set commands(value: string[]) {
-    this._commands = value;
-  }
-  public resetCommands() {
-    this._commands = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandsInput() {
-    return this._commands;
-  }
-
-  // configuration - computed: true, optional: true, required: false
-  private _configuration?: string; 
-  public get configuration() {
-    return this.getStringAttribute('configuration');
-  }
-  public set configuration(value: string) {
-    this._configuration = value;
-  }
-  public resetConfiguration() {
-    this._configuration = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get configurationInput() {
-    return this._configuration;
-  }
-
-  // input_artifacts - computed: true, optional: true, required: false
-  private _inputArtifacts = new CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifactsList(this, "input_artifacts", false);
-  public get inputArtifacts() {
-    return this._inputArtifacts;
-  }
-  public putInputArtifacts(value: CodepipelinePipelineStagesBeforeEntryConditionsRulesInputArtifacts[] | cdktn.IResolvable) {
-    this._inputArtifacts.internalValue = value;
-  }
-  public resetInputArtifacts() {
-    this._inputArtifacts.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputArtifactsInput() {
-    return this._inputArtifacts.internalValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // region - computed: true, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // rule_type_id - computed: true, optional: true, required: false
-  private _ruleTypeId = new CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeIdOutputReference(this, "rule_type_id");
-  public get ruleTypeId() {
-    return this._ruleTypeId;
-  }
-  public putRuleTypeId(value: CodepipelinePipelineStagesBeforeEntryConditionsRulesRuleTypeId) {
-    this._ruleTypeId.internalValue = value;
-  }
-  public resetRuleTypeId() {
-    this._ruleTypeId.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleTypeIdInput() {
-    return this._ruleTypeId.internalValue;
-  }
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsRulesList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesBeforeEntryConditionsRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesBeforeEntryConditionsRulesOutputReference {
-    return new CodepipelinePipelineStagesBeforeEntryConditionsRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesBeforeEntryConditions {
   /**
@@ -2826,142 +2034,11 @@ export interface CodepipelinePipelineStagesBeforeEntryConditions {
 }
 
 export function codepipelinePipelineStagesBeforeEntryConditionsToTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    result: cdktn.stringToTerraform(struct!.result),
-    rules: cdktn.listMapper(codepipelinePipelineStagesBeforeEntryConditionsRulesToTerraform, false)(struct!.rules),
-  }
+  return codepipelinePipelineStagesOnFailureConditionsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesBeforeEntryConditionsToHclTerraform(struct?: CodepipelinePipelineStagesBeforeEntryConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    result: {
-      value: cdktn.stringToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rules: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesBeforeEntryConditionsRulesToHclTerraform, false)(struct!.rules),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelinePipelineStagesBeforeEntryConditionsRulesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesBeforeEntryConditions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    if (this._rules?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rules = this._rules?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesBeforeEntryConditions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._result = undefined;
-      this._rules.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._result = value.result;
-      this._rules.internalValue = value.rules;
-    }
-  }
-
-  // result - computed: true, optional: true, required: false
-  private _result?: string; 
-  public get result() {
-    return this.getStringAttribute('result');
-  }
-  public set result(value: string) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
-
-  // rules - computed: true, optional: true, required: false
-  private _rules = new CodepipelinePipelineStagesBeforeEntryConditionsRulesList(this, "rules", false);
-  public get rules() {
-    return this._rules;
-  }
-  public putRules(value: CodepipelinePipelineStagesBeforeEntryConditionsRules[] | cdktn.IResolvable) {
-    this._rules.internalValue = value;
-  }
-  public resetRules() {
-    this._rules.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rulesInput() {
-    return this._rules.internalValue;
-  }
-}
-
-export class CodepipelinePipelineStagesBeforeEntryConditionsList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesBeforeEntryConditions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesBeforeEntryConditionsOutputReference {
-    return new CodepipelinePipelineStagesBeforeEntryConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesOnFailureConditionsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesBeforeEntry {
   /**
@@ -2971,91 +2048,11 @@ export interface CodepipelinePipelineStagesBeforeEntry {
 }
 
 export function codepipelinePipelineStagesBeforeEntryToTerraform(struct?: CodepipelinePipelineStagesBeforeEntry | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    conditions: cdktn.listMapper(codepipelinePipelineStagesBeforeEntryConditionsToTerraform, false)(struct!.conditions),
-  }
+  return codepipelinePipelineStagesOnSuccessToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesBeforeEntryToHclTerraform(struct?: CodepipelinePipelineStagesBeforeEntry | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    conditions: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesBeforeEntryConditionsToHclTerraform, false)(struct!.conditions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelinePipelineStagesBeforeEntryConditionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesBeforeEntryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesBeforeEntry | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._conditions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditions = this._conditions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesBeforeEntry | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._conditions.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._conditions.internalValue = value.conditions;
-    }
-  }
-
-  // conditions - computed: true, optional: true, required: false
-  private _conditions = new CodepipelinePipelineStagesBeforeEntryConditionsList(this, "conditions", false);
-  public get conditions() {
-    return this._conditions;
-  }
-  public putConditions(value: CodepipelinePipelineStagesBeforeEntryConditions[] | cdktn.IResolvable) {
-    this._conditions.internalValue = value;
-  }
-  public resetConditions() {
-    this._conditions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionsInput() {
-    return this._conditions.internalValue;
-  }
+  return codepipelinePipelineStagesOnSuccessToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesBlockers {
   /**
@@ -3220,113 +2217,11 @@ export interface CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifact
 }
 
 export function codepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsToTerraform(struct?: CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return codepipelinePipelineStagesActionsInputArtifactsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsToHclTerraform(struct?: CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsOutputReference {
-    return new CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesActionsInputArtifactsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesOnFailureConditionsRulesRuleTypeId {
   /**
@@ -3580,7 +2475,7 @@ export function codepipelinePipelineStagesOnFailureConditionsRulesToTerraform(st
   return {
     commands: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.commands),
     configuration: cdktn.stringToTerraform(struct!.configuration),
-    input_artifacts: cdktn.listMapper(codepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsToTerraform, false)(struct!.inputArtifacts),
+    input_artifacts: cdktn.listMapper(codepipelinePipelineStagesActionsInputArtifactsToTerraform, false)(struct!.inputArtifacts),
     name: cdktn.stringToTerraform(struct!.name),
     region: cdktn.stringToTerraform(struct!.region),
     role_arn: cdktn.stringToTerraform(struct!.roleArn),
@@ -3608,10 +2503,10 @@ export function codepipelinePipelineStagesOnFailureConditionsRulesToHclTerraform
       storageClassType: "string",
     },
     input_artifacts: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsToHclTerraform, false)(struct!.inputArtifacts),
+      value: cdktn.listMapperHcl(codepipelinePipelineStagesActionsInputArtifactsToHclTerraform, false)(struct!.inputArtifacts),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsList",
+      storageClassType: "CodepipelinePipelineStagesActionsInputArtifactsList",
     },
     name: {
       value: cdktn.stringToHclTerraform(struct!.name),
@@ -3756,7 +2651,7 @@ export class CodepipelinePipelineStagesOnFailureConditionsRulesOutputReference e
   }
 
   // input_artifacts - computed: true, optional: true, required: false
-  private _inputArtifacts = new CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifactsList(this, "input_artifacts", false);
+  private _inputArtifacts = new CodepipelinePipelineStagesActionsInputArtifactsList(this, "input_artifacts", false);
   public get inputArtifacts() {
     return this._inputArtifacts;
   }
@@ -3767,7 +2662,7 @@ export class CodepipelinePipelineStagesOnFailureConditionsRulesOutputReference e
     this._inputArtifacts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputArtifactsInput() {
+  public get inputArtifactsInput(): CodepipelinePipelineStagesOnFailureConditionsRulesInputArtifacts[] | cdktn.IResolvable | undefined {
     return this._inputArtifacts.internalValue;
   }
 
@@ -4276,113 +3171,11 @@ export interface CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifact
 }
 
 export function codepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsToTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return codepipelinePipelineStagesActionsInputArtifactsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsToHclTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsOutputReference {
-    return new CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesActionsInputArtifactsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId {
   /**
@@ -4412,178 +3205,11 @@ export interface CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId {
 }
 
 export function codepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdToTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    category: cdktn.stringToTerraform(struct!.category),
-    owner: cdktn.stringToTerraform(struct!.owner),
-    provider: cdktn.stringToTerraform(struct!.provider),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdToHclTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    category: {
-      value: cdktn.stringToHclTerraform(struct!.category),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owner: {
-      value: cdktn.stringToHclTerraform(struct!.owner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provider: {
-      value: cdktn.stringToHclTerraform(struct!.provider),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._category !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category;
-    }
-    if (this._owner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.owner = this._owner;
-    }
-    if (this._provider !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provider = this._provider;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._category = undefined;
-      this._owner = undefined;
-      this._provider = undefined;
-      this._version = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._category = value.category;
-      this._owner = value.owner;
-      this._provider = value.provider;
-      this._version = value.version;
-    }
-  }
-
-  // category - computed: true, optional: true, required: false
-  private _category?: string; 
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-  public set category(value: string) {
-    this._category = value;
-  }
-  public resetCategory() {
-    this._category = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category;
-  }
-
-  // owner - computed: true, optional: true, required: false
-  private _owner?: string; 
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-  public set owner(value: string) {
-    this._owner = value;
-  }
-  public resetOwner() {
-    this._owner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownerInput() {
-    return this._owner;
-  }
-
-  // provider - computed: true, optional: true, required: false
-  private _provider?: string; 
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-  public set provider(value: string) {
-    this._provider = value;
-  }
-  public resetProvider() {
-    this._provider = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get providerInput() {
-    return this._provider;
-  }
-
-  // version - computed: true, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesRuleTypeIdToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesOnSuccessConditionsRules {
   /**
@@ -4629,287 +3255,11 @@ export interface CodepipelinePipelineStagesOnSuccessConditionsRules {
 }
 
 export function codepipelinePipelineStagesOnSuccessConditionsRulesToTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditionsRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    commands: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.commands),
-    configuration: cdktn.stringToTerraform(struct!.configuration),
-    input_artifacts: cdktn.listMapper(codepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsToTerraform, false)(struct!.inputArtifacts),
-    name: cdktn.stringToTerraform(struct!.name),
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    rule_type_id: codepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdToTerraform(struct!.ruleTypeId),
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesOnSuccessConditionsRulesToHclTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditionsRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    commands: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.commands),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    configuration: {
-      value: cdktn.stringToHclTerraform(struct!.configuration),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    input_artifacts: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsToHclTerraform, false)(struct!.inputArtifacts),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule_type_id: {
-      value: codepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdToHclTerraform(struct!.ruleTypeId),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesOnSuccessConditionsRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._commands !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.commands = this._commands;
-    }
-    if (this._configuration !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.configuration = this._configuration;
-    }
-    if (this._inputArtifacts?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputArtifacts = this._inputArtifacts?.internalValue;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._ruleTypeId?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleTypeId = this._ruleTypeId?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesOnSuccessConditionsRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._commands = undefined;
-      this._configuration = undefined;
-      this._inputArtifacts.internalValue = undefined;
-      this._name = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._ruleTypeId.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._commands = value.commands;
-      this._configuration = value.configuration;
-      this._inputArtifacts.internalValue = value.inputArtifacts;
-      this._name = value.name;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._ruleTypeId.internalValue = value.ruleTypeId;
-    }
-  }
-
-  // commands - computed: true, optional: true, required: false
-  private _commands?: string[]; 
-  public get commands() {
-    return this.getListAttribute('commands');
-  }
-  public set commands(value: string[]) {
-    this._commands = value;
-  }
-  public resetCommands() {
-    this._commands = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandsInput() {
-    return this._commands;
-  }
-
-  // configuration - computed: true, optional: true, required: false
-  private _configuration?: string; 
-  public get configuration() {
-    return this.getStringAttribute('configuration');
-  }
-  public set configuration(value: string) {
-    this._configuration = value;
-  }
-  public resetConfiguration() {
-    this._configuration = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get configurationInput() {
-    return this._configuration;
-  }
-
-  // input_artifacts - computed: true, optional: true, required: false
-  private _inputArtifacts = new CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifactsList(this, "input_artifacts", false);
-  public get inputArtifacts() {
-    return this._inputArtifacts;
-  }
-  public putInputArtifacts(value: CodepipelinePipelineStagesOnSuccessConditionsRulesInputArtifacts[] | cdktn.IResolvable) {
-    this._inputArtifacts.internalValue = value;
-  }
-  public resetInputArtifacts() {
-    this._inputArtifacts.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputArtifactsInput() {
-    return this._inputArtifacts.internalValue;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // region - computed: true, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: true, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // rule_type_id - computed: true, optional: true, required: false
-  private _ruleTypeId = new CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeIdOutputReference(this, "rule_type_id");
-  public get ruleTypeId() {
-    return this._ruleTypeId;
-  }
-  public putRuleTypeId(value: CodepipelinePipelineStagesOnSuccessConditionsRulesRuleTypeId) {
-    this._ruleTypeId.internalValue = value;
-  }
-  public resetRuleTypeId() {
-    this._ruleTypeId.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleTypeIdInput() {
-    return this._ruleTypeId.internalValue;
-  }
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsRulesList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesOnSuccessConditionsRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesOnSuccessConditionsRulesOutputReference {
-    return new CodepipelinePipelineStagesOnSuccessConditionsRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesOnFailureConditionsRulesToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesOnSuccessConditions {
   /**
@@ -4925,142 +3275,11 @@ export interface CodepipelinePipelineStagesOnSuccessConditions {
 }
 
 export function codepipelinePipelineStagesOnSuccessConditionsToTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    result: cdktn.stringToTerraform(struct!.result),
-    rules: cdktn.listMapper(codepipelinePipelineStagesOnSuccessConditionsRulesToTerraform, false)(struct!.rules),
-  }
+  return codepipelinePipelineStagesOnFailureConditionsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineStagesOnSuccessConditionsToHclTerraform(struct?: CodepipelinePipelineStagesOnSuccessConditions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    result: {
-      value: cdktn.stringToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rules: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesOnSuccessConditionsRulesToHclTerraform, false)(struct!.rules),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelinePipelineStagesOnSuccessConditionsRulesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelinePipelineStagesOnSuccessConditions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    if (this._rules?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rules = this._rules?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineStagesOnSuccessConditions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._result = undefined;
-      this._rules.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._result = value.result;
-      this._rules.internalValue = value.rules;
-    }
-  }
-
-  // result - computed: true, optional: true, required: false
-  private _result?: string; 
-  public get result() {
-    return this.getStringAttribute('result');
-  }
-  public set result(value: string) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
-
-  // rules - computed: true, optional: true, required: false
-  private _rules = new CodepipelinePipelineStagesOnSuccessConditionsRulesList(this, "rules", false);
-  public get rules() {
-    return this._rules;
-  }
-  public putRules(value: CodepipelinePipelineStagesOnSuccessConditionsRules[] | cdktn.IResolvable) {
-    this._rules.internalValue = value;
-  }
-  public resetRules() {
-    this._rules.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rulesInput() {
-    return this._rules.internalValue;
-  }
-}
-
-export class CodepipelinePipelineStagesOnSuccessConditionsList extends cdktn.ComplexList {
-  public internalValue? : CodepipelinePipelineStagesOnSuccessConditions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelinePipelineStagesOnSuccessConditionsOutputReference {
-    return new CodepipelinePipelineStagesOnSuccessConditionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelinePipelineStagesOnFailureConditionsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineStagesOnSuccess {
   /**
@@ -5075,7 +3294,7 @@ export function codepipelinePipelineStagesOnSuccessToTerraform(struct?: Codepipe
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    conditions: cdktn.listMapper(codepipelinePipelineStagesOnSuccessConditionsToTerraform, false)(struct!.conditions),
+    conditions: cdktn.listMapper(codepipelinePipelineStagesOnFailureConditionsToTerraform, false)(struct!.conditions),
   }
 }
 
@@ -5087,10 +3306,10 @@ export function codepipelinePipelineStagesOnSuccessToHclTerraform(struct?: Codep
   }
   const attrs = {
     conditions: {
-      value: cdktn.listMapperHcl(codepipelinePipelineStagesOnSuccessConditionsToHclTerraform, false)(struct!.conditions),
+      value: cdktn.listMapperHcl(codepipelinePipelineStagesOnFailureConditionsToHclTerraform, false)(struct!.conditions),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelinePipelineStagesOnSuccessConditionsList",
+      storageClassType: "CodepipelinePipelineStagesOnFailureConditionsList",
     },
   };
 
@@ -5141,7 +3360,7 @@ export class CodepipelinePipelineStagesOnSuccessOutputReference extends cdktn.Co
   }
 
   // conditions - computed: true, optional: true, required: false
-  private _conditions = new CodepipelinePipelineStagesOnSuccessConditionsList(this, "conditions", false);
+  private _conditions = new CodepipelinePipelineStagesOnFailureConditionsList(this, "conditions", false);
   public get conditions() {
     return this._conditions;
   }
@@ -5152,7 +3371,7 @@ export class CodepipelinePipelineStagesOnSuccessOutputReference extends cdktn.Co
     this._conditions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conditionsInput() {
+  public get conditionsInput(): CodepipelinePipelineStagesOnSuccessConditions[] | cdktn.IResolvable | undefined {
     return this._conditions.internalValue;
   }
 }
@@ -5198,7 +3417,7 @@ export function codepipelinePipelineStagesToTerraform(struct?: CodepipelinePipel
   }
   return {
     actions: cdktn.listMapper(codepipelinePipelineStagesActionsToTerraform, false)(struct!.actions),
-    before_entry: codepipelinePipelineStagesBeforeEntryToTerraform(struct!.beforeEntry),
+    before_entry: codepipelinePipelineStagesOnSuccessToTerraform(struct!.beforeEntry),
     blockers: cdktn.listMapper(codepipelinePipelineStagesBlockersToTerraform, false)(struct!.blockers),
     name: cdktn.stringToTerraform(struct!.name),
     on_failure: codepipelinePipelineStagesOnFailureToTerraform(struct!.onFailure),
@@ -5220,10 +3439,10 @@ export function codepipelinePipelineStagesToHclTerraform(struct?: CodepipelinePi
       storageClassType: "CodepipelinePipelineStagesActionsList",
     },
     before_entry: {
-      value: codepipelinePipelineStagesBeforeEntryToHclTerraform(struct!.beforeEntry),
+      value: codepipelinePipelineStagesOnSuccessToHclTerraform(struct!.beforeEntry),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodepipelinePipelineStagesBeforeEntry",
+      storageClassType: "CodepipelinePipelineStagesOnSuccess",
     },
     blockers: {
       value: cdktn.listMapperHcl(codepipelinePipelineStagesBlockersToHclTerraform, false)(struct!.blockers),
@@ -5343,7 +3562,7 @@ export class CodepipelinePipelineStagesOutputReference extends cdktn.ComplexObje
   }
 
   // before_entry - computed: true, optional: true, required: false
-  private _beforeEntry = new CodepipelinePipelineStagesBeforeEntryOutputReference(this, "before_entry");
+  private _beforeEntry = new CodepipelinePipelineStagesOnSuccessOutputReference(this, "before_entry");
   public get beforeEntry() {
     return this._beforeEntry;
   }
@@ -5354,7 +3573,7 @@ export class CodepipelinePipelineStagesOutputReference extends cdktn.ComplexObje
     this._beforeEntry.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeEntryInput() {
+  public get beforeEntryInput(): CodepipelinePipelineStagesBeforeEntry | cdktn.IResolvable | undefined {
     return this._beforeEntry.internalValue;
   }
 
@@ -5608,120 +3827,11 @@ export interface CodepipelinePipelineTriggersGitConfigurationPullRequestBranches
 }
 
 export function codepipelinePipelineTriggersGitConfigurationPullRequestBranchesToTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPullRequestBranches | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineTriggersGitConfigurationPullRequestBranchesToHclTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPullRequestBranches | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineTriggersGitConfigurationPullRequestBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineTriggersGitConfigurationPullRequestBranches | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineTriggersGitConfigurationPullRequestBranches | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: true, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: true, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths {
   /**
@@ -5739,120 +3849,11 @@ export interface CodepipelinePipelineTriggersGitConfigurationPullRequestFilePath
 }
 
 export function codepipelinePipelineTriggersGitConfigurationPullRequestFilePathsToTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineTriggersGitConfigurationPullRequestFilePathsToHclTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineTriggersGitConfigurationPullRequestFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: true, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: true, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineTriggersGitConfigurationPullRequest {
   /**
@@ -5881,9 +3882,9 @@ export function codepipelinePipelineTriggersGitConfigurationPullRequestToTerrafo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    branches: codepipelinePipelineTriggersGitConfigurationPullRequestBranchesToTerraform(struct!.branches),
+    branches: codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct!.branches),
     events: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.events),
-    file_paths: codepipelinePipelineTriggersGitConfigurationPullRequestFilePathsToTerraform(struct!.filePaths),
+    file_paths: codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct!.filePaths),
   }
 }
 
@@ -5895,10 +3896,10 @@ export function codepipelinePipelineTriggersGitConfigurationPullRequestToHclTerr
   }
   const attrs = {
     branches: {
-      value: codepipelinePipelineTriggersGitConfigurationPullRequestBranchesToHclTerraform(struct!.branches),
+      value: codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct!.branches),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPullRequestBranches",
+      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPushTags",
     },
     events: {
       value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.events),
@@ -5907,10 +3908,10 @@ export function codepipelinePipelineTriggersGitConfigurationPullRequestToHclTerr
       storageClassType: "stringList",
     },
     file_paths: {
-      value: codepipelinePipelineTriggersGitConfigurationPullRequestFilePathsToHclTerraform(struct!.filePaths),
+      value: codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct!.filePaths),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths",
+      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPushTags",
     },
   };
 
@@ -5975,7 +3976,7 @@ export class CodepipelinePipelineTriggersGitConfigurationPullRequestOutputRefere
   }
 
   // branches - computed: true, optional: true, required: false
-  private _branches = new CodepipelinePipelineTriggersGitConfigurationPullRequestBranchesOutputReference(this, "branches");
+  private _branches = new CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "branches");
   public get branches() {
     return this._branches;
   }
@@ -5986,7 +3987,7 @@ export class CodepipelinePipelineTriggersGitConfigurationPullRequestOutputRefere
     this._branches.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get branchesInput() {
+  public get branchesInput(): CodepipelinePipelineTriggersGitConfigurationPullRequestBranches | cdktn.IResolvable | undefined {
     return this._branches.internalValue;
   }
 
@@ -6007,7 +4008,7 @@ export class CodepipelinePipelineTriggersGitConfigurationPullRequestOutputRefere
   }
 
   // file_paths - computed: true, optional: true, required: false
-  private _filePaths = new CodepipelinePipelineTriggersGitConfigurationPullRequestFilePathsOutputReference(this, "file_paths");
+  private _filePaths = new CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "file_paths");
   public get filePaths() {
     return this._filePaths;
   }
@@ -6018,7 +4019,7 @@ export class CodepipelinePipelineTriggersGitConfigurationPullRequestOutputRefere
     this._filePaths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filePathsInput() {
+  public get filePathsInput(): CodepipelinePipelineTriggersGitConfigurationPullRequestFilePaths | cdktn.IResolvable | undefined {
     return this._filePaths.internalValue;
   }
 }
@@ -6058,120 +4059,11 @@ export interface CodepipelinePipelineTriggersGitConfigurationPushBranches {
 }
 
 export function codepipelinePipelineTriggersGitConfigurationPushBranchesToTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPushBranches | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineTriggersGitConfigurationPushBranchesToHclTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPushBranches | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineTriggersGitConfigurationPushBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineTriggersGitConfigurationPushBranches | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineTriggersGitConfigurationPushBranches | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: true, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: true, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineTriggersGitConfigurationPushFilePaths {
   /**
@@ -6189,120 +4081,11 @@ export interface CodepipelinePipelineTriggersGitConfigurationPushFilePaths {
 }
 
 export function codepipelinePipelineTriggersGitConfigurationPushFilePathsToTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPushFilePaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelinePipelineTriggersGitConfigurationPushFilePathsToHclTerraform(struct?: CodepipelinePipelineTriggersGitConfigurationPushFilePaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelinePipelineTriggersGitConfigurationPushFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): CodepipelinePipelineTriggersGitConfigurationPushFilePaths | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelinePipelineTriggersGitConfigurationPushFilePaths | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: true, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: true, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+  return codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelinePipelineTriggersGitConfigurationPushTags {
   /**
@@ -6462,8 +4245,8 @@ export function codepipelinePipelineTriggersGitConfigurationPushToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    branches: codepipelinePipelineTriggersGitConfigurationPushBranchesToTerraform(struct!.branches),
-    file_paths: codepipelinePipelineTriggersGitConfigurationPushFilePathsToTerraform(struct!.filePaths),
+    branches: codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct!.branches),
+    file_paths: codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct!.filePaths),
     tags: codepipelinePipelineTriggersGitConfigurationPushTagsToTerraform(struct!.tags),
   }
 }
@@ -6476,16 +4259,16 @@ export function codepipelinePipelineTriggersGitConfigurationPushToHclTerraform(s
   }
   const attrs = {
     branches: {
-      value: codepipelinePipelineTriggersGitConfigurationPushBranchesToHclTerraform(struct!.branches),
+      value: codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct!.branches),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPushBranches",
+      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPushTags",
     },
     file_paths: {
-      value: codepipelinePipelineTriggersGitConfigurationPushFilePathsToHclTerraform(struct!.filePaths),
+      value: codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct!.filePaths),
       isBlock: true,
       type: "struct",
-      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPushFilePaths",
+      storageClassType: "CodepipelinePipelineTriggersGitConfigurationPushTags",
     },
     tags: {
       value: codepipelinePipelineTriggersGitConfigurationPushTagsToHclTerraform(struct!.tags),
@@ -6556,7 +4339,7 @@ export class CodepipelinePipelineTriggersGitConfigurationPushOutputReference ext
   }
 
   // branches - computed: true, optional: true, required: false
-  private _branches = new CodepipelinePipelineTriggersGitConfigurationPushBranchesOutputReference(this, "branches");
+  private _branches = new CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "branches");
   public get branches() {
     return this._branches;
   }
@@ -6567,12 +4350,12 @@ export class CodepipelinePipelineTriggersGitConfigurationPushOutputReference ext
     this._branches.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get branchesInput() {
+  public get branchesInput(): CodepipelinePipelineTriggersGitConfigurationPushBranches | cdktn.IResolvable | undefined {
     return this._branches.internalValue;
   }
 
   // file_paths - computed: true, optional: true, required: false
-  private _filePaths = new CodepipelinePipelineTriggersGitConfigurationPushFilePathsOutputReference(this, "file_paths");
+  private _filePaths = new CodepipelinePipelineTriggersGitConfigurationPushTagsOutputReference(this, "file_paths");
   public get filePaths() {
     return this._filePaths;
   }
@@ -6583,7 +4366,7 @@ export class CodepipelinePipelineTriggersGitConfigurationPushOutputReference ext
     this._filePaths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filePathsInput() {
+  public get filePathsInput(): CodepipelinePipelineTriggersGitConfigurationPushFilePaths | cdktn.IResolvable | undefined {
     return this._filePaths.internalValue;
   }
 

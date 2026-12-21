@@ -1090,207 +1090,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuth
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsernameToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsername | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsernameToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsername | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsernameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsername | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsername | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationProperties {
   /**
@@ -1314,7 +1118,7 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthe
   }
   return {
     password: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.password),
-    username: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsernameToTerraform(struct!.username),
+    username: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.username),
   }
 }
 
@@ -1332,10 +1136,10 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthe
       storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
     username: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsernameToHclTerraform(struct!.username),
+      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct!.username),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsername",
+      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
   };
 
@@ -1408,7 +1212,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenti
   }
 
   // username - computed: true, optional: true, required: false
-  private _username = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsernameOutputReference(this, "username");
+  private _username = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference(this, "username");
   public get username() {
     return this._username;
   }
@@ -1419,7 +1223,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenti
     this._username.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
+  public get usernameInput(): GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesUsername | cdktn.IResolvable | undefined {
     return this._username.internalValue;
   }
 }
@@ -1821,265 +1625,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl {
   /**
@@ -2127,265 +1677,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrlToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrlToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId {
   /**
@@ -2421,207 +1717,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientIdToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientIdToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret {
   /**
@@ -2657,207 +1757,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecretToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecretToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt {
   /**
@@ -2905,265 +1809,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPromptToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPromptToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPromptOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri {
   /**
@@ -3211,265 +1861,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUriToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUriToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUriOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope {
   /**
@@ -3517,265 +1913,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScopeToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScopeToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScopeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl {
   /**
@@ -3823,265 +1965,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters {
   /**
@@ -4129,287 +2017,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersList extends cdktn.ComplexList {
-  public internalValue? : GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersOutputReference {
-    return new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodeProperties {
   /**
@@ -4480,17 +2092,17 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    authorization_code: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeToTerraform(struct!.authorizationCode),
-    authorization_code_url: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrlToTerraform(struct!.authorizationCodeUrl),
-    client_id: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientIdToTerraform(struct!.clientId),
-    client_secret: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecretToTerraform(struct!.clientSecret),
+    authorization_code: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.authorizationCode),
+    authorization_code_url: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.authorizationCodeUrl),
+    client_id: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.clientId),
+    client_secret: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.clientSecret),
     content_type: cdktn.stringToTerraform(struct!.contentType),
-    prompt: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPromptToTerraform(struct!.prompt),
-    redirect_uri: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUriToTerraform(struct!.redirectUri),
+    prompt: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.prompt),
+    redirect_uri: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.redirectUri),
     request_method: cdktn.stringToTerraform(struct!.requestMethod),
-    scope: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScopeToTerraform(struct!.scope),
-    token_url: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlToTerraform(struct!.tokenUrl),
-    token_url_parameters: cdktn.listMapper(glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersToTerraform, false)(struct!.tokenUrlParameters),
+    scope: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.scope),
+    token_url: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.tokenUrl),
+    token_url_parameters: cdktn.listMapper(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform, false)(struct!.tokenUrlParameters),
   }
 }
 
@@ -4502,28 +2114,28 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
   }
   const attrs = {
     authorization_code: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeToHclTerraform(struct!.authorizationCode),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.authorizationCode),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCode",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     authorization_code_url: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrlToHclTerraform(struct!.authorizationCodeUrl),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.authorizationCodeUrl),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     client_id: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientIdToHclTerraform(struct!.clientId),
+      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct!.clientId),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId",
+      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
     client_secret: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecretToHclTerraform(struct!.clientSecret),
+      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct!.clientSecret),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret",
+      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
     content_type: {
       value: cdktn.stringToHclTerraform(struct!.contentType),
@@ -4532,16 +2144,16 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
       storageClassType: "string",
     },
     prompt: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPromptToHclTerraform(struct!.prompt),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.prompt),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     redirect_uri: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUriToHclTerraform(struct!.redirectUri),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.redirectUri),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     request_method: {
       value: cdktn.stringToHclTerraform(struct!.requestMethod),
@@ -4550,22 +2162,22 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
       storageClassType: "string",
     },
     scope: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScopeToHclTerraform(struct!.scope),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.scope),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     token_url: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlToHclTerraform(struct!.tokenUrl),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.tokenUrl),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     token_url_parameters: {
-      value: cdktn.listMapperHcl(glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersToHclTerraform, false)(struct!.tokenUrlParameters),
+      value: cdktn.listMapperHcl(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform, false)(struct!.tokenUrlParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersList",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList",
     },
   };
 
@@ -4676,7 +2288,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // authorization_code - computed: true, optional: true, required: false
-  private _authorizationCode = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeOutputReference(this, "authorization_code");
+  private _authorizationCode = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "authorization_code");
   public get authorizationCode() {
     return this._authorizationCode;
   }
@@ -4687,12 +2299,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._authorizationCode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizationCodeInput() {
+  public get authorizationCodeInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCode | cdktn.IResolvable | undefined {
     return this._authorizationCode.internalValue;
   }
 
   // authorization_code_url - computed: true, optional: true, required: false
-  private _authorizationCodeUrl = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrlOutputReference(this, "authorization_code_url");
+  private _authorizationCodeUrl = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "authorization_code_url");
   public get authorizationCodeUrl() {
     return this._authorizationCodeUrl;
   }
@@ -4703,12 +2315,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._authorizationCodeUrl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authorizationCodeUrlInput() {
+  public get authorizationCodeUrlInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesAuthorizationCodeUrl | cdktn.IResolvable | undefined {
     return this._authorizationCodeUrl.internalValue;
   }
 
   // client_id - computed: true, optional: true, required: false
-  private _clientId = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientIdOutputReference(this, "client_id");
+  private _clientId = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference(this, "client_id");
   public get clientId() {
     return this._clientId;
   }
@@ -4719,12 +2331,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._clientId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
+  public get clientIdInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientId | cdktn.IResolvable | undefined {
     return this._clientId.internalValue;
   }
 
   // client_secret - computed: true, optional: true, required: false
-  private _clientSecret = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecretOutputReference(this, "client_secret");
+  private _clientSecret = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference(this, "client_secret");
   public get clientSecret() {
     return this._clientSecret;
   }
@@ -4735,7 +2347,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._clientSecret.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
+  public get clientSecretInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesClientSecret | cdktn.IResolvable | undefined {
     return this._clientSecret.internalValue;
   }
 
@@ -4756,7 +2368,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // prompt - computed: true, optional: true, required: false
-  private _prompt = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPromptOutputReference(this, "prompt");
+  private _prompt = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "prompt");
   public get prompt() {
     return this._prompt;
   }
@@ -4767,12 +2379,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._prompt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get promptInput() {
+  public get promptInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesPrompt | cdktn.IResolvable | undefined {
     return this._prompt.internalValue;
   }
 
   // redirect_uri - computed: true, optional: true, required: false
-  private _redirectUri = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUriOutputReference(this, "redirect_uri");
+  private _redirectUri = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "redirect_uri");
   public get redirectUri() {
     return this._redirectUri;
   }
@@ -4783,7 +2395,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._redirectUri.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
+  public get redirectUriInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesRedirectUri | cdktn.IResolvable | undefined {
     return this._redirectUri.internalValue;
   }
 
@@ -4804,7 +2416,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // scope - computed: true, optional: true, required: false
-  private _scope = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScopeOutputReference(this, "scope");
+  private _scope = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "scope");
   public get scope() {
     return this._scope;
   }
@@ -4815,12 +2427,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._scope.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scopeInput() {
+  public get scopeInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesScope | cdktn.IResolvable | undefined {
     return this._scope.internalValue;
   }
 
   // token_url - computed: true, optional: true, required: false
-  private _tokenUrl = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlOutputReference(this, "token_url");
+  private _tokenUrl = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "token_url");
   public get tokenUrl() {
     return this._tokenUrl;
   }
@@ -4831,12 +2443,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._tokenUrl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tokenUrlInput() {
+  public get tokenUrlInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrl | cdktn.IResolvable | undefined {
     return this._tokenUrl.internalValue;
   }
 
   // token_url_parameters - computed: true, optional: true, required: false
-  private _tokenUrlParameters = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParametersList(this, "token_url_parameters", false);
+  private _tokenUrlParameters = new GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList(this, "token_url_parameters", false);
   public get tokenUrlParameters() {
     return this._tokenUrlParameters;
   }
@@ -4847,7 +2459,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._tokenUrlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tokenUrlParametersInput() {
+  public get tokenUrlParametersInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesAuthorizationCodePropertiesTokenUrlParameters[] | cdktn.IResolvable | undefined {
     return this._tokenUrlParameters.internalValue;
   }
 }
@@ -4885,207 +2497,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientIdToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientIdToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret {
   /**
@@ -5121,207 +2537,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecretToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecretToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope {
   /**
@@ -5369,265 +2589,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScopeToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScopeToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScopeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl {
   /**
@@ -5675,265 +2641,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters {
   /**
@@ -5981,287 +2693,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersList extends cdktn.ComplexList {
-  public internalValue? : GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersOutputReference {
-    return new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsProperties {
   /**
@@ -6308,13 +2744,13 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    client_id: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientIdToTerraform(struct!.clientId),
-    client_secret: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecretToTerraform(struct!.clientSecret),
+    client_id: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.clientId),
+    client_secret: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.clientSecret),
     content_type: cdktn.stringToTerraform(struct!.contentType),
     request_method: cdktn.stringToTerraform(struct!.requestMethod),
-    scope: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScopeToTerraform(struct!.scope),
-    token_url: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlToTerraform(struct!.tokenUrl),
-    token_url_parameters: cdktn.listMapper(glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersToTerraform, false)(struct!.tokenUrlParameters),
+    scope: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.scope),
+    token_url: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.tokenUrl),
+    token_url_parameters: cdktn.listMapper(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform, false)(struct!.tokenUrlParameters),
   }
 }
 
@@ -6326,16 +2762,16 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
   }
   const attrs = {
     client_id: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientIdToHclTerraform(struct!.clientId),
+      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct!.clientId),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId",
+      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
     client_secret: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecretToHclTerraform(struct!.clientSecret),
+      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct!.clientSecret),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret",
+      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
     content_type: {
       value: cdktn.stringToHclTerraform(struct!.contentType),
@@ -6350,22 +2786,22 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
       storageClassType: "string",
     },
     scope: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScopeToHclTerraform(struct!.scope),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.scope),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     token_url: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlToHclTerraform(struct!.tokenUrl),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.tokenUrl),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     token_url_parameters: {
-      value: cdktn.listMapperHcl(glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersToHclTerraform, false)(struct!.tokenUrlParameters),
+      value: cdktn.listMapperHcl(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform, false)(struct!.tokenUrlParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersList",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList",
     },
   };
 
@@ -6452,7 +2888,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // client_id - computed: true, optional: true, required: false
-  private _clientId = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientIdOutputReference(this, "client_id");
+  private _clientId = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference(this, "client_id");
   public get clientId() {
     return this._clientId;
   }
@@ -6463,12 +2899,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._clientId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
+  public get clientIdInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientId | cdktn.IResolvable | undefined {
     return this._clientId.internalValue;
   }
 
   // client_secret - computed: true, optional: true, required: false
-  private _clientSecret = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecretOutputReference(this, "client_secret");
+  private _clientSecret = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference(this, "client_secret");
   public get clientSecret() {
     return this._clientSecret;
   }
@@ -6479,7 +2915,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._clientSecret.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
+  public get clientSecretInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesClientSecret | cdktn.IResolvable | undefined {
     return this._clientSecret.internalValue;
   }
 
@@ -6516,7 +2952,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // scope - computed: true, optional: true, required: false
-  private _scope = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScopeOutputReference(this, "scope");
+  private _scope = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "scope");
   public get scope() {
     return this._scope;
   }
@@ -6527,12 +2963,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._scope.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scopeInput() {
+  public get scopeInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesScope | cdktn.IResolvable | undefined {
     return this._scope.internalValue;
   }
 
   // token_url - computed: true, optional: true, required: false
-  private _tokenUrl = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlOutputReference(this, "token_url");
+  private _tokenUrl = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "token_url");
   public get tokenUrl() {
     return this._tokenUrl;
   }
@@ -6543,12 +2979,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._tokenUrl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tokenUrlInput() {
+  public get tokenUrlInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrl | cdktn.IResolvable | undefined {
     return this._tokenUrl.internalValue;
   }
 
   // token_url_parameters - computed: true, optional: true, required: false
-  private _tokenUrlParameters = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParametersList(this, "token_url_parameters", false);
+  private _tokenUrlParameters = new GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList(this, "token_url_parameters", false);
   public get tokenUrlParameters() {
     return this._tokenUrlParameters;
   }
@@ -6559,7 +2995,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._tokenUrlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tokenUrlParametersInput() {
+  public get tokenUrlParametersInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesClientCredentialsPropertiesTokenUrlParameters[] | cdktn.IResolvable | undefined {
     return this._tokenUrlParameters.internalValue;
   }
 }
@@ -6597,207 +3033,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtTokenToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtTokenToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtTokenOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl {
   /**
@@ -6845,265 +3085,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
+  return glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters {
   /**
@@ -7151,287 +3137,11 @@ export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Pro
 }
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersToTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform(struct);
 }
-
 
 export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersToHclTerraform(struct?: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-}
-
-export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersList extends cdktn.ComplexList {
-  public internalValue? : GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersOutputReference {
-    return new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform(struct);
 }
 export interface GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerProperties {
   /**
@@ -7467,10 +3177,10 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
   }
   return {
     content_type: cdktn.stringToTerraform(struct!.contentType),
-    jwt_token: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtTokenToTerraform(struct!.jwtToken),
+    jwt_token: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToTerraform(struct!.jwtToken),
     request_method: cdktn.stringToTerraform(struct!.requestMethod),
-    token_url: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlToTerraform(struct!.tokenUrl),
-    token_url_parameters: cdktn.listMapper(glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersToTerraform, false)(struct!.tokenUrlParameters),
+    token_url: glueConnectionTypeConnectionPropertiesUrlToTerraform(struct!.tokenUrl),
+    token_url_parameters: cdktn.listMapper(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform, false)(struct!.tokenUrlParameters),
   }
 }
 
@@ -7488,10 +3198,10 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
       storageClassType: "string",
     },
     jwt_token: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtTokenToHclTerraform(struct!.jwtToken),
+      value: glueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordToHclTerraform(struct!.jwtToken),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken",
+      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPassword",
     },
     request_method: {
       value: cdktn.stringToHclTerraform(struct!.requestMethod),
@@ -7500,16 +3210,16 @@ export function glueConnectionTypeConnectorAuthenticationConfigurationOAuth2Prop
       storageClassType: "string",
     },
     token_url: {
-      value: glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlToHclTerraform(struct!.tokenUrl),
+      value: glueConnectionTypeConnectionPropertiesUrlToHclTerraform(struct!.tokenUrl),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesUrl",
     },
     token_url_parameters: {
-      value: cdktn.listMapperHcl(glueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersToHclTerraform, false)(struct!.tokenUrlParameters),
+      value: cdktn.listMapperHcl(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform, false)(struct!.tokenUrlParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersList",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList",
     },
   };
 
@@ -7600,7 +3310,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // jwt_token - computed: true, optional: true, required: false
-  private _jwtToken = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtTokenOutputReference(this, "jwt_token");
+  private _jwtToken = new GlueConnectionTypeConnectorAuthenticationConfigurationBasicAuthenticationPropertiesPasswordOutputReference(this, "jwt_token");
   public get jwtToken() {
     return this._jwtToken;
   }
@@ -7611,7 +3321,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._jwtToken.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get jwtTokenInput() {
+  public get jwtTokenInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesJwtToken | cdktn.IResolvable | undefined {
     return this._jwtToken.internalValue;
   }
 
@@ -7632,7 +3342,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
   }
 
   // token_url - computed: true, optional: true, required: false
-  private _tokenUrl = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlOutputReference(this, "token_url");
+  private _tokenUrl = new GlueConnectionTypeConnectionPropertiesUrlOutputReference(this, "token_url");
   public get tokenUrl() {
     return this._tokenUrl;
   }
@@ -7643,12 +3353,12 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._tokenUrl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tokenUrlInput() {
+  public get tokenUrlInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrl | cdktn.IResolvable | undefined {
     return this._tokenUrl.internalValue;
   }
 
   // token_url_parameters - computed: true, optional: true, required: false
-  private _tokenUrlParameters = new GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParametersList(this, "token_url_parameters", false);
+  private _tokenUrlParameters = new GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList(this, "token_url_parameters", false);
   public get tokenUrlParameters() {
     return this._tokenUrlParameters;
   }
@@ -7659,7 +3369,7 @@ export class GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2Propert
     this._tokenUrlParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tokenUrlParametersInput() {
+  public get tokenUrlParametersInput(): GlueConnectionTypeConnectorAuthenticationConfigurationOAuth2PropertiesJwtBearerPropertiesTokenUrlParameters[] | cdktn.IResolvable | undefined {
     return this._tokenUrlParameters.internalValue;
   }
 }
@@ -8815,149 +4525,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    high_bound_key: cdktn.stringToTerraform(struct!.highBoundKey),
-    low_bound_key: cdktn.stringToTerraform(struct!.lowBoundKey),
-    template: cdktn.stringToTerraform(struct!.template),
-  }
+  return glueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    high_bound_key: {
-      value: cdktn.stringToHclTerraform(struct!.highBoundKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    low_bound_key: {
-      value: cdktn.stringToHclTerraform(struct!.lowBoundKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    template: {
-      value: cdktn.stringToHclTerraform(struct!.template),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._highBoundKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.highBoundKey = this._highBoundKey;
-    }
-    if (this._lowBoundKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lowBoundKey = this._lowBoundKey;
-    }
-    if (this._template !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.template = this._template;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._highBoundKey = undefined;
-      this._lowBoundKey = undefined;
-      this._template = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._highBoundKey = value.highBoundKey;
-      this._lowBoundKey = value.lowBoundKey;
-      this._template = value.template;
-    }
-  }
-
-  // high_bound_key - computed: true, optional: true, required: false
-  private _highBoundKey?: string; 
-  public get highBoundKey() {
-    return this.getStringAttribute('high_bound_key');
-  }
-  public set highBoundKey(value: string) {
-    this._highBoundKey = value;
-  }
-  public resetHighBoundKey() {
-    this._highBoundKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get highBoundKeyInput() {
-    return this._highBoundKey;
-  }
-
-  // low_bound_key - computed: true, optional: true, required: false
-  private _lowBoundKey?: string; 
-  public get lowBoundKey() {
-    return this.getStringAttribute('low_bound_key');
-  }
-  public set lowBoundKey(value: string) {
-    this._lowBoundKey = value;
-  }
-  public resetLowBoundKey() {
-    this._lowBoundKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lowBoundKeyInput() {
-    return this._lowBoundKey;
-  }
-
-  // template - computed: true, optional: true, required: false
-  private _template?: string; 
-  public get template() {
-    return this.getStringAttribute('template');
-  }
-  public set template(value: string) {
-    this._template = value;
-  }
-  public resetTemplate() {
-    this._template = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get templateInput() {
-    return this._template;
-  }
+  return glueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration {
   /**
@@ -8981,149 +4553,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    query_parameter_name: cdktn.stringToTerraform(struct!.queryParameterName),
-    quote_character: cdktn.stringToTerraform(struct!.quoteCharacter),
-    quote_string_values: cdktn.booleanToTerraform(struct!.quoteStringValues),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    query_parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.queryParameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    quote_character: {
-      value: cdktn.stringToHclTerraform(struct!.quoteCharacter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    quote_string_values: {
-      value: cdktn.booleanToHclTerraform(struct!.quoteStringValues),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._queryParameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queryParameterName = this._queryParameterName;
-    }
-    if (this._quoteCharacter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.quoteCharacter = this._quoteCharacter;
-    }
-    if (this._quoteStringValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.quoteStringValues = this._quoteStringValues;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._queryParameterName = undefined;
-      this._quoteCharacter = undefined;
-      this._quoteStringValues = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._queryParameterName = value.queryParameterName;
-      this._quoteCharacter = value.quoteCharacter;
-      this._quoteStringValues = value.quoteStringValues;
-    }
-  }
-
-  // query_parameter_name - computed: true, optional: true, required: false
-  private _queryParameterName?: string; 
-  public get queryParameterName() {
-    return this.getStringAttribute('query_parameter_name');
-  }
-  public set queryParameterName(value: string) {
-    this._queryParameterName = value;
-  }
-  public resetQueryParameterName() {
-    this._queryParameterName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryParameterNameInput() {
-    return this._queryParameterName;
-  }
-
-  // quote_character - computed: true, optional: true, required: false
-  private _quoteCharacter?: string; 
-  public get quoteCharacter() {
-    return this.getStringAttribute('quote_character');
-  }
-  public set quoteCharacter(value: string) {
-    this._quoteCharacter = value;
-  }
-  public resetQuoteCharacter() {
-    this._quoteCharacter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get quoteCharacterInput() {
-    return this._quoteCharacter;
-  }
-
-  // quote_string_values - computed: true, optional: true, required: false
-  private _quoteStringValues?: boolean | cdktn.IResolvable; 
-  public get quoteStringValues() {
-    return this.getBooleanAttribute('quote_string_values');
-  }
-  public set quoteStringValues(value: boolean | cdktn.IResolvable) {
-    this._quoteStringValues = value;
-  }
-  public resetQuoteStringValues() {
-    this._quoteStringValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get quoteStringValuesInput() {
-    return this._quoteStringValues;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration {
   /**
@@ -9165,236 +4599,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    between_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfigurationToTerraform(struct!.betweenConfiguration),
-    date_time_format: cdktn.stringToTerraform(struct!.dateTimeFormat),
-    filter_mode: cdktn.stringToTerraform(struct!.filterMode),
-    filter_string_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfigurationToTerraform(struct!.filterStringConfiguration),
-    operator_mappings: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.operatorMappings),
-    strip_quotes: cdktn.booleanToTerraform(struct!.stripQuotes),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    between_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfigurationToHclTerraform(struct!.betweenConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfiguration",
-    },
-    date_time_format: {
-      value: cdktn.stringToHclTerraform(struct!.dateTimeFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter_mode: {
-      value: cdktn.stringToHclTerraform(struct!.filterMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    filter_string_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfigurationToHclTerraform(struct!.filterStringConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration",
-    },
-    operator_mappings: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.operatorMappings),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    strip_quotes: {
-      value: cdktn.booleanToHclTerraform(struct!.stripQuotes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._betweenConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.betweenConfiguration = this._betweenConfiguration?.internalValue;
-    }
-    if (this._dateTimeFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateTimeFormat = this._dateTimeFormat;
-    }
-    if (this._filterMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterMode = this._filterMode;
-    }
-    if (this._filterStringConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterStringConfiguration = this._filterStringConfiguration?.internalValue;
-    }
-    if (this._operatorMappings !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operatorMappings = this._operatorMappings;
-    }
-    if (this._stripQuotes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stripQuotes = this._stripQuotes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._betweenConfiguration.internalValue = undefined;
-      this._dateTimeFormat = undefined;
-      this._filterMode = undefined;
-      this._filterStringConfiguration.internalValue = undefined;
-      this._operatorMappings = undefined;
-      this._stripQuotes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._betweenConfiguration.internalValue = value.betweenConfiguration;
-      this._dateTimeFormat = value.dateTimeFormat;
-      this._filterMode = value.filterMode;
-      this._filterStringConfiguration.internalValue = value.filterStringConfiguration;
-      this._operatorMappings = value.operatorMappings;
-      this._stripQuotes = value.stripQuotes;
-    }
-  }
-
-  // between_configuration - computed: true, optional: true, required: false
-  private _betweenConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfigurationOutputReference(this, "between_configuration");
-  public get betweenConfiguration() {
-    return this._betweenConfiguration;
-  }
-  public putBetweenConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationBetweenConfiguration) {
-    this._betweenConfiguration.internalValue = value;
-  }
-  public resetBetweenConfiguration() {
-    this._betweenConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get betweenConfigurationInput() {
-    return this._betweenConfiguration.internalValue;
-  }
-
-  // date_time_format - computed: true, optional: true, required: false
-  private _dateTimeFormat?: string; 
-  public get dateTimeFormat() {
-    return this.getStringAttribute('date_time_format');
-  }
-  public set dateTimeFormat(value: string) {
-    this._dateTimeFormat = value;
-  }
-  public resetDateTimeFormat() {
-    this._dateTimeFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateTimeFormatInput() {
-    return this._dateTimeFormat;
-  }
-
-  // filter_mode - computed: true, optional: true, required: false
-  private _filterMode?: string; 
-  public get filterMode() {
-    return this.getStringAttribute('filter_mode');
-  }
-  public set filterMode(value: string) {
-    this._filterMode = value;
-  }
-  public resetFilterMode() {
-    this._filterMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterModeInput() {
-    return this._filterMode;
-  }
-
-  // filter_string_configuration - computed: true, optional: true, required: false
-  private _filterStringConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfigurationOutputReference(this, "filter_string_configuration");
-  public get filterStringConfiguration() {
-    return this._filterStringConfiguration;
-  }
-  public putFilterStringConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationFilterStringConfiguration) {
-    this._filterStringConfiguration.internalValue = value;
-  }
-  public resetFilterStringConfiguration() {
-    this._filterStringConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterStringConfigurationInput() {
-    return this._filterStringConfiguration.internalValue;
-  }
-
-  // operator_mappings - computed: true, optional: true, required: false
-  private _operatorMappings?: { [key: string]: string }; 
-  public get operatorMappings() {
-    return this.getStringMapAttribute('operator_mappings');
-  }
-  public set operatorMappings(value: { [key: string]: string }) {
-    this._operatorMappings = value;
-  }
-  public resetOperatorMappings() {
-    this._operatorMappings = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorMappingsInput() {
-    return this._operatorMappings;
-  }
-
-  // strip_quotes - computed: true, optional: true, required: false
-  private _stripQuotes?: boolean | cdktn.IResolvable; 
-  public get stripQuotes() {
-    return this.getBooleanAttribute('strip_quotes');
-  }
-  public set stripQuotes(value: boolean | cdktn.IResolvable) {
-    this._stripQuotes = value;
-  }
-  public resetStripQuotes() {
-    this._stripQuotes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stripQuotesInput() {
-    return this._stripQuotes;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue {
   /**
@@ -9412,120 +4621,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter {
   /**
@@ -9555,178 +4655,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue {
   /**
@@ -9744,120 +4677,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage {
   /**
@@ -9887,178 +4711,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration {
   /**
@@ -10076,120 +4733,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    limit_parameter: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToTerraform(struct!.limitParameter),
-    next_page: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct!.nextPage),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    limit_parameter: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToHclTerraform(struct!.limitParameter),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter",
-    },
-    next_page: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct!.nextPage),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._limitParameter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.limitParameter = this._limitParameter?.internalValue;
-    }
-    if (this._nextPage?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nextPage = this._nextPage?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._limitParameter.internalValue = undefined;
-      this._nextPage.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._limitParameter.internalValue = value.limitParameter;
-      this._nextPage.internalValue = value.nextPage;
-    }
-  }
-
-  // limit_parameter - computed: true, optional: true, required: false
-  private _limitParameter = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterOutputReference(this, "limit_parameter");
-  public get limitParameter() {
-    return this._limitParameter;
-  }
-  public putLimitParameter(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter) {
-    this._limitParameter.internalValue = value;
-  }
-  public resetLimitParameter() {
-    this._limitParameter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get limitParameterInput() {
-    return this._limitParameter.internalValue;
-  }
-
-  // next_page - computed: true, optional: true, required: false
-  private _nextPage = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference(this, "next_page");
-  public get nextPage() {
-    return this._nextPage;
-  }
-  public putNextPage(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationNextPage) {
-    this._nextPage.internalValue = value;
-  }
-  public resetNextPage() {
-    this._nextPage.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nextPageInput() {
-    return this._nextPage.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue {
   /**
@@ -10207,120 +4755,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter {
   /**
@@ -10350,178 +4789,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue {
   /**
@@ -10539,120 +4811,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter {
   /**
@@ -10682,178 +4845,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration {
   /**
@@ -10871,120 +4867,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    limit_parameter: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToTerraform(struct!.limitParameter),
-    offset_parameter: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToTerraform(struct!.offsetParameter),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    limit_parameter: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToHclTerraform(struct!.limitParameter),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter",
-    },
-    offset_parameter: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToHclTerraform(struct!.offsetParameter),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._limitParameter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.limitParameter = this._limitParameter?.internalValue;
-    }
-    if (this._offsetParameter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.offsetParameter = this._offsetParameter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._limitParameter.internalValue = undefined;
-      this._offsetParameter.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._limitParameter.internalValue = value.limitParameter;
-      this._offsetParameter.internalValue = value.offsetParameter;
-    }
-  }
-
-  // limit_parameter - computed: true, optional: true, required: false
-  private _limitParameter = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterOutputReference(this, "limit_parameter");
-  public get limitParameter() {
-    return this._limitParameter;
-  }
-  public putLimitParameter(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter) {
-    this._limitParameter.internalValue = value;
-  }
-  public resetLimitParameter() {
-    this._limitParameter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get limitParameterInput() {
-    return this._limitParameter.internalValue;
-  }
-
-  // offset_parameter - computed: true, optional: true, required: false
-  private _offsetParameter = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterOutputReference(this, "offset_parameter");
-  public get offsetParameter() {
-    return this._offsetParameter;
-  }
-  public putOffsetParameter(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter) {
-    this._offsetParameter.internalValue = value;
-  }
-  public resetOffsetParameter() {
-    this._offsetParameter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get offsetParameterInput() {
-    return this._offsetParameter.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration {
   /**
@@ -11002,120 +4889,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cursor_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationToTerraform(struct!.cursorConfiguration),
-    offset_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationToTerraform(struct!.offsetConfiguration),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cursor_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationToHclTerraform(struct!.cursorConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration",
-    },
-    offset_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationToHclTerraform(struct!.offsetConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cursorConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cursorConfiguration = this._cursorConfiguration?.internalValue;
-    }
-    if (this._offsetConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.offsetConfiguration = this._offsetConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cursorConfiguration.internalValue = undefined;
-      this._offsetConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cursorConfiguration.internalValue = value.cursorConfiguration;
-      this._offsetConfiguration.internalValue = value.offsetConfiguration;
-    }
-  }
-
-  // cursor_configuration - computed: true, optional: true, required: false
-  private _cursorConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfigurationOutputReference(this, "cursor_configuration");
-  public get cursorConfiguration() {
-    return this._cursorConfiguration;
-  }
-  public putCursorConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationCursorConfiguration) {
-    this._cursorConfiguration.internalValue = value;
-  }
-  public resetCursorConfiguration() {
-    this._cursorConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cursorConfigurationInput() {
-    return this._cursorConfiguration.internalValue;
-  }
-
-  // offset_configuration - computed: true, optional: true, required: false
-  private _offsetConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfigurationOutputReference(this, "offset_configuration");
-  public get offsetConfiguration() {
-    return this._offsetConfiguration;
-  }
-  public putOffsetConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOffsetConfiguration) {
-    this._offsetConfiguration.internalValue = value;
-  }
-  public resetOffsetConfiguration() {
-    this._offsetConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get offsetConfigurationInput() {
-    return this._offsetConfiguration.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters {
   /**
@@ -11163,287 +4941,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersList extends cdktn.ComplexList {
-  public internalValue? : GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersOutputReference {
-    return new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration {
   /**
@@ -11461,120 +4963,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    error_path: cdktn.stringToTerraform(struct!.errorPath),
-    result_path: cdktn.stringToTerraform(struct!.resultPath),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    error_path: {
-      value: cdktn.stringToHclTerraform(struct!.errorPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_path: {
-      value: cdktn.stringToHclTerraform(struct!.resultPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._errorPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorPath = this._errorPath;
-    }
-    if (this._resultPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultPath = this._resultPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._errorPath = undefined;
-      this._resultPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._errorPath = value.errorPath;
-      this._resultPath = value.resultPath;
-    }
-  }
-
-  // error_path - computed: true, optional: true, required: false
-  private _errorPath?: string; 
-  public get errorPath() {
-    return this.getStringAttribute('error_path');
-  }
-  public set errorPath(value: string) {
-    this._errorPath = value;
-  }
-  public resetErrorPath() {
-    this._errorPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorPathInput() {
-    return this._errorPath;
-  }
-
-  // result_path - computed: true, optional: true, required: false
-  private _resultPath?: string; 
-  public get resultPath() {
-    return this.getStringAttribute('result_path');
-  }
-  public set resultPath(value: string) {
-    this._resultPath = value;
-  }
-  public resetResultPath() {
-    this._resultPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultPathInput() {
-    return this._resultPath;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration {
   /**
@@ -11616,236 +5009,11 @@ export interface GlueConnectionTypeRestConfigurationEntityConfigurationsSourceCo
 }
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationToTerraform(struct!.filterConfiguration),
-    pagination_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationToTerraform(struct!.paginationConfiguration),
-    request_method: cdktn.stringToTerraform(struct!.requestMethod),
-    request_parameters: cdktn.listMapper(glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersToTerraform, false)(struct!.requestParameters),
-    request_path: cdktn.stringToTerraform(struct!.requestPath),
-    response_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfigurationToTerraform(struct!.responseConfiguration),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationToHclTerraform(struct!.filterConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration",
-    },
-    pagination_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationToHclTerraform(struct!.paginationConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration",
-    },
-    request_method: {
-      value: cdktn.stringToHclTerraform(struct!.requestMethod),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request_parameters: {
-      value: cdktn.listMapperHcl(glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersToHclTerraform, false)(struct!.requestParameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersList",
-    },
-    request_path: {
-      value: cdktn.stringToHclTerraform(struct!.requestPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfigurationToHclTerraform(struct!.responseConfiguration),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterConfiguration = this._filterConfiguration?.internalValue;
-    }
-    if (this._paginationConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.paginationConfiguration = this._paginationConfiguration?.internalValue;
-    }
-    if (this._requestMethod !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestMethod = this._requestMethod;
-    }
-    if (this._requestParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestParameters = this._requestParameters?.internalValue;
-    }
-    if (this._requestPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestPath = this._requestPath;
-    }
-    if (this._responseConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseConfiguration = this._responseConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._filterConfiguration.internalValue = undefined;
-      this._paginationConfiguration.internalValue = undefined;
-      this._requestMethod = undefined;
-      this._requestParameters.internalValue = undefined;
-      this._requestPath = undefined;
-      this._responseConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._filterConfiguration.internalValue = value.filterConfiguration;
-      this._paginationConfiguration.internalValue = value.paginationConfiguration;
-      this._requestMethod = value.requestMethod;
-      this._requestParameters.internalValue = value.requestParameters;
-      this._requestPath = value.requestPath;
-      this._responseConfiguration.internalValue = value.responseConfiguration;
-    }
-  }
-
-  // filter_configuration - computed: true, optional: true, required: false
-  private _filterConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfigurationOutputReference(this, "filter_configuration");
-  public get filterConfiguration() {
-    return this._filterConfiguration;
-  }
-  public putFilterConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationFilterConfiguration) {
-    this._filterConfiguration.internalValue = value;
-  }
-  public resetFilterConfiguration() {
-    this._filterConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterConfigurationInput() {
-    return this._filterConfiguration.internalValue;
-  }
-
-  // pagination_configuration - computed: true, optional: true, required: false
-  private _paginationConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfigurationOutputReference(this, "pagination_configuration");
-  public get paginationConfiguration() {
-    return this._paginationConfiguration;
-  }
-  public putPaginationConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationPaginationConfiguration) {
-    this._paginationConfiguration.internalValue = value;
-  }
-  public resetPaginationConfiguration() {
-    this._paginationConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get paginationConfigurationInput() {
-    return this._paginationConfiguration.internalValue;
-  }
-
-  // request_method - computed: true, optional: true, required: false
-  private _requestMethod?: string; 
-  public get requestMethod() {
-    return this.getStringAttribute('request_method');
-  }
-  public set requestMethod(value: string) {
-    this._requestMethod = value;
-  }
-  public resetRequestMethod() {
-    this._requestMethod = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestMethodInput() {
-    return this._requestMethod;
-  }
-
-  // request_parameters - computed: true, optional: true, required: false
-  private _requestParameters = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParametersList(this, "request_parameters", false);
-  public get requestParameters() {
-    return this._requestParameters;
-  }
-  public putRequestParameters(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationRequestParameters[] | cdktn.IResolvable) {
-    this._requestParameters.internalValue = value;
-  }
-  public resetRequestParameters() {
-    this._requestParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestParametersInput() {
-    return this._requestParameters.internalValue;
-  }
-
-  // request_path - computed: true, optional: true, required: false
-  private _requestPath?: string; 
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-  public set requestPath(value: string) {
-    this._requestPath = value;
-  }
-  public resetRequestPath() {
-    this._requestPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestPathInput() {
-    return this._requestPath;
-  }
-
-  // response_configuration - computed: true, optional: true, required: false
-  private _responseConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfigurationOutputReference(this, "response_configuration");
-  public get responseConfiguration() {
-    return this._responseConfiguration;
-  }
-  public putResponseConfiguration(value: GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationResponseConfiguration) {
-    this._responseConfiguration.internalValue = value;
-  }
-  public resetResponseConfiguration() {
-    this._responseConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseConfigurationInput() {
-    return this._responseConfiguration.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationEntityConfigurations {
   /**
@@ -11869,7 +5037,7 @@ export function glueConnectionTypeRestConfigurationEntityConfigurationsToTerrafo
   }
   return {
     schema: cdktn.hashMapper(glueConnectionTypeRestConfigurationEntityConfigurationsSchemaToTerraform)(struct!.schema),
-    source_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationToTerraform(struct!.sourceConfiguration),
+    source_configuration: glueConnectionTypeRestConfigurationGlobalSourceConfigurationToTerraform(struct!.sourceConfiguration),
   }
 }
 
@@ -11887,10 +5055,10 @@ export function glueConnectionTypeRestConfigurationEntityConfigurationsToHclTerr
       storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaMap",
     },
     source_configuration: {
-      value: glueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationToHclTerraform(struct!.sourceConfiguration),
+      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationToHclTerraform(struct!.sourceConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration",
+      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfiguration",
     },
   };
 
@@ -11964,7 +5132,7 @@ export class GlueConnectionTypeRestConfigurationEntityConfigurationsOutputRefere
   }
 
   // source_configuration - computed: true, optional: true, required: false
-  private _sourceConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfigurationOutputReference(this, "source_configuration");
+  private _sourceConfiguration = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputReference(this, "source_configuration");
   public get sourceConfiguration() {
     return this._sourceConfiguration;
   }
@@ -11975,7 +5143,7 @@ export class GlueConnectionTypeRestConfigurationEntityConfigurationsOutputRefere
     this._sourceConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceConfigurationInput() {
+  public get sourceConfigurationInput(): GlueConnectionTypeRestConfigurationEntityConfigurationsSourceConfiguration | cdktn.IResolvable | undefined {
     return this._sourceConfiguration.internalValue;
   }
 }
@@ -12020,149 +5188,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFil
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfigurationToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    high_bound_key: cdktn.stringToTerraform(struct!.highBoundKey),
-    low_bound_key: cdktn.stringToTerraform(struct!.lowBoundKey),
-    template: cdktn.stringToTerraform(struct!.template),
-  }
+  return glueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfigurationToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    high_bound_key: {
-      value: cdktn.stringToHclTerraform(struct!.highBoundKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    low_bound_key: {
-      value: cdktn.stringToHclTerraform(struct!.lowBoundKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    template: {
-      value: cdktn.stringToHclTerraform(struct!.template),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._highBoundKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.highBoundKey = this._highBoundKey;
-    }
-    if (this._lowBoundKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lowBoundKey = this._lowBoundKey;
-    }
-    if (this._template !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.template = this._template;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._highBoundKey = undefined;
-      this._lowBoundKey = undefined;
-      this._template = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._highBoundKey = value.highBoundKey;
-      this._lowBoundKey = value.lowBoundKey;
-      this._template = value.template;
-    }
-  }
-
-  // high_bound_key - computed: true, optional: true, required: false
-  private _highBoundKey?: string; 
-  public get highBoundKey() {
-    return this.getStringAttribute('high_bound_key');
-  }
-  public set highBoundKey(value: string) {
-    this._highBoundKey = value;
-  }
-  public resetHighBoundKey() {
-    this._highBoundKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get highBoundKeyInput() {
-    return this._highBoundKey;
-  }
-
-  // low_bound_key - computed: true, optional: true, required: false
-  private _lowBoundKey?: string; 
-  public get lowBoundKey() {
-    return this.getStringAttribute('low_bound_key');
-  }
-  public set lowBoundKey(value: string) {
-    this._lowBoundKey = value;
-  }
-  public resetLowBoundKey() {
-    this._lowBoundKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lowBoundKeyInput() {
-    return this._lowBoundKey;
-  }
-
-  // template - computed: true, optional: true, required: false
-  private _template?: string; 
-  public get template() {
-    return this.getStringAttribute('template');
-  }
-  public set template(value: string) {
-    this._template = value;
-  }
-  public resetTemplate() {
-    this._template = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get templateInput() {
-    return this._template;
-  }
+  return glueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfiguration {
   /**
@@ -12375,7 +5405,7 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilt
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    between_configuration: glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfigurationToTerraform(struct!.betweenConfiguration),
+    between_configuration: glueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationToTerraform(struct!.betweenConfiguration),
     date_time_format: cdktn.stringToTerraform(struct!.dateTimeFormat),
     filter_mode: cdktn.stringToTerraform(struct!.filterMode),
     filter_string_configuration: glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationFilterStringConfigurationToTerraform(struct!.filterStringConfiguration),
@@ -12392,10 +5422,10 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilt
   }
   const attrs = {
     between_configuration: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfigurationToHclTerraform(struct!.betweenConfiguration),
+      value: glueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationToHclTerraform(struct!.betweenConfiguration),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfiguration",
+      storageClassType: "GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfiguration",
     },
     date_time_format: {
       value: cdktn.stringToHclTerraform(struct!.dateTimeFormat),
@@ -12506,7 +5536,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterC
   }
 
   // between_configuration - computed: true, optional: true, required: false
-  private _betweenConfiguration = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfigurationOutputReference(this, "between_configuration");
+  private _betweenConfiguration = new GlueConnectionTypeRestConfigurationEntityConfigurationsSchemaFilterOverridesBetweenConfigurationOutputReference(this, "between_configuration");
   public get betweenConfiguration() {
     return this._betweenConfiguration;
   }
@@ -12517,7 +5547,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterC
     this._betweenConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get betweenConfigurationInput() {
+  public get betweenConfigurationInput(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationBetweenConfiguration | cdktn.IResolvable | undefined {
     return this._betweenConfiguration.internalValue;
   }
 
@@ -12617,120 +5647,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPag
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter {
   /**
@@ -12760,178 +5681,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPag
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValue {
   /**
@@ -13286,7 +6040,7 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPagi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    limit_parameter: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToTerraform(struct!.limitParameter),
+    limit_parameter: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct!.limitParameter),
     next_page: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct!.nextPage),
   }
 }
@@ -13299,10 +6053,10 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPagi
   }
   const attrs = {
     limit_parameter: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterToHclTerraform(struct!.limitParameter),
+      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct!.limitParameter),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter",
+      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPage",
     },
     next_page: {
       value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct!.nextPage),
@@ -13365,7 +6119,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginat
   }
 
   // limit_parameter - computed: true, optional: true, required: false
-  private _limitParameter = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameterOutputReference(this, "limit_parameter");
+  private _limitParameter = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference(this, "limit_parameter");
   public get limitParameter() {
     return this._limitParameter;
   }
@@ -13376,7 +6130,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginat
     this._limitParameter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get limitParameterInput() {
+  public get limitParameterInput(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationLimitParameter | cdktn.IResolvable | undefined {
     return this._limitParameter.internalValue;
   }
 
@@ -13412,120 +6166,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPag
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter {
   /**
@@ -13555,178 +6200,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPag
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue {
   /**
@@ -13744,120 +6222,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPag
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content_path: cdktn.stringToTerraform(struct!.contentPath),
-    header_key: cdktn.stringToTerraform(struct!.headerKey),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content_path: {
-      value: cdktn.stringToHclTerraform(struct!.contentPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header_key: {
-      value: cdktn.stringToHclTerraform(struct!.headerKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contentPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentPath = this._contentPath;
-    }
-    if (this._headerKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKey = this._headerKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contentPath = undefined;
-      this._headerKey = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contentPath = value.contentPath;
-      this._headerKey = value.headerKey;
-    }
-  }
-
-  // content_path - computed: true, optional: true, required: false
-  private _contentPath?: string; 
-  public get contentPath() {
-    return this.getStringAttribute('content_path');
-  }
-  public set contentPath(value: string) {
-    this._contentPath = value;
-  }
-  public resetContentPath() {
-    this._contentPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentPathInput() {
-    return this._contentPath;
-  }
-
-  // header_key - computed: true, optional: true, required: false
-  private _headerKey?: string; 
-  public get headerKey() {
-    return this.getStringAttribute('header_key');
-  }
-  public set headerKey(value: string) {
-    this._headerKey = value;
-  }
-  public resetHeaderKey() {
-    this._headerKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyInput() {
-    return this._headerKey;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageValueToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter {
   /**
@@ -13887,178 +6256,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPag
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToTerraform(struct!.value),
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._defaultValue = undefined;
-      this._key = undefined;
-      this._propertyLocation = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._defaultValue = value.defaultValue;
-      this._key = value.key;
-      this._propertyLocation = value.propertyLocation;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key - computed: true, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+  return glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfiguration {
   /**
@@ -14081,8 +6283,8 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPagi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    limit_parameter: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToTerraform(struct!.limitParameter),
-    offset_parameter: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToTerraform(struct!.offsetParameter),
+    limit_parameter: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct!.limitParameter),
+    offset_parameter: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToTerraform(struct!.offsetParameter),
   }
 }
 
@@ -14094,16 +6296,16 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationPagi
   }
   const attrs = {
     limit_parameter: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterToHclTerraform(struct!.limitParameter),
+      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct!.limitParameter),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter",
+      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPage",
     },
     offset_parameter: {
-      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterToHclTerraform(struct!.offsetParameter),
+      value: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageToHclTerraform(struct!.offsetParameter),
       isBlock: true,
       type: "struct",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter",
+      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPage",
     },
   };
 
@@ -14160,7 +6362,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginat
   }
 
   // limit_parameter - computed: true, optional: true, required: false
-  private _limitParameter = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameterOutputReference(this, "limit_parameter");
+  private _limitParameter = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference(this, "limit_parameter");
   public get limitParameter() {
     return this._limitParameter;
   }
@@ -14171,12 +6373,12 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginat
     this._limitParameter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get limitParameterInput() {
+  public get limitParameterInput(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationLimitParameter | cdktn.IResolvable | undefined {
     return this._limitParameter.internalValue;
   }
 
   // offset_parameter - computed: true, optional: true, required: false
-  private _offsetParameter = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameterOutputReference(this, "offset_parameter");
+  private _offsetParameter = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationCursorConfigurationNextPageOutputReference(this, "offset_parameter");
   public get offsetParameter() {
     return this._offsetParameter;
   }
@@ -14187,7 +6389,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginat
     this._offsetParameter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get offsetParameterInput() {
+  public get offsetParameterInput(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationOffsetConfigurationOffsetParameter | cdktn.IResolvable | undefined {
     return this._offsetParameter.internalValue;
   }
 }
@@ -14368,287 +6570,11 @@ export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationReq
 }
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersToTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedValues),
-    default_value: cdktn.stringToTerraform(struct!.defaultValue),
-    key_override: cdktn.stringToTerraform(struct!.keyOverride),
-    name: cdktn.stringToTerraform(struct!.name),
-    property_location: cdktn.stringToTerraform(struct!.propertyLocation),
-    property_type: cdktn.stringToTerraform(struct!.propertyType),
-    required: cdktn.booleanToTerraform(struct!.required),
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform(struct);
 }
-
 
 export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersToHclTerraform(struct?: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.allowedValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    default_value: {
-      value: cdktn.stringToHclTerraform(struct!.defaultValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_override: {
-      value: cdktn.stringToHclTerraform(struct!.keyOverride),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_location: {
-      value: cdktn.stringToHclTerraform(struct!.propertyLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    property_type: {
-      value: cdktn.stringToHclTerraform(struct!.propertyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    required: {
-      value: cdktn.booleanToHclTerraform(struct!.required),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues;
-    }
-    if (this._defaultValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue;
-    }
-    if (this._keyOverride !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyOverride = this._keyOverride;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._propertyLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyLocation = this._propertyLocation;
-    }
-    if (this._propertyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.propertyType = this._propertyType;
-    }
-    if (this._required !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.required = this._required;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allowedValues = undefined;
-      this._defaultValue = undefined;
-      this._keyOverride = undefined;
-      this._name = undefined;
-      this._propertyLocation = undefined;
-      this._propertyType = undefined;
-      this._required = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allowedValues = value.allowedValues;
-      this._defaultValue = value.defaultValue;
-      this._keyOverride = value.keyOverride;
-      this._name = value.name;
-      this._propertyLocation = value.propertyLocation;
-      this._propertyType = value.propertyType;
-      this._required = value.required;
-    }
-  }
-
-  // allowed_values - computed: true, optional: true, required: false
-  private _allowedValues?: string[]; 
-  public get allowedValues() {
-    return this.getListAttribute('allowed_values');
-  }
-  public set allowedValues(value: string[]) {
-    this._allowedValues = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues;
-  }
-
-  // default_value - computed: true, optional: true, required: false
-  private _defaultValue?: string; 
-  public get defaultValue() {
-    return this.getStringAttribute('default_value');
-  }
-  public set defaultValue(value: string) {
-    this._defaultValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue;
-  }
-
-  // key_override - computed: true, optional: true, required: false
-  private _keyOverride?: string; 
-  public get keyOverride() {
-    return this.getStringAttribute('key_override');
-  }
-  public set keyOverride(value: string) {
-    this._keyOverride = value;
-  }
-  public resetKeyOverride() {
-    this._keyOverride = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyOverrideInput() {
-    return this._keyOverride;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // property_location - computed: true, optional: true, required: false
-  private _propertyLocation?: string; 
-  public get propertyLocation() {
-    return this.getStringAttribute('property_location');
-  }
-  public set propertyLocation(value: string) {
-    this._propertyLocation = value;
-  }
-  public resetPropertyLocation() {
-    this._propertyLocation = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyLocationInput() {
-    return this._propertyLocation;
-  }
-
-  // property_type - computed: true, optional: true, required: false
-  private _propertyType?: string; 
-  public get propertyType() {
-    return this.getStringAttribute('property_type');
-  }
-  public set propertyType(value: string) {
-    this._propertyType = value;
-  }
-  public resetPropertyType() {
-    this._propertyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertyTypeInput() {
-    return this._propertyType;
-  }
-
-  // required - computed: true, optional: true, required: false
-  private _required?: boolean | cdktn.IResolvable; 
-  public get required() {
-    return this.getBooleanAttribute('required');
-  }
-  public set required(value: boolean | cdktn.IResolvable) {
-    this._required = value;
-  }
-  public resetRequired() {
-    this._required = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requiredInput() {
-    return this._required;
-  }
-}
-
-export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersList extends cdktn.ComplexList {
-  public internalValue? : GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersOutputReference {
-    return new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform(struct);
 }
 export interface GlueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfiguration {
   /**
@@ -14829,7 +6755,7 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationToTe
     filter_configuration: glueConnectionTypeRestConfigurationGlobalSourceConfigurationFilterConfigurationToTerraform(struct!.filterConfiguration),
     pagination_configuration: glueConnectionTypeRestConfigurationGlobalSourceConfigurationPaginationConfigurationToTerraform(struct!.paginationConfiguration),
     request_method: cdktn.stringToTerraform(struct!.requestMethod),
-    request_parameters: cdktn.listMapper(glueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersToTerraform, false)(struct!.requestParameters),
+    request_parameters: cdktn.listMapper(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToTerraform, false)(struct!.requestParameters),
     request_path: cdktn.stringToTerraform(struct!.requestPath),
     response_configuration: glueConnectionTypeRestConfigurationGlobalSourceConfigurationResponseConfigurationToTerraform(struct!.responseConfiguration),
   }
@@ -14861,10 +6787,10 @@ export function glueConnectionTypeRestConfigurationGlobalSourceConfigurationToHc
       storageClassType: "string",
     },
     request_parameters: {
-      value: cdktn.listMapperHcl(glueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersToHclTerraform, false)(struct!.requestParameters),
+      value: cdktn.listMapperHcl(glueConnectionTypeConnectionPropertiesAdditionalRequestParametersToHclTerraform, false)(struct!.requestParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersList",
+      storageClassType: "GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList",
     },
     request_path: {
       value: cdktn.stringToHclTerraform(struct!.requestPath),
@@ -15005,7 +6931,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputR
   }
 
   // request_parameters - computed: true, optional: true, required: false
-  private _requestParameters = new GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParametersList(this, "request_parameters", false);
+  private _requestParameters = new GlueConnectionTypeConnectionPropertiesAdditionalRequestParametersList(this, "request_parameters", false);
   public get requestParameters() {
     return this._requestParameters;
   }
@@ -15016,7 +6942,7 @@ export class GlueConnectionTypeRestConfigurationGlobalSourceConfigurationOutputR
     this._requestParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestParametersInput() {
+  public get requestParametersInput(): GlueConnectionTypeRestConfigurationGlobalSourceConfigurationRequestParameters[] | cdktn.IResolvable | undefined {
     return this._requestParameters.internalValue;
   }
 

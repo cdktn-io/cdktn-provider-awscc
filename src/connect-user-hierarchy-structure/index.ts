@@ -47,149 +47,11 @@ export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelFive {
 }
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelFiveToTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelFive | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hierarchy_level_arn: cdktn.stringToTerraform(struct!.hierarchyLevelArn),
-    hierarchy_level_id: cdktn.stringToTerraform(struct!.hierarchyLevelId),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelFiveToHclTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelFive | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hierarchy_level_arn: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    hierarchy_level_id: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectUserHierarchyStructureUserHierarchyStructureLevelFiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectUserHierarchyStructureUserHierarchyStructureLevelFive | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hierarchyLevelArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelArn = this._hierarchyLevelArn;
-    }
-    if (this._hierarchyLevelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelId = this._hierarchyLevelId;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectUserHierarchyStructureUserHierarchyStructureLevelFive | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = undefined;
-      this._hierarchyLevelId = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = value.hierarchyLevelArn;
-      this._hierarchyLevelId = value.hierarchyLevelId;
-      this._name = value.name;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: true, required: false
-  private _hierarchyLevelArn?: string; 
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-  public set hierarchyLevelArn(value: string) {
-    this._hierarchyLevelArn = value;
-  }
-  public resetHierarchyLevelArn() {
-    this._hierarchyLevelArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelArnInput() {
-    return this._hierarchyLevelArn;
-  }
-
-  // hierarchy_level_id - computed: true, optional: true, required: false
-  private _hierarchyLevelId?: string; 
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-  public set hierarchyLevelId(value: string) {
-    this._hierarchyLevelId = value;
-  }
-  public resetHierarchyLevelId() {
-    this._hierarchyLevelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelIdInput() {
-    return this._hierarchyLevelId;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelFour {
   /**
@@ -213,149 +75,11 @@ export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelFour {
 }
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelFourToTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelFour | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hierarchy_level_arn: cdktn.stringToTerraform(struct!.hierarchyLevelArn),
-    hierarchy_level_id: cdktn.stringToTerraform(struct!.hierarchyLevelId),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelFourToHclTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelFour | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hierarchy_level_arn: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    hierarchy_level_id: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectUserHierarchyStructureUserHierarchyStructureLevelFourOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectUserHierarchyStructureUserHierarchyStructureLevelFour | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hierarchyLevelArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelArn = this._hierarchyLevelArn;
-    }
-    if (this._hierarchyLevelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelId = this._hierarchyLevelId;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectUserHierarchyStructureUserHierarchyStructureLevelFour | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = undefined;
-      this._hierarchyLevelId = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = value.hierarchyLevelArn;
-      this._hierarchyLevelId = value.hierarchyLevelId;
-      this._name = value.name;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: true, required: false
-  private _hierarchyLevelArn?: string; 
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-  public set hierarchyLevelArn(value: string) {
-    this._hierarchyLevelArn = value;
-  }
-  public resetHierarchyLevelArn() {
-    this._hierarchyLevelArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelArnInput() {
-    return this._hierarchyLevelArn;
-  }
-
-  // hierarchy_level_id - computed: true, optional: true, required: false
-  private _hierarchyLevelId?: string; 
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-  public set hierarchyLevelId(value: string) {
-    this._hierarchyLevelId = value;
-  }
-  public resetHierarchyLevelId() {
-    this._hierarchyLevelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelIdInput() {
-    return this._hierarchyLevelId;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelOne {
   /**
@@ -545,149 +269,11 @@ export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelThree {
 }
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelThreeToTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelThree | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hierarchy_level_arn: cdktn.stringToTerraform(struct!.hierarchyLevelArn),
-    hierarchy_level_id: cdktn.stringToTerraform(struct!.hierarchyLevelId),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelThreeToHclTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelThree | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hierarchy_level_arn: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    hierarchy_level_id: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectUserHierarchyStructureUserHierarchyStructureLevelThreeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectUserHierarchyStructureUserHierarchyStructureLevelThree | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hierarchyLevelArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelArn = this._hierarchyLevelArn;
-    }
-    if (this._hierarchyLevelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelId = this._hierarchyLevelId;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectUserHierarchyStructureUserHierarchyStructureLevelThree | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = undefined;
-      this._hierarchyLevelId = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = value.hierarchyLevelArn;
-      this._hierarchyLevelId = value.hierarchyLevelId;
-      this._name = value.name;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: true, required: false
-  private _hierarchyLevelArn?: string; 
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-  public set hierarchyLevelArn(value: string) {
-    this._hierarchyLevelArn = value;
-  }
-  public resetHierarchyLevelArn() {
-    this._hierarchyLevelArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelArnInput() {
-    return this._hierarchyLevelArn;
-  }
-
-  // hierarchy_level_id - computed: true, optional: true, required: false
-  private _hierarchyLevelId?: string; 
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-  public set hierarchyLevelId(value: string) {
-    this._hierarchyLevelId = value;
-  }
-  public resetHierarchyLevelId() {
-    this._hierarchyLevelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelIdInput() {
-    return this._hierarchyLevelId;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo {
   /**
@@ -711,149 +297,11 @@ export interface ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo {
 }
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelTwoToTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hierarchy_level_arn: cdktn.stringToTerraform(struct!.hierarchyLevelArn),
-    hierarchy_level_id: cdktn.stringToTerraform(struct!.hierarchyLevelId),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function connectUserHierarchyStructureUserHierarchyStructureLevelTwoToHclTerraform(struct?: ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hierarchy_level_arn: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    hierarchy_level_id: {
-      value: cdktn.stringToHclTerraform(struct!.hierarchyLevelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ConnectUserHierarchyStructureUserHierarchyStructureLevelTwoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hierarchyLevelArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelArn = this._hierarchyLevelArn;
-    }
-    if (this._hierarchyLevelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hierarchyLevelId = this._hierarchyLevelId;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = undefined;
-      this._hierarchyLevelId = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hierarchyLevelArn = value.hierarchyLevelArn;
-      this._hierarchyLevelId = value.hierarchyLevelId;
-      this._name = value.name;
-    }
-  }
-
-  // hierarchy_level_arn - computed: true, optional: true, required: false
-  private _hierarchyLevelArn?: string; 
-  public get hierarchyLevelArn() {
-    return this.getStringAttribute('hierarchy_level_arn');
-  }
-  public set hierarchyLevelArn(value: string) {
-    this._hierarchyLevelArn = value;
-  }
-  public resetHierarchyLevelArn() {
-    this._hierarchyLevelArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelArnInput() {
-    return this._hierarchyLevelArn;
-  }
-
-  // hierarchy_level_id - computed: true, optional: true, required: false
-  private _hierarchyLevelId?: string; 
-  public get hierarchyLevelId() {
-    return this.getStringAttribute('hierarchy_level_id');
-  }
-  public set hierarchyLevelId(value: string) {
-    this._hierarchyLevelId = value;
-  }
-  public resetHierarchyLevelId() {
-    this._hierarchyLevelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hierarchyLevelIdInput() {
-    return this._hierarchyLevelId;
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
+  return connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface ConnectUserHierarchyStructureUserHierarchyStructure {
   /**
@@ -894,11 +342,11 @@ export function connectUserHierarchyStructureUserHierarchyStructureToTerraform(s
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    level_five: connectUserHierarchyStructureUserHierarchyStructureLevelFiveToTerraform(struct!.levelFive),
-    level_four: connectUserHierarchyStructureUserHierarchyStructureLevelFourToTerraform(struct!.levelFour),
+    level_five: connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct!.levelFive),
+    level_four: connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct!.levelFour),
     level_one: connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct!.levelOne),
-    level_three: connectUserHierarchyStructureUserHierarchyStructureLevelThreeToTerraform(struct!.levelThree),
-    level_two: connectUserHierarchyStructureUserHierarchyStructureLevelTwoToTerraform(struct!.levelTwo),
+    level_three: connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct!.levelThree),
+    level_two: connectUserHierarchyStructureUserHierarchyStructureLevelOneToTerraform(struct!.levelTwo),
   }
 }
 
@@ -910,16 +358,16 @@ export function connectUserHierarchyStructureUserHierarchyStructureToHclTerrafor
   }
   const attrs = {
     level_five: {
-      value: connectUserHierarchyStructureUserHierarchyStructureLevelFiveToHclTerraform(struct!.levelFive),
+      value: connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct!.levelFive),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelFive",
+      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelOne",
     },
     level_four: {
-      value: connectUserHierarchyStructureUserHierarchyStructureLevelFourToHclTerraform(struct!.levelFour),
+      value: connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct!.levelFour),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelFour",
+      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelOne",
     },
     level_one: {
       value: connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct!.levelOne),
@@ -928,16 +376,16 @@ export function connectUserHierarchyStructureUserHierarchyStructureToHclTerrafor
       storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelOne",
     },
     level_three: {
-      value: connectUserHierarchyStructureUserHierarchyStructureLevelThreeToHclTerraform(struct!.levelThree),
+      value: connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct!.levelThree),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelThree",
+      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelOne",
     },
     level_two: {
-      value: connectUserHierarchyStructureUserHierarchyStructureLevelTwoToHclTerraform(struct!.levelTwo),
+      value: connectUserHierarchyStructureUserHierarchyStructureLevelOneToHclTerraform(struct!.levelTwo),
       isBlock: true,
       type: "struct",
-      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo",
+      storageClassType: "ConnectUserHierarchyStructureUserHierarchyStructureLevelOne",
     },
   };
 
@@ -1012,7 +460,7 @@ export class ConnectUserHierarchyStructureUserHierarchyStructureOutputReference 
   }
 
   // level_five - computed: true, optional: true, required: false
-  private _levelFive = new ConnectUserHierarchyStructureUserHierarchyStructureLevelFiveOutputReference(this, "level_five");
+  private _levelFive = new ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_five");
   public get levelFive() {
     return this._levelFive;
   }
@@ -1023,12 +471,12 @@ export class ConnectUserHierarchyStructureUserHierarchyStructureOutputReference 
     this._levelFive.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get levelFiveInput() {
+  public get levelFiveInput(): ConnectUserHierarchyStructureUserHierarchyStructureLevelFive | cdktn.IResolvable | undefined {
     return this._levelFive.internalValue;
   }
 
   // level_four - computed: true, optional: true, required: false
-  private _levelFour = new ConnectUserHierarchyStructureUserHierarchyStructureLevelFourOutputReference(this, "level_four");
+  private _levelFour = new ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_four");
   public get levelFour() {
     return this._levelFour;
   }
@@ -1039,7 +487,7 @@ export class ConnectUserHierarchyStructureUserHierarchyStructureOutputReference 
     this._levelFour.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get levelFourInput() {
+  public get levelFourInput(): ConnectUserHierarchyStructureUserHierarchyStructureLevelFour | cdktn.IResolvable | undefined {
     return this._levelFour.internalValue;
   }
 
@@ -1060,7 +508,7 @@ export class ConnectUserHierarchyStructureUserHierarchyStructureOutputReference 
   }
 
   // level_three - computed: true, optional: true, required: false
-  private _levelThree = new ConnectUserHierarchyStructureUserHierarchyStructureLevelThreeOutputReference(this, "level_three");
+  private _levelThree = new ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_three");
   public get levelThree() {
     return this._levelThree;
   }
@@ -1071,12 +519,12 @@ export class ConnectUserHierarchyStructureUserHierarchyStructureOutputReference 
     this._levelThree.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get levelThreeInput() {
+  public get levelThreeInput(): ConnectUserHierarchyStructureUserHierarchyStructureLevelThree | cdktn.IResolvable | undefined {
     return this._levelThree.internalValue;
   }
 
   // level_two - computed: true, optional: true, required: false
-  private _levelTwo = new ConnectUserHierarchyStructureUserHierarchyStructureLevelTwoOutputReference(this, "level_two");
+  private _levelTwo = new ConnectUserHierarchyStructureUserHierarchyStructureLevelOneOutputReference(this, "level_two");
   public get levelTwo() {
     return this._levelTwo;
   }
@@ -1087,7 +535,7 @@ export class ConnectUserHierarchyStructureUserHierarchyStructureOutputReference 
     this._levelTwo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get levelTwoInput() {
+  public get levelTwoInput(): ConnectUserHierarchyStructureUserHierarchyStructureLevelTwo | cdktn.IResolvable | undefined {
     return this._levelTwo.internalValue;
   }
 }

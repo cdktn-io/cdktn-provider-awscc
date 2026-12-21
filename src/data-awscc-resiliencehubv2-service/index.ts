@@ -235,60 +235,11 @@ export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilit
 }
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySloToTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySlo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySloToHclTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySlo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySloOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySlo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySlo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_name - computed: true, optional: false, required: false
-  public get policyName() {
-    return this.getStringAttribute('policy_name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzDrApproach {
 }
@@ -412,237 +363,41 @@ export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRto 
 }
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRtoToTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRto): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRtoToHclTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRto): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRtoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRto | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRto | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_name - computed: true, optional: false, required: false
-  public get policyName() {
-    return this.getStringAttribute('policy_name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproach {
 }
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproachToTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproach): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzDrApproachToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproachToHclTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproach): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproachOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproach | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproach | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_name - computed: true, optional: false, required: false
-  public get policyName() {
-    return this.getStringAttribute('policy_name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzDrApproachToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpo {
 }
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpoToTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpoToHclTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_name - computed: true, optional: false, required: false
-  public get policyName() {
-    return this.getStringAttribute('policy_name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRto {
 }
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRtoToTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRto): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToTerraform(struct);
 }
-
 
 export function dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRtoToHclTerraform(struct?: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRto): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRtoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRto | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRto | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // policy_name - computed: true, optional: false, required: false
-  public get policyName() {
-    return this.getStringAttribute('policy_name');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
+  return dataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoToHclTerraform(struct);
 }
 export interface DataAwsccResiliencehubv2ServiceEffectivePolicyValues {
 }
@@ -694,7 +449,7 @@ export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesOutputReference
   }
 
   // availability_slo - computed: true, optional: false, required: false
-  private _availabilitySlo = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesAvailabilitySloOutputReference(this, "availability_slo");
+  private _availabilitySlo = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoOutputReference(this, "availability_slo");
   public get availabilitySlo() {
     return this._availabilitySlo;
   }
@@ -712,25 +467,25 @@ export class DataAwsccResiliencehubv2ServiceEffectivePolicyValuesOutputReference
   }
 
   // multi_az_rto - computed: true, optional: false, required: false
-  private _multiAzRto = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRtoOutputReference(this, "multi_az_rto");
+  private _multiAzRto = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoOutputReference(this, "multi_az_rto");
   public get multiAzRto() {
     return this._multiAzRto;
   }
 
   // multi_region_dr_approach - computed: true, optional: false, required: false
-  private _multiRegionDrApproach = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionDrApproachOutputReference(this, "multi_region_dr_approach");
+  private _multiRegionDrApproach = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzDrApproachOutputReference(this, "multi_region_dr_approach");
   public get multiRegionDrApproach() {
     return this._multiRegionDrApproach;
   }
 
   // multi_region_rpo - computed: true, optional: false, required: false
-  private _multiRegionRpo = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRpoOutputReference(this, "multi_region_rpo");
+  private _multiRegionRpo = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoOutputReference(this, "multi_region_rpo");
   public get multiRegionRpo() {
     return this._multiRegionRpo;
   }
 
   // multi_region_rto - computed: true, optional: false, required: false
-  private _multiRegionRto = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiRegionRtoOutputReference(this, "multi_region_rto");
+  private _multiRegionRto = new DataAwsccResiliencehubv2ServiceEffectivePolicyValuesMultiAzRpoOutputReference(this, "multi_region_rto");
   public get multiRegionRto() {
     return this._multiRegionRto;
   }

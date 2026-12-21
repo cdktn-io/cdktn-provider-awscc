@@ -357,91 +357,11 @@ export interface SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConst
 }
 
 export function sagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResourceToTerraform(struct?: SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return sagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceToTerraform(struct);
 }
-
 
 export function sagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResourceToHclTerraform(struct?: SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // s3_uri - computed: true, optional: true, required: false
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  public resetS3Uri() {
-    this._s3Uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
+  return sagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceToHclTerraform(struct);
 }
 export interface SagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResource {
   /**
@@ -567,7 +487,7 @@ export function sagemakerDataQualityJobDefinitionDataQualityBaselineConfigToTerr
   }
   return {
     baselining_job_name: cdktn.stringToTerraform(struct!.baseliningJobName),
-    constraints_resource: sagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResourceToTerraform(struct!.constraintsResource),
+    constraints_resource: sagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceToTerraform(struct!.constraintsResource),
     statistics_resource: sagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceToTerraform(struct!.statisticsResource),
   }
 }
@@ -586,10 +506,10 @@ export function sagemakerDataQualityJobDefinitionDataQualityBaselineConfigToHclT
       storageClassType: "string",
     },
     constraints_resource: {
-      value: sagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResourceToHclTerraform(struct!.constraintsResource),
+      value: sagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceToHclTerraform(struct!.constraintsResource),
       isBlock: true,
       type: "struct",
-      storageClassType: "SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResource",
+      storageClassType: "SagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResource",
     },
     statistics_resource: {
       value: sagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceToHclTerraform(struct!.statisticsResource),
@@ -674,7 +594,7 @@ export class SagemakerDataQualityJobDefinitionDataQualityBaselineConfigOutputRef
   }
 
   // constraints_resource - computed: true, optional: true, required: false
-  private _constraintsResource = new SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResourceOutputReference(this, "constraints_resource");
+  private _constraintsResource = new SagemakerDataQualityJobDefinitionDataQualityBaselineConfigStatisticsResourceOutputReference(this, "constraints_resource");
   public get constraintsResource() {
     return this._constraintsResource;
   }
@@ -685,7 +605,7 @@ export class SagemakerDataQualityJobDefinitionDataQualityBaselineConfigOutputRef
     this._constraintsResource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get constraintsResourceInput() {
+  public get constraintsResourceInput(): SagemakerDataQualityJobDefinitionDataQualityBaselineConfigConstraintsResource | cdktn.IResolvable | undefined {
     return this._constraintsResource.internalValue;
   }
 

@@ -85,91 +85,11 @@ export interface QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption 
 }
 
 export function quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+  return quicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct);
 }
-
 
 export function quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._availabilityStatus = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: true, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+  return quicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsExportToCsvOption {
   /**
@@ -386,7 +306,7 @@ export function quicksightDashboardDashboardPublishOptionsToTerraform(struct?: Q
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ad_hoc_filtering_option: quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToTerraform(struct!.adHocFilteringOption),
+    ad_hoc_filtering_option: quicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct!.adHocFilteringOption),
     export_to_csv_option: quicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct!.exportToCsvOption),
     sheet_controls_option: quicksightDashboardDashboardPublishOptionsSheetControlsOptionToTerraform(struct!.sheetControlsOption),
   }
@@ -400,10 +320,10 @@ export function quicksightDashboardDashboardPublishOptionsToHclTerraform(struct?
   }
   const attrs = {
     ad_hoc_filtering_option: {
-      value: quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToHclTerraform(struct!.adHocFilteringOption),
+      value: quicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct!.adHocFilteringOption),
       isBlock: true,
       type: "struct",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsExportToCsvOption",
     },
     export_to_csv_option: {
       value: quicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct!.exportToCsvOption),
@@ -478,7 +398,7 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
   }
 
   // ad_hoc_filtering_option - computed: true, optional: true, required: false
-  private _adHocFilteringOption = new QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference(this, "ad_hoc_filtering_option");
+  private _adHocFilteringOption = new QuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference(this, "ad_hoc_filtering_option");
   public get adHocFilteringOption() {
     return this._adHocFilteringOption;
   }
@@ -489,7 +409,7 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._adHocFilteringOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get adHocFilteringOptionInput() {
+  public get adHocFilteringOptionInput(): QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | cdktn.IResolvable | undefined {
     return this._adHocFilteringOption.internalValue;
   }
 
@@ -541,142 +461,11 @@ export interface QuicksightDashboardParametersDateTimeParameters {
 }
 
 export function quicksightDashboardParametersDateTimeParametersToTerraform(struct?: QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return quicksightDashboardParametersStringParametersToTerraform(struct);
 }
-
 
 export function quicksightDashboardParametersDateTimeParametersToHclTerraform(struct?: QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardParametersDateTimeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class QuicksightDashboardParametersDateTimeParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDashboardParametersDateTimeParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDashboardParametersDateTimeParametersOutputReference {
-    return new QuicksightDashboardParametersDateTimeParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDashboardParametersStringParametersToHclTerraform(struct);
 }
 export interface QuicksightDashboardParametersDecimalParameters {
   /**
@@ -847,142 +636,11 @@ export interface QuicksightDashboardParametersIntegerParameters {
 }
 
 export function quicksightDashboardParametersIntegerParametersToTerraform(struct?: QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.values),
-  }
+  return quicksightDashboardParametersDecimalParametersToTerraform(struct);
 }
-
 
 export function quicksightDashboardParametersIntegerParametersToHclTerraform(struct?: QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardParametersIntegerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: true, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: true, optional: true, required: false
-  private _values?: number[]; 
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-  public set values(value: number[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class QuicksightDashboardParametersIntegerParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDashboardParametersIntegerParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDashboardParametersIntegerParametersOutputReference {
-    return new QuicksightDashboardParametersIntegerParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDashboardParametersDecimalParametersToHclTerraform(struct);
 }
 export interface QuicksightDashboardParametersStringParameters {
   /**
@@ -1170,9 +828,9 @@ export function quicksightDashboardParametersToTerraform(struct?: QuicksightDash
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    date_time_parameters: cdktn.listMapper(quicksightDashboardParametersDateTimeParametersToTerraform, false)(struct!.dateTimeParameters),
+    date_time_parameters: cdktn.listMapper(quicksightDashboardParametersStringParametersToTerraform, false)(struct!.dateTimeParameters),
     decimal_parameters: cdktn.listMapper(quicksightDashboardParametersDecimalParametersToTerraform, false)(struct!.decimalParameters),
-    integer_parameters: cdktn.listMapper(quicksightDashboardParametersIntegerParametersToTerraform, false)(struct!.integerParameters),
+    integer_parameters: cdktn.listMapper(quicksightDashboardParametersDecimalParametersToTerraform, false)(struct!.integerParameters),
     string_parameters: cdktn.listMapper(quicksightDashboardParametersStringParametersToTerraform, false)(struct!.stringParameters),
   }
 }
@@ -1185,10 +843,10 @@ export function quicksightDashboardParametersToHclTerraform(struct?: QuicksightD
   }
   const attrs = {
     date_time_parameters: {
-      value: cdktn.listMapperHcl(quicksightDashboardParametersDateTimeParametersToHclTerraform, false)(struct!.dateTimeParameters),
+      value: cdktn.listMapperHcl(quicksightDashboardParametersStringParametersToHclTerraform, false)(struct!.dateTimeParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardParametersDateTimeParametersList",
+      storageClassType: "QuicksightDashboardParametersStringParametersList",
     },
     decimal_parameters: {
       value: cdktn.listMapperHcl(quicksightDashboardParametersDecimalParametersToHclTerraform, false)(struct!.decimalParameters),
@@ -1197,10 +855,10 @@ export function quicksightDashboardParametersToHclTerraform(struct?: QuicksightD
       storageClassType: "QuicksightDashboardParametersDecimalParametersList",
     },
     integer_parameters: {
-      value: cdktn.listMapperHcl(quicksightDashboardParametersIntegerParametersToHclTerraform, false)(struct!.integerParameters),
+      value: cdktn.listMapperHcl(quicksightDashboardParametersDecimalParametersToHclTerraform, false)(struct!.integerParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardParametersIntegerParametersList",
+      storageClassType: "QuicksightDashboardParametersDecimalParametersList",
     },
     string_parameters: {
       value: cdktn.listMapperHcl(quicksightDashboardParametersStringParametersToHclTerraform, false)(struct!.stringParameters),
@@ -1275,7 +933,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
   }
 
   // date_time_parameters - computed: true, optional: true, required: false
-  private _dateTimeParameters = new QuicksightDashboardParametersDateTimeParametersList(this, "date_time_parameters", false);
+  private _dateTimeParameters = new QuicksightDashboardParametersStringParametersList(this, "date_time_parameters", false);
   public get dateTimeParameters() {
     return this._dateTimeParameters;
   }
@@ -1286,7 +944,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
     this._dateTimeParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dateTimeParametersInput() {
+  public get dateTimeParametersInput(): QuicksightDashboardParametersDateTimeParameters[] | cdktn.IResolvable | undefined {
     return this._dateTimeParameters.internalValue;
   }
 
@@ -1307,7 +965,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
   }
 
   // integer_parameters - computed: true, optional: true, required: false
-  private _integerParameters = new QuicksightDashboardParametersIntegerParametersList(this, "integer_parameters", false);
+  private _integerParameters = new QuicksightDashboardParametersDecimalParametersList(this, "integer_parameters", false);
   public get integerParameters() {
     return this._integerParameters;
   }
@@ -1318,7 +976,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
     this._integerParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get integerParametersInput() {
+  public get integerParametersInput(): QuicksightDashboardParametersIntegerParameters[] | cdktn.IResolvable | undefined {
     return this._integerParameters.internalValue;
   }
 

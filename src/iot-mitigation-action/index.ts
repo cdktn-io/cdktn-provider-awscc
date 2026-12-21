@@ -589,91 +589,11 @@ export interface IotMitigationActionActionParamsUpdateDeviceCertificateParams {
 }
 
 export function iotMitigationActionActionParamsUpdateDeviceCertificateParamsToTerraform(struct?: IotMitigationActionActionParamsUpdateDeviceCertificateParams | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action: cdktn.stringToTerraform(struct!.action),
-  }
+  return iotMitigationActionActionParamsUpdateCaCertificateParamsToTerraform(struct);
 }
-
 
 export function iotMitigationActionActionParamsUpdateDeviceCertificateParamsToHclTerraform(struct?: IotMitigationActionActionParamsUpdateDeviceCertificateParams | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action: {
-      value: cdktn.stringToHclTerraform(struct!.action),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class IotMitigationActionActionParamsUpdateDeviceCertificateParamsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): IotMitigationActionActionParamsUpdateDeviceCertificateParams | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._action !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.action = this._action;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: IotMitigationActionActionParamsUpdateDeviceCertificateParams | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._action = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._action = value.action;
-    }
-  }
-
-  // action - computed: true, optional: true, required: false
-  private _action?: string; 
-  public get action() {
-    return this.getStringAttribute('action');
-  }
-  public set action(value: string) {
-    this._action = value;
-  }
-  public resetAction() {
-    this._action = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionInput() {
-    return this._action;
-  }
+  return iotMitigationActionActionParamsUpdateCaCertificateParamsToHclTerraform(struct);
 }
 export interface IotMitigationActionActionParams {
   /**
@@ -725,7 +645,7 @@ export function iotMitigationActionActionParamsToTerraform(struct?: IotMitigatio
     publish_finding_to_sns_params: iotMitigationActionActionParamsPublishFindingToSnsParamsToTerraform(struct!.publishFindingToSnsParams),
     replace_default_policy_version_params: iotMitigationActionActionParamsReplaceDefaultPolicyVersionParamsToTerraform(struct!.replaceDefaultPolicyVersionParams),
     update_ca_certificate_params: iotMitigationActionActionParamsUpdateCaCertificateParamsToTerraform(struct!.updateCaCertificateParams),
-    update_device_certificate_params: iotMitigationActionActionParamsUpdateDeviceCertificateParamsToTerraform(struct!.updateDeviceCertificateParams),
+    update_device_certificate_params: iotMitigationActionActionParamsUpdateCaCertificateParamsToTerraform(struct!.updateDeviceCertificateParams),
   }
 }
 
@@ -767,10 +687,10 @@ export function iotMitigationActionActionParamsToHclTerraform(struct?: IotMitiga
       storageClassType: "IotMitigationActionActionParamsUpdateCaCertificateParams",
     },
     update_device_certificate_params: {
-      value: iotMitigationActionActionParamsUpdateDeviceCertificateParamsToHclTerraform(struct!.updateDeviceCertificateParams),
+      value: iotMitigationActionActionParamsUpdateCaCertificateParamsToHclTerraform(struct!.updateDeviceCertificateParams),
       isBlock: true,
       type: "struct",
-      storageClassType: "IotMitigationActionActionParamsUpdateDeviceCertificateParams",
+      storageClassType: "IotMitigationActionActionParamsUpdateCaCertificateParams",
     },
   };
 
@@ -931,7 +851,7 @@ export class IotMitigationActionActionParamsOutputReference extends cdktn.Comple
   }
 
   // update_device_certificate_params - computed: true, optional: true, required: false
-  private _updateDeviceCertificateParams = new IotMitigationActionActionParamsUpdateDeviceCertificateParamsOutputReference(this, "update_device_certificate_params");
+  private _updateDeviceCertificateParams = new IotMitigationActionActionParamsUpdateCaCertificateParamsOutputReference(this, "update_device_certificate_params");
   public get updateDeviceCertificateParams() {
     return this._updateDeviceCertificateParams;
   }
@@ -942,7 +862,7 @@ export class IotMitigationActionActionParamsOutputReference extends cdktn.Comple
     this._updateDeviceCertificateParams.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get updateDeviceCertificateParamsInput() {
+  public get updateDeviceCertificateParamsInput(): IotMitigationActionActionParamsUpdateDeviceCertificateParams | cdktn.IResolvable | undefined {
     return this._updateDeviceCertificateParams.internalValue;
   }
 }

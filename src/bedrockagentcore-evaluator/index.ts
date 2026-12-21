@@ -1265,178 +1265,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigB
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfigToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_tokens: cdktn.numberToTerraform(struct!.maxTokens),
-    stop_sequences: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.stopSequences),
-    temperature: cdktn.numberToTerraform(struct!.temperature),
-    top_p: cdktn.numberToTerraform(struct!.topP),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigBedrockEvaluatorModelConfigInferenceConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfigToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_tokens: {
-      value: cdktn.numberToHclTerraform(struct!.maxTokens),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    stop_sequences: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.stopSequences),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    temperature: {
-      value: cdktn.numberToHclTerraform(struct!.temperature),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    top_p: {
-      value: cdktn.numberToHclTerraform(struct!.topP),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxTokens !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxTokens = this._maxTokens;
-    }
-    if (this._stopSequences !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stopSequences = this._stopSequences;
-    }
-    if (this._temperature !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.temperature = this._temperature;
-    }
-    if (this._topP !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topP = this._topP;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxTokens = undefined;
-      this._stopSequences = undefined;
-      this._temperature = undefined;
-      this._topP = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxTokens = value.maxTokens;
-      this._stopSequences = value.stopSequences;
-      this._temperature = value.temperature;
-      this._topP = value.topP;
-    }
-  }
-
-  // max_tokens - computed: true, optional: true, required: false
-  private _maxTokens?: number; 
-  public get maxTokens() {
-    return this.getNumberAttribute('max_tokens');
-  }
-  public set maxTokens(value: number) {
-    this._maxTokens = value;
-  }
-  public resetMaxTokens() {
-    this._maxTokens = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxTokensInput() {
-    return this._maxTokens;
-  }
-
-  // stop_sequences - computed: true, optional: true, required: false
-  private _stopSequences?: string[]; 
-  public get stopSequences() {
-    return this.getListAttribute('stop_sequences');
-  }
-  public set stopSequences(value: string[]) {
-    this._stopSequences = value;
-  }
-  public resetStopSequences() {
-    this._stopSequences = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stopSequencesInput() {
-    return this._stopSequences;
-  }
-
-  // temperature - computed: true, optional: true, required: false
-  private _temperature?: number; 
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-  public set temperature(value: number) {
-    this._temperature = value;
-  }
-  public resetTemperature() {
-    this._temperature = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get temperatureInput() {
-    return this._temperature;
-  }
-
-  // top_p - computed: true, optional: true, required: false
-  private _topP?: number; 
-  public get topP() {
-    return this.getNumberAttribute('top_p');
-  }
-  public set topP(value: number) {
-    this._topP = value;
-  }
-  public resetTopP() {
-    this._topP = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topPInput() {
-    return this._topP;
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigBedrockEvaluatorModelConfigInferenceConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig {
   /**
@@ -1460,149 +1293,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigB
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    additional_model_request_fields: cdktn.stringToTerraform(struct!.additionalModelRequestFields),
-    inference_config: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfigToTerraform(struct!.inferenceConfig),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigBedrockEvaluatorModelConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    additional_model_request_fields: {
-      value: cdktn.stringToHclTerraform(struct!.additionalModelRequestFields),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    inference_config: {
-      value: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfigToHclTerraform(struct!.inferenceConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfig",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._additionalModelRequestFields !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.additionalModelRequestFields = this._additionalModelRequestFields;
-    }
-    if (this._inferenceConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inferenceConfig = this._inferenceConfig?.internalValue;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._additionalModelRequestFields = undefined;
-      this._inferenceConfig.internalValue = undefined;
-      this._modelId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._additionalModelRequestFields = value.additionalModelRequestFields;
-      this._inferenceConfig.internalValue = value.inferenceConfig;
-      this._modelId = value.modelId;
-    }
-  }
-
-  // additional_model_request_fields - computed: true, optional: true, required: false
-  private _additionalModelRequestFields?: string; 
-  public get additionalModelRequestFields() {
-    return this.getStringAttribute('additional_model_request_fields');
-  }
-  public set additionalModelRequestFields(value: string) {
-    this._additionalModelRequestFields = value;
-  }
-  public resetAdditionalModelRequestFields() {
-    this._additionalModelRequestFields = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get additionalModelRequestFieldsInput() {
-    return this._additionalModelRequestFields;
-  }
-
-  // inference_config - computed: true, optional: true, required: false
-  private _inferenceConfig = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfigOutputReference(this, "inference_config");
-  public get inferenceConfig() {
-    return this._inferenceConfig;
-  }
-  public putInferenceConfig(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigInferenceConfig) {
-    this._inferenceConfig.internalValue = value;
-  }
-  public resetInferenceConfig() {
-    this._inferenceConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inferenceConfigInput() {
-    return this._inferenceConfig.internalValue;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigBedrockEvaluatorModelConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning {
   /**
@@ -1614,91 +1309,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigR
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoningToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    effort: cdktn.stringToTerraform(struct!.effort),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigResponsesEvaluatorModelConfigReasoningToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoningToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    effort: {
-      value: cdktn.stringToHclTerraform(struct!.effort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._effort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.effort = this._effort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._effort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._effort = value.effort;
-    }
-  }
-
-  // effort - computed: true, optional: true, required: false
-  private _effort?: string; 
-  public get effort() {
-    return this.getStringAttribute('effort');
-  }
-  public set effort(value: string) {
-    this._effort = value;
-  }
-  public resetEffort() {
-    this._effort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get effortInput() {
-    return this._effort;
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigResponsesEvaluatorModelConfigReasoningToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig {
   /**
@@ -1734,207 +1349,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigR
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_output_tokens: cdktn.numberToTerraform(struct!.maxOutputTokens),
-    model_id: cdktn.stringToTerraform(struct!.modelId),
-    reasoning: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoningToTerraform(struct!.reasoning),
-    temperature: cdktn.numberToTerraform(struct!.temperature),
-    top_p: cdktn.numberToTerraform(struct!.topP),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigResponsesEvaluatorModelConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_output_tokens: {
-      value: cdktn.numberToHclTerraform(struct!.maxOutputTokens),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    model_id: {
-      value: cdktn.stringToHclTerraform(struct!.modelId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    reasoning: {
-      value: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoningToHclTerraform(struct!.reasoning),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning",
-    },
-    temperature: {
-      value: cdktn.numberToHclTerraform(struct!.temperature),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    top_p: {
-      value: cdktn.numberToHclTerraform(struct!.topP),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxOutputTokens !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxOutputTokens = this._maxOutputTokens;
-    }
-    if (this._modelId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelId = this._modelId;
-    }
-    if (this._reasoning?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.reasoning = this._reasoning?.internalValue;
-    }
-    if (this._temperature !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.temperature = this._temperature;
-    }
-    if (this._topP !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topP = this._topP;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._maxOutputTokens = undefined;
-      this._modelId = undefined;
-      this._reasoning.internalValue = undefined;
-      this._temperature = undefined;
-      this._topP = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._maxOutputTokens = value.maxOutputTokens;
-      this._modelId = value.modelId;
-      this._reasoning.internalValue = value.reasoning;
-      this._temperature = value.temperature;
-      this._topP = value.topP;
-    }
-  }
-
-  // max_output_tokens - computed: true, optional: true, required: false
-  private _maxOutputTokens?: number; 
-  public get maxOutputTokens() {
-    return this.getNumberAttribute('max_output_tokens');
-  }
-  public set maxOutputTokens(value: number) {
-    this._maxOutputTokens = value;
-  }
-  public resetMaxOutputTokens() {
-    this._maxOutputTokens = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxOutputTokensInput() {
-    return this._maxOutputTokens;
-  }
-
-  // model_id - computed: true, optional: true, required: false
-  private _modelId?: string; 
-  public get modelId() {
-    return this.getStringAttribute('model_id');
-  }
-  public set modelId(value: string) {
-    this._modelId = value;
-  }
-  public resetModelId() {
-    this._modelId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdInput() {
-    return this._modelId;
-  }
-
-  // reasoning - computed: true, optional: true, required: false
-  private _reasoning = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoningOutputReference(this, "reasoning");
-  public get reasoning() {
-    return this._reasoning;
-  }
-  public putReasoning(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigReasoning) {
-    this._reasoning.internalValue = value;
-  }
-  public resetReasoning() {
-    this._reasoning.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get reasoningInput() {
-    return this._reasoning.internalValue;
-  }
-
-  // temperature - computed: true, optional: true, required: false
-  private _temperature?: number; 
-  public get temperature() {
-    return this.getNumberAttribute('temperature');
-  }
-  public set temperature(value: number) {
-    this._temperature = value;
-  }
-  public resetTemperature() {
-    this._temperature = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get temperatureInput() {
-    return this._temperature;
-  }
-
-  // top_p - computed: true, optional: true, required: false
-  private _topP?: number; 
-  public get topP() {
-    return this.getNumberAttribute('top_p');
-  }
-  public set topP(value: number) {
-    this._topP = value;
-  }
-  public resetTopP() {
-    this._topP = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topPInput() {
-    return this._topP;
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigResponsesEvaluatorModelConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig {
   /**
@@ -1952,120 +1371,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig 
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bedrock_evaluator_model_config: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigToTerraform(struct!.bedrockEvaluatorModelConfig),
-    responses_evaluator_model_config: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigToTerraform(struct!.responsesEvaluatorModelConfig),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bedrock_evaluator_model_config: {
-      value: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigToHclTerraform(struct!.bedrockEvaluatorModelConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig",
-    },
-    responses_evaluator_model_config: {
-      value: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigToHclTerraform(struct!.responsesEvaluatorModelConfig),
-      isBlock: true,
-      type: "struct",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bedrockEvaluatorModelConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bedrockEvaluatorModelConfig = this._bedrockEvaluatorModelConfig?.internalValue;
-    }
-    if (this._responsesEvaluatorModelConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responsesEvaluatorModelConfig = this._responsesEvaluatorModelConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bedrockEvaluatorModelConfig.internalValue = undefined;
-      this._responsesEvaluatorModelConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bedrockEvaluatorModelConfig.internalValue = value.bedrockEvaluatorModelConfig;
-      this._responsesEvaluatorModelConfig.internalValue = value.responsesEvaluatorModelConfig;
-    }
-  }
-
-  // bedrock_evaluator_model_config - computed: true, optional: true, required: false
-  private _bedrockEvaluatorModelConfig = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfigOutputReference(this, "bedrock_evaluator_model_config");
-  public get bedrockEvaluatorModelConfig() {
-    return this._bedrockEvaluatorModelConfig;
-  }
-  public putBedrockEvaluatorModelConfig(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigBedrockEvaluatorModelConfig) {
-    this._bedrockEvaluatorModelConfig.internalValue = value;
-  }
-  public resetBedrockEvaluatorModelConfig() {
-    this._bedrockEvaluatorModelConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bedrockEvaluatorModelConfigInput() {
-    return this._bedrockEvaluatorModelConfig.internalValue;
-  }
-
-  // responses_evaluator_model_config - computed: true, optional: true, required: false
-  private _responsesEvaluatorModelConfig = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfigOutputReference(this, "responses_evaluator_model_config");
-  public get responsesEvaluatorModelConfig() {
-    return this._responsesEvaluatorModelConfig;
-  }
-  public putResponsesEvaluatorModelConfig(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigResponsesEvaluatorModelConfig) {
-    this._responsesEvaluatorModelConfig.internalValue = value;
-  }
-  public resetResponsesEvaluatorModelConfig() {
-    this._responsesEvaluatorModelConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responsesEvaluatorModelConfigInput() {
-    return this._responsesEvaluatorModelConfig.internalValue;
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategorical {
   /**
@@ -2236,142 +1546,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleM
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategorical | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    label: cdktn.stringToTerraform(struct!.label),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategoricalToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategorical | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    label: {
-      value: cdktn.stringToHclTerraform(struct!.label),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategorical | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._label !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.label = this._label;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategorical | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._label = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._label = value.label;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // label - computed: true, optional: true, required: false
-  private _label?: string; 
-  public get label() {
-    return this.getStringAttribute('label');
-  }
-  public set label(value: string) {
-    this._label = value;
-  }
-  public resetLabel() {
-    this._label = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelInput() {
-    return this._label;
-  }
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategorical[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalOutputReference {
-    return new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategoricalToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical {
   /**
@@ -2395,171 +1574,11 @@ export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleM
 }
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalToTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    definition: cdktn.stringToTerraform(struct!.definition),
-    label: cdktn.stringToTerraform(struct!.label),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleNumericalToTerraform(struct);
 }
-
 
 export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalToHclTerraform(struct?: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    definition: {
-      value: cdktn.stringToHclTerraform(struct!.definition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    label: {
-      value: cdktn.stringToHclTerraform(struct!.label),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._definition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.definition = this._definition;
-    }
-    if (this._label !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.label = this._label;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._definition = undefined;
-      this._label = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._definition = value.definition;
-      this._label = value.label;
-      this._value = value.value;
-    }
-  }
-
-  // definition - computed: true, optional: true, required: false
-  private _definition?: string; 
-  public get definition() {
-    return this.getStringAttribute('definition');
-  }
-  public set definition(value: string) {
-    this._definition = value;
-  }
-  public resetDefinition() {
-    this._definition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get definitionInput() {
-    return this._definition;
-  }
-
-  // label - computed: true, optional: true, required: false
-  private _label?: string; 
-  public get label() {
-    return this.getStringAttribute('label');
-  }
-  public set label(value: string) {
-    this._label = value;
-  }
-  public resetLabel() {
-    this._label = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelInput() {
-    return this._label;
-  }
-
-  // value - computed: true, optional: true, required: false
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalOutputReference {
-    return new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleNumericalToHclTerraform(struct);
 }
 export interface BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScale {
   /**
@@ -2582,8 +1601,8 @@ export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMu
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    categorical: cdktn.listMapper(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalToTerraform, false)(struct!.categorical),
-    numerical: cdktn.listMapper(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalToTerraform, false)(struct!.numerical),
+    categorical: cdktn.listMapper(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategoricalToTerraform, false)(struct!.categorical),
+    numerical: cdktn.listMapper(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleNumericalToTerraform, false)(struct!.numerical),
   }
 }
 
@@ -2595,16 +1614,16 @@ export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMu
   }
   const attrs = {
     categorical: {
-      value: cdktn.listMapperHcl(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalToHclTerraform, false)(struct!.categorical),
+      value: cdktn.listMapperHcl(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategoricalToHclTerraform, false)(struct!.categorical),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalList",
+      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategoricalList",
     },
     numerical: {
-      value: cdktn.listMapperHcl(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalToHclTerraform, false)(struct!.numerical),
+      value: cdktn.listMapperHcl(bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleNumericalToHclTerraform, false)(struct!.numerical),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalList",
+      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleNumericalList",
     },
   };
 
@@ -2661,7 +1680,7 @@ export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMulti
   }
 
   // categorical - computed: true, optional: true, required: false
-  private _categorical = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategoricalList(this, "categorical", false);
+  private _categorical = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleCategoricalList(this, "categorical", false);
   public get categorical() {
     return this._categorical;
   }
@@ -2672,12 +1691,12 @@ export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMulti
     this._categorical.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoricalInput() {
+  public get categoricalInput(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleCategorical[] | cdktn.IResolvable | undefined {
     return this._categorical.internalValue;
   }
 
   // numerical - computed: true, optional: true, required: false
-  private _numerical = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumericalList(this, "numerical", false);
+  private _numerical = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleNumericalList(this, "numerical", false);
   public get numerical() {
     return this._numerical;
   }
@@ -2688,7 +1707,7 @@ export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMulti
     this._numerical.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get numericalInput() {
+  public get numericalInput(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleMultiDimensionalDimensionRatingScaleNumerical[] | cdktn.IResolvable | undefined {
     return this._numerical.internalValue;
   }
 }
@@ -3258,7 +2277,7 @@ export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeToTerraform(s
   }
   return {
     instructions: cdktn.stringToTerraform(struct!.instructions),
-    model_config: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigToTerraform(struct!.modelConfig),
+    model_config: bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigToTerraform(struct!.modelConfig),
     rating_scale: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleToTerraform(struct!.ratingScale),
   }
 }
@@ -3277,10 +2296,10 @@ export function bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeToHclTerrafor
       storageClassType: "string",
     },
     model_config: {
-      value: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigToHclTerraform(struct!.modelConfig),
+      value: bedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigToHclTerraform(struct!.modelConfig),
       isBlock: true,
       type: "struct",
-      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig",
+      storageClassType: "BedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfig",
     },
     rating_scale: {
       value: bedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeRatingScaleToHclTerraform(struct!.ratingScale),
@@ -3365,7 +2384,7 @@ export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeOutputReference 
   }
 
   // model_config - computed: true, optional: true, required: false
-  private _modelConfig = new BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfigOutputReference(this, "model_config");
+  private _modelConfig = new BedrockagentcoreEvaluatorEvaluatorConfigDerivedModelConfigOutputReference(this, "model_config");
   public get modelConfig() {
     return this._modelConfig;
   }
@@ -3376,7 +2395,7 @@ export class BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeOutputReference 
     this._modelConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modelConfigInput() {
+  public get modelConfigInput(): BedrockagentcoreEvaluatorEvaluatorConfigLlmAsAJudgeModelConfig | cdktn.IResolvable | undefined {
     return this._modelConfig.internalValue;
   }
 
